@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Two square grids of dots combining into a third grid">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#7fa6c4">
+<circle cx="110" cy="190" r="9"/><circle cx="150" cy="190" r="9"/><circle cx="190" cy="190" r="9"/><circle cx="230" cy="190" r="9"/>
+<circle cx="110" cy="230" r="9"/><circle cx="150" cy="230" r="9"/><circle cx="190" cy="230" r="9"/><circle cx="230" cy="230" r="9"/>
+<circle cx="110" cy="270" r="9"/><circle cx="150" cy="270" r="9"/><circle cx="190" cy="270" r="9"/><circle cx="230" cy="270" r="9"/>
+<circle cx="110" cy="310" r="9"/><circle cx="150" cy="310" r="9"/><circle cx="190" cy="310" r="9"/><circle cx="230" cy="310" r="9"/>
+</g>
+<rect x="88" y="168" width="164" height="164" rx="10" fill="none" stroke="#5d7387" stroke-width="3"/>
+<g stroke="#d8e6f0" stroke-width="5" stroke-linecap="round"><path d="M282 236 l24 24"/><path d="M306 236 l-24 24"/></g>
+<g fill="#7fa6c4">
+<circle cx="360" cy="190" r="9"/><circle cx="400" cy="190" r="9"/><circle cx="440" cy="190" r="9"/><circle cx="480" cy="190" r="9"/>
+<circle cx="360" cy="230" r="9"/><circle cx="400" cy="230" r="9"/><circle cx="440" cy="230" r="9"/><circle cx="480" cy="230" r="9"/>
+<circle cx="360" cy="270" r="9"/><circle cx="400" cy="270" r="9"/><circle cx="440" cy="270" r="9"/><circle cx="480" cy="270" r="9"/>
+<circle cx="360" cy="310" r="9"/><circle cx="400" cy="310" r="9"/><circle cx="440" cy="310" r="9"/><circle cx="480" cy="310" r="9"/>
+</g>
+<rect x="338" y="168" width="164" height="164" rx="10" fill="none" stroke="#5d7387" stroke-width="3"/>
+<g stroke="#d8e6f0" stroke-width="5" stroke-linecap="round"><path d="M530 240 h28"/><path d="M530 256 h28"/></g>
+<g fill="#b87333">
+<circle cx="610" cy="190" r="9"/><circle cx="650" cy="190" r="9"/><circle cx="690" cy="190" r="9"/><circle cx="730" cy="190" r="9"/>
+<circle cx="610" cy="230" r="9"/><circle cx="650" cy="230" r="9"/><circle cx="690" cy="230" r="9"/><circle cx="730" cy="230" r="9"/>
+<circle cx="610" cy="270" r="9"/><circle cx="650" cy="270" r="9"/><circle cx="690" cy="270" r="9"/><circle cx="730" cy="270" r="9"/>
+<circle cx="610" cy="310" r="9"/><circle cx="650" cy="310" r="9"/><circle cx="690" cy="310" r="9"/><circle cx="730" cy="310" r="9"/>
+</g>
+<rect x="588" y="168" width="164" height="164" rx="10" fill="none" stroke="#b87333" stroke-width="3"/>
+<path d="M150 190 L230 190" stroke="#d8e6f0" stroke-width="3" opacity="0.6"/><path d="M400 190 L400 310" stroke="#d8e6f0" stroke-width="3" opacity="0.6"/>
+</svg>

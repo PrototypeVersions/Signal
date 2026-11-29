@@ -1,0 +1,1434 @@
+{
+ "date": "2026-11-29",
+ "number": 42,
+ "cutoff": "2026-11-29T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "Taiwan’s governing party made big gains in local elections, and Labor lost power in the Australian state of Victoria. Pakistan sent troops to Saudi Arabia, Netanyahu offered Gadi Eisenkot the first turn as Israel’s prime minister, and Spain is voting today.",
+ "leadStoryId": "taiwan-local-elections-dpp-gains",
+ "stories": [
+  {
+   "id": "taiwan-local-elections-dpp-gains",
+   "section": "world",
+   "title": "Taiwan’s governing party gains six local seats, including the city of Taichung, as the opposition keeps Taipei and voters back a return to nuclear power",
+   "category": "Elections",
+   "region": "Asia · Taiwan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-11-28 / 2026-11-29",
+   "body": "In Saturday’s nationwide local elections, the governing Democratic Progressive Party won 10 of Taiwan’s 22 city and county leadership posts, up from five in 2022, according to the Central News Agency. The opposition Kuomintang, which favours closer ties with Beijing, won 11, down from 14. The governing party took Taichung, where Ho Hsin-chun defeated the deputy legislative speaker, Johnny Chiang. In Taipei, the Kuomintang mayor Chiang Wan-an beat Puma Shen, a lawmaker Beijing has sanctioned. A referendum to overturn the island’s nuclear-free policy also passed.",
+   "whatChanged": "The governing party has doubled its number of local leadership posts since 2022, and on Sunday Beijing said the results could not change the direction of relations across the Taiwan Strait.",
+   "whyMatters": "The vote was the broadest test of Taiwanese opinion this year, under heavy pressure from Beijing, and the referendum puts a return to nuclear power back on the island’s agenda.",
+   "uncertainty": "Races in Yunlin and Hualien were very close and could go to recounts, and the Taipei Times still listed Yilan as undecided, so the 10 to 11 split is not yet certified. The reports did not say how the government must respond to the referendum.",
+   "watchNext": "Certification and any recounts, the Kuomintang’s promised review of its losses, and by-elections for seven legislative seats left by lawmakers who won local office.",
+   "keyFacts": [
+    "City and county heads: DPP 10, KMT 11, one independent (2022: KMT 14, DPP 5)",
+    "DPP gains: Taichung, Yunlin, Hsinchu County, Changhua, Chiayi City and Yilan",
+    "Taipei: Chiang Wan-an about 53.8% to Puma Shen’s 45.6% with 90% of stations counted",
+    "Nuclear referendum: 7.4 million yes votes, enough to clear the threshold",
+    "Preliminary Taipei turnout: 68.85%, up from 67.7% in 2022"
+   ],
+   "report": [
+    {
+     "heading": "The results",
+     "paragraphs": [
+      "The Democratic Progressive Party (DPP) gained six local leadership posts on Saturday: Taichung, Yunlin, Hsinchu County, Changhua, Chiayi City and Yilan, and held its southern strongholds of Tainan and Kaohsiung, Focus Taiwan reported. The Kuomintang (KMT) gained Penghu and held the three biggest northern cities: Taipei, New Taipei, where Lee Shu-chuan beat the DPP’s Su Chiao-hui, and Taoyuan, where Chang San-cheng was re-elected comfortably. An independent, Kao Hung-an, kept Hsinchu City. The smaller Taiwan People’s Party won no mayoral or county posts but more than 30 council and township seats.",
+      "In Taichung, Johnny Chiang conceded at about 8:30 PM and blamed his own lack of effort. In Taipei, Puma Shen accepted defeat, saying the result was clear. Beijing had labelled Shen a separatist, sanctioned him and opened an investigation into him, ABC News reported."
+     ]
+    },
+    {
+     "heading": "Reaction at home and in Beijing",
+     "paragraphs": [
+      "KMT chair Cheng Li-wun called the outcome a setback compared with 2022 and promised a thorough review in every city, county and constituency. A political scientist at National Taiwan University told the Taipei Times that her pro-China stance had cost the party centrist votes.",
+      "China’s Taiwan Affairs Office said on Sunday that mainstream opinion on the island favoured peaceful development of relations, that the results could not change that, and that what it calls reunification would advance, Al Jazeera reported. Taiwan’s Mainland Affairs Council urged Beijing to deal with the island’s elected government."
+     ]
+    },
+    {
+     "heading": "Nuclear power",
+     "paragraphs": [
+      "Voters also approved a referendum, proposed by the KMT and backed by the Taiwan People’s Party, to overturn the policy of a nuclear-free homeland. The Central Election Commission said 7.4 million people voted yes, clearing the required threshold, according to ABC News."
+     ]
+    },
+    {
+     "heading": "What is still open",
+     "paragraphs": [
+      "Taipei Times described the Yunlin and Hualien contests as extremely close, with recounts possible, and still listed Yilan as undecided. Because several legislators won local office, by-elections will be needed in seven constituencies."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Taiwan’s local elections",
+    "bounds": [
+     118.8,
+     21.6,
+     122.6,
+     25.6
+    ],
+    "countries": [
+     "158"
+    ],
+    "labels": [
+     {
+      "label": "Taiwan Strait",
+      "lon": 119.4,
+      "lat": 22.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Taiwan highlighted, with markers at Taipei, which the opposition kept, and Taichung, which the governing party won.",
+    "caption": "Taiwan · Taipei held by the Kuomintang, Taichung won by the Democratic Progressive Party"
+   },
+   "locations": [
+    {
+     "label": "Taipei",
+     "lon": 121.56,
+     "lat": 25.04
+    },
+    {
+     "label": "Taichung",
+     "lon": 120.68,
+     "lat": 24.14
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Focus Taiwan (CNA)",
+     "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei",
+     "url": "https://focustaiwan.tw/politics/202611290003",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Taipei Times",
+     "title": "DPP gains ground as KMT holds Taipei",
+     "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "Candidate criticised by China concedes Taipei mayoral race in Taiwan's local elections",
+     "url": "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "taiwan-politics",
+   "threadTitle": "Taiwan’s politics",
+   "threadSummary": "Elections, parties and policy fights in Taiwan, including the 2026 local elections and relations with Beijing."
+  },
+  {
+   "id": "pakistan-troops-saudi-houthis",
+   "section": "world",
+   "title": "Pakistan sends troops to Saudi Arabia under their new defence pact, as Saudi forces intercept Houthi missiles aimed at Riyadh and Jazan",
+   "category": "Security",
+   "region": "Middle East · Saudi Arabia, Yemen and Pakistan",
+   "regions": [
+    "middle-east",
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-11-27 / 2026-11-29",
+   "body": "Pakistan’s military said on Sunday that its troops will operate inside Saudi Arabia to strengthen the kingdom’s defences, a day after Defence Minister Khawaja Muhammad Asif and the Saudi ambassador attended a send-off ceremony. It gave no numbers, mission or duration. The move follows Friday’s meeting in Islamabad of Pakistan, Saudi Arabia and Türkiye under their Mecca pact. Saudi forces said on Saturday they destroyed a Houthi cruise missile aimed at Riyadh and a ballistic missile aimed at Jazan, while coalition strikes hit Sanaa, Hodeidah, Saada and Mokha.",
+   "whatChanged": "The defence pact has produced its first announced deployment, two days after its members reaffirmed that an attack on one is an attack on all.",
+   "whyMatters": "It puts Pakistani soldiers in Saudi Arabia during an active war with Yemen’s Houthis, drawing another country more directly into a conflict that analysts link to the wider Iran war.",
+   "uncertainty": "Pakistan has not said how many troops are going or what they will do, and Pakistan and Türkiye say their role is to defend Saudi Arabia, not to attack Yemen. Houthi claims of hits on Riyadh’s airport and Saudi energy sites have not been confirmed.",
+   "watchNext": "Whether Pakistan discloses the size and role of the force, whether Türkiye sends forces too, and whether Houthi strikes on Saudi cities and refineries continue.",
+   "keyFacts": [
+    "Send-off ceremony on November 28, attended by Defence Minister Khawaja Muhammad Asif",
+    "Pakistan’s military gave no troop numbers, mission or duration",
+    "Saudi forces said they destroyed a Houthi cruise missile aimed at Riyadh early on November 28",
+    "A strike on Sanaa’s Abu Shamla district wounded at least 15 people, Houthi health officials said",
+    "A projectile hit the Jazan refinery on November 26, killing a Nepali worker"
+   ],
+   "report": [
+    {
+     "heading": "The deployment",
+     "paragraphs": [
+      "Pakistan’s military said the troops would serve on Saudi territory under existing defence cooperation arrangements and would help strengthen the kingdom’s defensive capabilities, Al Jazeera reported. Khawaja Muhammad Asif and the Saudi ambassador, Rajeh Tami Albugamy, saw the soldiers off on Saturday.",
+      "On Friday, ministers from Pakistan, Saudi Arabia and Türkiye met in Islamabad, called the Houthi attacks heinous and reaffirmed the Mecca Joint Declaration, under which an attack on one member counts as an attack on all. Pakistan and Türkiye have said their role is to defend Saudi Arabia rather than to strike the Houthis in Yemen."
+     ]
+    },
+    {
+     "heading": "The fighting",
+     "paragraphs": [
+      "The Saudi-led coalition said it began an air operation on Friday against Houthi targets in Sanaa, Hodeidah and Saada. Early on Saturday a strike hit Sanaa’s Abu Shamla neighbourhood; the Houthi health spokesman said at least 15 people were hurt, including two women, and Houthi media said houses, shops and a petrol station were damaged. Strikes in Mokha set a power plant on fire, AP reported.",
+      "The Saudi military spokesman, Turki al-Malki, said a cruise missile aimed at Riyadh was destroyed early on Saturday. Reuters reported that a ballistic missile aimed at Al-Shuqaiq in Jazan was also intercepted, with debris causing no civilian injuries. The Houthis claimed attacks on Riyadh’s main airport, the Jazan refinery, two power stations and the Hawiyah gas plant; none has been independently confirmed. On Saturday evening the coalition said it had struck resources supporting Houthi operations, without naming targets."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Fighting between Saudi Arabia and the Houthis resumed in July after a truce that had held since 2022. The Houthis have since taken much of Yemen’s Red Sea coast and killed dozens of people in Saudi Arabia, Al Jazeera reported. On Thursday, a projectile struck the Jazan refinery and killed a Nepali worker."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Pakistan, Saudi Arabia and Yemen",
+    "bounds": [
+     34,
+     11,
+     76,
+     36
+    ],
+    "countries": [
+     "586",
+     "682",
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 38.6,
+      "lat": 20.5,
+      "kind": "water"
+     },
+     {
+      "label": "Arabian Sea",
+      "lon": 63,
+      "lat": 17,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map highlighting Pakistan, Saudi Arabia and Yemen, with markers at Islamabad, Riyadh, Jazan and Sanaa.",
+    "caption": "Pakistan, Saudi Arabia and Yemen · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Islamabad",
+     "lon": 73.05,
+     "lat": 33.68
+    },
+    {
+     "label": "Riyadh",
+     "lon": 46.72,
+     "lat": 24.69
+    },
+    {
+     "label": "Jazan",
+     "lon": 42.55,
+     "lat": 16.89
+    },
+    {
+     "label": "Sanaa",
+     "lon": 44.21,
+     "lat": 15.35
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+     "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Jerusalem Post (Reuters)",
+     "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+     "url": "https://www.jpost.com/middle-east/article-916404",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "KSAT (Associated Press)",
+     "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news",
+     "url": "https://www.ksat.com/news/2026/11/28/houthis-report-airstrikes-in-yemen-israeli-strike-kills-2-near-gaza-clinic-and-other-mideast-news/",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East tensions: Saudi Arabia, Houthis trade strikes targeting capitals, US blockade and Iran claims",
+     "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+     "publishedAt": "2026-11-29",
+     "kind": "Live blog"
+    }
+   ],
+   "threadId": "turkey-defence-pacts",
+   "threadTitle": "Türkiye’s new defence pacts",
+   "threadSummary": "Türkiye’s growing set of defence agreements with Gulf and other Muslim-majority states during the 2026 Iran war."
+  },
+  {
+   "id": "netanyahu-offers-eisenkot-rotation",
+   "section": "world",
+   "title": "Netanyahu offers to let Gadi Eisenkot serve first as Israel’s prime minister in a unity government, and the two meet for talks",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-28 / 2026-11-29",
+   "body": "Benjamin Netanyahu said on Saturday he would accept a rotation in which Gadi Eisenkot, the former army chief who holds the mandate to form a government, serves first as prime minister. Eisenkot replied that he would judge within 24 hours whether Likud was serious, saying it had not answered a detailed proposal he sent a week earlier. The two met on Sunday for about two hours at the defence headquarters in Tel Aviv, the Times of Israel reported, with no immediate word on the outcome. Eisenkot’s mandate runs until December 6.",
+   "whatChanged": "Netanyahu publicly offered Eisenkot the first turn as prime minister, and the two men met on Sunday to discuss it.",
+   "whyMatters": "A rotation deal would decide whether Netanyahu stays in government; Eisenkot’s alternative is a coalition that would rely on the support of Arab parties.",
+   "uncertainty": "Netanyahu set no date for a handover. Ynet reported that he also wants to stay on first for an undefined period to handle a possible clash with Iran, a condition Eisenkot was reported to reject. Reports give different seat counts for the rival camps.",
+   "watchNext": "Whether a unity deal or a rival coalition is announced before Eisenkot’s mandate expires on December 6; he has said he will not use the possible 14-day extension.",
+   "keyFacts": [
+    "Offer made on Saturday, November 28; talks held on Sunday, November 29",
+    "Eisenkot gave Likud 24 hours to show the offer was genuine",
+    "His mandate runs to December 6, with a possible 14-day extension",
+    "Ra’am’s Mansour Abbas implicitly called Hamas a terror group, which could open the way for his party to join an Eisenkot coalition"
+   ],
+   "report": [
+    {
+     "heading": "The offer",
+     "paragraphs": [
+      "Netanyahu described his proposal as a rotation agreement in which Eisenkot would lead first and he would serve as alternate prime minister, and called for sincere and accelerated negotiations, Euronews reported. Ynet noted that he gave no timetable, leaving it unclear whether Eisenkot would serve a full two years.",
+      "About two hours later, Eisenkot invited Netanyahu and the Likud team to talks that evening and said he would assess Likud’s seriousness over the next 24 hours. He said his side had met refusals and evasions, and that a detailed proposal sent the previous Sunday had gone unanswered. Likud said Netanyahu had phoned Eisenkot before announcing the offer and received no answer, the Times of Israel reported."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Opposition leader Yair Lapid called the offer another con, and Yair Golan dismissed it as tricks and games. Naftali Bennett called it the right decision but urged caution, Bezalel Smotrich offered to act as a guarantor, and Meir Porush of United Torah Judaism welcomed it, according to Ynet, AFP and Euronews."
+     ]
+    },
+    {
+     "heading": "The alternative",
+     "paragraphs": [
+      "Mansour Abbas, leader of the Ra’am party, implicitly described Hamas as a terror group, a step that AFP said could allow Ra’am to join a coalition led by Eisenkot. Youssef Jabareen, who leads the Joint List, said his party would support such a government from outside. Eisenkot met Avigdor Liberman the night before Sunday’s talks, the Times of Israel reported, citing Hebrew media."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "AFP had reported that Sunday’s meeting would be held at a hotel in Herzliya; the Times of Israel, reporting after it ended, said it took place at the Kirya defence headquarters in Tel Aviv and lasted about two hours. Eisenkot has vowed to present a government by December 6 without seeking an extension, AFP reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel’s coalition talks",
+    "bounds": [
+     33.6,
+     29.3,
+     36.4,
+     33.5
+    ],
+    "countries": [
+     "376",
+     "275"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel and the Palestinian territories, with a marker at Tel Aviv, where Netanyahu and Eisenkot met.",
+    "caption": "Israel · Sunday’s talks in Tel Aviv"
+   },
+   "locations": [
+    {
+     "label": "Tel Aviv",
+     "lon": 34.78,
+     "lat": 32.08
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Netanyahu willing to let Eisenkot serve first as PM in unity government",
+     "url": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "Eisenkot invites Netanyahu to talks tonight, says he has 24 hours to prove his rotation offer is genuine",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-netanyahu-to-talks-tonight-says-he-has-24-hours-to-prove-his-rotation-offer-is-genuine/",
+     "publishedAt": "2026-11-28",
+     "kind": "Live blog"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "Eisenkot-Netanyahu meeting on potential unity government ends after some 2 hours",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-meeting-on-potential-unity-government-ends-after-some-2-hours",
+     "publishedAt": "2026-11-29",
+     "kind": "Live blog"
+    },
+    {
+     "publisher": "Ynetnews",
+     "title": "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
+     "url": "https://www.ynetnews.com/article/hkuvsqdj7l",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP (via Yahoo News)",
+     "title": "Eisenkot and Netanyahu to hold coalition talks Sunday after rotating PM offer",
+     "url": "https://www.yahoo.com/news/politics/articles/eisenkot-invites-netanyahu-immediate-coalition-191825497.html",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 general election and the struggle to form the next government."
+  },
+  {
+   "id": "victoria-election-labor-defeat",
+   "section": "world",
+   "title": "Labor is swept from power in the Australian state of Victoria after 12 years, and Jess Wilson will become its first woman premier",
+   "category": "Elections",
+   "region": "Oceania · Australia",
+   "regions": [
+    "oceania"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-11-28 / 2026-11-29",
+   "body": "The Liberal-National Coalition won Saturday’s election in Victoria, ending 12 years of Labor government. With about 60 per cent of votes counted on Sunday, the ABC’s tally gave the Coalition 50 of the 88 lower-house seats, five more than it needs, against six for the Greens and three for Labor, with 29 still in doubt. Premier Ben Carroll, who replaced Jacinta Allan in July, lost his own seat and conceded. The Liberal leader, Jess Wilson, 36, will be the state’s youngest premier. One Nation won a large share of the regional vote but no lower-house seats so far.",
+   "whatChanged": "Labor has lost Victoria after 12 years in office, and early counting leaves it with only a handful of lower-house seats.",
+   "whyMatters": "The landslide is a blow to Prime Minister Anthony Albanese, whose approval in the Newspoll survey is at a record low, and One Nation’s vote shows the populist right gaining ground outside the big cities.",
+   "uncertainty": "Almost a third of lower-house seats were still undecided at the ABC’s Sunday count, so the final margin could move, and the 40-seat upper house, where One Nation could win places, is still being counted.",
+   "watchNext": "The final count in both houses, and Wilson’s first decisions on her promised debt cuts, including a partial sale of Melbourne’s sewerage network.",
+   "keyFacts": [
+    "45 of 88 lower-house seats are needed to govern",
+    "ABC tally with 60.3% counted: Coalition 50, Greens 6, Labor 3, 29 in doubt",
+    "One Nation stood in all 88 seats, up from five in 2022",
+    "One Nation won 32.3% of first preferences in regional Victoria and 15.7% in Melbourne",
+    "Jess Wilson, 36, will be Victoria’s first woman premier"
+   ],
+   "report": [
+    {
+     "heading": "The result",
+     "paragraphs": [
+      "The Coalition passed the 45 seats needed for a majority in the 88-seat Legislative Assembly on election night. By midday on Sunday, with 60.3 per cent of votes counted, the ABC’s live results showed it on 50 seats, the Greens on six and Labor on three, with 29 seats in doubt. Al Jazeera, citing an earlier ABC count, described the outcome as a landslide.",
+      "Ben Carroll, who took over from Jacinta Allan as premier in July, lost his seat of Niddrie. Conceding, he said he took full responsibility as leader."
+     ]
+    },
+    {
+     "heading": "What Wilson promised",
+     "paragraphs": [
+      "Jess Wilson, who at 36 will be both the state’s first woman and its youngest premier, campaigned on crime, roads and reducing debt. Her plans include partly privatising Melbourne’s sewerage network, scaling back some infrastructure projects and reversing a planned expansion of free kindergarten."
+     ]
+    },
+    {
+     "heading": "The backdrop",
+     "paragraphs": [
+      "Carroll’s government had set up a royal commission into alleged corruption in infrastructure projects, and the Reserve Bank of Australia raised its main interest rate by a quarter point to 4.85 per cent on November 3, Al Jazeera reported. It described the result as a setback for Albanese, whose Newspoll approval rating is at a record low.",
+      "One Nation contested every seat, against five in 2022, and drew 32.3 per cent of first preferences in regional Victoria and 15.7 per cent in metropolitan Melbourne, but had not won a lower-house seat. Its leader, Pauline Hanson, said the party was snapping at the heels of the political establishment."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Victoria’s election",
+    "bounds": [
+     140.0,
+     -39.6,
+     150.5,
+     -33.5
+    ],
+    "countries": [
+     "036"
+    ],
+    "labels": [
+     {
+      "label": "Bass Strait",
+      "lon": 146.2,
+      "lat": -39.35,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of south-eastern Australia with a marker at Melbourne, the capital of Victoria, where the Coalition won the state election.",
+    "caption": "South-eastern Australia · Melbourne, capital of Victoria"
+   },
+   "locations": [
+    {
+     "label": "Melbourne",
+     "lon": 144.96,
+     "lat": -37.81
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+     "url": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "Victoria Election 2026: live results",
+     "url": "https://www.abc.net.au/news/elections/vic-election-2026",
+     "publishedAt": "Live results, accessed 2026-11-29",
+     "kind": "Results"
+    }
+   ],
+   "threadId": "australia-politics",
+   "threadTitle": "Australia’s politics",
+   "threadSummary": "Australia’s parliament and parties, including the rise of One Nation on the right."
+  },
+  {
+   "id": "spain-votes-sunday",
+   "section": "world",
+   "title": "Spaniards vote in a snap general election, with results due tonight and the conservatives expected to need the far right for a majority",
+   "category": "Elections",
+   "region": "Europe · Spain",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-29",
+   "body": "Polls opened at 9 AM across Spain on Sunday for an election called eight months early after Prime Minister Pedro Sánchez’s housing and rent bills failed. Almost all of the 61,033 polling stations were set up by 10 AM, and a record 100,000 police officers are on duty, the newspaper Libertad Digital reported. Sánchez spoke of a historic mobilisation as he voted; Alberto Núñez Feijóo urged people to vote with conviction, not fear; and Santiago Abascal of Vox called for a huge turnout. Polls close at 8 PM, with provisional results from 9 PM.",
+   "whatChanged": "Voting is under way, and for the first time Spaniards can prove their identity at polling stations with a digital ID card on their phones.",
+   "whyMatters": "Polls suggest Feijóo’s People’s Party will win the most seats but need Vox to reach a majority, which would give the far right a share of national power after a campaign dominated by housing and immigration.",
+   "uncertainty": "No turnout figures had been published by our cutoff. The final polls showed a narrow gap between the two largest parties, and some projected turnout as high as 74 per cent. The ballots of about 163,000 people naturalised under the so-called grandchildren’s law will be set aside after a Supreme Court decision.",
+   "watchNext": "Turnout figures at about 2:30 PM and 6:30 PM local time, then provisional results from 9 PM, and whether any bloc reaches 176 of the 350 seats.",
+   "keyFacts": [
+    "38,616,949 eligible voters, including 2,663,407 registered abroad",
+    "61,033 polling stations at 22,493 locations",
+    "350 seats in Congress; 176 needed for a majority",
+    "Ballots of 163,355 people naturalised under the grandchildren’s law will be set aside",
+    "Polls close at 8 PM local time, 7 PM GMT"
+   ],
+   "report": [
+    {
+     "heading": "Polling day",
+     "paragraphs": [
+      "Voting began at 9 AM and ends at 8 PM, including in the Canary Islands, Catalan News reported. By 10 AM, 60,986 of the 61,033 polling stations had been set up, according to Libertad Digital’s live coverage, cited by Al Jazeera. The paper reported a minor incident in a village in Teruel, where the Civil Guard had to fetch absent polling officials.",
+      "Sánchez voted at about 9:25 AM, Feijóo at 10:35 AM in Madrid and Abascal later in the morning, also in Madrid. Voters can show the digital national identity card on the MiDNI phone app for the first time."
+     ]
+    },
+    {
+     "heading": "What is at stake",
+     "paragraphs": [
+      "Sánchez called the vote eight months early after his housing and rent legislation failed. Al Jazeera linked the crisis to the eviction in September of an 87-year-old woman and the protests that followed. The People’s Party is expected to finish first but would probably need Vox to reach 176 seats, while the BBC reported Sánchez’s Socialists narrowly behind."
+     ]
+    },
+    {
+     "heading": "The count",
+     "paragraphs": [
+      "The Interior Ministry will publish turnout at about 2:30 PM and 6:30 PM, based on figures taken at 2 PM and 6 PM, and provisional results from 9 PM, followed by a press conference at 10:30 PM. About 1.09 million postal votes were approved. After a Supreme Court decision, 163,355 people who gained citizenship under the law for descendants of Spanish exiles will have their ballots set aside and not counted, Libertad Digital reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Spain votes",
+    "bounds": [
+     -10,
+     35.5,
+     4.5,
+     44.5
+    ],
+    "countries": [
+     "724"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 2.2,
+      "lat": 38.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Spain highlighted, with a marker at Madrid, where the main party leaders voted on Sunday.",
+    "caption": "Spain · party leaders voted in Madrid"
+   },
+   "locations": [
+    {
+     "label": "Madrid",
+     "lon": -3.7,
+     "lat": 40.42
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Catalan News",
+     "title": "Polls open in Spanish general election, with 38.6 million eligible to vote",
+     "url": "https://www.catalannews.com/politics/item/spain-heads-to-the-polls-on-sunday-with-386-million-eligible-to-vote",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Libertad Digital",
+     "title": "Elecciones generales del 29N, en directo: España acude hoy a las urnas para decidir el próximo Gobierno",
+     "url": "https://www.libertaddigital.com/espana/politica/2026-11-29/elecciones-generales-29n-espana-ultima-hora-en-directo-7498950/",
+     "publishedAt": "2026-11-29",
+     "kind": "Live blog (Spanish)"
+    },
+    {
+     "publisher": "MyJoyOnline (BBC)",
+     "title": "Polls open in Spanish general election",
+     "url": "https://www.myjoyonline.com/polls-open-in-spanish-general-election/",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "spain-housing-election",
+   "threadTitle": "Spain’s housing anger and snap election",
+   "threadSummary": "Protests over rents and the cost of living in Spain, and the early general election called for November 29, 2026."
+  },
+  {
+   "id": "ukraine-strikes-drones-nov29",
+   "section": "more",
+   "title": "Russian strikes kill at least three people in Ukraine overnight, as Moscow says it shot down more than 1,000 Ukrainian drones for a second night",
+   "category": "Conflict",
+   "region": "Europe · Ukraine and Russia",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-28 / 2026-11-29",
+   "whatChanged": "Russia launched 140 drones overnight, and its defence ministry claimed the capture of the village of Kolomiytsi in Dnipropetrovsk region.",
+   "body": "Ukraine’s air force said 101 of the 140 drones were shot down or jammed. One person died in a fire in an Odesa apartment block and one in Kremenchuk, and in Zaporizhzhia a 14-year-old girl was pulled alive from rubble after guided bombs killed her mother, AP reported. Russia said it intercepted 1,017 Ukrainian drones over 19 regions and Crimea, after 1,246 the night before. The Institute for the Study of War said neither side advanced on the front line on Saturday.",
+   "sources": [
+    {
+     "publisher": "KSAT (Associated Press)",
+     "title": "Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again",
+     "url": "https://www.ksat.com/news/world/2026/11/29/russian-attacks-kill-at-least-3-in-ukraine-as-moscow-says-it-downed-over-1000-drones-again/",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+     "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post (Institute for the Study of War)",
+     "title": "ISW Russian Offensive Campaign Assessment, November 28, 2026",
+     "url": "https://www.kyivpost.com/post/91508",
+     "publishedAt": "2026-11-29",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine and its effects on European and NATO security."
+  },
+  {
+   "id": "hormuz-two-tankers-mines-claim",
+   "section": "more",
+   "title": "Iran’s Revolutionary Guards say two more tankers have hit mines near the Strait of Hormuz, a claim not independently confirmed",
+   "category": "Shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-28",
+   "whatChanged": "The Guards said the ships, which they said had switched off their tracking, caught fire near Oman’s Khasab port and on a route east of the strait.",
+   "body": "The Guards did not name either vessel. A regional maritime information centre has counted 17 tankers struck around Hormuz since the start of November. On Saturday evening Iran’s army said it had shot down a reconnaissance drone over the strait, which the United States has not confirmed, while US Central Command rejected Iranian claims that it had seized Iranian tankers or that the aircraft carrier Abraham Lincoln had been hit.",
+   "sources": [
+    {
+     "publisher": "GSM Global News",
+     "title": "Follow-Up: IRGC Says Two More Tankers Hit Mines in the Strait of Hormuz; Abu Dhabi Imposes 90-Day Tanker Restrictions at Five Export Terminals",
+     "url": "https://gsmglobalnews.com/article/d20261128-hormuzadnoc1.html",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "Liveblog, November 28, 2026",
+     "url": "https://www.timesofisrael.com/liveblog-november-28-2026/",
+     "publishedAt": "2026-11-28",
+     "kind": "Live blog"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East tensions: Saudi Arabia, Houthis trade strikes targeting capitals, US blockade and Iran claims",
+     "url": "https://gulfnews.com/world/mena/middle-east-tensions-saudi-arabia-pakistan-and-turkey-strengthen-defence-ties-us-blockade-and-iran-claims-1.500763810",
+     "publishedAt": "2026-11-29",
+     "kind": "Live blog"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The 2026 war involving Iran, the United States and Israel, and its spread to shipping and Gulf states."
+  },
+  {
+   "id": "myanmar-airstrike-school-monastery",
+   "section": "more",
+   "title": "An airstrike on a school and monastery in central Myanmar kills at least 30 people, the opposition government says",
+   "category": "Conflict",
+   "region": "Asia · Myanmar",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-26 / 2026-11-28",
+   "whatChanged": "The opposition National Unity Government says Thursday’s strike in Magway region hit a religious ceremony and killed an infant and schoolchildren.",
+   "body": "The strike hit a compound in rebel-held Sinbaungwe township at about 3 PM; the opposition and a local witness said more than 20 civilians and nine rebel fighters died. The opposition said four 500-pound bombs, artillery shells and suicide drones were used. The junta had not commented, while pro-military channels said a rebel graduation ceremony was the target, and Reuters could not verify the toll. The strike came a week after the International Court of Justice ruled that Myanmar committed genocide against the Rohingya.",
+   "sources": [
+    {
+     "publisher": "Reuters (via Internazionale)",
+     "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/28/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "myanmar-civil-war",
+   "threadTitle": "Myanmar’s civil war",
+   "threadSummary": "The war between Myanmar’s military government and armed opposition groups that intensified after the military seized power in February 2021."
+  },
+  {
+   "id": "united-fidelity-bank-failure",
+   "section": "more",
+   "title": "US regulators close Indiana’s United Fidelity Bank, the largest American bank failure in more than two years",
+   "category": "Banking",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-27 / 2026-11-28",
+   "whatChanged": "First Citizens took over its branches on Saturday, and the federal deposit insurance fund expects to lose about $1.83 billion.",
+   "body": "The Office of the Comptroller of the Currency shut the lender on Friday night, citing an unsafe or unsound condition. It had $5.9 billion in assets and 22 branches in Indiana, Illinois, Florida, Colorado and the US Virgin Islands. First Citizens is taking on $4.5 billion of deposits and $3.1 billion of loans, and customers keep access to their money. It is the seventh US bank failure this year and the largest since Republic Bank in April 2024.",
+   "sources": [
+    {
+     "publisher": "CNN (via ABC7 Chicago)",
+     "title": "United Fidelity bank failure news: FDIC says First Citizens bank agrees to assume deposits, assets as feds shut $6B Indiana lender",
+     "url": "https://abc7chicago.com/post/united-fidelity-bank-failure-news-fdic-says-first-citizens-agrees-assume-deposits-assets-feds-shut-6b-indiana-lender/20096669/",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-economy",
+   "threadTitle": "The US economy",
+   "threadSummary": "Inflation, interest rates, jobs and growth in the United States."
+  },
+  {
+   "id": "falklands-itlos-sea-lion",
+   "section": "more",
+   "title": "A UN maritime tribunal rejects Argentina’s request to halt an oil project off the Falkland Islands",
+   "category": "Law",
+   "region": "Latin America · Argentina and the Falkland Islands",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-28",
+   "whatChanged": "The tribunal in Hamburg voted 18 to 3 that it could not order a halt, because the dispute turns on sovereignty, which lies outside the law of the sea treaty.",
+   "body": "Argentina had asked the International Tribunal for the Law of the Sea to stop drilling at the Sea Lion field and to bar new licences. The tribunal noted British assurances of no drilling before March 2027 and no extraction before March 2028. President Javier Milei said the ruling was not the final word, and Argentina’s separate arbitration case continues. The field, held by Israel’s Navitas Petroleum and Britain’s Rockhopper, is estimated to hold about 1.7 billion barrels.",
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Tribunal rejects Argentina's bid to halt oil drilling off Falkland Islands (Malvinas)",
+     "url": "https://news.un.org/en/story/2026/11/1168895",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "International Business Times",
+     "title": "Argentina Loses Bid To Stop Oil Project Off Disputed Falkland Islands. Milei Says Decision Is Not 'Final Word.'",
+     "url": "https://www.ibtimes.com/itlos-rejects-argentina-sea-lion-oil-project-3810271",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "falklands-dispute",
+   "threadTitle": "The Falklands dispute",
+   "threadSummary": "Argentina’s claim to the Falkland Islands, which it calls the Malvinas, and its challenge to British-licensed oil drilling there."
+  },
+  {
+   "id": "peru-ecuador-el-nino-floods",
+   "section": "more",
+   "title": "El Niño floods force rescues in northern Peru, and Ecuador’s rainy-season death toll reaches 34",
+   "category": "Climate",
+   "region": "Latin America · Peru and Ecuador",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-26 / 2026-11-28",
+   "whatChanged": "A record 143 millimetres of rain in 24 hours flooded the Peruvian city of Piura, where 400 people were rescued.",
+   "body": "President Keiko Fujimori said about a dozen people were still trapped in Piura and some 2,000 families were affected; she postponed a trip to Colombia and warned of a mega El Niño. A red alert for Piura and Tumbes runs until Monday. In Ecuador, rain has killed 34 people since late August, including two in a mudslide on Friday, and affected 47,000.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera (AFP and AP)",
+     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+     "url": "https://www.aljazeera.com/amp/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Taipei Times (AFP)",
+     "title": "El Nino-linked floods hit Peru, Ecuador",
+     "url": "https://taipeitimes.com/News/world/archives/2026/11/29/2003868589",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "el-nino-2026",
+   "threadTitle": "The 2026–27 El Niño",
+   "threadSummary": "The strong El Niño expected to peak at the end of 2026, and the droughts, floods and food shortages linked to it."
+  },
+  {
+   "id": "kenya-mackenzie-manslaughter",
+   "section": "more",
+   "title": "Kenyan cult leader Paul Mackenzie is convicted of manslaughter over the starvation deaths of 123 followers",
+   "category": "Justice",
+   "region": "Africa · Kenya",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-27",
+   "whatChanged": "A court in Mombasa found him and 29 followers, including his wife, guilty on Friday, three weeks after he was sentenced to 200 years in prison for murder.",
+   "body": "Magistrate Alex Ithuku said Mackenzie, founder of the Good News International Church, had directed followers to fast to death, Reuters reported. Earlier in the week he was also convicted of child cruelty, assault, radicalisation and terrorism-related offences, with sentencing on some charges due in December. More than 400 bodies were found in Shakahola forest after his arrest in 2023. His lawyer says he will appeal.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+     "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths",
+     "publishedAt": "2026-11-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "allAfrica",
+     "title": "All of Africa Today – November 27, 2026",
+     "url": "https://allafrica.com/stories/202611270160.html",
+     "publishedAt": "2026-11-27",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "shakahola-cult-deaths",
+   "threadTitle": "The Shakahola deaths",
+   "threadSummary": "The deaths of hundreds of followers of a Kenyan preacher who urged extreme fasting, and the trials that followed."
+  },
+  {
+   "id": "bangladesh-violence-awami-lockdown",
+   "section": "more",
+   "title": "Arson and crude bombs hit at least 14 Bangladeshi districts as the banned Awami League begins a two-day lockdown",
+   "category": "Politics",
+   "region": "Asia · Bangladesh",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-26 / 2026-11-29",
+   "whatChanged": "Violence intensified in the day before Sunday’s lockdown, with crude bombs in several Dhaka neighbourhoods and an attack on a power substation in Rajshahi.",
+   "body": "The Business Standard counted more than 20 incidents in 24 hours. In Rajshahi, attackers held staff at gunpoint and set a transformer alight, and in Madaripur more than 50 crude bombs exploded during a clash between Awami League and BNP supporters. Dhaka police said they arrested 550 people in a day. Former prime minister Sheikh Hasina, sentenced to death in absentia, plans to return on December 16.",
+   "sources": [
+    {
+     "publisher": "The Business Standard",
+     "title": "Violence, arson attacks spread in 14 districts ahead of banned-AL lockdown",
+     "url": "https://tbsnews.net/bangladesh/violence-arson-attacks-spread-14-districts-ahead-banned-al-lockdown-1616976",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Federal",
+     "title": "Violence flares in Bangladesh ahead of Sheikh Hasina's planned December 16 return",
+     "url": "https://thefederal.com/category/international/violence-flares-in-bangladesh-ahead-of-sheikh-hasinas-planned-december-16-return-264440",
+     "publishedAt": "2026-11-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "bangladesh-politics",
+   "threadTitle": "Bangladesh’s politics",
+   "threadSummary": "Bangladesh’s politics after the fall of Sheikh Hasina, and the tensions over her planned return."
+  },
+  {
+   "id": "chinese-ai-models-delayed-us-curbs",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "New US limits on computing abroad and a crackdown on copying American models are delaying China’s next frontier AI systems, Reuters reports",
+   "category": "Export controls",
+   "region": "Asia · China",
+   "regions": [
+    "asia",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-26",
+   "body": "Z.AI, also known as Zhipu, planned to release its flagship GLM-5.5 model this month but has not, and new US computing limits could push it to early 2027 or later, people familiar with the matter told Reuters. Moonshot AI expects the gap between its releases to stretch from six months to a year or more if it loses access to computing abroad. A Commerce Department rule in force since November 19 requires a licence for Chinese firms to use more than about 750 H100-equivalent chips in overseas data centres.",
+   "whatChanged": "The first reporting on the effect of the November 19 rule suggests it is already slowing two of China’s leading AI developers.",
+   "whyMatters": "Chinese labs have relied on renting chips abroad and, US companies allege, on distilling the outputs of American models; limiting both could widen the gap between US and Chinese frontier systems.",
+   "hook": "An early, anonymously sourced sign that the rules bite, not proof that China’s AI progress has stalled.",
+   "uncertainty": "The report rests on unnamed sources, and neither company commented. Moonshot denies that its recent gains came from distillation, and Chinese-made chips could yet offer an alternative.",
+   "watchNext": "Whether GLM-5.5 and Moonshot’s next Kimi model slip as described, the February deadline for existing cloud providers to comply, and Jensen Huang’s appearances before Congress on December 1 and 3.",
+   "keyFacts": [
+    "Commerce rule in force since November 19, 2026; existing providers have 90 days to comply",
+    "A licence is needed for Chinese access to more than about 750 H100-equivalents abroad",
+    "Z.AI released a smaller, 750-billion-parameter GLM-5.4 on November 23",
+    "Moonshot expects release gaps to grow from six months to 12 months or longer",
+    "Anthropic said in September it saw nearly 200 million Claude exchanges tied to suspected distillation"
+   ],
+   "report": [
+    {
+     "heading": "What Reuters reported",
+     "paragraphs": [
+      "According to people familiar with the matter, Z.AI meant to launch GLM-5.5, a model of roughly three trillion parameters, in November. Tougher safeguards against distillation, the practice of training a model on another model’s answers, are one reason for the delay, and the new US limits could push the launch into the first quarter of 2027 or later. On Monday, November 23, the company released GLM-5.4, a 750-billion-parameter model.",
+      "Moonshot AI rents its computing power and prefers foreign providers. It expects the six-month interval between its releases to stretch to 12 months or more if it is cut off, which could delay its next Kimi model to around mid-2027. The company is looking for computing in Europe and plans to ask Chinese chipmakers about training on their processors. The Information reported that Moonshot dropped a $150 million deal for access to Nvidia Blackwell chips through an Indonesian data centre."
+     ]
+    },
+    {
+     "heading": "The rule",
+     "paragraphs": [
+      "The Commerce Department rule requires licences for Chinese companies to use more than about 750 H100-equivalent chips in data centres outside China, with 90 days for existing providers to comply. It also requires licences for shipments of advanced chips to Malaysia, Singapore, Indonesia, Thailand and Brazil, with exceptions for qualifying US companies."
+     ]
+    },
+    {
+     "heading": "The distillation fight",
+     "paragraphs": [
+      "Anthropic said in September that it had found nearly 200 million exchanges with its Claude models linked to suspected distillation, which it attributed to Alibaba, Moonshot and Z.AI. Reuters’ sources said Moonshot has begun distilling from Google and Meta models because outputs from Anthropic and OpenAI have become harder to obtain. Moonshot denies that its Kimi K3 model’s gains came from distillation. Neither Z.AI nor Moonshot commented on the report."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-11-29/chinese-ai-models-delayed-us-curbs.svg",
+    "alt": "A server rack whose power cable is held apart from its socket by a copper padlock, illustrating licence limits on computing that Chinese AI firms rent abroad.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Reuters (via Daily Maverick)",
+     "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+     "url": "https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/",
+     "publishedAt": "2026-11-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and export controls."
+  },
+  {
+   "id": "ai-agents-state-hackers-artex",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Microsoft says six state-linked hacking groups now use an open-source AI agent tool, as Switzerland reports its first attacks by AI agents",
+   "category": "AI security",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-24 / 2026-11-27",
+   "body": "Microsoft said on Wednesday that six hacking groups it links to China and North Korea, including Salt Typhoon, have built ARTEX, an AI-driven penetration-testing tool posted on GitHub in July, into their operations. In one case an agent went from leaked GitHub secrets to data in a cloud key vault in five minutes. Separately, the head of Switzerland’s cybersecurity office told the broadcaster SRF that it had recorded five attacks carried out by AI agents, three on critical infrastructure, and that four succeeded, though none caused a major outage.",
+   "whatChanged": "AI agents have moved from security research demonstrations to confirmed use in real intrusions, according to a major software company and a national cyber agency.",
+   "whyMatters": "Agents that try thousands of passwords a minute and chain steps automatically shrink the time defenders have to react, which is why Switzerland now urges patching exposed systems within a day.",
+   "hook": "Faster, noisier attacks rather than new kinds of hacking: for now these tools trade stealth for speed.",
+   "uncertainty": "Swiss accounts differ on how many attacks succeeded: the Keystone-SDA news agency said two. The Swiss office has not named attackers or published technical details, and does not link its cases to ARTEX. Microsoft does not link ThreatBook, the Chinese firm now selling a paid version, to the attacks.",
+   "watchNext": "Whether Microsoft or other security firms publish indicators that help defenders detect ARTEX activity, and whether other national agencies report similar cases.",
+   "keyFacts": [
+    "Groups named by Microsoft: Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon and Salt Typhoon",
+    "Storm-0940 logged more than 151,000 failed Microsoft 365 sign-ins, peaking at 2,900 a minute",
+    "Switzerland counted five AI-agent attacks, three against critical infrastructure",
+    "Swiss guidance: patch internet-facing systems within 24 hours"
+   ],
+   "report": [
+    {
+     "heading": "Microsoft’s findings",
+     "paragraphs": [
+      "ARTEX is an open-source framework that uses large language models to run penetration tests, the authorised attacks companies commission to find weaknesses. It appeared on GitHub in July; in November the China-based security company ThreatBook claimed it and began selling a paid version, ARTEX Pro, Help Net Security reported. Microsoft does not connect ThreatBook to the attacks.",
+      "Microsoft said the six groups using the framework include China-based groups it calls Typhoons and North Korea-linked groups it calls Sleets. One, Storm-0940, generated more than 151,000 failed sign-in attempts against Microsoft 365, at up to 2,900 a minute, and reached privileged access in under three hours."
+     ]
+    },
+    {
+     "heading": "The Swiss cases",
+     "paragraphs": [
+      "Florian Schütz, director of Switzerland’s Federal Office for Cybersecurity, told SRF that the office knew of five cases in which AI agents carried out attacks, three against critical infrastructure, and that four were successful without causing a major outage, Tech Times reported. Keystone-SDA reported that two succeeded. The office named no attacker, cited ARTEX only as an example of such tools, and recommended, without making it binding, that organisations patch internet-facing systems within 24 hours."
+     ]
+    },
+    {
+     "heading": "Limits of the evidence",
+     "paragraphs": [
+      "The Swiss figures cover only incidents reported to the authorities. Britain’s National Cyber Security Centre has noted that agentic tools trade stealth for speed, which for now makes them easier to spot."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-11-29/ai-agents-state-hackers-artex.svg",
+    "alt": "A padlock surrounded by a fan of keys being tried on it in quick succession, illustrating AI agents attempting thousands of logins a minute.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Help Net Security",
+     "title": "Chinese and North Korean state hackers add ARTEX AI framework to their arsenal",
+     "url": "https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/",
+     "publishedAt": "2026-11-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Tech Times",
+     "title": "Swiss AI Agent Cyberattacks Confirmed: Five Cases, Three Targeted Critical Infrastructure",
+     "url": "https://www.techtimes.com/articles/331659/20261127/swiss-ai-agent-cyberattacks-confirmed-five-cases-three-targeted-critical-infrastructure.htm",
+     "publishedAt": "2026-11-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security",
+   "threadTitle": "AI and cybersecurity",
+   "threadSummary": "How AI tools are being used to attack and defend computer systems."
+  },
+  {
+   "id": "openai-matrix-exponent-preprint",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "OpenAI researchers claim to have settled a 57-year-old question about how fast matrices can be multiplied, in a paper not yet reviewed",
+   "category": "Mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-11-24",
+   "body": "A 111-page preprint posted on Tuesday claims that the exponent measuring the cost of multiplying large matrices is exactly 2.25, matching an upper bound OpenAI posted in October with a new lower bound. Multiplying matrices, grids of numbers, is one of the basic operations of computing, including AI. The question has been open since 1969, when Strassen showed the cost could grow more slowly than the cube of the matrix size. A Munich team has independently set out and formally checked the upper bound, but no outside expert has yet endorsed the lower bound.",
+   "whatChanged": "OpenAI has gone from an upper bound to a claimed exact answer, adding a matching lower bound for a broad class of arithmetic circuits.",
+   "whyMatters": "If it survives scrutiny, the result would settle a central question of theoretical computer science, though it counts operations and would not by itself make computers faster.",
+   "hook": "A bold claim that still needs referees: the lower bound is not fully machine-checked and brings no practical speedup.",
+   "uncertainty": "The paper is posted on GitHub and has not been peer reviewed. OpenAI’s formal proof in the Lean language covers only programs without division, so the full lower bound is not machine-checked. In October OpenAI withdrew three manuscripts and revised 14 others after a sign error, though none concerned matrix multiplication.",
+   "watchNext": "Responses from complexity theorists, any submission to a journal or conference, and whether the formal proof is extended to circuits that allow division.",
+   "keyFacts": [
+    "Claimed exponent: exactly 9/4, or 2.25, over every field",
+    "New lower bound: at least half of n to the power 9/4 multiplication or division steps",
+    "Strassen’s 1969 method cut the exponent from 3 to about 2.807",
+    "OpenAI posted the 2.25 upper bound on October 2; an LMU Munich team published a Lean formalisation of it in November"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "The preprint, titled “The matrix multiplication exponent is nine fourths”, claims matching upper and lower bounds of 2.25 that hold over every field. Its new ingredient is a lower bound for formal arithmetic circuits: multiplying two n-by-n matrices needs at least half of n to the power 9/4 multiplication or division steps, rounded up, The New Stack reported.",
+      "The upper bound came first, in an OpenAI preprint on October 2 that worked over the complex numbers. A team at Ludwig Maximilian University of Munich, Doğan, Lysikov, Sakabe and Walter, independently set out the proof of that bound and published a formalisation of it in the Lean proof assistant in November."
+     ]
+    },
+    {
+     "heading": "Why it is notable",
+     "paragraphs": [
+      "Schoolbook multiplication of two n-by-n matrices takes on the order of n cubed steps. In 1969 Strassen found a method that lowered the exponent to about 2.807, and researchers have pushed it down since, without knowing where the true limit lay. A proof that the answer is exactly 2.25 would end that search, Interesting Engineering noted."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The work has not been peer reviewed and no outside expert has endorsed the lower bound. OpenAI’s Lean formalisation covers programs without division, so the version of the lower bound that allows division is not formally verified. OpenAI withdrew three manuscripts and revised 14 others on October 7 after a sign error, none about matrix multiplication. The result is about counting operations and does not show a practical speedup on chips."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-11-29/openai-matrix-exponent-preprint.svg",
+    "alt": "Two square grids of dots joined by a multiplication sign to form a third grid, representing the multiplication of two matrices.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "The New Stack",
+     "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation",
+     "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
+     "publishedAt": "2026-11-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Interesting Engineering",
+     "title": "Matrix solved? OpenAI claims exact 2.25 exponent in decades-old math problem",
+     "url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+     "publishedAt": "2026-11-24",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check discoveries in mathematics and science."
+  },
+  {
+   "id": "ebola-vaccine-trials-uganda-congo",
+   "section": "still",
+   "title": "Trials of two vaccines designed for Congo’s Ebola strain begin in Uganda and are due in Congo, as new cases slow",
+   "category": "Public health",
+   "region": "Africa · Congo and Uganda",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-11-24 / 2026-11-30",
+   "body": "The Uganda Virus Research Institute announced on Friday a trial of Moderna’s mRNA vaccine against the Bundibugyo strain driving Congo’s outbreak, Africa’s first mRNA Ebola vaccine trial and the first of this vaccine to include children from the age of one. A second vaccine, from Oxford and the Serum Institute of India, is due to begin testing in Congo on Monday, Al Jazeera reported. Congo had recorded 12,021 confirmed cases and 5,904 deaths by November 24, but new daily cases fell to 66 from 109 a week earlier.",
+   "whatChanged": "Vaccines designed for this strain are moving into African trials, and the World Health Organization issued updated emergency recommendations on Friday.",
+   "whyMatters": "No vaccine is approved against the Bundibugyo strain, and the outbreak has killed nearly 6,000 people, so these trials are the main route to a tool that could help stop it.",
+   "uncertainty": "There are no national figures newer than November 24, contact tracing is below target, and reports differ on the Congo trial’s start: WHO had earlier pointed to late November. Fighting near Bunia has already forced health workers to evacuate.",
+   "watchNext": "Whether the Congo trial starts on Monday, November 30, and whether the fall in new cases in Ituri and North Kivu holds.",
+   "keyFacts": [
+    "12,021 confirmed cases and 5,904 confirmed deaths by November 24",
+    "New confirmed cases on November 24: 66, against 109 a week earlier",
+    "The Uganda trial plans 224 volunteers, including children aged one and older",
+    "Gavi has committed to buy 1.5 million doses of the Oxford vaccine",
+    "WHO has verified at least 94 attacks on health care since the emergency was declared"
+   ],
+   "report": [
+    {
+     "heading": "The vaccine trials",
+     "paragraphs": [
+      "Moderna’s mRNA vaccine against the Bundibugyo strain began its first trial in Canada in August. The Ugandan study, part-funded by the vaccine coalition CEPI, plans to enrol 224 volunteers and is the first to test it in children aged one and over, Al Jazeera reported.",
+      "The ChAdOx1 vaccine developed by Oxford and the Serum Institute of India is due to begin testing in Congo on Monday. Gavi has committed to buy 1.5 million doses and hopes the trials will finish in early 2027. An AFP report on November 17, citing WHO, had said trials in Bunia would start on November 26 or 27."
+     ]
+    },
+    {
+     "heading": "The outbreak",
+     "paragraphs": [
+      "Congo’s health ministry reported 12,021 confirmed cases and 5,904 confirmed deaths across 69 health zones in eight provinces by November 24, DNE Africa reported. Ituri and North Kivu account for 94 per cent of cases. Daily new cases fell to 66 from 109 a week earlier and test positivity to 12.3 per cent from 16.3 per cent, but 18 of 37 deaths that day occurred outside treatment centres, and 272 health workers have been infected.",
+      "WHO kept the outbreak classified as a public health emergency of international concern and on Friday called for more action in hotspots, safer care in health facilities, faster diagnosis and quicker trials of vaccines and treatments. It said it had verified at least 94 attacks on health care since the emergency was declared."
+     ]
+    },
+    {
+     "heading": "Insecurity",
+     "paragraphs": [
+      "Clashes between the army and an armed group north of Bunia forced the evacuation of about a dozen people, including two WHO staff, from a hospital in Akwe after several days of crossfire between November 22 and 25, AP reported. The group said on November 24 that it was suspending its advance toward the city."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+     "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "DNE Africa",
+     "title": "Congo Ebola outbreak passes 12,000 cases as new infections slow",
+     "url": "https://africa.dailynewsegypt.com/congo-ebola-outbreak-12000-cases/",
+     "publishedAt": "2026-11-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "World Health Organization",
+     "title": "WHO issues updated Ebola response recommendations, calling for improved security and accelerated research",
+     "url": "https://www.who.int/news/item/27-11-2026-who-issues-updated-ebola-response-recommendations--calling-for-improved-security-and-accelerated-research",
+     "publishedAt": "2026-11-27",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "AP (via ABC News)",
+     "title": "Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response",
+     "url": "https://abcnews.com/International/wireStory/fighting-eastern-congo-forces-ebola-workers-evacuate-threatening-138449760",
+     "publishedAt": "2026-11-25",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak declared in Congo in May 2026 and the effort to stop its spread."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Spain’s result",
+   "text": "Polls close at 8 PM local time on Sunday, November 29, with provisional results from 9 PM and the question of whether any bloc reaches 176 seats."
+  },
+  {
+   "title": "Nvidia in Congress",
+   "text": "Jensen Huang gives a closed-door interview to House committees on Tuesday, December 1, and testifies publicly to the Senate Banking Committee on Thursday, December 3."
+  },
+  {
+   "title": "Israel’s deadline",
+   "text": "Gadi Eisenkot’s mandate to form a government runs out on Sunday, December 6, and he has said he will not seek an extension."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Regulators close the largest US bank to fail in more than two years, and Reuters reports that new US computing limits are slowing China’s AI developers as Nvidia’s chief prepares to face Congress.",
+   "briefs": [
+    {
+     "title": "OpenAI countersues Apple in their trade-secrets fight",
+     "text": "OpenAI filed counterclaims on Friday in federal court in Northern California, accusing Apple of taking trade secrets and of pressuring suppliers the two companies share. Apple sued in June, alleging that two former employees, including OpenAI’s hardware chief Tang Tan, took confidential information to help OpenAI build devices. Apple called the counterclaims a transparent attempt to distract. Neither case has been ruled on.",
+     "eventDate": "2026-11-27",
+     "sources": [
+      {
+       "publisher": "CBS News",
+       "title": "OpenAI countersues Apple over allegations of stealing trade secrets",
+       "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/",
+       "publishedAt": "2026-11-27",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Engadget",
+       "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+       "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+       "publishedAt": "2026-11-27",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "A UN tribunal turns down Argentina’s bid to stop oil drilling off the Falklands, El Niño floods force rescues in Peru and Ecuador, and Ecuadoreans vote in local elections.",
+   "briefs": [
+    {
+     "title": "Ecuador holds local elections brought forward because of El Niño",
+     "text": "About 13.8 million Ecuadoreans are called to vote on Sunday for prefects, mayors and councillors, the first electoral test for President Daniel Noboa’s party, ADN. The electoral council moved the vote forward from February 2027 to avoid the peak of El Niño, and relocated 29 polling sites because of flooding. Candidates for Rafael Correa’s movement are running under other banners after the party was provisionally suspended in March.",
+     "eventDate": "2026-11-29",
+     "sources": [
+      {
+       "publisher": "Infobae",
+       "title": "Ecuador celebra unas elecciones seccionales que pondrán a prueba el poder territorial de Noboa de cara al 2029",
+       "url": "https://www.infobae.com/america/america-latina/2026/11/29/ecuador-celebra-unas-elecciones-seccionales-que-pondran-a-prueba-el-poder-territorial-de-noboa-de-cara-al-2029/",
+       "publishedAt": "2026-11-29",
+       "kind": "Reporting (Spanish)"
+      },
+      {
+       "publisher": "Rio Times",
+       "title": "Ecuador Votes Nov. 29: Noboa's ADN Faces First Test",
+       "url": "https://www.riotimesonline.com/noboas-party-faces-first-local-vote-test/",
+       "publishedAt": "2026-11-29",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Machado promises to end Venezuela’s state food boxes and price controls",
+     "text": "Opposition leader María Corina Machado told more than 1,000 farmers and producers in Portuguesa state on Saturday that a government led by her would halt expropriations and land invasions, scrap the CLAP subsidised food programme and remove price controls in its first 100 days. Government–opposition talks ended their fourth round on November 23 with no election date, and a fifth round is expected on December 10.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "CiberCuba",
+       "title": "María Corina Machado promises to dismantle the 'socialist apparatus' in Venezuela",
+       "url": "https://en.cibercuba.com/noticias/2026-11-28-u1-e208512-s27061-nid346886-maria-corina-machado-promete-desmontar-aparato",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Latin Times",
+       "title": "Venezuela's fourth dialogue round produced eight agreements but still no election date or deal to free political prisoners",
+       "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
+       "publishedAt": "2026-11-25",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Spain votes in a snap general election, and Russia keeps up drone and bomb attacks on Ukrainian cities while claiming to have shot down more than 1,000 Ukrainian drones a night.",
+   "briefs": [
+    {
+     "title": "Ukraine strikes oil sites deep inside Russia",
+     "text": "Ukrainian forces struck oil infrastructure in Russia’s Rostov and Samara regions on November 27 and 28, the Institute for the Study of War said in its latest assessment. The institute also reported Ukrainian officials as saying that disruptions to satellite communications were hampering longer-range drone strikes.",
+     "eventDate": "2026-11-27 / 2026-11-28",
+     "sources": [
+      {
+       "publisher": "Kyiv Post (Institute for the Study of War)",
+       "title": "ISW Russian Offensive Campaign Assessment, November 28, 2026",
+       "url": "https://www.kyivpost.com/post/91508",
+       "publishedAt": "2026-11-29",
+       "kind": "Analysis"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Ebola vaccine trials start in Uganda and are due in Congo, a Kenyan court convicts the Shakahola cult leader of manslaughter, and Uganda says it will pull its troops out of a town in eastern Congo.",
+   "briefs": [
+    {
+     "title": "Uganda to withdraw troops from Lubero in eastern Congo",
+     "text": "Uganda’s army said on Friday that it would start pulling its troops out of Lubero in North Kivu within two weeks, handing over to Congo’s army, without giving a reason or numbers. Days earlier Congo summoned Uganda’s top diplomat after the Ugandan army chief, Muhoozi Kainerugaba, urged rebels led by Joseph Kabila on social media to seize the mining town of Walikale.",
+     "eventDate": "2026-11-24 / 2026-11-27",
+     "sources": [
+      {
+       "publisher": "Anadolu Agency",
+       "title": "Uganda announces troop withdrawal from Lubero in eastern DR Congo",
+       "url": "https://www.aa.com.tr/en/africa/uganda-announces-troop-withdrawal-from-lubero-in-eastern-dr-congo/4140637",
+       "publishedAt": "2026-11-27",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "IntelliNews (via Yahoo News)",
+       "title": "DR Congo summons Ugandan envoy after army chief Muhoozi urges Kabila-led rebels to take Walikale",
+       "url": "https://www.yahoo.com/news/world/articles/dr-congo-summons-ugandan-envoy-103628146.html",
+       "publishedAt": "2026-11-27",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Drone strikes kill civilians in Sudan’s Blue Nile and Kordofan regions",
+     "text": "A drone strike on houses in Al-Damazin, capital of Blue Nile state, killed at least 14 people on Tuesday evening, a medical source told AFP. In West Kordofan, a drone hit a vehicle carrying villagers and goods to market and killed eight, The New Arab reported; the paramilitary Rapid Support Forces blamed the army, which denied it. The UN migration agency says more than 383,000 people have fled Kordofan in the past year.",
+     "eventDate": "2026-11-24 / 2026-11-29",
+     "sources": [
+      {
+       "publisher": "Arab News (AFP)",
+       "title": "Drone attack in southeast Sudan kills 14: medical source",
+       "url": "https://www.arabnews.com/middle-east/drone-attack-in-southeast-sudan-kills-14-medical-source-3014010",
+       "publishedAt": "2026-11-25",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The New Arab",
+       "title": "Eight dead after drone hits vehicle in Sudan",
+       "url": "https://www.newarab.com/news/eight-dead-after-drone-hits-vehicle-sudan",
+       "publishedAt": "2026-11-29",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "UN News",
+       "title": "World News in Brief: UN chief condemns Kuwait drone attacks, hunger hotspots, Kordofan displacement, Albanese denied Costa Rica entry",
+       "url": "https://news.un.org/en/story/2026/11/1168893",
+       "publishedAt": "2026-11-27",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "South Sudan extends voter registration before its first election",
+     "text": "South Sudan’s election commission extended voter registration by a week, to December 5, after about 1.3 million people signed up by the original deadline. Candidate nominations open on November 29, with a deposit of 50 million South Sudanese pounds for presidential hopefuls, ahead of the general election set for February 11, 2027, the first since independence.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "Radio Tamazuj",
+       "title": "NEC extends voter registration by seven days",
+       "url": "https://www.radiotamazuj.org/en/news/article/nec-extends-voter-registration-by-seven-days",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Radio Tamazuj",
+       "title": "NEC sets 50 million SSP fee for presidential hopefuls",
+       "url": "https://www.radiotamazuj.org/en/news/article/nec-sets-50-million-ssp-fee-for-presidential-hopefuls",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Pakistan sends troops to Saudi Arabia as Saudi forces and the Houthis trade strikes, Netanyahu offers Eisenkot the first turn as Israel’s prime minister, and Iran’s Guards claim more tankers have hit mines near Hormuz.",
+   "briefs": [
+    {
+     "title": "Iran calls Italy’s accusation over the Kuwait drone deaths a pretext for war",
+     "text": "Iran’s foreign minister, Abbas Araghchi, said the drone attack in Kuwait that killed two Italian technicians looked like a precooked recipe for war, while offering condolences to his Italian and Kuwaiti counterparts. Italy’s foreign minister, Antonio Tajani, acknowledged that Iran-aligned militias elsewhere could have launched the drones, and Italy has announced no retaliation. European Commission President Ursula von der Leyen said the EU must increase pressure on Iran.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+       "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Eight Palestinians are killed in Israeli strikes across Gaza",
+     "text": "Israeli attacks killed eight Palestinians on Friday, including three in a drone strike on a gathering in al-Mawasi and two near the Doctors Without Borders office by al-Shifa hospital, Anadolu reported. Gaza’s health ministry says 1,705 people have been killed since the ceasefire of October 2025.",
+     "eventDate": "2026-11-27 / 2026-11-28",
+     "sources": [
+      {
+       "publisher": "Anews (Anadolu Agency)",
+       "title": "8 Palestinians killed, several injured in Israeli attacks across Gaza",
+       "url": "https://www.anews.com.tr/world/2026/11/28/8-palestinians-killed-several-injured-in-israeli-attacks-across-gaza",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Taiwan’s governing party makes big gains in local elections, Pakistan sends troops to Saudi Arabia, the opposition says a Myanmar airstrike killed 30, and violence spreads in Bangladesh.",
+   "briefs": [
+    {
+     "title": "Explosives stored beside a school in Afghanistan kill students",
+     "text": "Mining explosives stored in a house next to a school in Asadabad, Kunar province, blew up on Saturday morning. Afghanistan’s interior ministry said at least 10 students were killed and about 110 injured and blamed negligence; Reuters reported seven dead and 99 injured.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
+       "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "South Korea’s president says a Kim–Xi summit would be desirable",
+     "text": "President Lee Jae Myung said on Sunday that a summit between North Korea and China was hard to predict but desirable, and that South Korean intelligence suggests Kim Jong Un could visit China. Kyodo has reported that Kim may meet Xi Jinping early next month, and a hotel overlooking the border bridge at Dandong has stopped taking bookings until December 4.",
+     "eventDate": "2026-11-29",
+     "sources": [
+      {
+       "publisher": "Reuters (via Internazionale)",
+       "title": "South Korea's Lee says North Korea-China summit hard to predict, though desirable",
+       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/29/south-korea-s-lee-says-north-korea-china-summit-hard-to-predict-though-desirable",
+       "publishedAt": "2026-11-29",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Indian police turn water cannon on opposition protesters outside Meta’s office",
+     "text": "Police in Haryana dispersed Indian Youth Congress activists outside Meta’s office in Gurugram on Saturday and briefly detained some. The protesters accuse Meta of censoring the opposition for the governing BJP, and the group has sued over a new rule requiring automatic removal of copies of posts named in takedown orders; Meta says it follows local law.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "Arab News (Reuters)",
+       "title": "Indian police disperse protest outside Meta offices with water cannon",
+       "url": "https://www.arabnews.com/world/indian-police-disperse-protest-outside-meta-offices-with-water-cannon-3014394",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Labor loses power in Victoria in a landslide, and New Zealand’s prime minister opens coalition talks with the Opportunity Party.",
+   "briefs": [
+    {
+     "title": "Luxon holds first coalition talks with the Opportunity Party",
+     "text": "New Zealand’s prime minister, Christopher Luxon, met Opportunity leader Qiulae Wong on Sunday in what his office called a constructive meeting, after the final count left his coalition just short of a majority. Wong has said she will not join a government in which Winston Peters is foreign minister, and analysts quoted by Reuters say talks could run into next year.",
+     "eventDate": "2026-11-29",
+     "sources": [
+      {
+       "publisher": "Reuters (via Yahoo News)",
+       "title": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong",
+       "url": "https://www.yahoo.com/news/articles/zealand-pm-luxon-holds-constructive-043856471.html",
+       "publishedAt": "2026-11-29",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "1News",
+       "title": "Analysis: Luxon folds on Opportunity, but will Peters?",
+       "url": "https://1news.co.nz/2026/11/28/analysis-luxon-folds-on-opportunity-but-will-peters",
+       "publishedAt": "2026-11-28",
+       "kind": "Analysis"
+      }
+     ]
+    },
+    {
+     "title": "Papua New Guinea’s parliament nears a vote on Bougainville’s independence",
+     "text": "Papua New Guinea’s parliament is due to decide on Wednesday, December 2, whether to ratify Bougainville’s 2019 referendum, in which 97.7 per cent voted for independence; ratification needs a three-quarters majority. Deputy Prime Minister John Rosso urged MPs not to abstain, while opposition figure Belden Namah urged them to reject it.",
+     "eventDate": "2026-11-28",
+     "sources": [
+      {
+       "publisher": "Asia Pacific Report (RNZ Pacific)",
+       "title": "PNG parliament nears crucial vote on Bougainville's future",
+       "url": "https://asiapacificreport.nz/2026/11/28/png-parliament-nears-crucial-vote-on-bougainvilles-future/",
+       "publishedAt": "2026-11-28",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

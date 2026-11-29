@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A padlock surrounded by a rapid fan of keys being tried on it">
+<rect width="800" height="500" fill="#09131d"/>
+<path d="M350 230 v-50 a50 50 0 0 1 100 0 v50" fill="none" stroke="#7fa6c4" stroke-width="16"/>
+<rect x="320" y="225" width="160" height="140" rx="16" fill="#12263a" stroke="#7fa6c4" stroke-width="5"/>
+<circle cx="400" cy="285" r="14" fill="#09131d"/><rect x="393" y="292" width="14" height="36" rx="5" fill="#09131d"/>
+<g fill="none" stroke-linecap="round">
+<g stroke="#5d7387" stroke-width="7" opacity="0.55">
+<path d="M130 150 L300 255"/><path d="M110 260 L300 285"/><path d="M140 380 L300 310"/>
+<path d="M670 150 L500 255"/><path d="M690 260 L500 285"/><path d="M660 380 L500 310"/>
+</g>
+</g>
+<g fill="#5d7387" opacity="0.55">
+<circle cx="120" cy="144" r="22"/><circle cx="98" cy="258" r="22"/><circle cx="128" cy="386" r="22"/>
+<circle cx="680" cy="144" r="22"/><circle cx="702" cy="258" r="22"/><circle cx="672" cy="386" r="22"/>
+</g>
+<g stroke="#b87333" stroke-width="8" stroke-linecap="round"><path d="M230 285 L384 285"/><path d="M350 285 v12"/><path d="M368 285 v10"/></g>
+<circle cx="214" cy="285" r="26" fill="none" stroke="#b87333" stroke-width="8"/>
+<g stroke="#d8e6f0" stroke-width="3" stroke-linecap="round" opacity="0.7"><path d="M170 245 h30"/><path d="M160 325 h40"/><path d="M600 245 h30"/><path d="M600 325 h40"/></g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A padlock set within a regular lattice of points, with a faint copper path tracing through the lattice">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#5d7387">
+<circle cx="120" cy="90" r="6"/><circle cx="200" cy="120" r="6"/><circle cx="280" cy="150" r="6"/><circle cx="360" cy="180" r="6"/><circle cx="440" cy="210" r="6"/><circle cx="520" cy="240" r="6"/><circle cx="600" cy="270" r="6"/><circle cx="680" cy="300" r="6"/>
+<circle cx="100" cy="190" r="6"/><circle cx="180" cy="220" r="6"/><circle cx="260" cy="250" r="6"/><circle cx="340" cy="280" r="6"/><circle cx="420" cy="310" r="6"/><circle cx="500" cy="340" r="6"/><circle cx="580" cy="370" r="6"/><circle cx="660" cy="400" r="6"/>
+<circle cx="80" cy="290" r="6"/><circle cx="160" cy="320" r="6"/><circle cx="240" cy="350" r="6"/><circle cx="320" cy="380" r="6"/><circle cx="400" cy="410" r="6"/><circle cx="480" cy="440" r="6"/>
+<circle cx="220" cy="20" r="6"/><circle cx="300" cy="50" r="6"/><circle cx="380" cy="80" r="6"/><circle cx="460" cy="110" r="6"/><circle cx="540" cy="140" r="6"/><circle cx="620" cy="170" r="6"/><circle cx="700" cy="200" r="6"/>
+</g>
+<path d="M100 190 L180 220 L200 120 L280 150 L260 250" fill="none" stroke="#b87333" stroke-width="3" stroke-dasharray="8 8"/>
+<path d="M505 215 v-50 a55 55 0 0 1 110 0 v50" fill="none" stroke="#d8e6f0" stroke-width="16"/>
+<rect x="475" y="210" width="170" height="140" rx="16" fill="#0f2130" stroke="#d8e6f0" stroke-width="5"/>
+<circle cx="560" cy="268" r="16" fill="#b87333"/><path d="M553 280 h14 l6 40 h-26 z" fill="#b87333"/>
+</svg>

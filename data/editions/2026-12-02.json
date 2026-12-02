@@ -1,0 +1,919 @@
+{
+ "date": "2026-12-02",
+ "number": 43,
+ "cutoff": "2026-12-02T12:00:00Z",
+ "cutoffLabel": "6:00 AM CT",
+ "opening": "Spain’s conservatives and the far right won a majority, and Pedro Sánchez quit as Socialist leader. Kim Jong-un made his first state visit to China, Gadi Eisenkot signed up Naftali Bennett, Russia struck Kyiv in daylight, and Papua New Guinea rejected Bougainville’s independence.",
+ "note": "There were no editions on November 30 or December 1, so this edition covers developments since Sunday morning.",
+ "leadStoryId": "spain-election-pp-vox-majority",
+ "stories": [
+  {
+   "id": "spain-election-pp-vox-majority",
+   "section": "world",
+   "title": "Spain’s conservatives and the far right win a majority, and Pedro Sánchez steps down as Socialist leader",
+   "category": "Elections",
+   "region": "Europe · Spain",
+   "regions": ["europe"],
+   "status": "Major development",
+   "eventDate": "2026-11-29 / 2026-11-30",
+   "body": "The conservative Popular Party won Sunday’s snap election with 132 of the 350 seats in Congress, and the far-right Vox party took 52, giving them 184 together, above the 176 needed for a majority. The Socialists fell to 116. Turnout was about 79.5 per cent, the highest since 1982. On Monday Pedro Sánchez resigned as Socialist leader and said he would not take up his seat, though he stays on as acting prime minister until a new government is formed.",
+   "whatChanged": "The right now has the numbers to govern, and Spain’s prime minister of eight years has stepped back from front-line politics.",
+   "whyMatters": "Alberto Núñez Feijóo is set to become prime minister, and whether Vox gets ministries would decide if the far right enters Spain’s national government for the first time since the return to democracy.",
+   "uncertainty": "No deal between the Popular Party and Vox has been announced: Feijóo prefers outside support, while Vox wants ministries. The official count, including votes from Spaniards abroad, only begins on Friday, December 4, so seat totals could still shift slightly.",
+   "watchNext": "The formal count from Friday, December 4, the opening of the new parliament on Wednesday, December 23, and any agreement between Feijóo and Vox before an investiture vote.",
+   "keyFacts": [
+    "Popular Party 132 seats, 32.5% of the vote; Socialists 116, 28.9%; Vox 52, 16.1%",
+    "Vox gained 19 seats; the Popular Party and Socialists each lost five",
+    "Turnout 79.52%, the highest since 1982",
+    "176 of 350 seats are needed for a majority",
+    "The new parliament is due to be constituted on December 23"
+   ],
+   "report": [
+    {
+     "heading": "The result",
+     "paragraphs": [
+      "With 99.99 per cent of votes counted, Interior Ministry figures compiled by El Constitucional gave the Popular Party 132 seats on 32.53 per cent and the Socialists 116 on 28.87 per cent. Vox, on 16.10 per cent, matched its best general-election result with 52 seats, a gain of 19. The remaining 50 seats are split among left-wing and regional parties, led by the Catalan party ERC with 11. Some early reports, including Al Jazeera’s, gave the Popular Party 134 seats before the count was complete.",
+      "Turnout reached 79.52 per cent, the highest since 1982. Sánchez had called the election early, for a vote originally due in 2027, after the right rejected his emergency housing decrees in October, and the campaign was dominated by housing and immigration."
+     ]
+    },
+    {
+     "heading": "Sánchez steps back",
+     "paragraphs": [
+      "Sánchez conceded on election night and called Feijóo to congratulate him. On Monday he resigned as secretary-general of the Socialist Party and as president of the Socialist International, saying he was acting out of responsibility to the country and his party. He said he would not take up his seat, but remains acting prime minister with limited powers. The Associated Press reported that a caretaker team will run the party until a congress chooses a new leader after regional and municipal elections in May."
+     ]
+    },
+    {
+     "heading": "The bargaining ahead",
+     "paragraphs": [
+      "Feijóo promised hard work and good management rather than miracles, and congratulated the Vox leader, Santiago Abascal, without mentioning a coalition. The two parties already govern together in several regions. According to TIME, Feijóo would prefer to govern alone with Vox voting for him from outside, and rejects Vox’s plan to give Spaniards priority for housing and benefits as unconstitutional, while Vox wants cabinet posts in proportion to its seats.",
+      "Under a royal decree, the new parliament will be constituted on December 23, after which the king consults the parties before an investiture vote."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Seats in Spain’s new Congress",
+    "measure": "Seats won",
+    "unit": "seats of 350",
+    "values": [
+     {"label": "Popular Party", "value": 132},
+     {"label": "Socialists", "value": 116},
+     {"label": "Vox", "value": 52},
+     {"label": "All other parties", "value": 50}
+    ],
+    "alt": "Bar chart of seats in Spain’s 350-seat Congress: Popular Party 132, Socialists 116, Vox 52 and all other parties 50. A majority needs 176.",
+    "caption": "Provisional results with 99.99% counted · 176 seats needed for a majority",
+    "sourceUrl": "https://www.elconstitucional.es/en/ecm/find/results-general-elections-2026-seats-of-each-party_10919_102.html"
+   },
+   "sources": [
+    {"publisher": "El Constitucional", "title": "Spain general election 2026 results: how Congress looks, seat by seat", "url": "https://www.elconstitucional.es/en/ecm/find/results-general-elections-2026-seats-of-each-party_10919_102.html", "publishedAt": "2026-11-30", "kind": "Results"},
+    {"publisher": "AP (via PBS NewsHour)", "title": "After election loss, Spanish Prime Minister Pedro Sánchez resigns as leader of the Socialist Party", "url": "https://www.pbs.org/newshour/world/after-election-loss-spanish-prime-minister-pedro-sanchez-resigns-as-leader-of-the-socialist-party", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "TIME", "title": "Spain’s Conservatives and Far-Right Defeat Socialist Prime Minister Pedro Sánchez", "url": "https://time.com/article/2026/11/30/spain-election-results-conservatives-pp-far-right-vox-sanchez-feijoo-abascal-explainer/", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "Euronews", "title": "Spain’s Popular Party wins election, secures majority with far-right Vox", "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox", "publishedAt": "2026-11-29", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "Spanish PM Sanchez concedes defeat as right-wing parties win election", "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority", "publishedAt": "2026-11-29", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "Spain’s Sanchez resigns as Socialist Party leader following election defeat", "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat", "publishedAt": "2026-11-30", "kind": "Reporting"}
+   ],
+   "threadId": "spain-housing-election",
+   "threadTitle": "Spain’s housing anger and snap election",
+   "threadSummary": "Protests over rents and the cost of living in Spain, and the early general election called for November 29, 2026."
+  },
+  {
+   "id": "kim-jong-un-china-state-visit",
+   "section": "world",
+   "title": "Kim Jong-un makes North Korea’s first state visit to China in more than four decades, and Xi Jinping promises an unchanging friendship",
+   "category": "Diplomacy",
+   "region": "Asia · China and North Korea",
+   "regions": ["asia"],
+   "status": "Major development",
+   "eventDate": "2026-12-01 / 2026-12-02",
+   "body": "Kim Jong-un arrived in Beijing by armoured train on Tuesday for the first state visit to China by a North Korean leader since his grandfather’s in 1982. He and Xi Jinping held about two hours of talks, followed by a banquet. On Wednesday Kim and his wife had tea and lunch with Xi and his wife at Zhongnanhai, the leadership compound, before leaving Beijing by train. Xi said the two countries’ traditional friendship would not change, and neither side’s account mentioned nuclear weapons.",
+   "whatChanged": "Kim has been received with full state honours in Beijing, returning Xi’s visit to Pyongyang in June, and the two sides announced new agreements on exchanges and cooperation.",
+   "whyMatters": "China accounts for almost all of North Korea’s recorded trade, and analysts say the warm welcome, with no mention of denuclearisation, amounts to Beijing quietly accepting a nuclear-armed neighbour.",
+   "uncertainty": "Neither government published the details of the new agreements. South Korea’s intelligence service expects Kim home on Thursday after a possible stop in Tianjin, which has not been confirmed.",
+   "watchNext": "Kim’s return and any published agreements, and whether the visit shapes Xi’s planned meeting with President Trump in Miami.",
+   "keyFacts": [
+    "First state visit to China by a North Korean leader since Kim Il Sung in 1982",
+    "Kim’s seventh trip to China and his second meeting with Xi this year",
+    "China took 98.2% of North Korea’s recorded trade in 2025, according to South Korea’s trade agency",
+    "Kim was accompanied by his wife Ri Sol-ju, his sister Kim Yo-jong and Foreign Minister Choe Son-hui"
+   ],
+   "report": [
+    {
+     "heading": "The visit",
+     "paragraphs": [
+      "Kim left Pyongyang on Monday evening in his armoured train and reached Beijing on Tuesday, where he was greeted at the Great Hall of the People with a 21-gun salute and an honour guard. Reuters reported that his talks with Xi lasted about two hours and were followed by a state banquet and a performance.",
+      "On Wednesday, Kim and Ri Sol-ju had tea and then lunch with Xi and his wife, Peng Liyuan, inside Zhongnanhai, which Korea JoongAng Daily said was a first in Kim’s seven visits to China. He also sat in on a class at the Central Party School before leaving Beijing by train in the afternoon."
+     ]
+    },
+    {
+     "heading": "What each side said",
+     "paragraphs": [
+      "Xi said China’s traditional friendship with North Korea would not change and called for practical cooperation on trade and border infrastructure; on Wednesday he said the talks had produced important new agreements on high-level exchanges and people-to-people ties. North Korea’s state media quoted Kim as calling closer ties with China his country’s primary strategic task. Reuters noted that neither readout mentioned denuclearisation, the Korean peninsula or the United States."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "South Korea’s presidential office said it was watching closely and hoped China would keep playing a constructive role for peace. China’s foreign ministry said relations had entered a new historical era. AFP and CBS News quoted analysts who see the visit as Beijing’s de facto acceptance of North Korea’s nuclear status; CBS cited a South Korean intelligence estimate that the North may have up to 120 warheads."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kim’s journey to Beijing",
+    "bounds": [112, 35, 131, 43.5],
+    "countries": ["408", "156"],
+    "labels": [{"label": "Yellow Sea", "lon": 123.5, "lat": 36.5, "kind": "water"}],
+    "alt": "Map of north-eastern China and North Korea with markers at Pyongyang and Beijing, between which Kim Jong-un travelled by train.",
+    "caption": "North Korea and north-eastern China · approximate locations"
+   },
+   "locations": [
+    {"label": "Pyongyang", "lon": 125.75, "lat": 39.03},
+    {"label": "Beijing", "lon": 116.4, "lat": 39.9}
+   ],
+   "sources": [
+    {"publisher": "Al Jazeera (with Reuters)", "title": "China’s Xi hosts North Korea’s Kim for talks in first state visit", "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Reuters (via Yahoo News)", "title": "Takeaways from North Korean leader Kim’s first state visit in China", "url": "https://www.yahoo.com/news/world/articles/takeaways-north-korean-leader-kims-061634381.html", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "Korea JoongAng Daily", "title": "Kim Jong-un makes rare entry into China’s inner sanctum as Pyongyang, Beijing deepen ties", "url": "https://www.koreajoongangdaily.com/korea/kim-jongun-makes-rare-entry-into-chinas-inner-sanctum-as-pyongyang-beijing-deepen-ties/13002819", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "CBS News", "title": "China rolls out red carpet for Kim Jong Un state visit as North Korea cements its status as a nuclear power", "url": "https://www.cbsnews.com/news/china-kim-jong-un-state-visit-xi-jinping-north-korea-nuclear-power-status/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "AFP (via Malay Mail)", "title": "Kim Jong Un’s big China trip: Beijing’s de facto nod to North Korea’s nukes?", "url": "https://www.malaymail.com/news/world/2026/12/02/kim-jong-uns-big-china-trip-beijings-de-facto-nod-to-north-koreas-nukes/245640", "publishedAt": "2026-12-02", "kind": "Analysis"}
+   ],
+   "threadId": "north-korea-china-relations",
+   "threadTitle": "North Korea and China",
+   "threadSummary": "Political, economic and security ties between North Korea and China."
+  },
+  {
+   "id": "eisenkot-bennett-coalition-deal",
+   "section": "world",
+   "title": "Gadi Eisenkot signs a deal with Naftali Bennett, reaching 48 seats, after unity talks with Netanyahu collapse",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": ["middle-east"],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-30 / 2026-12-01",
+   "body": "Israel’s opposition leader, Gadi Eisenkot, announced a coalition agreement with Naftali Bennett’s party on Tuesday, his third this month, giving his bloc 48 of the Knesset’s 120 seats. A day earlier he said unity talks with Benjamin Netanyahu’s Likud had broken down, after Netanyahu offered him the first turn as prime minister. Eisenkot said he was ready to present a government, possibly a minority one at first. Netanyahu called supporters to a rally outside the Knesset on Tuesday night.",
+   "whatChanged": "The unity talks are over, and Eisenkot has signed up all three of his main allies, though he is still 13 seats short of a majority.",
+   "whyMatters": "If he succeeds, it would end Netanyahu’s long run in power, but a government relying on outside support from Arab or ultra-Orthodox parties could be fragile.",
+   "uncertainty": "It is not clear whether Arab or ultra-Orthodox parties will back a minority government, whether Eisenkot will seek an extension, or whether Bennett’s demand to end military-service exemptions for the ultra-Orthodox made it into the deal.",
+   "watchNext": "Eisenkot’s mandate expires on Sunday, December 6, though he can ask for 14 more days; any Knesset vote on a new government.",
+   "keyFacts": [
+    "Eisenkot’s signed bloc: Yashar 21, Bennett’s party 12, the Democrats 8, Yisrael Beiteinu 7",
+    "61 of 120 seats are needed for a majority",
+    "Netanyahu’s bloc won 53 seats in the October 27 election; Arab parties won 19",
+    "Mandate deadline: December 6, with a possible 14-day extension"
+   ],
+   "report": [
+    {
+     "heading": "The deals",
+     "paragraphs": [
+      "Eisenkot’s Yashar party, with 21 seats, signed with Avigdor Lieberman’s Yisrael Beiteinu and with the Democrats last week, and with Bennett’s party, which has 12 seats, on Tuesday. Al Jazeera reported that the Democrats are to receive four ministries. Eisenkot told reporters he was ready to form a government and submit it to the Knesset, and a Yashar official told CBS News he hoped it could be sworn in this week, possibly as a minority government whose support would be widened later."
+     ]
+    },
+    {
+     "heading": "The end of unity talks",
+     "paragraphs": [
+      "Netanyahu had offered on Sunday a rotation in which Eisenkot would serve first. On Monday, according to AFP, Eisenkot said the talks had broken down, arguing that real unity required agreement on the issues that matter and that Likud had rejected his offer of marathon negotiations. He accuses Netanyahu of stalling to force another election. Netanyahu responded by calling a rally outside the Knesset for Tuesday night in support of a Zionist unity government."
+     ]
+    },
+    {
+     "heading": "The arithmetic",
+     "paragraphs": [
+      "Eisenkot needs 13 more seats or enough abstentions. Analysts quoted by Al Jazeera expect a minority government backed from outside by Arab parties; the Ra’am party has said it will help remove Netanyahu but may not join. A deal with the ultra-Orthodox United Torah Judaism looks out of reach over military conscription, one analyst said.",
+      "If Eisenkot fails, President Isaac Herzog can give the mandate to another member; if that also fails, 61 members have 21 days to nominate someone, or Israel goes to a new election. President Trump spoke to Eisenkot by phone on Monday about Iran, Hamas and the Abraham Accords."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Israel’s Knesset blocs",
+    "measure": "Seats won in the October 27 election",
+    "unit": "seats of 120",
+    "values": [
+     {"label": "Netanyahu’s bloc", "value": 53},
+     {"label": "Eisenkot’s signed allies", "value": 48},
+     {"label": "Arab parties", "value": 19}
+    ],
+    "alt": "Bar chart of Knesset seats: Netanyahu’s bloc 53, the parties that have signed with Eisenkot 48, and Arab parties 19. A majority needs 61 of 120.",
+    "caption": "Seats by bloc · 61 of 120 needed for a majority",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+   },
+   "sources": [
+    {"publisher": "Al Jazeera", "title": "Eisenkot inks deal with Bennett: Can he form a government now?", "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "CBS News", "title": "Israeli opposition leader determined to oust Netanyahu says agreement reached on new coalition government", "url": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "AFP (via Al-Monitor)", "title": "Israel’s Netanyahu calls for rally as unity talks break down", "url": "https://www.al-monitor.com/originals/2026/12/israels-netanyahu-calls-rally-unity-talks-break-down", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 general election and the struggle to form the next government."
+  },
+  {
+   "id": "kyiv-daytime-strike-bridges",
+   "section": "world",
+   "title": "A rare daytime Russian attack on Kyiv kills five and shuts the city’s bridges, and a missile damages a key Dnipro crossing",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": ["europe"],
+   "status": "Major development",
+   "eventDate": "2026-12-01",
+   "body": "Russia attacked Kyiv in daylight on Tuesday with 36 cruise missiles and four ballistic missiles, along with drones, Ukraine’s air force said, killing five people in the capital and injuring more than 60. Police closed every bridge across the Dnipro for about three hours, and debris damaged the British ambassador’s residence. In the city of Cherkasy, a missile damaged the road bridge over a dam, closing a major highway. In Washington, President Trump’s envoys briefed senators on peace efforts.",
+   "whatChanged": "Russia moved its attacks on Kyiv’s bridges into the working day, forcing an unprecedented closure, and hit one of the few permanent crossings of the Dnipro farther south.",
+   "whyMatters": "Cutting traffic across the Dnipro disrupts daily life and supply routes far from the front, and the attack came as US envoys described progress in talks that Secretary of State Marco Rubio called unfruitful so far.",
+   "uncertainty": "Casualty figures differ slightly between officials and outlets, and no date or venue has been given for further negotiations.",
+   "watchNext": "Repairs at the Cherkasy crossing, Rubio’s talks with NATO foreign ministers in Brussels, and Russia’s proposed local ceasefire from Saturday, December 5, to repair power lines at the Zaporizhzhia nuclear plant.",
+   "keyFacts": [
+    "36 cruise and 4 ballistic missiles launched; 23 cruise missiles shot down, the air force said",
+    "5 killed and more than 60 injured in Kyiv",
+    "All Dnipro bridges in Kyiv closed for about three hours",
+    "Zaporizhzhia nuclear plant on diesel backup since November 25, its 28th loss of outside power"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "The air raid alert sounded just after 9 a.m. on Tuesday. Ukraine’s air force said Russia launched 36 cruise missiles and four ballistic missiles, shooting down 23 of the cruise missiles and none of the ballistic ones; Al Jazeera reported nearly 100 drones as well. Mayor Vitali Klitschko said the bridges were the main targets. Five people were killed in the capital, including a laboratory worker at a university, and the emergency service counted 63 injured by evening.",
+      "Strikes hit a high-rise apartment block and a hospital in the Obolonskyi district, cut power, heat and water to parts of the city, and sent 11 hospitals onto generators. Debris damaged the British ambassador’s residence; Britain said all staff were safe and summoned Russia’s chargé d’affaires."
+     ]
+    },
+    {
+     "heading": "The bridges",
+     "paragraphs": [
+      "Police closed all of Kyiv’s Dnipro bridges for roughly three hours, a step a presidential adviser called unprecedented. In Cherkasy, a missile damaged the bridge on the dam across the Kremenchuk Reservoir, the city’s only permanent crossing of the river, closing the H-16 highway and injuring 12 people, the regional governor said. President Zelensky said detours were being organised."
+     ]
+    },
+    {
+     "heading": "Diplomacy and the nuclear plant",
+     "paragraphs": [
+      "Steve Witkoff and Jared Kushner gave a closed-door briefing to the Senate Foreign Relations Committee on Tuesday. Kushner said talks were very detailed and had made progress on post-war security arrangements; Rubio said they had not been fruitful to this point. The head of Russia’s nuclear company Rosatom proposed a local ceasefire from December 5 to repair the line feeding the occupied Zaporizhzhia plant, which has relied on diesel generators since November 25."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Strikes on the Dnipro crossings",
+    "bounds": [28.5, 47.5, 35.5, 52],
+    "countries": ["804"],
+    "labels": [{"label": "Dnipro River", "lon": 33.6, "lat": 49.0, "kind": "water"}],
+    "alt": "Map of central Ukraine with markers at Kyiv, where bridges were closed during a Russian attack, and Cherkasy, where a dam bridge was damaged.",
+    "caption": "Central Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {"label": "Kyiv", "lon": 30.52, "lat": 50.45},
+    {"label": "Cherkasy", "lon": 32.06, "lat": 49.44}
+   ],
+   "sources": [
+    {"publisher": "Kyiv Independent", "title": "At least 5 dead, British ambassador’s residence damaged in rare daytime Russian attack, Dnipro River bridge targeted", "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Kyiv Post", "title": "Russian Strike on Kyiv Kills 5, Injures 62 as Bridges Close for Hours", "url": "https://www.kyivpost.com/post/91701", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Meduza", "title": "Russian strikes kill 5, injure more than 60 in Kyiv, and damage a Dnipro bridge in Cherkasy", "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "Russian attacks kill six in Ukraine’s Kyiv region, one in Zaporizhia", "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "AP (via Yahoo News)", "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing", "url": "https://www.yahoo.com/news/politics/articles/kushner-strikes-upbeat-tone-russia-000530769.html", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "h.ua", "title": "Russia Proposes Local Ceasefire to Repair Power Line at Occupied Zaporizhzhia Nuclear Plant", "url": "https://en.h.ua/2026/12/01/zaporizhzhia-nuclear-plant-power-line-ceasefire", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine and its effects on European and NATO security."
+  },
+  {
+   "id": "png-rejects-bougainville-independence",
+   "section": "world",
+   "title": "Papua New Guinea’s parliament refuses to ratify Bougainville’s vote for independence",
+   "category": "Self-determination",
+   "region": "Oceania · Papua New Guinea",
+   "regions": ["oceania"],
+   "status": "Major development",
+   "eventDate": "2026-12-02",
+   "body": "Papua New Guinea’s parliament voted 81 to 25 on Wednesday against ratifying the 2019 referendum in which 97.7 per cent of Bougainville’s voters chose independence. Ratification needed a three-quarters majority of the 118 members. Prime Minister James Marape called the vote a defining moment but not the end, and proposed 15 years of economic support and wider self-government before independence is considered again. Bougainville’s president, Ishmael Toroama, has said he wants independence by the end of the decade.",
+   "whatChanged": "The national parliament has formally rejected independence for Bougainville, seven years after the referendum.",
+   "whyMatters": "The 2001 peace deal that ended a civil war in which up to 15,000 people died made the referendum non-binding, and Bougainville’s leaders have signalled they could declare independence without the national government’s consent.",
+   "uncertainty": "Bougainville’s government had not given a full response by our cutoff, and it is unclear whether it will accept Marape’s offer or move toward a unilateral declaration.",
+   "watchNext": "Bougainville’s formal response, and Toroama’s plan to declare self-government in September 2027.",
+   "keyFacts": [
+    "81 members voted against ratification and 25 in favour",
+    "Ratification needed three-quarters of parliament’s 118 members",
+    "97.7% of Bougainville voters chose independence in 2019",
+    "Marape proposes 15 years of economic support and enhanced self-government"
+   ],
+   "report": [
+    {
+     "heading": "The vote",
+     "paragraphs": [
+      "The Speaker, Job Pomat, announced the result on Wednesday: 81 votes against and 25 for, far short of the three-quarters majority of the 118-seat parliament required. Ahead of the vote, AFP reported, Bougainville leaders had warned they might declare independence without Port Moresby’s agreement if parliament refused."
+     ]
+    },
+    {
+     "heading": "The reactions",
+     "paragraphs": [
+      "Marape said the outcome was a defining moment rather than the end, proposing a 15-year period of economic empowerment and enhanced self-government for Bougainville, after which independence would be revisited. A Bougainville member of parliament, Peter Tsiamalili, urged unity, courage and peace. Toroama has set out a path that begins with a declaration of self-government in September 2027 and aims for independence by the end of the decade."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Bougainville, an island region east of the main island of New Guinea, fought a civil war with Papua New Guinea in the 1990s in which up to 15,000 people were killed. The peace agreement of 2001 promised a referendum but left the final decision to the national parliament. Bougainville is working with India’s Lloyds Metals to reopen the Panguna copper mine, whose closure was at the heart of the conflict and which could fund an independent state.",
+      "AFP also reported that Marape closed Taiwan’s office in Papua New Guinea this week to win Chinese support for a seat on the UN Security Council."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Papua New Guinea and Bougainville",
+    "bounds": [140, -12, 158, -1],
+    "countries": ["598"],
+    "labels": [{"label": "Solomon Sea", "lon": 152.5, "lat": -8.5, "kind": "water"}],
+    "alt": "Map of Papua New Guinea with markers at the capital, Port Moresby, and at Bougainville, the island region east of the mainland whose independence vote parliament rejected.",
+    "caption": "Papua New Guinea · Bougainville and Port Moresby"
+   },
+   "locations": [
+    {"label": "Port Moresby", "lon": 147.18, "lat": -9.44},
+    {"label": "Bougainville", "lon": 155.5, "lat": -6.2}
+   ],
+   "sources": [
+    {"publisher": "AFP (via Kuwait Times)", "title": "PNG parliament rejects Bougainville independence", "url": "https://kuwaittimes.com/article/54806/world/png-parliament-rejects-bougainville-independence/", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "The Brief", "title": "Papua New Guinea’s parliament rejects Bougainville independence motion", "url": "https://www.thebrief.news/en/standard/article/49343/papua-new-guineas-parliament-rejects-bougainville-independence-motion", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "AFP (via Yahoo News)", "title": "PNG holds landmark vote on Bougainville independence", "url": "https://www.yahoo.com/news/world/articles/png-holds-landmark-vote-bougainville-225904253.html", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "bougainville-independence",
+   "threadTitle": "Bougainville’s independence",
+   "threadSummary": "Bougainville’s 2019 vote for independence from Papua New Guinea and the dispute over whether it takes effect."
+  },
+  {
+   "id": "netanyahu-iran-strike-held-off",
+   "section": "more",
+   "title": "Netanyahu held off striking Iran after Washington objected, officials say, as Iran claims three more tankers hit mines",
+   "category": "Conflict",
+   "region": "Middle East · Iran and Israel",
+   "regions": ["middle-east"],
+   "status": "This week",
+   "eventDate": "2026-11-30 / 2026-12-01",
+   "whatChanged": "Israel was close to striking Iran this week but backed off without US support, officials told the Associated Press, and President Trump said the US is no longer looking for a deal with Tehran.",
+   "body": "Officials from two Middle Eastern countries told the AP that Netanyahu asked Washington to help defend against an Iranian counterattack and met resistance; his office called the report fake news. On Tuesday Trump said the US was not really looking for an agreement and the naval blockade would continue as long as needed. Iran’s Revolutionary Guards said three tankers hit mines leaving the Strait of Hormuz, one catching fire, but the UK maritime agency had not recorded the incidents. Brent crude rose to about $96 a barrel on Wednesday.",
+   "sources": [
+    {"publisher": "AP (via Times of Israel)", "title": "Netanyahu backed off from striking Iran this week after US objected, officials say", "url": "https://www.timesofisrael.com/netanyahu-backed-off-from-striking-iran-this-week-after-us-objected-officials-say", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "CBS News", "title": "U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers", "url": "https://cbsnews.com/live-updates/iran-war-us-trump-strikes-economy", "publishedAt": "2026-12-02", "kind": "Live reporting"},
+    {"publisher": "The Hill (via Yahoo News)", "title": "3 tankers hit mines near Strait of Hormuz, Iran says", "url": "https://www.yahoo.com/news/world/articles/3-tankers-hit-mines-near-182348572.html", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Euronext", "title": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz", "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-about-1-shipping-attacks-strait-hormuz", "publishedAt": "2026-12-02", "kind": "Market report"}
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The 2026 war involving Iran, the United States and Israel, and its spread to shipping and Gulf states."
+  },
+  {
+   "id": "sweden-kristersson-reelected",
+   "section": "more",
+   "title": "Sweden’s parliament returns Ulf Kristersson as prime minister at the head of a four-party minority government",
+   "category": "Politics",
+   "region": "Europe · Sweden",
+   "regions": ["europe"],
+   "status": "This week",
+   "eventDate": "2026-11-30",
+   "whatChanged": "After two failed votes since the September election, Kristersson was approved on the third attempt, avoiding a fresh election.",
+   "body": "Under Sweden’s rules a nominee is approved unless 175 members vote against; Kristersson won 127 votes in favour with 158 against and 63 abstentions, including the Sweden Democrats. His Moderates now govern with the Christian Democrats, Liberals and the Centre Party, which switched sides. The government will likely need the Sweden Democrats’ votes to pass laws, and presents its programme on Friday, December 4.",
+   "sources": [
+    {"publisher": "Sveriges riksdag", "title": "Ulf Kristersson (M) godkändes som statsminister", "url": "https://www.riksdagen.se/sv/utskick-aktuellt/2026/nov/30/aktuellt-ulf-kristersson-m-godkandes-som-statsminister/", "publishedAt": "2026-11-30", "kind": "Primary"},
+    {"publisher": "SVT", "title": "Ulf Kristersson vald till statsminister – det här händer nu", "url": "https://www.svt.se/nyheter/inrikes/ulf-kristersson-vald-till-statsminister-det-har-hander-nu", "publishedAt": "2026-11-30", "kind": "Reporting"}
+   ],
+   "threadId": "sweden-government",
+   "threadTitle": "Sweden’s new government",
+   "threadSummary": "The search for a Swedish government after the September 2026 election."
+  },
+  {
+   "id": "sarkozy-appeal-libya-conviction",
+   "section": "more",
+   "title": "A Paris appeals court upholds Nicolas Sarkozy’s conviction and five-year sentence over Libyan campaign money",
+   "category": "Justice",
+   "region": "Europe · France",
+   "regions": ["europe"],
+   "status": "This week",
+   "eventDate": "2026-11-30",
+   "whatChanged": "The former president lost his appeal on the conspiracy charge, though he was acquitted of three others, and will not return to prison while he takes the case to France’s highest court.",
+   "body": "The court found that Sarkozy played a decisive role in a conspiracy to raise money from Muammar Gaddafi’s Libya for his 2007 campaign, and kept the five-year prison term, adding a €100,000 fine and a five-year loss of voting rights. He and two co-defendants must repay Libya nearly €5 million. His lawyers called it a miscarriage of justice and are appealing to the Court of Cassation, which suspends the sentence; he previously spent 20 days in prison in 2025.",
+   "sources": [
+    {"publisher": "Reuters (via DZRH)", "title": "Sarkozy loses appeal against conspiracy conviction, will go to top court", "url": "https://www.dzrh.com.ph/post/sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case", "url": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case", "publishedAt": "2026-11-30", "kind": "Reporting"}
+   ],
+   "threadId": "sarkozy-libya-case",
+   "threadTitle": "Sarkozy’s Libya case",
+   "threadSummary": "The prosecution of former French president Nicolas Sarkozy over alleged Libyan funding of his 2007 campaign."
+  },
+  {
+   "id": "drc-rebels-take-luvungi",
+   "section": "more",
+   "title": "Rebels led by Joseph Kabila’s new front seize Luvungi in eastern Congo, about 65 kilometres from Uvira",
+   "category": "Conflict",
+   "region": "Africa · DR Congo",
+   "regions": ["africa"],
+   "status": "This week",
+   "eventDate": "2026-11-30 / 2026-12-01",
+   "whatChanged": "The rebels took a key government position on Monday and sent hundreds of people fleeing into Burundi, though Reuters reports they have paused their southward advance.",
+   "body": "The Front for the Refoundation of the Nation, which includes the Rwanda-backed M23 and is led by former president Joseph Kabila, took Luvungi in South Kivu after overnight fighting, and Xinhua reported it also took Luberizi. The UN migration agency said more than 500 people crossed into Burundi. At his first press conference, in Goma on Tuesday, Kabila said he was ready for peace but would defend rebel-held areas. A Congolese intelligence assessment seen by Reuters names Uvira as the rebels’ next target.",
+   "sources": [
+    {"publisher": "Reuters (via ThePrint)", "title": "Congo rebels pause southern advance towards strategic city after key gains", "url": "https://theprint.in/world/congo-rebels-pause-southern-advance-towards-strategic-city-after-key-gains/3114727/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "AP (via ABC News)", "title": "Rebels advance toward key city in eastern Congo, sending residents fleeing", "url": "https://abcnews.com/International/wireStory/rebels-advance-key-city-eastern-congo-sending-residents-138543417", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "Xinhua", "title": "DR Congo’s former president Kabila backs peace process, vows to defend rebel-held territory", "url": "https://english.news.cn/africa/20261201/2cb3d80dd59a40b78defcf5fb493f828/c.html", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "drc-conflict",
+   "threadTitle": "Congo’s eastern war",
+   "threadSummary": "The fighting in eastern Democratic Republic of Congo between government forces and the Rwanda-backed M23 rebels, and efforts to broker peace."
+  },
+  {
+   "id": "nigeria-niger-state-village-attacks",
+   "section": "more",
+   "title": "Gunmen kill more than 40 people in three villages in Nigeria’s Niger State",
+   "category": "Security",
+   "region": "Africa · Nigeria",
+   "regions": ["africa"],
+   "status": "This week",
+   "eventDate": "2026-11-30",
+   "whatChanged": "Dozens of attackers on motorcycles stormed villages in the Kainji area on Monday, burning about 200 houses.",
+   "body": "Residents told Reuters that suspected bandits went from house to house in the Borgu area, beheading some victims and sharing videos of the killings online. Hundreds of people are missing and thousands have fled. No police or government statement had been reported.",
+   "sources": [
+    {"publisher": "Reuters (via TimesLIVE)", "title": "More than 40 people killed as gunmen storm villages in Nigeria", "url": "https://www.timeslive.co.za/news/africa/2026-12-01-more-than-40-people-killed-as-gunmen-storm-villages-in-nigeria/", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "nigeria-insecurity",
+   "threadTitle": "Violence in Nigeria",
+   "threadSummary": "Attacks by armed gangs and militants on communities across Nigeria."
+  },
+  {
+   "id": "west-bank-church-attacks",
+   "section": "more",
+   "title": "Settlers attack two churches and a monastery in the West Bank, drawing condemnation from Israeli leaders and the US ambassador",
+   "category": "Conflict",
+   "region": "Middle East · West Bank",
+   "regions": ["middle-east"],
+   "status": "This week",
+   "eventDate": "2026-12-01",
+   "whatChanged": "Christian sites in Taybeh and Aboud and a monastery near Jerusalem were set alight or vandalised overnight into Tuesday.",
+   "body": "In Taybeh, the mayor said masked settlers brought burning tyres into the Melkite Greek Catholic church; in Aboud they torched the priest’s car and tried to burn the church entrance. No one was hurt and there were no immediate arrests. Netanyahu ordered arrests, and the US ambassador, Mike Huckabee, called the attackers Israeli terrorists; Italy’s foreign minister said the EU could consider sanctions on violent settlers.",
+   "sources": [
+    {"publisher": "Times of Israel", "title": "3 West Bank churches attacked by settlers overnight; Huckabee decries ‘Israeli terrorists’", "url": "https://www.timesofisrael.com/3-west-bank-churches-attacked-by-settlers-overnight-huckabee-decries-israeli-terrorists/", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "west-bank-violence",
+   "threadTitle": "Violence in the West Bank",
+   "threadSummary": "Violence, military operations and settler attacks in the occupied West Bank."
+  },
+  {
+   "id": "schumer-wins-senate-leader-vote",
+   "section": "more",
+   "title": "Chuck Schumer beats Chris Van Hollen to become majority leader when Democrats take control of the US Senate",
+   "category": "Politics",
+   "region": "North America · United States",
+   "regions": ["north-america"],
+   "status": "This week",
+   "eventDate": "2026-12-01",
+   "whatChanged": "In a rare contested vote, incoming Democratic senators chose Schumer by 38 to 12 in a secret ballot, the AP reported.",
+   "body": "Van Hollen, backed by Bernie Sanders and several newly elected senators, had argued that the party needed new leadership after winning both chambers in the November 3 midterms. Schumer, who has led Senate Democrats since 2017, will be majority leader in the new Congress from January. Al Jazeera noted that the reported tally accounts for fewer senators than the incoming caucus.",
+   "sources": [
+    {"publisher": "Al Jazeera", "title": "Democrats pick ‘old guard’ Schumer in Senate majority leader race", "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Fox News", "title": "Battle lines form among Senate Democrats after rare contested leadership vote", "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "us-midterms-2026",
+   "threadTitle": "The 2026 US midterms",
+   "threadSummary": "The November 2026 elections for the US Congress, governors and ballot measures, and their aftermath."
+  },
+  {
+   "id": "southern-california-storm-flooding",
+   "section": "more",
+   "title": "A powerful storm floods Southern California, forcing evacuations near wildfire burn scars and rescues across Los Angeles County",
+   "category": "Weather",
+   "region": "North America · United States",
+   "regions": ["north-america"],
+   "status": "This week",
+   "eventDate": "2026-11-30 / 2026-12-02",
+   "whatChanged": "Forecasters issued their highest flash-flood risk level for Tuesday, and parts of Ventura County received more than nine inches of rain.",
+   "body": "Los Angeles ordered about 215 properties near burn scars, including in Pacific Palisades, to evacuate, and the mayor, Karen Bass, urged residents to work from home. More than 115 flood reports were logged statewide, including seven debris flows, and Lancaster had its wettest day on record. A 72-year-old man is missing after a debris flow hit a home in Ventura County.",
+   "sources": [
+    {"publisher": "Fox Weather", "title": "Southern California swamped by catastrophic flooding as life-threatening conditions force rescues, evacuations", "url": "https://www.foxweather.com/weather-news/catastrophic-flooding-swamps-southern-california-dangerous-conditions-force-evacuations-water-rescues", "publishedAt": "2026-12-02", "kind": "Reporting"}
+   ],
+   "threadId": "us-severe-weather",
+   "threadTitle": "Severe weather in the US",
+   "threadSummary": "Storms, floods and other extreme weather affecting the United States."
+  },
+  {
+   "id": "anthropic-delays-model-training",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic postpones training its next AI model by at least six weeks to work on safety and security",
+   "category": "AI safety",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-30",
+   "body": "Anthropic’s chief executive, Dario Amodei, said on Monday the company would push back pre-training of its next frontier model from November to January at the earliest, to better protect the model’s weights and improve how reliably it behaves as intended. He said no security incident prompted the delay. In a long essay he called for mandatory testing of the most capable systems by government agencies or licensed third parties. OpenAI’s Sam Altman and Greg Brockman published a separate essay calling for shared safety standards.",
+   "whatChanged": "A leading AI developer has voluntarily slowed its own next training run, and set a 14-day wait before using a new frontier model to build more capable ones.",
+   "whyMatters": "Labs usually race to stay months ahead of rivals, so a voluntary pause by a frontier company, paired with calls for mandatory rules, tests whether safety commitments can survive competition.",
+   "hook": "A real but self-imposed slowdown: six weeks is short, and the delay can be extended or simply end in January.",
+   "uncertainty": "The delay and its conditions are Anthropic’s own commitments, with no outside body checking them, and the company has not said what progress would end it.",
+   "watchNext": "Whether pre-training starts in January, whether other labs adopt similar waiting periods, and any response from lawmakers to the call for mandatory testing.",
+   "keyFacts": [
+    "Pre-training moved from November to January 2027 at the earliest",
+    "More than 100 extra technical staff moved to safety and security work",
+    "A 14-day wait after finishing a frontier model before using it to build more capable systems",
+    "Amodei wants lawmakers to require a 60 to 90 day wait"
+   ],
+   "report": [
+    {
+     "heading": "The decision",
+     "paragraphs": [
+      "The Associated Press reported that Anthropic will delay the training of its next model by at least six weeks, and extend the delay if it is not satisfied with its safety progress by January. Amodei said the aim was to hold the company to a higher standard, and described six weeks as substantial when US labs are usually only months apart. According to VentureBeat, more than 100 additional technical staff are moving to safety and security, some public launches are being postponed, and internal access to one frontier model is being restricted during testing."
+     ]
+    },
+    {
+     "heading": "The essays",
+     "paragraphs": [
+      "Amodei’s essay of more than 4,000 words argues that a full pause is neither feasible nor desirable but that the industry must slow down enough to get through its most dangerous stretch, the AP reported. He proposes rigorous, mandatory testing and blocking the training or release of models beyond certain capability thresholds unless safety keeps pace. VentureBeat said he set out five rules for lawmakers, including risk assessments before training and independent audits. The same day, OpenAI’s chief executive and president published an essay titled People must remain in control of the future."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "The announcement came less than two weeks after Anthropic’s stock-market listing on November 19, which raised $81 billion; its shares rose 15.9 per cent on Monday, the AP said. The evaluation group METR, after reviewing Anthropic’s internal data, estimates that the company’s models are now improving on well-specified tasks about twice as fast as a year earlier, mainly because AI is helping build them."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-02/anthropic-delays-model-training.svg",
+    "alt": "An hourglass with copper sand standing in front of a dark server rack, representing the postponement of a training run in a data centre.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {"publisher": "AP (via PBS NewsHour)", "title": "Anthropic delays the training of its latest AI model over safety concerns", "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "VentureBeat", "title": "Anthropic CEO says next major AI model will be delayed for 6 weeks to improve safety: what does it mean for customers?", "url": "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers", "publishedAt": "2026-11-30", "kind": "Reporting"}
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+  },
+  {
+   "id": "ai-lattice-cryptography-attack",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "An Anthropic model finds a theoretical quantum attack on the maths behind new encryption standards, but experts say current security holds",
+   "category": "Cryptography",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-11-30 / 2026-12-01",
+   "body": "Anthropic says one of its internal models found a quantum algorithm that weakens the structured lattice problems underpinning ML-KEM and ML-DSA, the post-quantum encryption standards governments are moving to. An independent review group said on Monday that the risk to those standards is low, because the attack would need an astronomically large quantum computer. The computer scientist Scott Aaronson called it a major development in cryptanalysis but not an imminent danger. It does not break today’s RSA encryption, despite rumours online.",
+   "whatChanged": "An AI system has produced a new, formally checked result against the mathematics of the next generation of encryption, which cryptographers are now reviewing.",
+   "whyMatters": "Governments and companies are replacing older encryption with these standards, so even a theoretical weakness raises questions about how much safety margin they have.",
+   "hook": "A genuine result in theory, not a broken lock: the attack is impractical today, though such costs can fall.",
+   "uncertainty": "The papers have not been peer reviewed, Anthropic has not named the model, and estimates of the attack’s cost vary widely. No statement from the US standards agency NIST was found.",
+   "watchNext": "Peer review of the four papers, whether researchers reduce the attack’s cost, and any guidance from NIST.",
+   "keyFacts": [
+    "The targets are NIST’s lattice-based standards ML-KEM and ML-DSA",
+    "Anthropic found no improvement to attacks by ordinary, non-quantum computers",
+    "Results shared with cryptographers on November 16, in four papers with proofs checked in Lean",
+    "An independent review group rated the risk to the standards as low"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "According to Techzine, an internal Claude model found a quantum algorithm that solves certain structured lattice problems, known as ring and module learning with errors, faster than previously thought, in what mathematicians call quasi-polynomial time. These problems are the foundation of ML-KEM and ML-DSA, the encryption and signature standards published by the US National Institute of Standards and Technology for a world with quantum computers. Anthropic said it found no faster attack using ordinary computers and none on unstructured lattices. It shared the work with cryptographers on November 16, in four papers whose proofs are formalised in the Lean proof language."
+     ]
+    },
+    {
+     "heading": "The review",
+     "paragraphs": [
+      "The Cryptography Incident Review Group published an initial assessment on Monday rating the risk to the two standards as low, describing the scale of the attack as galactic and its impact as mainly theoretical. It expects the attack to be refined, and recommends continuing the move to post-quantum encryption, using the highest security levels practical, combining old and new schemes, and asking AI labs to share their methods with cryptographers.",
+      "Aaronson, writing on his blog, said huge constants in such attacks can often be improved dramatically, so the result deserves attention even though it poses no immediate threat. The head of the encryption company PQShield said migration should continue, because older RSA and elliptic-curve encryption remain the urgent risk."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-02/ai-lattice-cryptography-attack.svg",
+    "alt": "A padlock sitting within a regular lattice of points, with a dashed copper path threading between some of the points, representing an attack on lattice-based encryption.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {"publisher": "Techzine Global", "title": "Anthropic cracks the math behind PQC, but practical security remains intact", "url": "https://www.techzine.eu/news/security/146175/anthropic-cracks-the-math-behind-pqc-but-practical-security-remains-intact/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+    {"publisher": "Shtetl-Optimized (Scott Aaronson)", "title": "Now It Can Be Told", "url": "https://scottaaronson.blog/?p=10405", "publishedAt": "2026-11-30", "kind": "Expert analysis"}
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check discoveries in mathematics and science."
+  },
+  {
+   "id": "huang-congress-chip-diversion",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Nvidia’s Jensen Huang acknowledges under oath that some of its chips reached China, a lawmaker says, after 12 hours of questioning",
+   "category": "Chip export controls",
+   "region": "North America · United States",
+   "regions": ["north-america"],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-01",
+   "body": "Nvidia’s chief executive gave a closed-door, transcribed interview under oath to two House committees on Tuesday that ran from early morning to about 9 p.m. The ranking Democrat on the Foreign Affairs Committee, Gregory Meeks, said Huang admitted some Nvidia chips had been diverted to China. Huang said he did not believe a former executive of a Singapore company with whom he had an affair, Alice Huang, was a Chinese intelligence asset. The committee chair, Brian Mast, accused him of willful blindness.",
+   "whatChanged": "Huang has for the first time acknowledged diversion of Nvidia chips to China under oath, according to lawmakers, ahead of public Senate testimony on Thursday.",
+   "whyMatters": "Whether America’s most valuable AI chips are leaking to China goes to the heart of US export controls, and the hearings could lead to tighter rules on Nvidia and its customers.",
+   "hook": "Lawmakers’ account of a closed session, not yet a public record: the transcript should show what Huang actually conceded.",
+   "uncertainty": "The interview was closed, so its content comes from lawmakers of both parties with their own aims; Huang still denies knowingly selling to customers who would divert chips, and the transcript had not been released by our cutoff.",
+   "watchNext": "Release of the transcript, and Huang’s public testimony to the Senate Banking Committee on Thursday, December 3.",
+   "keyFacts": [
+    "Interview with House Foreign Affairs and the House Select Committee on China lasted about 12 hours",
+    "Huang said Megaspeed had not diverted chips to China to the best of his knowledge",
+    "Senate Banking hearing: Protecting America’s AI Advantage, Thursday, December 3",
+    "Commerce Secretary Howard Lutnick withdrew from planned December 10 testimony"
+   ],
+   "report": [
+    {
+     "heading": "Inside the interview",
+     "paragraphs": [
+      "Huang arrived before 8:30 a.m. and finished around 9 p.m., CBS News reported, facing the House Foreign Affairs Committee and the Select Committee on China. Mast said Huang most often answered that he did not recall or did not know, and accused him of willful blindness about national security. Meeks said Huang acknowledged under oath that some chips had been diverted to China, reversing earlier denials, AFP reported, and the China committee’s chair, John Moolenaar, said Huang dropped his description of smuggling as fake news.",
+      "In his opening statement Huang said he did not believe Alice Huang, no relation, was a Chinese intelligence asset and that he had not shared sensitive information with her. She is a former executive of Megaspeed, a Singapore company suspected of diverting chips; AFP reported that US officials believe she is an intelligence asset."
+     ]
+    },
+    {
+     "heading": "The export-control backdrop",
+     "paragraphs": [
+      "Meeks questioned the administration’s decision last year to let Nvidia sell its H200 chips to some Chinese customers, saying it came within months of a $25 million Nvidia donation the White House sought for its ballroom, according to Fortune. Blackwell chips, which cannot be sold to China, reportedly turned up at a Chinese data centre linked to Megaspeed. President Trump defended Huang, and AFP noted that Nvidia’s board reinstated him 11 days after he resigned over the affair."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-02/huang-congress-chip-diversion.svg",
+    "alt": "A computer chip lying on a witness table beside a desk microphone, representing Nvidia’s chief executive answering lawmakers’ questions about chips.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {"publisher": "CBS News", "title": "Jensen Huang’s House testimony draws criticism; Schumer wins Senate leadership battle", "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/", "publishedAt": "2026-12-01", "kind": "Live reporting"},
+    {"publisher": "AFP (via Korea Times)", "title": "US lawmaker says Nvidia chief acknowledged some chips ‘diverted’ to China", "url": "https://www.koreatimes.co.kr/world/20261202/us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china", "publishedAt": "2026-12-02", "kind": "Reporting"},
+    {"publisher": "Fortune", "title": "Nvidia’s $25 million ballroom gift and chips in China: Jensen Huang faces 2 days of questioning in Congress", "url": "https://fortune.com/2026/12/01/jensen-huang-congress-hearings-lawmakers-questions/", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and export controls."
+  },
+  {
+   "id": "ai-enabled-cyberattacks-governments",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Canada and Britain say hackers used AI tools against government systems, as the FBI launches a campaign against AI-driven attacks",
+   "category": "Cybersecurity",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-11-30 / 2026-12-01",
+   "body": "Canada said on Monday it had detected unauthorised activity on government networks over several weeks that appeared to involve AI tools, and Prime Minister Mark Carney said some data was compromised. Britain’s prime minister, Andy Burnham, told Parliament that last week’s attack on the pensions and benefits department was enabled using AI tools. The College Board, which runs the SAT, said hackers using sophisticated AI tools reached some student accounts. The FBI started a 90-day campaign, Countershift, to help organisations defend against AI-driven attacks.",
+   "whatChanged": "Several governments and a major US education body have now publicly attributed intrusions to attackers using AI tools, and the FBI has launched a dedicated defensive campaign.",
+   "whyMatters": "Officials say AI tools let attackers move from choosing a target to gaining privileged access in hours, putting pressure on public systems that hold sensitive personal data.",
+   "hook": "Official attributions, but few technical details: how much AI changed these attacks is not yet shown.",
+   "uncertainty": "None of the governments has named who was behind the attacks or published technical evidence of how AI was used, and accounts differ on whether data was taken from Canada’s systems.",
+   "watchNext": "Technical reports on the Canadian and British intrusions, and whether the College Board’s systems are restored before the SAT on Saturday, December 5.",
+   "keyFacts": [
+    "Canada’s export-permit system was breached on November 25 and later restored",
+    "Britain’s Department for Work and Pensions says regular payments continue but new claims are disrupted",
+    "FBI Countershift runs for 90 days, to March 1, across all 55 field offices",
+    "An FBI official said attackers using the ARTEX tool reached privileged access in under three hours"
+   ],
+   "report": [
+    {
+     "heading": "Canada",
+     "paragraphs": [
+      "Canada’s chief information officer said unauthorised activity had been detected on government networks over the past several weeks, apparently involving AI tools, and that some public websites might go offline while patches were installed, the AP reported. Foreign Minister Anita Anand said the export-permit system was breached on November 25 by what appeared to be malicious actors using AI-enabled tools. The AP said it was not stated whether data was accessed, but Carney later told reporters there had been some data compromise, according to CTV News. No one has been blamed."
+     ]
+    },
+    {
+     "heading": "Britain and the College Board",
+     "paragraphs": [
+      "Burnham told Parliament on Monday that the attack on the Department for Work and Pensions was enabled using AI tools; regular payments continue but new claims are disrupted, and there is no evidence yet that personal data was stolen, TechCrunch reported. He said he would chair a new cabinet committee on AI. In the United States, the College Board said a subset of accounts used for registration and financial-aid forms had been accessed, with no sign that test scores were reached, and it has disabled account creation."
+     ]
+    },
+    {
+     "heading": "The FBI’s response",
+     "paragraphs": [
+      "Axios first reported Countershift, a 90-day effort led by the FBI with expertise from the cybersecurity agency CISA and the NSA, focusing on areas including machine identities, software updates and controls on AI systems. The FBI’s Brett Leatherman told CyberScoop that attackers using the open-source ARTEX framework had gone from choosing a target to privileged access in under three hours."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-02/ai-enabled-cyberattacks-governments.svg",
+    "alt": "A columned government building with its door forced open and copper lines connecting the doorway to a network of nodes outside, representing intrusions into government systems.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {"publisher": "AP (via KPBS)", "title": "Canadian government detects suspected AI-assisted cyberattack", "url": "https://www.kpbs.org/news/international/2026/11/30/canadian-government-detects-suspected-ai-assisted-cyberattack", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "CTV News", "title": "Canada targeted in cyberattack, PM Carney says some data compromised", "url": "https://www.ctvnews.ca/politics/article/canada-targeted-in-cyberattack-pm-carney-says-some-data-compromised/", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "TechCrunch", "title": "UK says cyberattack on pensions department was ‘AI-enabled’", "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "AP (via PBS NewsHour)", "title": "Nonprofit that runs SAT says some student accounts were hacked", "url": "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "Axios", "title": "Exclusive: New FBI program targets AI cyberattacks", "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks", "publishedAt": "2026-11-30", "kind": "Reporting"},
+    {"publisher": "CyberScoop", "title": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools", "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/", "publishedAt": "2026-12-01", "kind": "Reporting"}
+   ],
+   "threadId": "ai-security",
+   "threadTitle": "AI and cybersecurity",
+   "threadSummary": "How AI tools are being used to attack and defend computer systems."
+  },
+  {
+   "id": "ebola-deaths-pass-6000",
+   "section": "still",
+   "title": "Ebola deaths in Congo pass 6,000 as a second vaccine designed for the strain heads into trials",
+   "category": "Public health",
+   "region": "Africa · DR Congo",
+   "regions": ["africa"],
+   "status": "Still matters",
+   "eventDate": "2026-11-28 / 2026-11-30",
+   "body": "Congo’s government reported 6,025 deaths and 12,254 confirmed infections across eight provinces in figures published on Saturday, making this the country’s worst Ebola outbreak. Most cases are in Ituri and North Kivu, and nearly half of those confirmed have died. There is still no approved vaccine or treatment for the Bundibugyo strain. A trial of Moderna’s mRNA vaccine began in Uganda last week, and a vaccine from Oxford and the Serum Institute of India was due to start trials in Congo on Monday.",
+   "whatChanged": "The confirmed death toll has passed 6,000, up from 5,904 in figures from a few days earlier.",
+   "whyMatters": "Africa’s public health agency calls it the most geographically widespread Ebola outbreak the continent has seen, with infections also recorded in Uganda, Kenya and Nigeria, and the vaccine trials are the first tests of shots designed for this strain.",
+   "uncertainty": "A Reuters satellite analysis suggests the true death toll is higher than official figures, and there was no public confirmation by our cutoff that the trial in Congo had started.",
+   "watchNext": "Confirmation that the Oxford vaccine trial is under way in Congo, and whether the recent slowdown in new cases holds.",
+   "keyFacts": [
+    "6,025 deaths and 12,254 confirmed infections in eight provinces, as of figures published November 28",
+    "Outbreak declared on May 15; an international emergency since May 17",
+    "Uganda’s mRNA trial plans to enrol 224 volunteers, including children from age one",
+    "Gavi has committed to buy 1.5 million doses of the Oxford vaccine, with results expected in early 2027"
+   ],
+   "report": [
+    {
+     "heading": "The toll",
+     "paragraphs": [
+      "Government data published on Saturday put deaths at 6,025 and confirmed infections at 12,254, Al Jazeera reported, up from 12,021 cases and 5,904 deaths a few days earlier. The outbreak, Congo’s 17th, was declared on May 15, and the World Health Organization declared an international emergency two days later. Africa’s Centres for Disease Control calls it the most widespread on the continent, with infections also recorded in Uganda, Kenya and Nigeria. Most infections have been in the eastern provinces of Ituri and North Kivu, and nearly half of the people with confirmed infections have died. A Reuters analysis of satellite images suggests the real number of deaths is higher."
+     ]
+    },
+    {
+     "heading": "The vaccines",
+     "paragraphs": [
+      "On November 27 the Uganda Virus Research Institute began Africa’s first trial of an mRNA Ebola vaccine, Moderna’s, aiming to enrol 224 volunteers aged one and above, co-funded by the epidemic-preparedness coalition CEPI; it is the first test of this vaccine in children. A second candidate, from Oxford University and the Serum Institute of India, was due to begin trials in Congo on November 30; the vaccine alliance Gavi has committed to buy 1.5 million doses, with results expected early next year. Neither vaccine is approved, and there is no licensed treatment for this strain."
+     ]
+    }
+   ],
+   "sources": [
+    {"publisher": "Al Jazeera", "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak", "url": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak", "publishedAt": "2026-11-29", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa", "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa", "publishedAt": "2026-11-28", "kind": "Reporting"}
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak declared in Congo in May 2026 and the effort to stop its spread."
+  }
+ ],
+ "watch": [
+  {"title": "Nvidia in the Senate", "text": "Jensen Huang testifies in public to the Senate Banking Committee on Thursday, December 3, and House lawmakers say the transcript of his closed-door interview could be released this week."},
+  {"title": "Israel’s deadline", "text": "Gadi Eisenkot’s mandate to form a government runs out on Sunday, December 6, unless he asks for and receives a 14-day extension."},
+  {"title": "Spain’s next steps", "text": "The formal count, including votes from abroad, begins on Friday, December 4, and the new parliament is constituted on Wednesday, December 23."}
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Chuck Schumer won the Senate Democrats’ leadership vote, Nvidia’s chief faced 12 hours of questions in Congress, and a storm flooded Southern California.",
+   "briefs": [
+    {
+     "title": "Quebec lawmakers can sit without swearing allegiance to the king, for now",
+     "text": "A Quebec Court of Appeal judge on Monday paused a lower-court ruling that had suspended the 2022 law making the oath to the Crown optional, until an appeal hearing on January 11. The decision lets members elected on October 5 take their seats without swearing allegiance to King Charles III, though it does not settle whether the law is constitutional. Premier Paul St-Pierre Plamondon said they would sit the next day.",
+     "eventDate": "2026-11-30",
+     "sources": [
+      {"publisher": "AP (via PBS NewsHour)", "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III", "url": "https://www.pbs.org/newshour/world/quebec-court-ruling-allows-lawmakers-to-skip-swearing-allegiance-to-king-charles-iii", "publishedAt": "2026-11-30", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "US military kills six in its first boat strike in about a month",
+     "text": "US Southern Command said on Monday it struck a fast boat in the Caribbean, killing six people it described as narco-terrorists, without giving a location, identities or evidence of drugs. Al Jazeera, citing Pentagon figures, says at least 246 people have been killed in such strikes since September 2025. A UN human rights expert said last month the strikes may amount to crimes against humanity.",
+     "eventDate": "2026-11-30",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea", "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea", "publishedAt": "2026-12-01", "kind": "Reporting"},
+      {"publisher": "Stars and Stripes", "title": "US military kills 6 in strike on suspected drug boat in Caribbean", "url": "https://www.stripes.com/theaters/americas/2026-11-30/suspected-drug-boat-strike-caribbean-23626946.html", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Haiti’s government says police retook a gang stronghold in the capital, reports say the US has studied military options against Cuba, and Venezuela promises pardons for protesters.",
+   "briefs": [
+    {
+     "title": "Haitian forces retake a gang stronghold in Port-au-Prince",
+     "text": "Prime Minister Alix Didier Fils-Aimé said on Monday that security forces had taken control of the Maranata neighbourhood, a stronghold of the Grand Ravine gang, after an overnight operation in which police said several gang members were killed. Dozens of guns and thousands of rounds of ammunition were seized. About 2,500 Salvadoran troops arrived in recent weeks to work alongside a task force and the UN-backed Gang Suppression Force.",
+     "eventDate": "2026-11-30",
+     "sources": [
+      {"publisher": "AFP (via Jamaica Observer)", "title": "Haiti PM says security forces reclaim gang stronghold", "url": "https://jamaicaobserver.com/2026/12/01/haiti-pm-says-security-forces-reclaim-gang-stronghold", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Report says the US military has studied an air assault on Cuba",
+     "text": "Spain’s ABC newspaper reported on Monday that US planners have studied an operation on Cuba involving thousands of troops from the 101st Airborne Division, though there is no presidential order. President Miguel Díaz-Canel said Cuba threatens no one and would reject any aggression. Last week the head of the World Health Organization urged Washington to lift its fuel blockade, saying it endangers lives; Díaz-Canel says more than 100,000 people are waiting for surgery.",
+     "eventDate": "2026-11-24 / 2026-12-01",
+     "sources": [
+      {"publisher": "Infobae", "title": "El plan militar de Donald Trump para Cuba según periódico ABC", "url": "https://www.infobae.com/cuba/2026/12/01/el-plan-militar-de-donald-trump-para-cuba-segun-periodico-abc/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+      {"publisher": "Reuters (via Spokesman-Review)", "title": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact", "url": "https://www.spokesman.com/stories/2026/nov/24/who-chief-calls-on-us-to-lift-oil-blockade-on-cuba/", "publishedAt": "2026-11-24", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Venezuela’s acting president promises December pardons for protesters",
+     "text": "Delcy Rodríguez told lawmakers on Tuesday that people who took part in opposition protests would be pardoned in December, without giving a date or criteria. The announcement followed talks between government and opposition negotiators last week. The rights group Foro Penal says about 300 people are still held for political reasons.",
+     "eventDate": "2026-12-01",
+     "sources": [
+      {"publisher": "AP (via ABC News)", "title": "Delcy Rodríguez says Venezuela will issue pardons in December for protest participants", "url": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Spain voted the right into a majority, Russia struck Kyiv in daylight, Sweden re-elected its prime minister, and Estonia sealed its border with Russia.",
+   "briefs": [
+    {
+     "title": "Estonia closes its border crossings with Russia for at least six months",
+     "text": "Estonia shut the Narva crossing on Monday evening and its southern crossings on Tuesday, after a foiled arson attempt on a drone factory near Tallinn that authorities say was ordered by Russian military intelligence. Some rail freight continues at Narva. Russia’s foreign ministry called the move an anti-Russian stunt and summoned Estonia’s chargé d’affaires; the Kremlin denies involvement.",
+     "eventDate": "2026-11-30 / 2026-12-01",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Why is Estonia closing all border crossings with Russia?", "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Greece says a Chinese group is likely behind hacks of two ministries",
+     "text": "The head of Greece’s National Cybersecurity Authority said on Tuesday that a known Chinese group was probably behind breaches at the foreign and justice ministries, which a private firm discovered after files appeared online. The foreign ministry said only an unclassified email system was hit. Prime Minister Kyriakos Mitsotakis chaired a security meeting on the attacks.",
+     "eventDate": "2026-11-30 / 2026-12-01",
+     "sources": [
+      {"publisher": "AFP (via Arab News)", "title": "‘Chinese group’ likely behind Greek ministries hacking: official", "url": "https://arabnews.com/world/chinese-group-likely-behind-greek-ministries-hacking-official-3014717", "publishedAt": "2026-12-01", "kind": "Reporting"},
+      {"publisher": "Keep Talking Greece", "title": "Chinese hackers behind cyberattacks on Greece’s Foreign & Justice Ministries", "url": "https://keeptalkinggreece.com/2026/12/01/chinese-hackers-behind-cyberattacks-at-greeces-foreign-and-justice-ministries", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Kabila-led rebels took a key town in eastern Congo, gunmen killed dozens in Nigeria’s Niger State, and Congo’s Ebola death toll passed 6,000.",
+   "briefs": [
+    {
+     "title": "Drone strikes kill 14 civilians in Sudan’s West Kordofan, monitors say",
+     "text": "The Kordofan Observatory said two drone strikes on Sunday killed eight people in a passenger vehicle near Wad Banda and six at a market restaurant in Al-Adiya, and blamed the army, which denies targeting civilians. Separately, Asharq Al-Awsat reported that senior commanders of the paramilitary Rapid Support Forces have been defecting under an army amnesty, while the RSF has opened a new front in Blue Nile state.",
+     "eventDate": "2026-11-29 / 2026-11-30",
+     "sources": [
+      {"publisher": "Rio Times", "title": "Sudan Groups Say Drone Strikes Killed 14", "url": "https://riotimesonline.com/sudan-groups-say-drone-strikes-killed-14-west-kordofan", "publishedAt": "2026-11-30", "kind": "Reporting"},
+      {"publisher": "Asharq Al-Awsat", "title": "Tide Shifts in Sudan’s War as Commanders Defect from RSF", "url": "https://english.aawsat.com/features/5347201-tide-shifts-sudan%E2%80%99s-war-commanders-defect-rsf", "publishedAt": "2026-11-30", "kind": "Analysis"}
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Eisenkot added Bennett to his coalition, officials say Netanyahu held off striking Iran, and a UN report accused Israel of war crimes in Lebanon.",
+   "briefs": [
+    {
+     "title": "UN rights office finds grounds to believe Israel committed war crimes in Lebanon",
+     "text": "A report released on Tuesday by the UN human rights office said Israel’s destruction of villages and homes in southern Lebanon and forced displacement likely amount to war crimes and crimes against humanity, and that Hezbollah’s attacks on northern Israel likely amount to war crimes. Israel’s foreign ministry called the report biased. In Beirut, Hezbollah supporters protested as the cabinet referred a case over seized explosives to a special security court.",
+     "eventDate": "2026-12-01",
+     "sources": [
+      {"publisher": "UN News", "title": "Lebanon: UN’s Türk urges accountability for Israel ‘crimes against humanity’", "url": "https://news.un.org/en/story/2026/12/1168906", "publishedAt": "2026-12-01", "kind": "Primary"},
+      {"publisher": "Times of Israel", "title": "Hezbollah supporters rally in Beirut over detained members in seized-explosives case", "url": "https://www.timesofisrael.com/hezbollah-supporters-rally-in-beirut-over-detained-members-in-seized-explosives-case/", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Israel agrees to a pilot deployment of the Gaza stabilisation force",
+     "text": "Israel said on Sunday it would allow a limited first deployment of the International Stabilisation Force, whose stated aim is to disarm Hamas. Briefing the UN Security Council on Monday, the Board of Peace’s Nickolay Mladenov welcomed the step but said Hamas had avoided practical engagement on disarmament; UN officials said about 1.4 million Gazans face crisis-level hunger or worse.",
+     "eventDate": "2026-11-29 / 2026-11-30",
+     "sources": [
+      {"publisher": "The National", "title": "Israel to allow pilot of International Stabilisation Force in Gaza", "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/", "publishedAt": "2026-11-29", "kind": "Reporting"},
+      {"publisher": "United Nations", "title": "Security Council Hears Cautious Optimism as Hamas Pledges to Disarm, Israel Agrees to Accept Foreign Force in Gaza", "url": "https://press.un.org/en/2026/sc16520.doc.htm", "publishedAt": "2026-11-30", "kind": "Primary"}
+     ]
+    },
+    {
+     "title": "Missiles reportedly kill dozens of Yemeni soldiers at a base inside Saudi Arabia",
+     "text": "Three missiles struck a Yemeni government unit under Saudi command in Asir province overnight into Tuesday. AFP, citing Yemeni military sources, reported at least 60 killed, while Houthi-aligned media said about 30. Saudi Arabia has not commented and the Houthis have not claimed the attack.",
+     "eventDate": "2026-11-30 / 2026-12-01",
+     "sources": [
+      {"publisher": "House of Saud", "title": "Houthis Kill 60 At Saudi Border Base And Riyadh Says Nothing", "url": "https://houseofsaud.com/houthi-missiles-kill-60-soldiers-saudi-border-base/", "publishedAt": "2026-12-01", "kind": "Reporting"},
+      {"publisher": "CBS News", "title": "U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers", "url": "https://cbsnews.com/live-updates/iran-war-us-trump-strikes-economy", "publishedAt": "2026-12-02", "kind": "Live reporting"}
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Kim Jong-un made a state visit to Beijing, Reuters reported a Chinese space-weapon test, and India’s lower house voted to enlarge parliament.",
+   "briefs": [
+    {
+     "title": "China tested a space weapon in orbit in October, Reuters reports",
+     "text": "Four people familiar with the matter told Reuters that China tested a weapon in low Earth orbit in late October, part of a system able to attack satellites with a projectile, without creating a dangerous debris field. A Pentagon official confirmed the department knew of the test. China’s embassy in Washington said it was not aware of any test and opposes the weaponisation of space.",
+     "eventDate": "2026-12-01 / 2026-12-02",
+     "sources": [
+      {"publisher": "Reuters (via RTÉ)", "title": "China tested new space weapon in orbit, sources say", "url": "https://www.rte.ie/news/world/2026/1202/1601407-china-space-weapon/", "publishedAt": "2026-12-02", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "India’s lower house passes a bill to enlarge parliament",
+     "text": "The Lok Sabha passed a constitutional amendment on Tuesday by 363 votes to 166, raising its maximum size from 550 to 850 seats, giving every state 50 per cent more seats and paving the way for seats reserved for women by 2029. An earlier attempt failed in April. The upper house began debating it on Wednesday, and half of India’s states must then ratify it.",
+     "eventDate": "2026-12-01 / 2026-12-02",
+     "sources": [
+      {"publisher": "Gulf News", "title": "India’s Lok Sabha passes Delimitation Bill: What changes and what happens next?", "url": "https://gulfnews.com/world/asia/india/indias-lok-sabha-passes-delimitation-bill-what-changes-and-what-happens-next-1.500767770", "publishedAt": "2026-12-01", "kind": "Reporting"},
+      {"publisher": "Siasat", "title": "Delimitation Bill moves to Rajya Sabha after LS nod", "url": "https://www.siasat.com/delimitation-bill-rajya-sabha-live-3591538/", "publishedAt": "2026-12-02", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Rodrigo Duterte pleads not guilty as his ICC trial opens",
+     "text": "The former Philippine president, 81, pleaded not guilty in The Hague on Monday to three counts of crimes against humanity over his anti-drug campaign. Prosecutors have chosen 84 alleged murders as examples, and the trial is expected to last months or years.",
+     "eventDate": "2026-11-30",
+     "sources": [
+      {"publisher": "AFP (via Dawn)", "title": "Rodrigo Duterte pleads not guilty at start of blockbuster ICC trial", "url": "https://www.dawn.com/news/2048266/rodrigo-duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial", "publishedAt": "2026-12-01", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Papua New Guinea’s parliament rejected Bougainville’s independence, and New Zealand’s coalition talks remain unresolved.",
+   "briefs": [
+    {
+     "title": "New Zealand’s coalition talks with the Opportunity Party begin slowly",
+     "text": "Prime Minister Christopher Luxon said talks with the Opportunity Party, whose seven seats his bloc needs, may be challenging and would take as long as they take. Its leader, Qiulae Wong, has five bottom lines, including leaving the Waitangi Tribunal alone, which clashes with ACT’s position, and says all options remain open. ACT’s David Seymour wants a government formed by Christmas.",
+     "eventDate": "2026-11-27 / 2026-12-01",
+     "sources": [
+      {"publisher": "The Spinoff", "title": "Untangling the spider’s web of coalition negotiations", "url": "https://thespinoff.co.nz/politics/01-12-2026/untangling-the-spiders-web-of-coalition-negotiations", "publishedAt": "2026-12-01", "kind": "Analysis"},
+      {"publisher": "1News (The Conversation)", "title": "Balance of power: Why Qiulae Wong’s golden opportunity also carries risk", "url": "https://www.1news.co.nz/2026/12/01/balance-of-power-why-qiulae-wongs-golden-opportunity-also-carries-risk/", "publishedAt": "2026-12-01", "kind": "Analysis"}
+     ]
+    }
+   ]
+  }
+ }
+}

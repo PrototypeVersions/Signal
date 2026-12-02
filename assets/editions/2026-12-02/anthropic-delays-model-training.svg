@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="An hourglass standing in front of a dark server rack">
+<rect width="800" height="500" fill="#09131d"/>
+<rect x="430" y="90" width="220" height="330" rx="10" fill="#0f2130" stroke="#5d7387" stroke-width="3"/>
+<g fill="none" stroke="#5d7387" stroke-width="3">
+<rect x="455" y="115" width="170" height="44" rx="5"/><rect x="455" y="173" width="170" height="44" rx="5"/>
+<rect x="455" y="231" width="170" height="44" rx="5"/><rect x="455" y="289" width="170" height="44" rx="5"/>
+<rect x="455" y="347" width="170" height="44" rx="5"/></g>
+<g fill="#5d7387"><circle cx="595" cy="137" r="5"/><circle cx="595" cy="195" r="5"/><circle cx="595" cy="253" r="5"/><circle cx="595" cy="311" r="5"/><circle cx="595" cy="369" r="5"/></g>
+<g stroke="#d8e6f0" stroke-width="6" stroke-linecap="round"><path d="M200 100 h170"/><path d="M200 420 h170"/></g>
+<path d="M215 104 C215 200 270 220 285 260 C270 300 215 320 215 416 M355 104 C355 200 300 220 285 260 C300 300 355 320 355 416" fill="none" stroke="#7fa6c4" stroke-width="4"/>
+<path d="M232 135 h106 C330 190 292 215 285 250 C278 215 240 190 232 135 Z" fill="#b87333"/>
+<path d="M285 262 L285 360" stroke="#b87333" stroke-width="3"/>
+<path d="M240 410 C255 372 315 372 330 410 Z" fill="#b87333"/>
+</svg>

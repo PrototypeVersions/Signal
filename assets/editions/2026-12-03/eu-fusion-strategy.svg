@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A doughnut-shaped tokamak fusion vessel with a glowing ring of plasma inside">
+<rect width="800" height="500" fill="#09131d"/>
+<ellipse cx="400" cy="270" rx="290" ry="140" fill="#0f2130" stroke="#5d7387" stroke-width="6"/>
+<ellipse cx="400" cy="262" rx="120" ry="48" fill="#09131d" stroke="#5d7387" stroke-width="6"/>
+<ellipse cx="400" cy="266" rx="205" ry="92" fill="none" stroke="#b87333" stroke-width="18" opacity="0.9"/>
+<ellipse cx="400" cy="266" rx="205" ry="92" fill="none" stroke="#f0c49a" stroke-width="5"/>
+<g stroke="#7fa6c4" stroke-width="10" fill="none" stroke-linecap="round">
+<path d="M150 190 v160"/><path d="M250 145 v240"/><path d="M550 145 v240"/><path d="M650 190 v160"/>
+</g>
+<path d="M400 110 v-50 M400 60 h120" stroke="#5d7387" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

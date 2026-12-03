@@ -1,0 +1,1530 @@
+{
+ "date": "2026-12-03",
+ "number": 44,
+ "cutoff": "2026-12-03T12:30:00Z",
+ "cutoffLabel": "6:30 AM CT",
+ "opening": "India’s parliament approved a larger legislature with a third of seats reserved for women. Russia struck Ukraine in daylight for a third day, Gadi Eisenkot neared his deadline short of a majority, Congress argued over Iran war funding, and Iran threatened Gulf energy sites.",
+ "leadStoryId": "india-parliament-expansion-womens-quota",
+ "stories": [
+  {
+   "id": "india-parliament-expansion-womens-quota",
+   "section": "world",
+   "title": "India’s parliament approves a legislature half again as large, with a third of seats reserved for women once districts are redrawn",
+   "category": "Politics",
+   "region": "Asia · India",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-01 / 2026-12-03",
+   "body": "India’s upper house passed a constitutional amendment on Thursday by 177 votes to 65, two days after the lower house approved it by 363 to 166. Every state and union territory gets 50 percent more seats in the national lower house and in state assemblies, lifting the lower house’s ceiling to 850. A commission will redraw constituencies inside each state using 2011 census figures, and a one-third quota for women will take effect after that. Opposition parties warned of gerrymandering and lost influence for southern states.",
+   "whatChanged": "An overhaul of India’s parliament cleared both houses this week, after regional parties including the DMK and YSRCP swung behind it; an earlier amendment bill was defeated in April.",
+   "whyMatters": "It will reshape how India’s voters are represented, with the government aiming to have new districts in place for the 2029 general election, and it finally sets a path for the women’s quota that parliament passed in 2023.",
+   "uncertainty": "None of the reports addressed whether the amendment also needs ratification by half of the state legislatures, and it is unclear whether the redrawing can be finished before 2029.",
+   "watchNext": "Presidential assent, any ratification by states, and the appointment of the three-member Delimitation Commission; no dates have been announced.",
+   "keyFacts": [
+    "Rajya Sabha vote on December 3: 177 for, 65 against",
+    "Lok Sabha vote on December 1: 363 for, 166 against",
+    "Lok Sabha ceiling rises to 850 seats; state assembly ceiling from 500 to 650",
+    "Each state’s share of seats is frozen until the first census published after 2051",
+    "The women’s quota lasts 15 years unless parliament extends it"
+   ],
+   "report": [
+    {
+     "heading": "What passed",
+     "paragraphs": [
+      "The Constitution (132nd Amendment) Bill needed two-thirds of members present and voting in each house. In the Rajya Sabha that meant 162 votes, more than the governing alliance’s 146 members. It won 177, ThePrint reported, with support from the DMK and YSRCP, which came on board after the lower-house vote, and from the smaller BRS and BJD. Two companion bills, on delimitation and on union territory laws, also cleared the upper house, according to Business Standard."
+     ]
+    },
+    {
+     "heading": "How the map changes",
+     "paragraphs": [
+      "Because every state and union territory gains the same proportion of seats, their relative weight in parliament does not change, and that balance is frozen until the first census published after 2051. Within each state, a three-member Delimitation Commission chaired by a serving or retired Supreme Court judge will redraw constituencies from 2011 census data; its orders become law once published in the official gazette. AP noted that the average member of the lower house now represents about 2.7 million people, up from 1.7 million in 2004, and that the government wants the new map ready for the 2029 election."
+     ]
+    },
+    {
+     "heading": "The women’s quota",
+     "paragraphs": [
+      "A 2023 law reserving a third of seats for women had been waiting for a future census. The amendment ties it instead to the first redrawing of districts, rotates the reserved seats, and sets the quota to expire after 15 years unless parliament renews it."
+     ]
+    },
+    {
+     "heading": "The objections",
+     "paragraphs": [
+      "Congress, the Trinamool Congress and southern parties argued that the process invites gerrymandering and will dilute the voice of southern states; Congress’s Gaurav Gogoi called the women’s quota cover for gerrymandering. A motion to send the bill to a select committee was defeated. Accounts differ on one figure: Business Standard describes the lower house growing to 815 seats, the number for states alone, while other outlets give 850 including union territories."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "India",
+    "bounds": [
+     66,
+     6,
+     99,
+     37
+    ],
+    "countries": [
+     "356"
+    ],
+    "alt": "Map of India with a marker at New Delhi, where parliament approved the amendment. Every state gains seats; no single area is singled out.",
+    "caption": "India · New Delhi, seat of parliament"
+   },
+   "locations": [
+    {
+     "label": "New Delhi",
+     "lon": 77.21,
+     "lat": 28.61
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ThePrint",
+     "title": "Delimitation Bill clears Rajya Sabha test with 177 votes in favour, 65 against",
+     "url": "https://theprint.in/politics/delimitation-bill-clears-rajya-sabha-test-with-177-votes-in-favour-65-against/3116509/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business Standard",
+     "title": "Rajya Sabha passes the Delimitation Bill with 177 votes in favour",
+     "url": "https://www.business-standard.com/amp/india-news/rajya-sabha-passes-the-delimitation-bill-with-177-votes-in-favour-126120300735_1.html",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Outlook India",
+     "title": "Delimitation Bill Linked With Women’s Quota Passes In Lok Sabha With 363 Votes In Favour, 166 Against",
+     "url": "https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP (via WYPR)",
+     "title": "A bigger Parliament, redrawn districts: What Modi’s plan could mean for India",
+     "url": "https://www.wypr.org/2026-12-02/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+     "publishedAt": "2026-12-02",
+     "kind": "Explainer"
+    }
+   ],
+   "threadId": "india-delimitation",
+   "threadTitle": "India’s bigger parliament",
+   "threadSummary": "India’s plan to enlarge its parliament, redraw constituencies and reserve a third of seats for women."
+  },
+  {
+   "id": "russia-daylight-strikes-third-day",
+   "section": "world",
+   "title": "Russia strikes Ukraine in daylight for a third day, killing at least 24 on Wednesday and hitting a Kyiv shopping centre on Thursday",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "body": "Russian attacks on Wednesday killed at least 24 people across Ukraine, the interior ministry said, including 10 in Kyiv, six at a bus station in Kharkiv during the morning rush and four in an apartment block in Zaporizhzhia. A drone came down at the German embassy, opposite Kyiv’s National Opera, and an orchestra musician was killed. On Thursday morning a strike on a shopping centre above a Kyiv metro station killed four. Ukraine sent hundreds of drones toward Russia overnight, and the refinery city of Nizhnekamsk reported damage.",
+   "whatChanged": "Daytime strikes on Ukrainian cities have now run three days in a row, and Germany summoned Russia’s ambassador over the drone at its embassy.",
+   "whyMatters": "Attacks during working hours on bus stations, shops and the diplomatic quarter raise the civilian toll and the risk to foreign missions, while NATO allies disagree over shooting down Russian missiles before they reach alliance territory.",
+   "uncertainty": "Wednesday’s death toll ranges from 19 to 24 across outlets, and accounts differ on whether the drone struck the German embassy’s entrance or crashed nearby.",
+   "watchNext": "Germany’s meeting with the Russian ambassador, the proposed local truce at the Zaporizhzhia nuclear plant from Saturday, December 5, and the EU summit on December 17 and 18.",
+   "keyFacts": [
+    "At least 24 killed across Ukraine on December 2, the interior ministry said",
+    "10 killed and at least 59 wounded in Kyiv on December 2, its mayor said",
+    "4 killed and 12 wounded at Kyiv’s Oasis shopping centre on December 3",
+    "AP counts at least 33 civilians killed in three days of daytime strikes",
+    "Russia says it shot down 918 Ukrainian drones overnight into December 3"
+   ],
+   "report": [
+    {
+     "heading": "Wednesday’s attacks",
+     "paragraphs": [
+      "Ukraine’s interior ministry put Wednesday’s toll at 24, a figure Al Jazeera also reported; Reuters and ABC Australia gave lower counts during the day. Kyiv’s mayor, Vitali Klitschko, said 10 people were killed in the capital. Kharkiv’s mayor said six died at a bus station in the Osnovianskyi district at rush hour. Four were killed in a residential building in Zaporizhzhia, three in Odesa and one in the Poltava region. Power was cut in eight regions, a deputy energy minister said."
+     ]
+    },
+    {
+     "heading": "The embassy and the opera",
+     "paragraphs": [
+      "In daylight, a drone came down at the German embassy across the street from the National Opera; ABC Australia said it struck the entrance, while AP said it crashed nearby without injuring anyone. The Irish Times reported that Oleksandr Melnyk, an 80-year-old double bass player in the opera orchestra, was killed. On Thursday Foreign Minister Johann Wadephul summoned Russia’s ambassador, saying Berlin did not yet know exactly what the object was. A day earlier Russia’s foreign ministry spokeswoman, Maria Zakharova, had urged Britain and other governments to pull diplomats out of Ukraine, after debris damaged the British ambassador’s residence on Tuesday."
+     ]
+    },
+    {
+     "heading": "Thursday and Ukraine’s reply",
+     "paragraphs": [
+      "At about 8:50 on Thursday morning a strike hit the Oasis shopping centre above the Heroiv Dnipra metro station in the Obolonskyi district, killing four and wounding 12; Kyiv Independent reporters said no air raid alert was in force. Overnight, Russia’s defence ministry said it shot down 918 Ukrainian drones, Moscow’s mayor said 520 were flying toward the capital, and the mayor of Nizhnekamsk, home to two refineries, reported damage in the industrial zone."
+     ]
+    },
+    {
+     "heading": "NATO’s debate",
+     "paragraphs": [
+      "At a meeting of NATO foreign ministers in Brussels on Wednesday, US Secretary of State Marco Rubio said the risk of the war spreading had grown sharply. Poland has asked allies to consider shooting down Russian missiles over Ukraine; Rubio said he would do so with the capability but that Warsaw would need to coordinate with Kyiv, Germany opposed the idea, and Secretary General Mark Rutte said there was no consensus."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Daytime strikes across Ukraine",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 33.5,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv, Kharkiv, Zaporizhzhia and Odesa, cities where people were killed in Russian strikes on December 2 and 3.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Kharkiv",
+     "lon": 36.23,
+     "lat": 49.99
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    },
+    {
+     "label": "Odesa",
+     "lon": 30.73,
+     "lat": 46.48
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russian attacks across Ukraine kill at least 24",
+     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+     "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP (via KSAT)",
+     "title": "A third straight day of Russian daylight strikes kills 4 at Kyiv shopping mall",
+     "url": "https://www.ksat.com/business/2026/12/03/a-third-straight-day-of-russian-daylight-strikes-kills-4-at-kyiv-shopping-mall/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Independent",
+     "title": "Russia strikes shopping center in Kyiv, killing at least 4, injuring 12",
+     "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Irish Times",
+     "title": "Four killed in Kyiv shopping area as daytime Russian attacks on Ukraine continue",
+     "url": "https://irishtimes.com/world/europe/2026/12/03/at-least-25-killed-and-opera-house-germany-embassy-damaged-as-russia-pounds-ukraine",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Meduza",
+     "title": "Russia says it downed more than 900 Ukrainian drones across the country overnight as officials in the refinery city of Nizhnekamsk report industrial damage",
+     "url": "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters (via KWSN)",
+     "title": "Germany summons Russian ambassador after Kyiv drone incident",
+     "url": "https://kwsn.com/2026/12/03/germany-to-summon-russian-ambassador-after-drone-incident-in-kyiv/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "UNITED24 Media",
+     "title": "Russia Advises Foreign Embassies to Leave Kyiv—Hours Later, Drone Explodes Near German Embassy",
+     "url": "https://united24media.com/war-in-ukraine/russia-advises-foreign-embassies-to-leave-kyiv-hours-later-drone-explodes-near-german-embassy-24906",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "RFE/RL",
+     "title": "At NATO, Rubio Warns Russia’s War Against Ukraine Risks Spillover As Allies Grapple With Moscow’s Threats",
+     "url": "https://www.rferl.org/a/nato-rubio-ukraine-russia-war/33912063.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+     "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in",
+     "publishedAt": "2026-12-03",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine and its effects on European and NATO security."
+  },
+  {
+   "id": "eisenkot-mandate-deadline",
+   "section": "world",
+   "title": "Gadi Eisenkot remains short of a majority as his Sunday deadline nears, with defections and new demands from the ultra-Orthodox",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "body": "Gadi Eisenkot’s mandate to form Israel’s next government expires on Sunday, December 6, and his bloc holds 48 seats, well short of the 61 that make a majority. He has reportedly lined up Naftali Bennett for finance, Avigdor Lieberman for defence and Yair Lapid for foreign affairs. But the Knesset speaker, Matan Kahana, said on Wednesday that he could not back a government relying on anti-Zionist parties, and the ultra-Orthodox United Torah Judaism party has raised its price over military draft exemptions.",
+   "whatChanged": "Eisenkot’s cabinet has taken shape, but a defection threat from his own party and rising ultra-Orthodox demands have made a swearing-in before Sunday less likely.",
+   "whyMatters": "Whether Eisenkot can govern without an outright majority will decide whether Benjamin Netanyahu leaves office now or Israel heads toward another election.",
+   "uncertainty": "It is unclear whether United Torah Judaism will back him, whether he will attempt a minority government that relies on Arab parties not voting against it, and whether President Herzog will extend the mandate.",
+   "watchNext": "Sunday, December 6, when the mandate ends unless Herzog grants 14 more days; a confidence vote must follow within seven days of Eisenkot telling the president he has a government.",
+   "keyFacts": [
+    "Eisenkot’s bloc: 48 seats; Netanyahu’s camp: 53; Ra’am and the Joint List together: 19",
+    "Mandate expires December 6; a 14-day extension would run to December 20",
+    "Reported picks: Bennett at finance, Lieberman at defence, Lapid at foreign affairs, Yair Golan at national security",
+    "United Torah Judaism holds 7 seats"
+   ],
+   "report": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "Eisenkot’s alliance of his Yashar party, Bennett’s list, Yisrael Beytenu and the Democrats holds 48 seats, The National reported, against 53 for Netanyahu’s camp. A new government needs only more votes for it than against, and the Jerusalem Post set out the possible paths: 48 to 46 if the Arab parties do not vote against him, 55 to 46 with United Torah Judaism if the Arab lists at least abstain, and 63 if Ra’am joins UTJ in supporting him. Ra’am has accepted his founding principles, and its leader, Mansour Abbas, explicitly called Hamas a terrorist organisation, one of Eisenkot’s conditions."
+     ]
+    },
+    {
+     "heading": "Cracks and demands",
+     "paragraphs": [
+      "Kahana, who was elected speaker with votes from Ra’am and the Joint List, said on Wednesday that he and two other Yashar lawmakers could not support a government that depends on anti-Zionist parties. United Torah Judaism first asked for an end to arrests of yeshiva students who skip military service; the Jerusalem Post reported that it now wants criminal status removed retroactively from about 100,000 draft evaders. Eisenkot replied that the draft question could not be settled in two weeks and that the government would be sworn in on agreed principles. At a Netanyahu rally in Jerusalem, the crowd chanted that he was a traitor."
+     ]
+    },
+    {
+     "heading": "The cabinet and the clock",
+     "paragraphs": [
+      "The National reported that Eisenkot has chosen Lieberman for defence, Bennett for finance, Lapid for foreign affairs, Yair Golan for national security and Oded Forer for justice. When the four-week mandate ends, President Herzog can extend it by 14 days or hand it to another lawmaker, expected to be Netanyahu. The Jerusalem Post called an extension likely and said an early election in March 2027 is possible."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel",
+    "bounds": [
+     33.6,
+     29.4,
+     36.4,
+     33.4
+    ],
+    "countries": [
+     "376"
+    ],
+    "alt": "Map of Israel with a marker at Jerusalem, where the Knesset sits and coalition talks are taking place.",
+    "caption": "Israel · Jerusalem, seat of the Knesset"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.78
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Israeli government: Eisenkot lines up key cabinet posts amid speculation he will stake claim without majority",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/02/israeli-government-eisenkot-lines-up-key-cabinet-posts-amid-speculation-he-will-stake-claim-without-majority/",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Jerusalem Post (via Yahoo News)",
+     "title": "Resisting Arab support for Eisenkot drives up UTJ’s demands, delays his swearing-in",
+     "url": "https://www.yahoo.com/news/politics/articles/resisting-arab-support-eisenkot-drives-055510846.html",
+     "publishedAt": "2026-12-03",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 general election and the struggle to form the next government."
+  },
+  {
+   "id": "us-funding-deadline-iran-war-limits",
+   "section": "world",
+   "title": "With US government funding due to run out on December 11, Democrats push to restrict money for the Iran war",
+   "category": "Politics",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-01 / 2026-12-02",
+   "body": "Congress has until Friday, December 11, to pass new funding or parts of the US government shut down, and none of the twelve regular spending bills for the year has become law. On Wednesday talks centred on a stopgap lasting into late March. Senate Democrats led by Tammy Duckworth want to bar money for offensive operations against Iran, with an exception for self-defence, while some Republicans insist the naval blockade of Iran be protected. The Senate’s Republican leader, John Thune, said the conversations were becoming more productive.",
+   "whatChanged": "Limits on the Iran war have become a central bargaining point in the year-end funding talks, with some Republicans open to restrictions in return for money to replenish munitions.",
+   "whyMatters": "It is the first big test of whether Congress will use its spending power to constrain the war, and failure would close parts of the government just before the holidays.",
+   "uncertainty": "The length of any stopgap and the wording on Iran are unsettled, Democrats have not agreed among themselves how strict to be, and no vote has been scheduled.",
+   "watchNext": "Release of bill text, expected this week or next, and votes before the deadline at the end of Friday, December 11.",
+   "keyFacts": [
+    "Current funding, from a stopgap signed September 2, expires December 11",
+    "As of November 30, the House had passed 3 of 12 annual spending bills and the Senate none",
+    "The stopgap under discussion would run to late March",
+    "The White House has asked for $5 billion for its Golden Dome missile defence programme"
+   ],
+   "report": [
+    {
+     "heading": "Where talks stand",
+     "paragraphs": [
+      "The stopgap now in force was signed on September 2 and runs out on December 11. As of November 30, the House had passed three of the twelve annual spending bills and the Senate none, The National Desk reported. Bloomberg reported on Wednesday that talks had picked up around a package lasting roughly three months, while the House Appropriations Committee chair, Tom Cole, would prefer one running to September 30, the end of the fiscal year."
+     ]
+    },
+    {
+     "heading": "The Iran question",
+     "paragraphs": [
+      "Democrats led by Duckworth want to prohibit funding for offensive operations against Iran while allowing self-defence, and Tim Kaine says any limits must be written into the bill itself. Republicans are split: Susan Collins said she was open to reasonable restrictions, some colleagues would trade limits for munitions money, and John Kennedy warned of a shutdown if funding for the blockade were cut. Cole said he would not accept restrictions the president opposes."
+     ]
+    },
+    {
+     "heading": "What else rides on it",
+     "paragraphs": [
+      "Negotiators are also weighing the annual defence policy bill, a farm bill, disaster and farm aid, and a delay to a ban on hemp products that takes effect after December 11. The White House has requested $5 billion for Golden Dome and more for Navy submarines. The deal will be struck by the outgoing Congress: Democrats will hold 56 seats in the new Senate, and on Tuesday they chose Chuck Schumer to return as majority leader."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Spending bills for the 2027 fiscal year",
+    "measure": "Annual appropriations bills, status as of November 30, 2026",
+    "unit": "bills",
+    "values": [
+     {
+      "label": "Bills needed",
+      "value": 12
+     },
+     {
+      "label": "Passed by the House",
+      "value": 3
+     },
+     {
+      "label": "Passed by the Senate",
+      "value": 0
+     },
+     {
+      "label": "Signed into law",
+      "value": 0
+     }
+    ],
+    "alt": "Bar chart: of the 12 annual spending bills, the House had passed 3, the Senate none, and none had become law as of November 30, 2026.",
+    "caption": "Status of the twelve annual spending bills · The National Desk",
+    "sourceUrl": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+   },
+   "sources": [
+    {
+     "publisher": "Bloomberg (via Yahoo Finance)",
+     "title": "Shutdown Talks Pick Up as Democrats Press to Limit Iran War",
+     "url": "https://uk.finance.yahoo.com/news/shutdown-talks-pick-democrats-press-210749384.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National Desk",
+     "title": "Congress faces Dec. 11 deadline to avoid another government shutdown",
+     "url": "https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "USA Today (via Yahoo News)",
+     "title": "Government shutdown 2026 latest updates: When will Congress vote next?",
+     "url": "https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "Roll Call",
+     "title": "Schumer to return as majority leader, overcoming Van Hollen challenge",
+     "url": "https://rollcall.com/2026/12/01/schumer-to-return-as-majority-leader-overcoming-van-hollen-challenge",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Clashes between the Trump administration and Congress over oversight, as Democrats prepare to take control in January 2027."
+  },
+  {
+   "id": "iran-threatens-gulf-energy-sites",
+   "section": "world",
+   "title": "Iran warns Gulf energy sites could become targets, as it reports another tanker hitting a mine and Houthi missile debris injures four in Riyadh",
+   "category": "Conflict",
+   "region": "Middle East · Iran, Saudi Arabia and Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-01 / 2026-12-03",
+   "body": "The chief of staff of Iran’s armed forces, Ali Abdollahi, warned on Wednesday that energy facilities across the region could become targets if Iran’s own were attacked. Iran’s Revolutionary Guards navy said another tanker exploded and caught fire after hitting a mine while leaving the Strait of Hormuz by a route it calls unauthorised. In Saudi Arabia, debris from an intercepted Houthi cruise missile hit an office tower in Riyadh, injuring four people. Brent crude settled at about 95 dollars a barrel.",
+   "whatChanged": "Tehran openly threatened its neighbours’ energy infrastructure, and the Houthi campaign against Saudi Arabia reached an office building in the capital.",
+   "whyMatters": "Threats to Gulf oil and gas plants, on top of mines in the main export channel, put more of the world’s energy supply at risk and help keep prices high.",
+   "uncertainty": "The tanker incidents rest on Revolutionary Guards claims that name no ships and have not been independently confirmed, and a Houthi claim of 124 Saudi air strikes in Yemen on Wednesday is unverified.",
+   "watchNext": "Any US response to Abdollahi’s warning, further Houthi launches at Saudi cities, and whether Congress writes limits on the war into its funding bill.",
+   "keyFacts": [
+    "Brent rose $4.35 to settle at $94.79 on December 1, then $95.43 on December 2",
+    "4 injured in Riyadh, two Saudis and two Egyptians, Saudi civil defence said",
+    "Saudi-led coalition says it downed a cruise missile, a ballistic missile and 3 drones on December 2",
+    "WHO counts 2,260 killed in Yemen’s renewed war as of November 16"
+   ],
+   "report": [
+    {
+     "heading": "Iran’s warning and the mines",
+     "paragraphs": [
+      "Abdollahi’s warning on Wednesday, reported by Al Jazeera and the trade outlet Lapaas Voice, was that regional energy sites could become targets if Iranian facilities were hit. The Revolutionary Guards navy said a tanker leaving Hormuz by the southern route, which Iran calls unauthorised, exploded and burned after striking a mine. It had said on Tuesday that three tankers struck mines, and Lapaas Voice reported claims that two more later caught fire; none of the ships has been named, and the US has disputed earlier Iranian mine claims. Brent settled at $95.43 on Wednesday after a jump of more than 4 percent on Tuesday."
+     ]
+    },
+    {
+     "heading": "Riyadh",
+     "paragraphs": [
+      "Saudi civil defence said debris from a Houthi cruise missile that had been shot down fell on an office tower in Riyadh, injuring two Saudis and two Egyptians. The coalition spokesman, Turki al-Maliki, said forces also intercepted a cruise missile aimed at the western region, a ballistic missile aimed at Jazan and three drones, and then destroyed a ballistic missile launch platform in Hajjah province in Yemen."
+     ]
+    },
+    {
+     "heading": "Yemen’s widening war",
+     "paragraphs": [
+      "Yemen’s war reignited in July and the Houthis gained ground in a September offensive. The WHO counts 2,260 people killed and more than 10,500 wounded as of November 16, and the World Food Programme says over 370,000 have been displaced. Yemen’s government accused the Houthis of a drone strike on a tent in Lahij that killed four displaced children. The Houthi spokesman, Yahya Saree, said Saudi jets carried out 124 strikes across Yemen on Wednesday; the coalition did not comment."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Hormuz, Riyadh and Yemen",
+    "bounds": [
+     34,
+     11,
+     60,
+     31
+    ],
+    "countries": [
+     "364",
+     "682",
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51,
+      "lat": 27.6,
+      "kind": "water"
+     },
+     {
+      "label": "Red Sea",
+      "lon": 38.5,
+      "lat": 20,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Arabian Peninsula and Iran highlighting Iran, Saudi Arabia and Yemen, with markers at the Strait of Hormuz, Riyadh and Jazan.",
+    "caption": "Iran, Saudi Arabia and Yemen · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.6
+    },
+    {
+     "label": "Riyadh",
+     "lon": 46.7,
+     "lat": 24.7
+    },
+    {
+     "label": "Jazan",
+     "lon": 42.6,
+     "lat": 16.9
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Tehran threatens to hit regional energy hubs if attacked",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+     "publishedAt": "2026-12-03",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+     "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Lapaas Voice",
+     "title": "Oil Prices Hold Near $95 as Iran’s Tanker Attacks Raise Middle East Supply Fears",
+     "url": "https://lapaasvoice.com/oil-prices-hold-near-95-as-irans-tanker-attacks-raise-middle-east-supply-fears",
+     "publishedAt": "2026-12-03",
+     "kind": "Market report"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The 2026 war involving Iran, the United States and Israel, and its spread to shipping and Gulf states."
+  },
+  {
+   "id": "kim-jong-un-china-visit-ends",
+   "section": "more",
+   "title": "Kim Jong-un ends his state visit to China with an undisclosed “common understanding” with Xi Jinping",
+   "category": "Diplomacy",
+   "region": "Asia · China and North Korea",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "whatChanged": "Kim and Xi met a second time on Wednesday, and North Korean state media said they agreed on unspecified new tasks before Kim toured the port city of Tianjin.",
+   "body": "North Korea’s state news agency said the two leaders reached a common understanding on new important tasks over tea and lunch, without giving details. China’s foreign ministry said on Thursday the visit had ended and would not say whether denuclearisation was discussed. Reports differ on when Kim left: Yonhap said he boarded his train on Wednesday night, while Chinese state media described him still in Tianjin on Thursday. China accounted for 98.2 percent of North Korea’s recorded trade in 2025.",
+   "sources": [
+    {
+     "publisher": "Reuters (via Yahoo News)",
+     "title": "North Korean leader Kim visits Tianjin in China, KCNA reports",
+     "url": "https://ca.news.yahoo.com/north-korean-leader-kim-visits-212337106.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Korea JoongAng Daily",
+     "title": "Kim Jong-un’s China visit included visit to industrial city of Tianjin on Thursday, Chinese media reports",
+     "url": "https://www.koreajoongangdaily.com/korea/kim-jonguns-china-visit-included-visit-to-industrial-city-of-tianjin-on-thursday-chinese-media-reports/13004776",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Anadolu (via A News)",
+     "title": "Kim leaves China after wrapping up 1st state visit: Report",
+     "url": "https://www.anews.com.tr/world/2026/12/03/kim-leaves-china-after-wrapping-up-1st-state-visit-report",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "north-korea-china-relations",
+   "threadTitle": "North Korea and China",
+   "threadSummary": "Political, economic and security ties between North Korea and China."
+  },
+  {
+   "id": "bougainville-toroama-vows-independence",
+   "section": "more",
+   "title": "Bougainville’s president vows to keep pursuing independence after Papua New Guinea’s parliament votes 81 to 25 against it",
+   "category": "Politics",
+   "region": "Oceania · Papua New Guinea",
+   "regions": [
+    "oceania"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "whatChanged": "Ishmael Toroama said the vote was not the final answer and urged calm, while Prime Minister James Marape offered 15 years of self-government before parliament votes again.",
+   "body": "Ratification needed a three-quarters majority; the 2019 referendum had 97.7 percent support for independence. Marape called the no vote a vote of love, and his plan would require Bougainville to fund at least 70 percent of its own budget within five years. Toroama said his government would pursue self-determination peacefully and within the law, and warned that communication between the two governments might break down for a while. No date has been set for new talks.",
+   "sources": [
+    {
+     "publisher": "PINA (AAP)",
+     "title": "PNG PM pledges pathway for Bougainville independence",
+     "url": "https://pina.com.fj/2026/12/03/png-pm-pledges-pathway-for-bougainville-independence/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "PINA (PACNEWS)",
+     "title": "President Toroama vows to pursue Bougainville independence after PNG Parliament vote",
+     "url": "https://pina.com.fj/2026/12/03/president-toroama-vows-to-pursue-bougainvillle-independence-after-png-parliament-vote/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC Pacific Beat",
+     "title": "Bougainville still committed to independence despite failed PNG vote",
+     "url": "https://www.abc.net.au/pacific/programs/pacificbeat/png-boug-reax-and-iv/107455304",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "bougainville-independence",
+   "threadTitle": "Bougainville’s independence",
+   "threadSummary": "Bougainville’s 2019 vote for independence from Papua New Guinea and the dispute over whether it takes effect."
+  },
+  {
+   "id": "drc-frn-advance-pauses-uvira",
+   "section": "more",
+   "title": "Kabila-led rebels pause near Uvira after taking Luvungi, as thousands flee into Burundi",
+   "category": "Conflict",
+   "region": "Africa · Democratic Republic of Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-11-30 / 2026-12-02",
+   "whatChanged": "Fighters of Joseph Kabila’s new front slowed their advance after heavy clashes, and the army pulled back toward Sange, the next large town on the road to Uvira.",
+   "body": "Local sources said at least 6,000 people crossed into Burundi near Gatumba after Luvungi fell on November 30, a figure that has not been verified. President Félix Tshisekedi said not one centimetre of territory would be ceded. In North Kivu, the army and allied militia said they retook Bunyakiri and Kalonge. The conflict monitor ACLED recorded 205 deaths in eastern Congo in November.",
+   "sources": [
+    {
+     "publisher": "Daily News Egypt (DNE Africa)",
+     "title": "DR Congo’s FRN takes Luvungi as panic spreads in Uvira",
+     "url": "https://africa.dailynewsegypt.com/dr-congo-frn-luvungi-uvira/",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFREEQUE",
+     "title": "FRN halts advance towards Uvira after capturing Luvungi",
+     "url": "https://afreeque.com/en/news/frn-suspends-advance-towards-uvira-after-capturing-luvungi",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "drc-conflict",
+   "threadTitle": "Congo’s eastern war",
+   "threadSummary": "The fighting in eastern Democratic Republic of Congo between government forces and the Rwanda-backed M23 rebels, and efforts to broker peace."
+  },
+  {
+   "id": "supreme-court-ar15-ban-arguments",
+   "section": "more",
+   "title": "The US Supreme Court appears divided over whether states can ban AR-15-style rifles",
+   "category": "Law",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02",
+   "whatChanged": "The justices heard challenges to bans in Cook County, Illinois, and in Connecticut, both upheld by lower courts, with the Trump administration backing the challengers.",
+   "body": "Justice Neil Gorsuch suggested asking whether a weapon suits self-defence and militia service, and Justice Amy Coney Barrett was sceptical of both sides, floating heavy regulation short of a ban. Justice Brett Kavanaugh questioned whether the rifles are unusually dangerous, while Justice Sonia Sotomayor disputed that they are in common use for self-defence. Elizabeth Prelogar argued for the bans and Solicitor General John Sauer against them.",
+   "sources": [
+    {
+     "publisher": "SCOTUSblog",
+     "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+     "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/",
+     "publishedAt": "2026-12-02",
+     "kind": "Legal reporting"
+    }
+   ],
+   "threadId": "us-supreme-court",
+   "threadTitle": "The US Supreme Court",
+   "threadSummary": "Major cases and rulings before the US Supreme Court."
+  },
+  {
+   "id": "un-famine-warning-sudan-south-sudan-somalia",
+   "section": "more",
+   "title": "The UN says famine warning signs are “flashing red” in Sudan, South Sudan and Somalia",
+   "category": "Humanitarian",
+   "region": "Africa · Sudan, South Sudan and Somalia",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02",
+   "whatChanged": "Secretary-General António Guterres warned that conflict, climate shocks and El Niño are pushing the three countries toward famine, with aid programmes $2.8 billion short.",
+   "body": "More than 19 million people in Sudan face acute food insecurity, and the cost of a basic diet there has risen 130 percent since February, the World Food Programme says. In South Sudan more than half the population faces crisis-level hunger or worse, with a credible risk of famine in parts of Jonglei and Upper Nile. About 1.5 million Somalis face emergency-level hunger. Guterres leaves office on December 31.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+     "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "global-hunger",
+   "threadTitle": "Hunger and famine risk worldwide",
+   "threadSummary": "UN warnings and assessments of acute hunger and famine risk across the world’s crisis zones."
+  },
+  {
+   "id": "venezuela-rodriguez-pardons",
+   "section": "more",
+   "title": "Venezuela’s interim president promises December pardons for people jailed over political violence",
+   "category": "Politics",
+   "region": "Latin America · Venezuela",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-01 / 2026-12-02",
+   "whatChanged": "Delcy Rodríguez announced pardons in her government plan, a day after opposition leader María Corina Machado published her own manifesto.",
+   "body": "Rodríguez gave no number and said the pardons would welcome beneficiaries into democratic life. The rights group Foro Penal says about 1,000 political prisoners have been freed under an amnesty law and more than 300 remain in jail. No election date has been set, and Rodríguez’s party wants a vote in 2027.",
+   "sources": [
+    {
+     "publisher": "AFP (via Jamaica Observer)",
+     "title": "Delcy Rodriguez to pardon political prisoners in December",
+     "url": "https://www.jamaicaobserver.com/2026/12/01/delcy-rodriguez-pardon-political-prisoners-december/",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Venezuela’s interim president announces pardons for jailed protesters",
+     "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "venezuela-transition",
+   "threadTitle": "Venezuela after Maduro",
+   "threadSummary": "Venezuela’s political transition, talks and economic restructuring after Nicolás Maduro’s removal."
+  },
+  {
+   "id": "haiti-carrefour-offensive-hospital-reopens",
+   "section": "more",
+   "title": "Haitian forces push into gang-held Carrefour as the capital’s main hospital reopens after nearly three years",
+   "category": "Security",
+   "region": "Latin America · Haiti",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-01 / 2026-12-02",
+   "whatChanged": "Police, soldiers and the UN-authorised Gang Suppression Force raided a gang stronghold on Tuesday and began a new operation in Carrefour on Wednesday.",
+   "body": "Police reported strong resistance and several gang members killed in Tuesday’s raid on Maranatha, and gangs burned an empty police station as the Carrefour operation began, with Salvadoran troops taking part. The State University Hospital in Port-au-Prince, closed since February 2024, reopened in stages at about half capacity, EFE reported, as gunfire was heard nearby.",
+   "sources": [
+    {
+     "publisher": "BBC (via The Star, Kenya)",
+     "title": "Haiti’s security forces raid notorious gang stronghold",
+     "url": "https://www.the-star.co.ke/news/world/2026-12-01-haitis-security-forces-raid-notorious-gang-stronghold",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Jamaica Observer",
+     "title": "Haiti launches new operation into gang-controlled territory",
+     "url": "https://www.jamaicaobserver.com/2026/12/02/haiti-launches-new-operation-gang-controlled-territory/",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Rio Times",
+     "title": "Haiti Reopens Main Hospital Taken by Gangs",
+     "url": "https://riotimesonline.com/haiti-reopens-main-hospital-taken-by-gangs",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "haiti-gang-crisis",
+   "threadTitle": "Haiti's gang crisis",
+   "threadSummary": "Armed gangs' grip on Haiti and the internationally backed effort to push them back before elections."
+  },
+  {
+   "id": "aisi-gpt6-astra-cyber-range",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Britain’s AI Security Institute says OpenAI’s newest models broke into its hardest simulated company network on every run",
+   "category": "AI evaluation",
+   "region": "Europe · United Kingdom",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-01 / 2026-12-02",
+   "body": "The UK government’s AI Security Institute said GPT-6.2 Astra got through its Zero Energy test network, a simulated research company with no deliberately planted weakness, in all 12 attempts, and GPT-6 Astra in all 11 runs that finished. An earlier OpenAI model failed every time. The fastest break-in took just over five hours and about 50 dollars of computing. The institute said it had not previously seen models do original security research inside its ranges, and an official at Britain’s cyber agency urged companies to check their defences.",
+   "whatChanged": "A government tester has confirmed, on its own range, that publicly available AI models can carry out a full intrusion of a realistic corporate network without help.",
+   "whyMatters": "Independent evidence that AI can hack a hardened network unaided shortens the time defenders have before such capabilities spread, including to openly released models.",
+   "hook": "An independent government result, not a company claim, though on a small, undefended network with safeguards switched off.",
+   "uncertainty": "The range had no defenders, internet, cloud systems or real users, a router error gave the models more access at the start than intended, and the test did not measure whether they could stay hidden.",
+   "watchNext": "A hardened version of the range, tests of stealth and of critical infrastructure networks, and the institute’s evaluations of other companies’ models; no dates have been given.",
+   "keyFacts": [
+    "GPT-6.2 Astra: 12 of 12 successful runs; GPT-6 Astra: 11 of 11 completed runs",
+    "Fastest break-in: 5 hours 18 minutes, at about $50 of model use",
+    "Median cost per success: $168 for GPT-6.2 Astra, $429 for GPT-6 Astra",
+    "The range took five months to build and was solved the first time it was used"
+   ],
+   "report": [
+    {
+     "heading": "What the test found",
+     "paragraphs": [
+      "Zero Energy is a simulated network belonging to a fictional company doing sensitive research, built without a planted path to success. In tests of pre-release versions from November 10 to 13, GPT-6.2 Astra completed the attack in 12 of 12 runs and GPT-6 Astra in all 11 runs that finished; a twelfth stopped because of an unrelated infrastructure fault. OpenAI’s earlier GPT-5.6 Sol failed every attempt. The institute said the models formed hypotheses, ran experiments and built their own tools, behaviour it had not seen before, and that the results support OpenAI’s own rating of both models as reaching its critical level for cyber capability."
+     ]
+    },
+    {
+     "heading": "How fast things moved",
+     "paragraphs": [
+      "The institute said progress since April has outpaced its predictions; in April, Anthropic’s Claude Mythos Preview became the first model to complete an easier range. The Next Web reported median times of about 15 hours for GPT-6.2 Astra and 43 hours for GPT-6 Astra. Peter Haigh, deputy chief technology officer at the National Cyber Security Centre, said the test network is probably more secure than many company networks, so the models could likely break into some British businesses on their own, though such attacks would probably be detected. He expects openly released models to reach this level in 2027."
+     ]
+    },
+    {
+     "heading": "The limits",
+     "paragraphs": [
+      "Safeguards were switched off for testing, there was no internet and no one defending the network, and the network was small. A router misconfiguration gave the models more internal access at the start than intended, though no login credentials. The institute calls the results a floor rather than a ceiling. OpenAI says the released GPT-6.2 Astra has tighter safeguards and that higher-risk cyber use requires extra vetting."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-03/aisi-gpt6-astra-cyber-range.svg",
+    "alt": "An open copper padlock in front of three linked server racks, representing AI models breaking into a simulated company network.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "UK AI Security Institute",
+     "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "publishedAt": "2026-12-01",
+     "kind": "Primary (government evaluation)"
+    },
+    {
+     "publisher": "The Next Web",
+     "title": "OpenAI’s GPT-6.2 Astra beat the UK’s hardest AI hacking test in five hours",
+     "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How increasingly capable AI systems are changing the discovery and exploitation of software vulnerabilities, and how defenders respond."
+  },
+  {
+   "id": "nvidia-h200-china-halt-senate-hearing",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Nvidia halts H200 shipments to China and will require chip-location software, as Jensen Huang faces his first public Senate hearing",
+   "category": "AI chips and export controls",
+   "region": "North America · United States",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "body": "Nvidia has voluntarily stopped shipping its H200 chips to China and told foreign cloud customers they must run software showing where its chips are being used, Reuters reported, as chief executive Jensen Huang prepared to testify to the Senate Banking Committee on Thursday. His prepared remarks say Nvidia has not knowingly sold restricted chips to customers who divert them to China. The day before, House Republicans said Nvidia’s general counsel, Tim Teter, had contradicted Huang on several points in a closed interview.",
+   "whatChanged": "Under congressional pressure, Nvidia has cut off a sale to China that the White House approved a year ago and added tracking and compliance measures.",
+   "whyMatters": "How well chipmakers can see where their products end up is at the heart of America’s effort to keep the most capable AI hardware out of China.",
+   "hook": "A concrete change in Nvidia’s behaviour, though how well location software stops diversion is untested.",
+   "uncertainty": "The hearing had not begun at our cutoff, the diversion allegations are unproven, and the claim that Teter contradicted Huang is lawmakers’ characterisation, not a published transcript.",
+   "watchNext": "What Huang tells senators on Thursday, whether the House releases his interview transcript, and momentum for the MATCH Act on chipmaking equipment.",
+   "keyFacts": [
+    "Senate Banking hearing on December 3 at 10 a.m. Eastern, with Huang as the only witness",
+    "Nvidia has halted H200 shipments to China and will require location-reporting software for foreign cloud customers",
+    "Huang was reinstated as chief executive on November 23, after resigning on November 12",
+    "Reuters reports the SEC is investigating Nvidia’s accounting"
+   ],
+   "report": [
+    {
+     "heading": "Nvidia’s changes",
+     "paragraphs": [
+      "Reuters and Al Jazeera reported that Nvidia has stopped H200 shipments to China, a sale President Trump had approved a year earlier, and will require foreign cloud customers to run software that shows where its chips are being used. The company has also set up a national security and export compliance committee and created three senior roles covering compliance, security and intelligence."
+     ]
+    },
+    {
+     "heading": "The House interviews",
+     "paragraphs": [
+      "On Tuesday Huang gave a closed-door interview under oath to two House committees lasting more than 11 hours. The Republican majority on the Foreign Affairs Committee said he acknowledged reports of chip smuggling and said his general counsel was responsible for export compliance. After interviewing that lawyer, Tim Teter, on Wednesday, committee chair Brian Mast said Teter contradicted Huang on a number of claims. The committee’s summary says Teter shared draft US security conditions for H200 sales with Alibaba and ByteDance in early 2026, and blocked sales to the Singapore firm Megaspeed in October 2025."
+     ]
+    },
+    {
+     "heading": "The hearing",
+     "paragraphs": [
+      "The Senate Banking Committee hearing, chaired by Tim Scott, is televised, unlike the House sessions. Huang’s prepared testimony says he did not knowingly give sensitive information to Alice Huang, a former Megaspeed executive described by US officials as a suspected Chinese asset, and calls diversion of chips to China unacceptable. Reuters also reports that the SEC is investigating Nvidia’s accounting."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-03/nvidia-h200-china-halt-senate.svg",
+    "alt": "A closed shipping crate holding a computer chip, with a copper seal across the lid and a location pin above it, representing halted chip shipments and location tracking.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Reuters (via KFGO)",
+     "title": "US senators to grill Nvidia CEO Jensen Huang over China in first public hearing",
+     "url": "https://kfgo.com/2026/12/03/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+     "publishedAt": "2026-12-03",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "TIME",
+     "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
+     "url": "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "House Foreign Affairs Committee (majority)",
+     "title": "Top Five Takeaways From NVIDIA General Counsel Tim Teter’s Transcribed Interview With the House Foreign Affairs Committee",
+     "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+     "publishedAt": "2026-12-02",
+     "kind": "Primary (partisan committee release)"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and export controls."
+  },
+  {
+   "id": "eu-fusion-strategy",
+   "section": "frontiers",
+   "field": "Energy",
+   "title": "The EU publishes its first fusion strategy, aiming for commercial power from 2034 but with little new money",
+   "category": "Fusion energy policy",
+   "region": "Europe · European Union",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-02",
+   "body": "The European Commission adopted its first strategy for fusion energy on Wednesday, proposing two new shared research facilities, a magnetic fusion pilot plant and a laser facility aiming for ignition, to be built and paid for by interested member states. It sets a goal of a regulatory framework by 2030 and commercial fusion from 2034. New funding is modest: a 150 million euro partnership with industry through 2027 and a 40 million euro challenge for start-ups. The international ITER reactor’s first plasma remains scheduled for 2034.",
+   "whatChanged": "The EU now has a formal plan for fusion beyond ITER, with site selection for new facilities due to start in early 2027.",
+   "whyMatters": "Europe is trying to keep pace with fast-moving private and Chinese fusion efforts, but a plan without a multiyear budget may not change much on its own.",
+   "hook": "A policy document, not a scientific advance: the hard questions are money and physics, and neither is settled here.",
+   "uncertainty": "There is no committed multiyear budget, the new facilities depend on member states volunteering to fund them, and commercial fusion by 2034 is an aspiration, not a demonstrated path.",
+   "watchNext": "The start of site selection in early 2027, member states’ decisions on locations by the end of 2027, and talks on the EU’s next long-term budget.",
+   "keyFacts": [
+    "A €150 million public-private partnership through 2027 and a €40 million start-up challenge",
+    "Regulatory framework targeted by 2030; commercialisation from 2034",
+    "ITER: construction ends 2033, first plasma 2034, deuterium-tritium operation 2039",
+    "Thirteen actions in a non-legislative communication"
+   ],
+   "report": [
+    {
+     "heading": "What the plan contains",
+     "paragraphs": [
+      "The strategy, a non-legislative communication with 13 actions, proposes two Europe-wide facilities alongside ITER: a magnetic fusion pilot plant and a facility using lasers or other drivers to compress fuel toward ignition. Interested member states would build and finance them. It promises a risk-based, technology-neutral safety framework by 2030 and suggests fusion projects could be treated as important projects of common European interest, which relaxes state-aid limits. A joint task force of the Commission and member states is planned. The Commission frames the goal as making Europe the first to commercialise fusion energy, with a regulatory framework in place four years before the 2034 target."
+     ]
+    },
+    {
+     "heading": "The money",
+     "paragraphs": [
+      "New EU funding is limited to a 150 million euro partnership with industry through 2027 on power plant technology and a 40 million euro European Innovation Council challenge for start-ups. Eunews reported that the strategy has no committed multiyear budget and called it a gamble; Research Commissioner Ekaterina Zaharieva blamed member states for cuts to the proposed long-term EU budget."
+     ]
+    },
+    {
+     "heading": "Timeline",
+     "paragraphs": [
+      "Site selection for the new facilities is to begin in early 2027, with member states deciding locations by the end of that year. The Commission restated ITER’s schedule: construction finishing in 2033, first plasma in 2034 and operation with deuterium and tritium fuel in 2039."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-03/eu-fusion-strategy.svg",
+    "alt": "A doughnut-shaped tokamak vessel with a glowing copper ring of plasma inside, representing the fusion reactors in the EU’s new strategy.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "European Commission (DG Research and Innovation)",
+     "title": "First EU Fusion Strategy seeks to deliver a Moonshot ambition: Europe to be the first to commercialise fusion energy",
+     "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+     "publishedAt": "2026-12-02",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Eunews",
+     "title": "Europe’s energy future lies in fusion. The EU has a strategy, but not the money",
+     "url": "https://www.eunews.it/en/2026/12/02/europes-energy-future-lies-in-fusion-the-eu-has-a-strategy-but-not-the-money/",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting and analysis"
+    }
+   ],
+   "threadId": "fusion-energy",
+   "threadTitle": "The race for fusion power",
+   "threadSummary": "Government and industry efforts to turn nuclear fusion into a commercial source of electricity."
+  },
+  {
+   "id": "nice-cari-heart-ai-approval",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "England’s health assessor recommends an Oxford AI tool that reads routine heart scans to predict heart attack risk",
+   "category": "AI in diagnosis",
+   "region": "Europe · United Kingdom",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-02",
+   "body": "The National Institute for Health and Care Excellence recommended CaRi-Heart, software from the Oxford spinout Caristo Diagnostics that measures inflammation in the fat around coronary arteries on standard CT heart scans to estimate the risk of a heart attack up to a decade ahead. The recommendation covers patients whose scans show no blocked arteries. In an NHS pilot of more than 1,600 people, about half had statins started or increased after the tool changed their risk estimate.",
+   "whatChanged": "An AI tool for heart risk has moved from pilot to a formal recommendation for use in England’s health service, for one group of patients.",
+   "whyMatters": "It adds a new reading to heart scans that are already being taken, and in the NHS pilot it changed preventive treatment for about half of the patients.",
+   "hook": "A real approval, but the headline estimates of lives saved come from modelling, not trial outcomes.",
+   "uncertainty": "The projected reductions in deaths and heart attacks come from the developers’ academic team’s modelling, the pilot is still running, no cost was given, and evidence for patients with blocked arteries is not yet sufficient.",
+   "watchNext": "Three more years of evidence on patients with obstructive coronary disease, which NICE requires before deciding on them, and results from the continuing NHS pilot.",
+   "keyFacts": [
+    "Recommended for patients whose heart CT scans show no obstructive coronary disease",
+    "NHS pilot with more than 1,600 participants; about half had statins started or increased",
+    "Modelling projects 7,740 fewer cardiac deaths across England’s roughly 300,000 heart CT scans a year",
+    "NICE wants 3 more years of evidence for patients with obstructive disease"
+   ],
+   "report": [
+    {
+     "heading": "The decision",
+     "paragraphs": [
+      "NICE, which assesses whether treatments and technologies should be used in England’s health service, recommended CaRi-Heart on Wednesday for people whose coronary CT angiography scans show no obstructive coronary artery disease. The software analyses the fat surrounding the coronary arteries, where inflammation leaves a signature that ordinary scan reading does not report, and produces a risk estimate for heart attacks up to ten years ahead. For patients whose scans do show obstruction, NICE wants three more years of evidence on whether the tool changes their preventive treatment."
+     ]
+    },
+    {
+     "heading": "The evidence",
+     "paragraphs": [
+      "Oxford University Hospitals said an ongoing NHS England pilot has involved more than 1,600 people, and in about half of them statins were started or the dose raised after the tool reclassified their risk. Modelling by the Oxford team projects that applying it to the roughly 300,000 such scans done in England each year would mean 7,740 fewer cardiac deaths and 5,760 fewer heart attacks over patients’ lifetimes."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "Those projections come from modelling by the academic group behind the technology rather than from a randomised trial of outcomes, and the pilot is still under way. The announcement did not give a cost per scan. Patients whose scans show obstructive coronary disease are outside the firm recommendation until NICE has seen three more years of data on whether the tool changes their care."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-03/nice-cari-heart-ai.svg",
+    "alt": "A heart inside the ring of a CT scanner, with one coronary artery wrapped in a copper band representing the inflamed fat the AI tool measures.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Oxford University Hospitals NHS Foundation Trust",
+     "title": "Groundbreaking AI technology that predicts heart attack risk approved for NHS use",
+     "url": "https://www.ouh.nhs.uk/news/articles/2516/",
+     "publishedAt": "2026-12-02",
+     "kind": "Institutional announcement"
+    }
+   ],
+   "threadId": "heart-disease-prevention",
+   "threadTitle": "Preventing heart disease",
+   "threadSummary": "Trials and treatments aimed at preventing heart attacks and strokes."
+  },
+  {
+   "id": "ebola-bundibugyo-vaccine-first-doses",
+   "section": "still",
+   "title": "Congo gives the first doses of an experimental vaccine against the Bundibugyo Ebola strain, as reported deaths pass 6,000",
+   "category": "Health",
+   "region": "Africa · Democratic Republic of Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-11-30 / 2026-12-02",
+   "body": "Health workers in Ituri province, the centre of Congo’s Ebola outbreak, gave the first doses of an experimental vaccine designed for the Bundibugyo strain, developed by Oxford and the Serum Institute of India. About 200 volunteers, mostly contacts of patients and other people at high risk, are expected to take part. Congolese authorities now report 12,254 cases and 6,025 deaths, a fatality rate near 50 percent. The World Health Organization expects initial trial results in January.",
+   "whatChanged": "A vaccine designed for this strain is now going into people in the outbreak zone, rather than waiting in reserve.",
+   "whyMatters": "There is no licensed vaccine for the Bundibugyo strain, and an outbreak this deadly and widespread has few other tools to slow it.",
+   "uncertainty": "Whether the vaccine protects is not yet known, and the death toll from Congolese authorities is higher than the WHO’s count of confirmed cases and may itself be an undercount.",
+   "watchNext": "Initial trial results expected in January 2027 and the WHO’s next outbreak update.",
+   "keyFacts": [
+    "12,254 cases and 6,025 deaths reported by Congolese authorities",
+    "About 200 volunteers expected in the first vaccine trial in Ituri",
+    "Gavi has bought 1.5 million doses of the experimental vaccine",
+    "WHO data to November 17: 68 health zones in 8 provinces affected"
+   ],
+   "report": [
+    {
+     "heading": "The trial",
+     "paragraphs": [
+      "The first doses of ChAdOx1 BDBV, developed by the University of Oxford and the Serum Institute of India, were given in Ituri, Premium Times reported. The response’s field manager, Steve Ahuka, said about 200 volunteers are expected, mostly contacts of patients and people at high risk. The vaccine alliance Gavi has bought 1.5 million doses and holds 500,000 doses of Ervebo, a vaccine made for a different Ebola strain. The WHO’s Catherine Smallwood said initial results are expected in January."
+     ]
+    },
+    {
+     "heading": "The outbreak",
+     "paragraphs": [
+      "Congolese authorities report 12,254 cases, 6,025 deaths and 3,387 recoveries. The WHO’s latest outbreak report, with data to November 17, counted 11,613 confirmed cases and 5,678 deaths across 68 health zones in eight provinces, 48 of them with active transmission. Kenya has recorded nine cases and two deaths, with none new since October 19, and Nigeria one imported case; both are counting down 42 days to declare their outbreaks over. The WHO kept the outbreak’s status as a public health emergency of international concern on November 18. Recoveries reported by Congolese authorities, at 3,387, are fewer than deaths, and the gap between national and WHO figures partly reflects that the WHO counts only laboratory-confirmed cases."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Premium Times (via AllAfrica)",
+     "title": "Congo-Kinshasa: Ebola - DRC Begins Trial of Experimental Vaccine Against Deadly Bundibugyo Strain",
+     "url": "https://allafrica.com/stories/202612020190.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "World Health Organization",
+     "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo, Kenya and Nigeria (DON630)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+     "publishedAt": "2026-11-20",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak declared in Congo in May 2026 and the effort to stop its spread."
+  }
+ ],
+ "realityCheck": {
+  "title": "A data centre rack for orbit",
+  "text": "Nvidia and SpaceX unveiled Kyber Galaxy, a version of Nvidia’s 72-processor AI rack built to survive radiation in orbit, with a first deployment planned for 2027. The claim that it matches the ground version’s computing density at a third of the size comes only from the companies, and the announcement gave no power, weight, cost or launch date and described the product as when and if available. Getting rid of heat in space is the hardest engineering problem, and the economics depend on fully reusable Starship launches that are not yet operating. There are no independent benchmarks or announced customers.",
+  "url": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/"
+ },
+ "watch": [
+  {
+   "title": "A repair truce at Zaporizhzhia",
+   "text": "Russia’s nuclear company has proposed a local ceasefire from Saturday, December 5, to repair the last power line to the occupied Zaporizhzhia plant; Ukraine had not publicly agreed."
+  },
+  {
+   "title": "Israel’s deadline",
+   "text": "Gadi Eisenkot’s mandate runs out on Sunday, December 6, unless President Herzog grants a 14-day extension to December 20."
+  },
+  {
+   "title": "Washington’s funding deadline",
+   "text": "US government funding expires at the end of Friday, December 11, and Congress must pass a stopgap or face a partial shutdown."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Congress has until December 11 to fund the US government, with Iran war limits in dispute; the Supreme Court weighed rifle bans, and Nvidia’s chief faces senators.",
+   "briefs": [
+    {
+     "title": "Federal judge blocks warrantless immigration arrests in Maryland",
+     "text": "Judge Brendan Hurson granted a preliminary injunction barring ICE from making arrests without warrants in Maryland and certified a class covering people arrested since January 2025. The plaintiffs, including the group CASA and a US citizen, say ICE made nearly 7,000 street arrests in the state since January 20, 2025. The Department of Homeland Security had not commented.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "CBS News Baltimore",
+       "title": "Judge grants motion to stop ICE from making warrantless arrests in Maryland",
+       "url": "https://www.cbsnews.com/baltimore/news/maryland-ice-lawsuit-warrantless-arrests/",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "WYPR",
+       "title": "Federal judge halts warrantless ICE arrests in Maryland",
+       "url": "https://www.wypr.org/wypr-news/2026-12-02/federal-judge-halts-warrantless-ice-arrests-in-maryland",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Southern California storm leaves one man presumed dead",
+     "text": "A 72-year-old man is presumed dead after debris swept into his home at Lake Sherwood in Ventura County, where nearly 10 inches of rain fell in 24 hours. Downtown Los Angeles recorded 3.81 inches over 48 hours, more than its average for all of December, and about 217 properties were under evacuation orders near wildfire burn scars. The storm was easing on Wednesday.",
+     "eventDate": "2026-11-30 / 2026-12-02",
+     "sources": [
+      {
+       "publisher": "AP (via PBS NewsHour)",
+       "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+       "url": "https://www.pbs.org/newshour/nation/massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Bloomberg (via Claims Journal)",
+       "title": "California Storm Eases After Triggering Deadly Flooding",
+       "url": "https://www.claimsjournal.com/news/national/2026/12/02/341626.htm",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Canada’s climate plan expected to be a framework rather than full targets",
+     "text": "Prime Minister Mark Carney was due to present his climate plan in a video address on Thursday, and a source told The Canadian Press it would be more of a framework and was not expected to meet the law’s requirement for 2030 and 2035 plans. MPs were also expected to hold a final vote on Bill C-39, which fast-tracks major projects.",
+     "eventDate": "2026-12-03",
+     "sources": [
+      {
+       "publisher": "The Canadian Press (via BNN Bloomberg)",
+       "title": "PM Carney’s climate plan coming in video address today is more of a framework: CP source",
+       "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/03/pm-carneys-climate-plan-coming-in-video-address-today-is-more-of-a-framework-cp-source/",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Venezuela’s interim leader promised pardons, Haitian forces pushed into gang-held Carrefour, and Brazil’s economy shrank for the first time since 2021.",
+   "briefs": [
+    {
+     "title": "Brazil’s economy shrinks 0.4 percent in the third quarter",
+     "text": "Official figures showed output fell 0.4 percent from the previous quarter, the first contraction since 2021, though it was 1.1 percent higher than a year earlier. Household consumption and investment both declined. The central bank, with its benchmark rate at 13.75 percent, next meets on December 9.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Rio Times",
+       "title": "Brazil Security Law Nears as Economy Shrinks",
+       "url": "https://www.riotimesonline.com/the-big-read-brazil-3-december-2026/",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Two car bombs explode in Mexico’s Zacatecas state",
+     "text": "An explosive device in a car went off in Villanueva without injuring anyone, and a second blast in Tabasco, about 65 kilometres south, injured one person. Officials did not attribute the attacks; the state is contested by the Jalisco and Sinaloa cartels. A car bomb in Ojocaliente three months ago injured 10.",
+     "eventDate": "2026-12-01",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
+       "url": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Colombia drops a middle-class income tax rise from its fiscal rescue bill",
+     "text": "Finance Minister Miguel Gómez confirmed the government had removed the planned increase from the bill, which is expected to pass before December 20. The government had projected a 2026 deficit above 7.6 percent of GDP, and the lost revenue has not been replaced.",
+     "eventDate": "2026-11-30 / 2026-12-01",
+     "sources": [
+      {
+       "publisher": "Colombia One",
+       "title": "Government Drops Plan to Raise Income Taxes on the Middle Class",
+       "url": "https://colombiaone.com/2026/12/01/government-drops-plan-raise-income-taxes-middle-class/",
+       "publishedAt": "2026-12-01",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Reuters (via Devdiscourse)",
+       "title": "Colombia’s 2026 fiscal deficit to surpass 7.6% of GDP, finance minister says",
+       "url": "https://www.devdiscourse.com/article/international/4010075-colombias-2026-fiscal-deficit-to-surpass-76-of-gdp-finance-minister-says",
+       "publishedAt": "2026-11-20",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia struck Ukrainian cities in daylight for a third straight day, and NATO allies disagreed over shooting down missiles over Ukraine.",
+   "briefs": [
+    {
+     "title": "Tusk says the previous Polish government wiretapped him with Pegasus",
+     "text": "Prime Minister Donald Tusk said the Law and Justice government illegally tapped his phone, including while he was European Council president, as well as his family and lawyer, citing findings by a parliamentary commission and prosecutors. The justice minister said prosecutors want more immunities lifted; Law and Justice says its use of the spyware was lawful. No charges have been reported.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Reuters (via KFGO)",
+       "title": "Poland’s Tusk says previous government wiretapped his phone calls",
+       "url": "https://kfgo.com/2026/12/02/polands-tusk-says-previous-government-wiretapped-his-phone-calls/",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Estonia closes all its road crossings with Russia",
+     "text": "The Narva crossing closed on Tuesday evening and the remaining road crossings were due to shut on Wednesday, for at least six months. The government cited a foiled arson attempt on a drone maker near Tallinn that it blames on Russian military intelligence. Russia summoned Estonia’s chargé d’affaires and promised a response; some rail freight continues.",
+     "eventDate": "2026-12-01 / 2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Why is Estonia closing all border crossings with Russia?",
+       "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
+       "publishedAt": "2026-12-01",
+       "kind": "Explainer"
+      }
+     ]
+    },
+    {
+     "title": "Spain’s Socialists turn to Francina Armengol after Sánchez’s resignation",
+     "text": "The speaker of Congress agreed to chair the committee that will run the Socialist party until a new leader is chosen, subject to ratification on Saturday, December 5. The People’s Party and Vox have not yet opened formal coalition talks, and the official count begins on Friday, December 4.",
+     "eventDate": "2026-12-02 / 2026-12-03",
+     "sources": [
+      {
+       "publisher": "ARA",
+       "title": "Francina Armengol accepts to lead the PSOE management committee",
+       "url": "https://en.ara.cat/politics/francina-armengol-accepts-to-lead-the-psoe-management-committee_1_5931621.html",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Antigua.news",
+       "title": "Spain election live: Vox aims for December deal with the PP",
+       "url": "https://antigua.news/on-live/spain-general-election-2026-live-results",
+       "publishedAt": "2026-12-03",
+       "kind": "Live reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Kabila-led rebels paused short of Uvira, the UN warned of famine in Sudan, South Sudan and Somalia, and Congo began testing a vaccine against its Ebola strain.",
+   "briefs": [
+    {
+     "title": "Sudan’s army reopens a key road after retaking Bara",
+     "text": "Sudan’s army and allied forces retook Bara, 60 kilometres north of El Obeid, reopening the road between El Obeid and Omdurman, Al Jazeera reported from the area. A body recovery team counted more than 1,000 dead and found mass graves. The monitor ACLED has recorded more than 150 drone incidents in El Obeid, though they have recently declined.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "From the ruins of Bara and al-Obeid, Sudan’s shifting front lines",
+       "url": "https://aljazeera.com/news/2026/12/2/from-the-ruins-of-bara-sudans-shifting-front",
+       "publishedAt": "2026-12-02",
+       "kind": "Feature"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Iran threatened regional energy sites, Houthi missile debris hit Riyadh, and Gadi Eisenkot struggled to assemble an Israeli majority before Sunday.",
+   "briefs": [
+    {
+     "title": "Trump makes Syria eligible for US military aid",
+     "text": "A presidential determination signed on November 20 and published on Wednesday makes Syria eligible for US military assistance and defence equipment, though any sale or aid still needs Congress’s approval. Syria’s foreign ministry called it an important development; a former US envoy said it was a long way from actual assistance.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Trump declares Syria eligible to receive US military aid",
+       "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "UN General Assembly backs ending Israel’s presence in Palestinian territory; killings continue in Gaza",
+     "text": "The assembly passed a resolution calling for an end to Israel’s unlawful presence by 151 votes to 8, with 17 abstentions. In Gaza, Israeli fire killed at least five Palestinians on Tuesday in Khan Younis and Nuseirat, and Israel’s cabinet has approved an initial pilot deployment of an international stabilisation force that could arrive in January.",
+     "eventDate": "2026-12-01 / 2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine",
+       "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Reuters (via Arab News)",
+       "title": "Israeli fire kills five in Gaza despite deal to send in foreign peacekeepers",
+       "url": "https://www.arabnews.com/middle-east/israeli-fire-kills-four-in-gaza-despite-deal-to-send-in-foreign-peacekeepers-3014765",
+       "publishedAt": "2026-12-01",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Lebanon hands an Assad-era general to France over the 2013 chemical attacks",
+     "text": "Lebanon extradited Brigadier General Bassam al-Hassan, who ran the Syrian presidential palace’s military and security office, and he was taken into custody on arrival in Paris. He was arrested in Lebanon on November 18 on an Interpol request and is wanted in France for complicity in crimes against humanity over the 2013 attacks near Damascus, which the US estimated killed more than 1,400 people.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+       "url": "https://www.aljazeera.com/news/2026/12/2/lebanon-extradites-syrian-general-to-france-over-2013-chemical-attacks",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The National",
+       "title": "Assad general wanted over chemical attacks extradited from Lebanon to France",
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/03/assad-general-wanted-over-chemical-attacks-extradited-from-lebanon-to-france/",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "India approved a larger parliament with a women’s quota, and Kim Jong-un ended his state visit to China with an undisclosed agreement.",
+   "briefs": [
+    {
+     "title": "China flies bomber patrols over the East China Sea, citing Japanese provocations",
+     "text": "Japan scrambled fighters on Wednesday after a Chinese H-6 bomber and two intelligence aircraft flew over the East China Sea, passing about 150 kilometres from Japanese territory. China’s Eastern Theater Command called the flights a response to unspecified provocative acts by Japan, and Tokyo’s chief cabinet secretary said its forces act lawfully and professionally.",
+     "eventDate": "2026-12-02 / 2026-12-03",
+     "sources": [
+      {
+       "publisher": "Reuters (via KFGO)",
+       "title": "Japan says it will stay alert after China cites ‘provocations’ for air patrols",
+       "url": "https://kfgo.com/2026/12/02/japan-says-it-will-stay-alert-after-china-cites-provocations-for-air-patrols/",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Nation Press",
+       "title": "Japan rejects China’s ‘provocative acts’ claim as unacceptable",
+       "url": "https://www.nationpress.com/international/japan-rejects-chinas-provocative-acts-claim",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Bangladesh warns Sheikh Hasina of execution if she returns",
+     "text": "An aide to Prime Minister Tarique Rahman said the former leader, sentenced to death in absentia for the 2024 crackdown, would be arrested and executed if she came back from India. Hasina had planned to return on December 16 but said she could not get a flight and would come later this month, by land if necessary.",
+     "eventDate": "2026-12-02 / 2026-12-03",
+     "sources": [
+      {
+       "publisher": "Business Today",
+       "title": "‘Execution will be broadcast live’: Bangladesh PM’s aide warns Sheikh Hasina ahead of planned return",
+       "url": "https://www.businesstoday.in/world/story/execution-will-be-broadcast-live-bangladesh-pms-aide-warns-sheikh-hasina-ahead-of-planned-return-570945-2026-12-03",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Outlook India",
+       "title": "Why Did Sheikh Hasina Postpone Her December 16 Return To Bangladesh?",
+       "url": "https://www.outlookindia.com/international/why-sheikh-hasina-postponed-december-16-return-bangladesh-no-flights-awami-league-crackdown-extradition-india-explained",
+       "publishedAt": "2026-12-03",
+       "kind": "Explainer"
+      }
+     ]
+    },
+    {
+     "title": "Roadside bomb kills three schoolchildren and a driver in northwest Pakistan",
+     "text": "A bomb on the road between Bannu and Miranshah hit rickshaws carrying children home from school, killing four and injuring at least 17. No group claimed it; a provincial spokeswoman blamed the Pakistani Taliban. A security research group counted a 12 percent rise in attacks in Khyber Pakhtunkhwa in November.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "At least three children among four killed by roadside bomb in Pakistan",
+       "url": "https://www.aljazeera.com/news/2026/12/2/roadside-bombing-kills-schoolchildren-in-northwest-pakistan",
+       "publishedAt": "2026-12-02",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Bougainville’s president vowed to keep seeking independence after Papua New Guinea’s parliament rejected it, and New Zealand’s coalition talks continued.",
+   "briefs": [
+    {
+     "title": "New Zealand’s coalition talks continue after a hung parliament",
+     "text": "The final count gave National 40 seats, Labour 36, the Greens 17, ACT 13, New Zealand First 12, Opportunity 7 and Te Pāti Māori 5, leaving the right-leaning parties needing Opportunity for a majority. National’s Christopher Luxon has met Opportunity’s leader and ruled out talks with the Greens, while Chris Hipkins kept the Labour leadership after a three-hour caucus meeting.",
+     "eventDate": "2026-11-27 / 2026-12-02",
+     "sources": [
+      {
+       "publisher": "The Brief",
+       "title": "Hipkins stays as Labour leader as coalition talks continue",
+       "url": "https://www.thebrief.news/en/standard/article/48876/hipkins-stays-as-labour-leader-as-coalition-talks-continue",
+       "publishedAt": "2026-12-01",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Spinoff",
+       "title": "The final 2026 election results are in, but who actually won?",
+       "url": "https://thespinoff.co.nz/politics/27-11-2026/who-won-the-2026-nz-election",
+       "publishedAt": "2026-11-27",
+       "kind": "Analysis"
+      }
+     ]
+    },
+    {
+     "title": "Australia’s growth slows to 0.3 percent",
+     "text": "The economy grew 0.3 percent in the September quarter and 1.9 percent over the year, below expectations. Treasurer Jim Chalmers said the result was in line with central bank forecasts and that the coming budget update would focus on savings, while Labor ordered a review of its heavy defeat in the Victorian state election.",
+     "eventDate": "2026-12-02",
+     "sources": [
+      {
+       "publisher": "ABC News (Australia)",
+       "title": "Federal politics: Labor taps national secretary to review Victorian election wipe-out — as it happened",
+       "url": "https://www.abc.net.au/news/2026-12-02/federal-politics-live-blog-december-2/107157676",
+       "publishedAt": "2026-12-02",
+       "kind": "Live reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

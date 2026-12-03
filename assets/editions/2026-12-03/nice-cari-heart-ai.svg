@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A heart inside the ring of a CT scanner, with a coronary artery highlighted by a copper band of inflamed fat">
+<rect width="800" height="500" fill="#09131d"/>
+<circle cx="400" cy="250" r="205" fill="none" stroke="#5d7387" stroke-width="34"/>
+<circle cx="400" cy="250" r="205" fill="none" stroke="#7fa6c4" stroke-width="3" stroke-dasharray="4 14"/>
+<path d="M400 365 C300 300 255 240 270 190 C285 140 350 130 400 180 C450 130 515 140 530 190 C545 240 500 300 400 365Z" fill="#0f2130" stroke="#d8e6f0" stroke-width="5"/>
+<path d="M395 185 C380 230 360 260 330 290" fill="none" stroke="#b87333" stroke-width="22" stroke-linecap="round" opacity="0.75"/>
+<path d="M395 185 C380 230 360 260 330 290" fill="none" stroke="#d8e6f0" stroke-width="6" stroke-linecap="round"/>
+<path d="M410 190 C440 230 465 255 480 270" fill="none" stroke="#7fa6c4" stroke-width="6" stroke-linecap="round"/>
+<path d="M375 150 v-40 M425 150 v-45" stroke="#7fa6c4" stroke-width="10" stroke-linecap="round"/>
+</svg>

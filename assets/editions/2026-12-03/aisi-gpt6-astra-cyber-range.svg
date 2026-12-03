@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="An open padlock in front of three linked server racks">
+<rect width="800" height="500" fill="#09131d"/>
+<g stroke="#5d7387" stroke-width="4" fill="#0f2130">
+<rect x="120" y="120" width="120" height="260" rx="8"/>
+<rect x="340" y="90" width="120" height="290" rx="8"/>
+<rect x="560" y="120" width="120" height="260" rx="8"/>
+</g>
+<g stroke="#7fa6c4" stroke-width="4" stroke-linecap="round">
+<path d="M145 160 h70 M145 200 h70 M145 240 h70 M145 280 h70 M145 320 h70"/>
+<path d="M365 130 h70 M365 170 h70 M365 210 h70 M365 250 h70 M365 290 h70 M365 330 h70"/>
+<path d="M585 160 h70 M585 200 h70 M585 240 h70 M585 280 h70 M585 320 h70"/>
+</g>
+<path d="M240 250 H340 M460 250 H560" stroke="#5d7387" stroke-width="4" stroke-dasharray="10 8"/>
+<path d="M370 330 V285 a40 40 0 0 1 80 0 V262" fill="none" stroke="#d8e6f0" stroke-width="12" stroke-linecap="round" transform="translate(0 -20) rotate(-18 450 285)"/>
+<rect x="345" y="300" width="110" height="110" rx="14" fill="#b87333"/>
+<circle cx="400" cy="345" r="12" fill="#09131d"/>
+<rect x="394" y="350" width="12" height="30" rx="4" fill="#09131d"/>
+</svg>

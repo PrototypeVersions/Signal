@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A dark rocky asteroid with a sample-return capsule beside it and a small chain of linked atoms, representing life-like chemical bonds found in grains from asteroid Bennu">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.6"><circle cx="90" cy="70" r="2"/><circle cx="720" cy="60" r="2"/><circle cx="650" cy="430" r="2"/><circle cx="140" cy="410" r="2"/><circle cx="420" cy="40" r="2"/></g>
+<path d="M140 260 L175 165 L260 120 L355 135 L420 190 L430 280 L390 360 L290 395 L200 370 L150 320 Z" fill="#1b2a36" stroke="#5d7387" stroke-width="6" stroke-linejoin="round"/>
+<g fill="#0f2130" stroke="#5d7387" stroke-width="4"><circle cx="250" cy="210" r="26"/><circle cx="340" cy="290" r="18"/><circle cx="220" cy="320" r="14"/></g>
+<path d="M470 150 l50 -30 l50 30 v30 h-100 Z" fill="#132a3c" stroke="#a9c7de" stroke-width="5" stroke-linejoin="round"/>
+<path d="M470 180 h100 l-15 28 h-70 Z" fill="#b87333" stroke="#f0c49a" stroke-width="4" stroke-linejoin="round"/>
+<g stroke="#7fa6c4" stroke-width="6" stroke-linecap="round"><path d="M520 330 L580 300 L640 330 L700 300 M580 300 L580 240 M580 300 L580 360"/></g>
+<circle cx="520" cy="330" r="16" fill="#5d7387"/><circle cx="580" cy="300" r="24" fill="#b87333" stroke="#f0c49a" stroke-width="4"/>
+<circle cx="640" cy="330" r="16" fill="#a9c7de"/><circle cx="700" cy="300" r="14" fill="#5d7387"/>
+<circle cx="580" cy="240" r="15" fill="#a9c7de"/><circle cx="580" cy="360" r="15" fill="#a9c7de"/>
+</svg>

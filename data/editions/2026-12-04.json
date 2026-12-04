@@ -1,0 +1,1724 @@
+{
+  "date": "2026-12-04",
+  "number": 45,
+  "cutoff": "2026-12-04T12:00:00Z",
+  "cutoffLabel": "6:00 AM CT",
+  "opening": "US security agencies urged a rapid move to stronger encryption, citing discoveries by AI systems, and bitcoin fell to a two-year low. Riots in Indonesia’s Papua killed at least 62, Bennett’s party split as Eisenkot’s deadline nears, and Russia summoned British and French envoys over a disputed transcript.",
+  "leadStoryId": "nsa-ai-encryption-warning",
+  "stories": [
+    {
+      "id": "nsa-ai-encryption-warning",
+      "section": "world",
+      "title": "US security agencies urge a fast switch to stronger encryption, citing discoveries by AI systems, and eight tech companies back them",
+      "category": "Cybersecurity",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "body": "The US National Security Agency told operators of national security systems on Wednesday to move immediately to encryption built to resist quantum computers, citing findings that unnamed frontier AI companies had shared with the government. A joint statement from the White House cyber office, the NSA and the Cybersecurity and Infrastructure Security Agency said the discoveries were not an immediate, widespread threat but urged quick upgrades. Eight companies, including Amazon, Anthropic, Apple, Google, Microsoft and OpenAI, backed the guidance. On Thursday bitcoin fell to its lowest in over two years and cybersecurity shares jumped.",
+      "whatChanged": "For the first time, US security agencies have pointed to mathematical discoveries by AI systems, not only future quantum computers, as a reason to hurry the replacement of today’s encryption.",
+      "whyMatters": "Encryption protects banking, messaging, software updates and cryptocurrencies. If AI can find weaknesses faster than standards change, a migration planned for the early 2030s may have to happen much sooner.",
+      "uncertainty": "Officials have not said which methods are affected or whether the findings need a quantum computer. One prominent cryptographer’s view that widely used elliptic curves may be weakened is his own inference, and it is unclear whether the warning relates to lattice research Anthropic published on November 30.",
+      "watchNext": "Any further detail from the NSA or the companies, Cloudflare’s promised timeline for its own switch, and the Federal Reserve’s decision on December 9, which traders also cited for crypto’s fall.",
+      "keyFacts": [
+        "NSA guidance of December 2 tells national security system owners to prioritise its quantum-resistant CNSA 2.0 suite",
+        "Industry statement signers: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle",
+        "Bitcoin fell about 12% in 24 hours to roughly $51,600 on December 3, Euronews reported",
+        "CrowdStrike, Palo Alto Networks, Zscaler and Cloudflare each closed more than 13% higher on December 3",
+        "US and British target for quantum-resistant encryption: the start of 2031"
+      ],
+      "report": [
+        {
+          "heading": "What the agencies said",
+          "paragraphs": [
+            "The NSA’s release on December 2 said frontier AI companies had worked with the government to disclose findings that affect some cryptographic systems in use, and called this, together with quantum computing, a significant threat. It warned that adversaries are already gathering encrypted data to read later. It told system owners to inventory where they rely on cryptography, favour quantum-resistant firmware signing and hardware, write the CNSA 2.0 suite into purchasing, and plan to replace fielded equipment. It named no company and set no deadline.",
+            "A companion advisory, as described by The Next Web, flagged elliptic curves other than the larger P-384 and P-521, as well as EdDSA signatures and older key-exchange groups, and told servers to move to TLS 1.3. It did not say any algorithm was broken. A separate joint statement from the Office of the National Cyber Director, the NSA and CISA said that, after consulting the companies, the agencies did not see an immediate, widespread threat, but that industry and government should upgrade quickly."
+          ]
+        },
+        {
+          "heading": "The companies and the research",
+          "paragraphs": [
+            "Eight firms signed a statement supporting a move to the post-quantum standards the US standards institute finalised in 2024. Cloudflare’s chief executive, Matthew Prince, wrote that his company had been briefed on something serious that could not yet be detailed; Reuters reported he later deleted at least one post. Cloudflare has moved its own switchover target forward to 2027.",
+            "Reuters said the Financial Times reported that OpenAI and Anthropic found the flaws and that RSA is not affected, and that The New York Times reported the NSA wanted further company research coordinated with it; neither company commented. On November 30 Anthropic had published lattice cryptography papers produced by an unreleased model, saying the attack was not practical against current standard parameters. A review group of 21 researchers advised continuing the post-quantum transition."
+          ]
+        },
+        {
+          "heading": "Expert and market reaction",
+          "paragraphs": [
+            "Filippo Valsorda, who maintains cryptography code for the Go language, inferred that common 256-bit curves may be weaker than thought; the NSA has not confirmed that reading. Scott Aaronson called the Anthropic result no imminent danger. Britain said this was not an attack and no data had been compromised.",
+            "Bitcoin quotes on Thursday ranged from about $51,600 to $53,800 depending on time and outlet, and more than $1 billion of leveraged bets were liquidated within four hours, according to CoinGlass data cited by Euronews. Reports also cited bets on a Federal Reserve rate rise."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "Cybersecurity shares after the warning",
+        "measure": "Closing share price change on December 3, 2026",
+        "unit": "%",
+        "values": [
+          {
+            "label": "Zscaler",
+            "value": 14.27
+          },
+          {
+            "label": "Palo Alto Networks",
+            "value": 14.17
+          },
+          {
+            "label": "CrowdStrike",
+            "value": 13.53
+          },
+          {
+            "label": "Cloudflare",
+            "value": 13.23
+          }
+        ],
+        "alt": "Bar chart of one-day share gains on December 3, 2026: Zscaler 14.27 percent, Palo Alto Networks 14.17, CrowdStrike 13.53 and Cloudflare 13.23.",
+        "caption": "One-day closing gains, December 3, 2026 · Motley Fool",
+        "sourceUrl": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/"
+      },
+      "sources": [
+        {
+          "publisher": "National Security Agency",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "publishedAt": "2026-12-02",
+          "kind": "Primary (government)"
+        },
+        {
+          "publisher": "AP (via PBS NewsHour)",
+          "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+          "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Tech giants urge shift to post-quantum encryption after US gov’t warning",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Reuters (via Insurance Journal)",
+          "title": "NSA and Big Tech Sound Alarm Over AI Threat to Encryption",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/04/894569.htm",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "VentureBeat",
+          "title": "NSA cites AI discoveries in encryption warning — and a cryptographer says the threat may not require quantum computers",
+          "url": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+          "publishedAt": "2026-12-02",
+          "kind": "Analysis"
+        },
+        {
+          "publisher": "24/7 Wall St.",
+          "title": "Anthropic Says Unreleased Claude Models Found a Theoretical Attack on Post-Quantum Encryption",
+          "url": "https://247wallst.com/investing/2026/12/01/anthropic-says-unreleased-claude-models-found-a-theoretical-attack-on-post-quantum-encryption/",
+          "publishedAt": "2026-12-01",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Next Web",
+          "title": "NSA encryption warning flags elliptic curves as bitcoin hits a two-year low",
+          "url": "https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting and analysis"
+        },
+        {
+          "publisher": "Euronews",
+          "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+          "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Motley Fool",
+          "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do.",
+          "url": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/",
+          "publishedAt": "2026-12-03",
+          "kind": "Market analysis"
+        },
+        {
+          "publisher": "City AM",
+          "title": "Bitcoin tumbles to two-year low after encryption bombshell",
+          "url": "https://www.cityam.com/bitcoin-tumbles-to-two-year-low-after-encryption-bombshell/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ai-cybersecurity-acceleration",
+      "threadTitle": "AI and the cybersecurity race",
+      "threadSummary": "How increasingly capable AI systems are changing the discovery and exploitation of software vulnerabilities, and how defenders respond."
+    },
+    {
+      "id": "papua-riots-62-killed",
+      "section": "world",
+      "title": "At least 62 people are killed in riots across Indonesia’s Papua, most of them in the highland town of Wamena",
+      "category": "Unrest",
+      "region": "Asia · Indonesia",
+      "regions": [
+        "asia"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-01 / 2026-12-04",
+      "body": "Indonesian police said on Friday that at least 62 people had been killed in riots across Papua since Tuesday, 39 of them in Wamena. The unrest followed an arson attack on a Papuan student dormitory in Kendari, on Sulawesi, after police broke up a rally there marking the 1961 Papuan independence declaration, and false online reports that 18 students had been killed. More than 11,000 people have been displaced and over 270 buildings burned. About 1,900 police officers were sent in from outside the region.",
+      "whatChanged": "Police gave a toll of 62 dead and 69 injured on Friday, with more than 11,000 people displaced, as officials said calm was gradually returning.",
+      "whyMatters": "Papua has a decades-old independence conflict, and violence between Indigenous Papuans and settlers from elsewhere in Indonesia risks deepening it, while rights groups question how security forces are responding.",
+      "uncertainty": "No official account says who killed most of the victims or how many were civilians. AFP reports 64 dead including two students in Kendari, and accounts differ on whether the riots began on Tuesday or Wednesday. Phone and internet links to Wamena were down for much of Friday.",
+      "watchNext": "Whether calm holds in Wamena and Jayapura, the return of the displaced, and investigations into the Kendari dormitory attack and the online hoax.",
+      "keyFacts": [
+        "62 killed in Papua, national police said in Jayapura on December 4",
+        "39 of the deaths were in Wamena, in Highland Papua",
+        "69 injured: 54 residents, 13 police officers and two soldiers",
+        "11,111 displaced, including 8,722 in Wamena, according to Antara",
+        "More than 270 buildings, 95 motorbikes and 23 cars burned, AFP reported"
+      ],
+      "report": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Riots broke out in several Papuan towns early in the week. In Wamena, dozens of buildings were set on fire and the office of the state power company was attacked; in Jayapura, a police spokesman said four people were killed with machetes and an officer died while helping residents escape. Roads were blocked with burning tyres in Mimika. Unrest was also reported in Manokwari, Sorong, Nabire, Oksibil and Kenyam. The national police spokesman gave the toll of 62 at a press conference in Jayapura on Friday afternoon."
+          ]
+        },
+        {
+          "heading": "How it started",
+          "paragraphs": [
+            "On December 1, Papuan students in Kendari, in Southeast Sulawesi, held a rally to mark 65 years since the 1961 declaration of Papuan independence, which police dispersed, according to Amnesty International. Hours later a Papuan student dormitory in the city was attacked and set alight, and one student later died. Reports then spread online that 18 Papuan students had been killed. The government says those reports were false, and police in Southeast Sulawesi have arrested two people for spreading them."
+          ]
+        },
+        {
+          "heading": "The response",
+          "paragraphs": [
+            "President Prabowo Subianto offered condolences and ordered the police and military to restore order and stop the unrest spreading. The government says it will help return victims’ bodies to their home provinces. Hundreds of residents from outside Papua sheltered at police and military headquarters. Amnesty International Indonesia criticised the violent response of security forces to Indigenous Papuans protesting for independence, and the national human rights commission urged restraint.",
+            "The violence came days after the military said it killed five separatists in a raid in Central Papua on November 30; the West Papua National Liberation Army says only one was a fighter. A spokesperson for the armed group threatened further deaths of migrants until Indonesian forces leave Papua."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Riots across Papua",
+        "bounds": [
+          118,
+          -11,
+          142,
+          3
+        ],
+        "countries": [
+          "360"
+        ],
+        "labels": [
+          {
+            "label": "Banda Sea",
+            "lon": 126.5,
+            "lat": -6,
+            "kind": "water"
+          },
+          {
+            "label": "Arafura Sea",
+            "lon": 135,
+            "lat": -9.5,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of eastern Indonesia with markers at Wamena and Jayapura in Papua, where riots killed at least 62 people, and Kendari on Sulawesi, where a Papuan student dormitory was attacked.",
+        "caption": "Indonesia · approximate reporting locations; highlighting shows the country, not the extent of unrest"
+      },
+      "locations": [
+        {
+          "label": "Wamena",
+          "lon": 138.95,
+          "lat": -4.1
+        },
+        {
+          "label": "Jayapura",
+          "lon": 140.72,
+          "lat": -2.54
+        },
+        {
+          "label": "Kendari",
+          "lon": 122.51,
+          "lat": -3.97
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Reuters (via Daily Maverick)",
+          "title": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-at-least-62-killed-in-indonesias-papua-riots-since-tuesday-police-say/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "ANTARA News",
+          "title": "Govt to help repatriate Papua unrest victims as death toll hits 62",
+          "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting (state news agency)"
+        },
+        {
+          "publisher": "AFP (via Dawn)",
+          "title": "Indonesian riots linked to Papua independence kill 64, displace thousands",
+          "url": "https://www.dawn.com/news/2049001/indonesian-riots-linked-to-papua-independence-kill-64-displace-thousands",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Indonesian police report at least 62 people killed in Papua unrest",
+          "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Independent (via Yahoo News)",
+          "title": "At least 62 killed as riots engulf Indonesia’s Papua region",
+          "url": "https://www.yahoo.com/news/world/articles/least-62-killed-riots-engulf-064201177.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "papua-unrest",
+      "threadTitle": "Unrest in Indonesia’s Papua",
+      "threadSummary": "Violence and protest in Indonesia’s Papua provinces, where an independence movement has opposed Indonesian rule for decades."
+    },
+    {
+      "id": "bennett-party-splits-eisenkot",
+      "section": "world",
+      "title": "Naftali Bennett’s party splits from him over Arab-party support, keeping Gadi Eisenkot’s coalition hopes alive before Sunday’s deadline",
+      "category": "Politics",
+      "region": "Middle East · Israel",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-02 / 2026-12-04",
+      "body": "All six of Naftali Bennett’s fellow lawmakers broke with him on Thursday and said they would negotiate with Gadi Eisenkot on their own, hours after Bennett said he would not back a minority government relying on the Arab Joint List. That leaves Eisenkot’s bloc at 47 seats without Bennett, far short of 61, and dependent on outside support. A senior United Torah Judaism source said overnight talks produced a draft framework on military service that still needs rabbis’ approval. Eisenkot’s mandate expires on Sunday unless President Isaac Herzog extends it.",
+      "whatChanged": "Bennett’s refusal to rely on Arab parties split his own faction and kept most of its votes with Eisenkot, while an ultra-Orthodox deal on the military draft moved closer.",
+      "whyMatters": "Whether Israel gets a government without Benjamin Netanyahu now turns on a handful of votes, and each remaining route, Arab-party backing or draft exemptions for ultra-Orthodox men, divides Eisenkot’s own allies.",
+      "uncertainty": "Several lawmakers in Eisenkot’s Yashar party and in Yisrael Beytenu have doubts about depending on the Joint List, rabbis rejected two earlier draft frameworks, and Eisenkot had not confirmed by the cutoff whether he would ask for more time.",
+      "watchNext": "Sunday, December 6, when the 28-day mandate runs out, and whether Eisenkot asks Herzog for an extension of up to 14 days, to December 20.",
+      "keyFacts": [
+        "Six B’Yachad lawmakers broke with Bennett on December 3, leaving him alone in his seven-seat faction",
+        "Eisenkot’s bloc holds 47 of 120 seats without Bennett; 61 are needed",
+        "The Arab Joint List (11 seats) and Ra’am (8) have offered to back a minority government from outside",
+        "Mandate deadline: December 6, extendable to December 20"
+      ],
+      "report": [
+        {
+          "heading": "The split",
+          "paragraphs": [
+            "On Wednesday evening Bennett said his party would not support a government that relied on the Joint List. Within about 12 hours his six colleagues, led by Keren Terner and including Liran Avisar Ben-Horin, Michal Negri, Eitan Ginzburg, Yonatan Shalev and Bruria Naim Arman, wrote that they would continue talks with Eisenkot independently. Bennett denied reports that he would retire and did not rule out support from Ra’am or the ultra-Orthodox parties. Yair Lapid and Yair Golan welcomed the six."
+          ]
+        },
+        {
+          "heading": "The arithmetic",
+          "paragraphs": [
+            "Eisenkot’s bloc won 48 seats, counting Bennett. Netanyahu’s outgoing coalition, including United Torah Judaism, won 53, and the two Arab lists 19. Al Jazeera calculated that the bloc without Bennett plus both Arab lists would reach 60, one short. Eisenkot has set conditions for Arab support, including recognition of Israel as a Jewish state and calling Hamas a terrorist organisation, which Ra’am’s leader, Mansour Abbas, accepted. Several Yashar lawmakers, including the Knesset speaker, Matan Kahana, have reservations about relying on the Joint List."
+          ]
+        },
+        {
+          "heading": "Netanyahu and the ultra-Orthodox",
+          "paragraphs": [
+            "Netanyahu repeated his offer of a rotation with Eisenkot serving first and said unity could come within days; Eisenkot replied that Netanyahu did not want unity. United Torah Judaism, with seven seats, is seeking a law exempting yeshiva students from service and funding for its schools. After overnight talks a senior party source said a framework had been agreed, possibly to be written into a basic law, but rabbis must approve it. Eisenkot had earlier said he would not ask for an extension; on Thursday he was reported to be considering one."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "Seats won by Israel’s blocs",
+        "measure": "Knesset seats won in the 2026 election, of 120",
+        "unit": "seats",
+        "values": [
+          {
+            "label": "Netanyahu’s outgoing coalition",
+            "value": 53
+          },
+          {
+            "label": "Eisenkot’s bloc, with Bennett",
+            "value": 48
+          },
+          {
+            "label": "Arab lists",
+            "value": 19
+          }
+        ],
+        "alt": "Bar chart of Knesset seats: Netanyahu’s outgoing coalition 53, Eisenkot’s bloc 48 including Bennett’s seven, and the two Arab lists 19. A majority needs 61.",
+        "caption": "Seats by bloc; 61 needed for a majority · Al Jazeera",
+        "sourceUrl": "https://aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks"
+      },
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+          "url": "https://aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks",
+          "publishedAt": "2026-12-03",
+          "kind": "Explainer"
+        },
+        {
+          "publisher": "Ynetnews",
+          "title": "Bennett’s party fractures overnight as six lawmakers break ranks over minority government dispute",
+          "url": "https://www.ynetnews.com/article/hyvn9cc17x",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The New Arab",
+          "title": "Six Israeli MPs quit Bennett’s party, pursue talks with Eisenkot",
+          "url": "https://www.newarab.com/news/six-israeli-mps-quit-bennetts-party-pursue-talks-eisenkot",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Gadi Eisenkot may ask Israeli president for more time to form new government",
+          "url": "https://www.middleeasteye.net/news/gadi-eisenkot-may-ask-israeli-president-more-time-forming-new-government",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Jerusalem Post",
+          "title": "Israel Election 2026 Live Updates: Eisenkot, Netanyahu race to build government",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-04/live-updates-917084",
+          "publishedAt": "2026-12-04",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "Ynetnews",
+          "title": "Gadi Eisenkot weighs replacing dissenting lawmakers to form Israel’s next government",
+          "url": "https://www.ynetnews.com/article/syrwu36yml",
+          "publishedAt": "2026-12-02",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "israel-election-2026",
+      "threadTitle": "Israel's 2026 election",
+      "threadSummary": "Israel's national election and the effort to form a government afterwards."
+    },
+    {
+      "id": "russia-summons-envoys-fake-transcript",
+      "section": "world",
+      "title": "Russia summons Britain’s and France’s ambassadors over a call transcript both governments call fake, as their security advisers meet US envoys",
+      "category": "Diplomacy",
+      "region": "Europe · Russia and Ukraine",
+      "regions": [
+        "europe"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-03 / 2026-12-04",
+      "body": "Russia summoned the British and French ambassadors over a purported transcript of a call between Prime Minister Andy Burnham and President Emmanuel Macron, which surfaced on an anonymous blog and has them discussing prolonging the war in Ukraine. Foreign Minister Sergei Lavrov said there was every reason to think it genuine; London and Paris called it a crude fake. In Washington, US envoys Steve Witkoff and Jared Kushner met British, French and German national security advisers. Overnight, Ukraine said it hit a major explosives plant in Russia, and Russian drones damaged power substations.",
+      "whatChanged": "Moscow turned a disinformation row into formal diplomatic summonses, while Europe’s top security officials pressed in Washington for a role in US-led peace talks.",
+      "whyMatters": "The row comes as Washington weighs security guarantees for Ukraine with European help, and as Secretary of State Marco Rubio reportedly told allies that Russia is not serious about a settlement.",
+      "uncertainty": "Who produced the document is unknown. No agreement came from the Washington meeting, and damage at the Russian plant and port Ukraine targeted has not been independently verified.",
+      "watchNext": "The European advisers’ meeting with Rubio at the White House on Friday, December 4, and the repair truce at the Zaporizhzhia nuclear plant that Russia proposed from Saturday, December 5, which Ukraine has not accepted.",
+      "keyFacts": [
+        "The text was posted on December 1 by an anonymous account that has since been suspended",
+        "Britain’s ambassador, Nigel Casey, spent about 30 minutes at Russia’s foreign ministry on December 4",
+        "Russia launched 71 drones overnight into December 4; Ukraine’s air force said 44 were downed",
+        "38 members of the US House asked for Steve Witkoff to be removed as negotiator",
+        "UN monitors count at least 33 killed and 217 injured in three days of daytime strikes"
+      ],
+      "report": [
+        {
+          "heading": "The transcript",
+          "paragraphs": [
+            "The text appeared first in Japanese on December 1, posted by an anonymous account on a blogging site, and is full of grammatical errors, AP reported. It has the two leaders discussing dragging out the war until at least 2029, a blockade of Russia and the seizure of Kaliningrad and Crimea. Lavrov called it an exposure, and Kremlin spokesman Dmitry Peskov said he had no doubt it was real.",
+            "Ambassador Nigel Casey told reporters after his visit that it was fake and that the question was why it had been made. Burnham’s office said all of his calls with foreign leaders are published on the government website, and Foreign Secretary Ed Miliband called the document ridiculous nonsense. The Élysée called it a crude fake, and Foreign Minister Jean-Noël Barrot said Paris would summon Russia’s chargé d’affaires. The Institute for the Study of War described it as a coordinated Kremlin information campaign."
+          ]
+        },
+        {
+          "heading": "Talks in Washington",
+          "paragraphs": [
+            "Witkoff called Thursday’s meeting productive and Kushner said there had been meaningful progress, but no agreement was announced. The advisers also met senators and were due to see Rubio on Friday. Reuters, citing four sources, reported that Rubio told NATO counterparts in Brussels that Russia has joined talks but is not serious, which contrasts with repeated statements by Trump, Witkoff and Kushner."
+          ]
+        },
+        {
+          "heading": "Overnight strikes",
+          "paragraphs": [
+            "Ukrainian officials said Russian drones damaged energy and civilian sites in six regions, including substations in the Kyiv and Dnipropetrovsk regions, and injured six people. Over the previous day, regional officials reported five killed by shelling. President Volodymyr Zelensky said Ukraine had hit one of Russia’s largest explosives makers and other sites in the Nizhny Novgorod and Krasnodar regions; explosions were reported at Dzerzhinsk and at the port of Temryuk. Russia said it downed 332 drones."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Strikes and the diplomatic row",
+        "bounds": [
+          22,
+          43,
+          46,
+          58
+        ],
+        "countries": [
+          "804",
+          "643"
+        ],
+        "labels": [
+          {
+            "label": "Black Sea",
+            "lon": 33.5,
+            "lat": 43.6,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Ukraine and western Russia with markers at Kyiv and Odesa, where Russian drones caused damage, and at Dzerzhinsk and Temryuk in Russia, where Ukraine reported strikes overnight into December 4.",
+        "caption": "Ukraine and western Russia · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Kyiv",
+          "lon": 30.52,
+          "lat": 50.45
+        },
+        {
+          "label": "Odesa",
+          "lon": 30.73,
+          "lat": 46.48
+        },
+        {
+          "label": "Dzerzhinsk",
+          "lon": 43.46,
+          "lat": 56.24
+        },
+        {
+          "label": "Temryuk",
+          "lon": 37.38,
+          "lat": 45.27
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "url": "https://aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+          "publishedAt": "2026-12-04",
+          "kind": "Explainer"
+        },
+        {
+          "publisher": "AP (via KSAT)",
+          "title": "Russia summons UK and French ambassadors over alleged Macron-Burnham transcript branded fake",
+          "url": "https://www.ksat.com/news/world/2026/12/04/russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-fake/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Ukrinform",
+          "title": "Witkoff, Kushner discuss ending Ukraine war with UK, French, German representatives",
+          "url": "https://www.ukrinform.net/rubric-polytics/4191610-witkoff-kushner-discuss-ending-ukraine-war-with-uk-french-german-representatives.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting (state news agency)"
+        },
+        {
+          "publisher": "Kyiv Post",
+          "title": "UK, French, German Security Chiefs Head to Washington as Europe Seeks Role in Peace Talks",
+          "url": "https://kyivpost.com/post/92013",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Reuters (via Hawaii Tribune-Herald)",
+          "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
+          "url": "https://www.hawaiitribune-herald.com/2026/12/04/nation-world-news/rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "UNN",
+          "title": "Russia attacked Ukraine with 71 drones: air defense neutralized three-quarters of the jet-powered ones",
+          "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-71-drones-air-defense-neutralized-three-quarters-of-the-jet-powered-ones",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting (citing Ukraine’s air force)"
+        },
+        {
+          "publisher": "Censor.NET",
+          "title": "On the night of 4 December, Russia launched a massive attack on Ukraine's energy infrastructure",
+          "url": "https://censor.net/en/news/4037032/russia-has-attacked-energy-sector-and-civilian-infrastructure-in-six-regions-of-ukraine-koretskyi",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Censor.NET",
+          "title": "Deaths, injuries, and destruction: Russia attacked seven Ukrainian regions",
+          "url": "https://censor.net/en/news/4037039/russia-shelled-seven-regions-of-ukraine-5-killed-and-22-wounded",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Kyiv Independent",
+          "title": "Ukraine strikes ‘one of Russia’s largest explosives manufacturers,’ Zelensky confirms",
+          "url": "https://kyivindependent.com/fires-explosions-reported-in-russias-nizhny-novgorod-oblast-amid-drone-attack/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "TASS",
+          "title": "Russian air defenses shoot down 332 drones overnight",
+          "url": "https://tass.com/politics/2229375",
+          "publishedAt": "2026-12-04",
+          "kind": "Russian state agency (defence ministry claim)"
+        },
+        {
+          "publisher": "IntelliNews (via Yahoo News)",
+          "title": "Missile War Monitor: Russia hits a Kyiv shopping mall on a third day of daylight attacks",
+          "url": "https://www.yahoo.com/news/world/articles/missile-war-monitor-russia-hits-102125056.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Analysis"
+        }
+      ],
+      "threadId": "russia-ukraine-security",
+      "threadTitle": "Russia, Ukraine & European security",
+      "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+    },
+    {
+      "id": "hormuz-mines-houthi-riyadh-syrian-officers",
+      "section": "world",
+      "title": "Iran says more tankers hit mines near Hormuz, as a Houthi missile is downed over Riyadh and four Syrian officers die at a Saudi base",
+      "category": "Conflict",
+      "region": "Middle East · Gulf and Saudi Arabia",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-03 / 2026-12-04",
+      "body": "Iran’s Revolutionary Guards navy said on Friday that three more tankers had struck mines near the Strait of Hormuz since Thursday night, claims no one has independently confirmed. Saudi-led coalition air defences shot down a Houthi cruise missile over the Riyadh region early on Friday, a day after debris from another injured four people in the capital. Four Syrian officers, including the navy commander, were killed on Thursday at a Saudi naval base during a joint exercise. Both governments called it an accident, but officials quoted by AP and Reuters said a Houthi strike hit the base.",
+      "whatChanged": "Houthi attacks reached the Riyadh area for a second day and may have killed Syria’s navy commander, while Iran pressed the UN Security Council to demand an end to the US naval blockade.",
+      "whyMatters": "The war is drawing in more countries, and continuing attacks on shipping near Hormuz keep energy supplies and Gulf states exposed, with no US-Iran talks under way.",
+      "uncertainty": "Iran gave no names, flags or casualties for the tankers, and analysts have questioned whether earlier blasts were caused by mines. The cause of the Syrian deaths is disputed, and the Houthis’ own claims of attacks on Saudi sites are unverified.",
+      "watchNext": "A visit to Iran by Pakistan’s prime minister, Shehbaz Sharif, scheduled for Friday, December 4, as Pakistan and Qatar try to mediate, and the Saudi-Syrian investigation into the base deaths.",
+      "keyFacts": [
+        "Britain’s maritime trade agency says 17 tankers have been struck since November 1",
+        "The US blockade had turned back 163 commercial vessels by December 3",
+        "Four people were injured by missile debris in Riyadh early on December 3",
+        "Brigadier General Mohammed al-Saud, commander of Syria’s navy, was among those killed",
+        "Iran says the blockade affects nearly 90 million people’s access to food and medicine"
+      ],
+      "report": [
+        {
+          "heading": "Claims at Hormuz",
+          "paragraphs": [
+            "Iranian state-linked media have reported tankers hitting mines almost daily this week, including one on Thursday that Iran said was on an unauthorised southern route under US air cover, and three more by Friday, two of them north of Oman’s port of Khasab. The Guards claimed full control of the strait. None of these reports has been independently verified, and an assessment last month questioned whether some earlier blasts were caused by drones or projectiles. US Central Command says the main shipping routes are clear of mines."
+          ]
+        },
+        {
+          "heading": "Houthi attacks on Saudi Arabia",
+          "paragraphs": [
+            "Early on Thursday debris from an intercepted cruise missile fell on an office tower in Riyadh’s Olaya district, injuring two Saudis and two Egyptians. On Friday a coalition spokesman, Turki al-Maliki, said another cruise missile was destroyed over the Riyadh region and warned of a firm response to attacks on civilians. The Houthis claimed four operations against Saudi targets, including Riyadh’s main airport, a pumping station on the East-West oil pipeline and a power station in Jazan."
+          ]
+        },
+        {
+          "heading": "The Syrian deaths",
+          "paragraphs": [
+            "Syria’s defence ministry called the deaths the result of an accidental error during an exercise with the Royal Saudi Naval Forces, and Saudi Arabia announced a joint inquiry. Unnamed officials told AP and Reuters that a Houthi strike hit the base; neither government has blamed the group. Syria and Saudi Arabia signed a military cooperation pact in February, and Damascus denies sending troops to Yemen."
+          ]
+        },
+        {
+          "heading": "Diplomacy",
+          "paragraphs": [
+            "Iran’s UN mission called the US blockade collective punishment and said the Security Council must demand it be lifted. President Donald Trump said on Wednesday that he no longer thought an agreement was needed and that the blockade would continue as long as necessary."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Hormuz, Riyadh and the Houthi front",
+        "bounds": [
+          34,
+          12,
+          62,
+          32
+        ],
+        "countries": [
+          "682",
+          "364",
+          "887"
+        ],
+        "labels": [
+          {
+            "label": "Persian Gulf",
+            "lon": 51,
+            "lat": 27.3,
+            "kind": "water"
+          },
+          {
+            "label": "Red Sea",
+            "lon": 38.6,
+            "lat": 20,
+            "kind": "water"
+          },
+          {
+            "label": "Arabian Sea",
+            "lon": 60,
+            "lat": 16,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of the Arabian Peninsula and Iran with markers at Riyadh, where Houthi missiles were intercepted, Jazan near the Yemeni border, and Khasab at the Strait of Hormuz, near where Iran says tankers hit mines.",
+        "caption": "Saudi Arabia, Iran and Yemen · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Riyadh",
+          "lon": 46.72,
+          "lat": 24.71
+        },
+        {
+          "label": "Jazan",
+          "lon": 42.55,
+          "lat": 16.89
+        },
+        {
+          "label": "Khasab",
+          "lon": 56.25,
+          "lat": 26.18
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East Escalates: Iran Reports Tanker Blasts, Saudi Arabia Intercepts Houthi Missile",
+          "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828",
+          "publishedAt": "2026-12-04",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "publishedAt": "2026-12-03",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "Anadolu (via A News)",
+          "title": "Tanker explodes after striking naval mine in Strait of Hormuz, says Iran",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/03/tanker-explodes-after-striking-naval-mine-in-strait-of-hormuz-says-iran",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "IBTimes UK",
+          "title": "Iran Reports More Tanker Blasts Near Strait of Hormuz as Experts Question the Cause of Earlier Explosions",
+          "url": "https://www.ibtimes.co.uk/iran-claims-tankers-hit-sea-mines-near-hormuz-1836039",
+          "publishedAt": "2026-12-01",
+          "kind": "Background reporting"
+        },
+        {
+          "publisher": "The Express Tribune",
+          "title": "Saudi-led coalition intercepts Houthi cruise missile over Riyadh, vows firm response",
+          "url": "https://tribune.com.pk/story/2643862/saudi-led-coalition-intercepts-houthi-cruise-missile-over-riyadh-vows-firm-response",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Saudi air defenses intercept Houthi cruise missile targeting Riyadh",
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-targeting-riyadh-3015004",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
+          "url": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Ynetnews",
+          "title": "Syrian navy chief killed in suspected Houthi attack on Saudi naval base",
+          "url": "https://www.ynetnews.com/article/hjydqv1xxx",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting (Reuters-based)"
+        },
+        {
+          "publisher": "The Syrian Observer",
+          "title": "Syrian Naval Commander and Three Senior Officers Killed in Saudi Arabia Amid Conflicting Accounts",
+          "url": "https://syrianobserver.com/syrian-actors/syrian-naval-commander-and-three-senior-officers-killed-in-saudi-arabia-amid-conflicting-accounts.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Public TV English (ANI)",
+          "title": "Iran blames US for navigation disruptions in Persian Gulf and Strait of Hormuz; condemns ‘unlawful’ blockade",
+          "url": "https://english.publictv.in/iran-blames-us-for-navigation-disruptions-in-persian-gulf-and-strait-of-hormuz-condemns-unlawful-blockade/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "iran-gulf-war",
+      "threadTitle": "The Iran war and Gulf security",
+      "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+    },
+    {
+      "id": "us-funding-deal-iran-blockade",
+      "section": "more",
+      "title": "US senators see a path to a funding deal before the December 11 deadline, with the Iran blockade the hardest issue",
+      "category": "Congress",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "whatChanged": "Senate Majority Leader John Thune began the procedure for a vote early next week on a bill meant to carry stopgap funding and the annual defence authorisation.",
+      "body": "Thune said text would need to be released this weekend. The package could fund the government for about three months, leaving later decisions to the Democratic majorities that take over both chambers on January 3. A Democratic amendment would bar money for offensive operations against Iran and for the US naval blockade of Iranian ports; Republicans signalled they might accept limits on offensive action in return for money to replenish munitions, but not on the blockade. Republicans need at least seven Democratic votes.",
+      "sources": [
+        {
+          "publisher": "HNGN",
+          "title": "Senate Readies Funding Megabill as Iran Blockade Divides Talks",
+          "url": "https://www.hngn.com/articles/274036/20261203/senate-readies-funding-megabill-iran-blockade-divides-talks.htm",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "USNN World News",
+          "title": "Thune Kicks Off Process for Senate Vote on Megabill That Includes NDAA, Government Funding",
+          "url": "https://usnn.news/thune-kicks-off-process-for-senate-vote-on-megabill-that-includes-ndaa-government-funding/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "white-house-and-congress",
+      "threadTitle": "The White House and Congress",
+      "threadSummary": "Disputes between the Trump administration and Congress over spending, war powers and oversight."
+    },
+    {
+      "id": "gaza-stabilization-force-floods",
+      "section": "more",
+      "title": "The commander of Gaza’s international force says 500 troops could arrive within 60 days, as floods damage thousands of shelters",
+      "category": "Humanitarian",
+      "region": "Middle East · Gaza",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "whatChanged": "US Major General Jasper Jeffers gave the first timetable for the International Stabilization Force, saying up to 500 troops could deploy to Rafah within 60 days.",
+      "body": "Morocco, Kosovo and Albania have signed agreements to send troops. Jeffers called the mission incredibly risky and he gave no timeline for disarming Hamas. Storms flooded or damaged more than 2,800 shelters, the UN said, and a five-year-old boy drowned near Khan Younis. UN Secretary-General António Guterres said it was unacceptable that Gazans faced a fourth winter without proper shelter and urged Israel to open more crossings.",
+      "sources": [
+        {
+          "publisher": "The Times of Israel",
+          "title": "Chief of international Gaza force says 500 troops to deploy to Rafah within 60 days",
+          "url": "https://www.timesofisrael.com/chief-of-international-gaza-force-says-500-troops-to-deploy-to-rafah-within-60-days/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Gaza stabilization force to deploy 500 troops in 60 days, commander says",
+          "url": "https://english.news.cn/20261203/154f15e2a213402cbf53cd5322a63cab/c.html",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting (state news agency)"
+        },
+        {
+          "publisher": "UN News",
+          "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+          "url": "https://news.un.org/en/story/2026/12/1168928",
+          "publishedAt": "2026-12-03",
+          "kind": "Primary (UN)"
+        },
+        {
+          "publisher": "The National",
+          "title": "Five-year-old drowns and 22,500 tents damaged in Gaza floods",
+          "url": "https://thenationalnews.com/news/mena/2026/12/03/five-year-old-drowns-and-22500-tents-damaged-in-gaza-floods",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "gaza-humanitarian",
+      "threadTitle": "Gaza's humanitarian situation",
+      "threadSummary": "Living conditions, aid access and reconstruction in Gaza after the war."
+    },
+    {
+      "id": "sarov-nuclear-centre-fire",
+      "section": "more",
+      "title": "Five workers are killed in a fire at Russia’s main nuclear weapons research centre in Sarov",
+      "category": "Accident",
+      "region": "Europe · Russia",
+      "regions": [
+        "europe"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-03 / 2026-12-04",
+      "whatChanged": "Russia’s emergencies ministry said five employees died in an incident at the Federal Nuclear Centre in the closed city of Sarov.",
+      "body": "Officials described an abnormal situation at an industrial site with non-nuclear production, where a fire broke out and was quickly put out. They said no nuclear materials were stored in the area and radiation levels were normal. A government commission is investigating the cause. Officials did not link the incident to Ukrainian drone strikes elsewhere in the Nizhny Novgorod region the same night.",
+      "sources": [
+        {
+          "publisher": "Reuters (via Business Standard)",
+          "title": "Emergency at Russia’s main nuclear research centre leaves 5 dead",
+          "url": "https://business-standard.com/amp/world-news/emergency-at-russia-s-main-nuclear-research-centre-leaves-5-dead-126120400650_1.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "ABC News (Australia)",
+          "title": "Five dead in emergency incident at Russian nuclear research centre, authorities say",
+          "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Russian media say accidental gunpowder detonation at nuclear research facility caused fire, killing 5 people",
+          "url": "https://www.cbsnews.com/news/russia-sarov-nuclear-facility-fire-five-deaths/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "russia-nuclear-complex",
+      "threadTitle": "Russia’s nuclear complex",
+      "threadSummary": "Incidents and developments at the facilities of Russia’s civilian and military nuclear industry."
+    },
+    {
+      "id": "minnesota-recount-johnson",
+      "section": "more",
+      "title": "A recount confirms Democrat Jake Johnson’s win in Minnesota’s 1st district, settling the last undecided race of November’s election",
+      "category": "Elections",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-03",
+      "whatChanged": "A hand recount of more than 325,000 ballots kept Johnson ahead of Republican Representative Brad Finstad, by 317 votes.",
+      "body": "Johnson finished with 163,154 votes to Finstad’s 162,837, down from a certified lead of 324. CBS projects Democrats will hold 260 House seats to Republicans’ 173 in January; two Louisiana seats go to runoffs on December 12. The state canvassing board meets to certify the result on Tuesday, December 8.",
+      "sources": [
+        {
+          "publisher": "KSTP",
+          "title": "Recount confirms Jake Johnson as the winner of Minnesota’s 1st Congressional District",
+          "url": "https://kstp.com/kstp-news/top-news/recount-confirms-jake-johnson-as-the-winner-of-minnesotas-1st-congressional-district/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "CBS Minnesota",
+          "title": "After recount, Democrat Jake Johnson flips Minnesota House seat in major upset",
+          "url": "https://www.cbsnews.com/minnesota/news/jake-johnson-democrat-first-congressional-district/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "VOZ",
+          "title": "Democrat Jake Johnson takes the House seat for Minnesota's 1st District away from the Republicans and warns: 'If we don't deliver, we're going home.'",
+          "url": "https://voz.us/en/politics/261204/1001141/democrat-jake-johnson-takes-the-house-seat-for-minnesota-s-1st-district-away-from-the-repu.html",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "us-midterms-2026",
+      "threadTitle": "The 2026 US midterms",
+      "threadSummary": "The November 2026 US congressional elections and their aftermath."
+    },
+    {
+      "id": "chutkan-blocks-triumphal-arch",
+      "section": "more",
+      "title": "A federal judge extends the block on Trump’s 250-foot triumphal arch near the Lincoln Memorial",
+      "category": "Courts",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-03",
+      "whatChanged": "Judge Tanya Chutkan replaced her temporary order with preliminary injunctions, finding challengers likely to show that no law authorises the arch.",
+      "body": "The suits were brought by Vietnam veterans and an architectural historian, by Washington, DC, and Virginia, and joined by members of the Kennedy family, whose relatives are buried at Arlington. Chutkan rejected the argument that a 1925 law allowed the structure on Memorial Circle. A separate injunction from a Virginia judge is under appeal, and the White House said courts should not be used to politicise the project.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Judge extends block on Trump’s triumphal arch, siding with veterans and Kennedy family",
+          "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "CNN (via KIFI Local News 8)",
+          "title": "Federal judge extends block on Trump’s proposed triumphal arch",
+          "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/04/federal-judge-extends-block-on-trumps-proposed-triumphal-arch/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "trump-triumphal-arch",
+      "threadTitle": "Trump’s triumphal arch",
+      "threadSummary": "The legal fight over a 250-foot arch the Trump administration plans to build in Washington for the country’s 250th anniversary."
+    },
+    {
+      "id": "sudan-nyala-un-guesthouse-strike",
+      "section": "more",
+      "title": "A drone strikes a guesthouse for UN and aid staff in Sudan’s Nyala",
+      "category": "Humanitarian",
+      "region": "Africa · Sudan",
+      "regions": [
+        "africa"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "whatChanged": "A suspected drone hit a humanitarian guesthouse in the paramilitary-held city while UN and aid workers, including a senior UN official, were inside.",
+      "body": "UN Secretary-General António Guterres condemned the attack. The UN said everyone escaped unharmed, while a UN source told AFP several people were hurt. A source in the Rapid Support Forces blamed the army, which did not comment, and a witness said the offices of the charity CARE were also hit.",
+      "sources": [
+        {
+          "publisher": "UN News",
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+          "url": "https://news.un.org/en/story/2026/12/1168923",
+          "publishedAt": "2026-12-03",
+          "kind": "Primary (UN)"
+        },
+        {
+          "publisher": "AFP (via Arab News)",
+          "title": "UN chief condemns attack on aid worker residence in Sudan",
+          "url": "https://www.arabnews.com/middle-east/sudan-drone-strike-on-un-aid-worker-residence-wounds-several-3015047",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "sudan-war-humanitarian-crisis",
+      "threadTitle": "Sudan’s war and humanitarian crisis",
+      "threadSummary": "The war between Sudan’s army and the Rapid Support Forces and the humanitarian emergency it has caused."
+    },
+    {
+      "id": "drc-frn-sange-fighting",
+      "section": "more",
+      "title": "Fighting resumes north of Uvira as Congo’s army says it has held rebels back from Sange for three days",
+      "category": "Conflict",
+      "region": "Africa · DR Congo",
+      "regions": [
+        "africa"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "whatChanged": "After a one-day lull, army and allied militia forces clashed with the Kabila-led rebels on the Ruzizi plain, and the rebels have not advanced further toward Uvira.",
+      "body": "Local media reported fighting near Mutarule, about 10 kilometres north of Sange, and around Lemera and Mulenge. A rebel spokesman accused the army of shelling Bwegera on Thursday, and a civil society group confirmed a child was killed there. Food prices in Uvira have risen sharply, Radio Okapi reported, as thousands of displaced people gather near the town and the Burundian border.",
+      "sources": [
+        {
+          "publisher": "Radio Okapi",
+          "title": "Reprise des combats entre FARDC et FRN/M23 dans la plaine de la Ruzizi à Uvira",
+          "url": "https://radiookapi.net/2026/12/02/actualite/securite/reprise-des-combats-entre-fardc-et-frnm23-dans-la-plaine-de-la-ruzizi",
+          "publishedAt": "2026-12-02",
+          "kind": "Reporting (in French)"
+        },
+        {
+          "publisher": "Reporter.cd",
+          "title": "Uvira : depuis trois jours, les FARDC font échec aux tentatives d’avancée du FRN vers Sange",
+          "url": "https://www.reporter.cd/uvira-depuis-trois-jours-les-fardc-font-echec-aux-tentatives-davancee-du-frn-vers-sange/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting (in French)"
+        },
+        {
+          "publisher": "AFREEQUE",
+          "title": "Le FRN accuse l’armée congolaise d’avoir bombardé Bwegera",
+          "url": "https://afreeque.com/fr/news/le-frn-accuse-l-armee-congolaise-d-avoir-bombarde-bwegera",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting (aggregator, in French)"
+        },
+        {
+          "publisher": "Radio Okapi",
+          "title": "Combats FARDC-FRN : les prix galopent sur le marché d’Uvira",
+          "url": "https://www.radiookapi.net/2026/12/03/actualite/securite/combats-fardc-frn-les-prix-galopent-sur-le-marche-duvira",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting (in French)"
+        }
+      ],
+      "threadId": "drc-conflict",
+      "threadTitle": "Congo’s eastern war",
+      "threadSummary": "The war in eastern DR Congo between the government and rebel forces."
+    },
+    {
+      "id": "nvidia-huang-senate-hearing",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "Jensen Huang tells senators he believes systems with Nvidia chips are being smuggled, in a hearing that drew anger from both parties",
+      "category": "AI chips",
+      "region": "North America · United States",
+      "regions": [],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-03",
+      "body": "In his first public testimony since the scandal over his relationship with a former executive of Megaspeed, a company at the centre of questions about chips reaching China, Nvidia’s chief executive told the Senate Banking Committee he regretfully believes computers containing Nvidia chips are being smuggled. He said Nvidia had not knowingly sold to diverters and that he does not believe Megaspeed sent chips to China. Senators of both parties accused him of evasion, and he agreed to provide Nvidia’s revenue by country. Commerce Secretary Howard Lutnick is due to testify on December 17.",
+      "whatChanged": "Huang publicly acknowledged for the first time that Nvidia hardware is being smuggled, after earlier telling Bloomberg he had seen no evidence of diversion.",
+      "whyMatters": "Export controls on AI chips are Washington’s main tool for slowing China’s AI progress, and the hearing showed bipartisan doubt that Nvidia can police its own sales.",
+      "hook": "A notable admission, but the safeguards Nvidia offered, from location-checking software to new compliance officers, are self-policed and untested.",
+      "uncertainty": "Investigations into Megaspeed in the United States and Singapore are reported but not confirmed, and accounts differ on whether a motion to subpoena Lutnick was approved.",
+      "watchNext": "Lutnick’s public hearing on December 17, a decision in the coming weeks on subpoenaing Nvidia board members, and chip-export amendments to this month’s defence bill.",
+      "keyFacts": [
+        "Hearing date: December 3, 2026, before the Senate Banking Committee, lasting nearly four hours",
+        "Nvidia halted licensed Hopper data-centre chip sales to China in November; such sales were $2.4 billion last quarter",
+        "Location verification is now mandatory for non-US cloud providers, covering over 100,000 GPUs, Nvidia said on November 30",
+        "Lutnick has said he will testify publicly on December 17"
+      ],
+      "report": [
+        {
+          "heading": "What Huang said",
+          "paragraphs": [
+            "Huang said he was confident Nvidia’s direct customers were not sending chips to China but believed complete systems were being smuggled. He said Nvidia put Megaspeed on a no-sell list after it resisted inspections, while maintaining he did not think it had diverted chips. He said he had not disclosed his relationship on security clearance forms on lawyers’ advice, did not believe the former executive was a spy, and should have been more careful. He also defended a $25 million donation toward the White House ballroom and called China’s Communist Party a national security risk."
+          ]
+        },
+        {
+          "heading": "The senators",
+          "paragraphs": [
+            "The committee chairman, Republican Tim Scott, said national security had been jeopardised and ordered records preserved. Elizabeth Warren, the ranking Democrat who is expected to chair the committee from January, called it a national security and corruption scandal and said Huang should be prosecuted if crimes were found; he denied lying. Republicans John Kennedy and Bill Hagerty mocked his professed ignorance and the board’s oversight, and Pete Ricketts raised subpoenas for board members. President Trump urged that Huang be left alone if nothing significant is found."
+          ]
+        },
+        {
+          "heading": "Nvidia’s measures",
+          "paragraphs": [
+            "On November 30 Nvidia made its location-verification software mandatory for cloud providers outside the United States and named new compliance, security and intelligence executives reporting to Huang and the board. A security analyst quoted by ClearanceJobs noted that verifying a chip’s location is not the same as stopping diversion. Nvidia shares were little changed on Thursday."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-04/nvidia-huang-senate-hearing.svg",
+        "alt": "A computer chip inside an open shipping crate with a copper location pin above it, representing chip smuggling and Nvidia’s location-verification software.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+          "publishedAt": "2026-12-03",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "Reuters (via Korea Times)",
+          "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+          "url": "https://www.koreatimes.co.kr/world/20261204/nvidia-ceo-faces-ridicule-and-rebuke-from-both-parties-over-affair-scandal",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Boston Globe",
+          "title": "Jensen Huang faces bipartisan grilling over national security and affairs as Nvidia CEO repeatedly claims ignorance",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+          "publishedAt": "2026-12-03",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "Euronews",
+          "title": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
+          "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "NVIDIA",
+          "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+          "publishedAt": "2026-11-30",
+          "kind": "Company announcement"
+        },
+        {
+          "publisher": "ClearanceJobs",
+          "title": "NVIDIA Tightens Chip Controls – but Can It Police Itself?",
+          "url": "https://news.clearancejobs.com/2026/12/02/nvidia-promises-greater-export-controls/",
+          "publishedAt": "2026-12-02",
+          "kind": "Analysis"
+        },
+        {
+          "publisher": "International Finance",
+          "title": "Nvidia stops chip shipments to China as Jensen Huang faces Congressional scrutiny",
+          "url": "https://internationalfinance.com/technology/nvidia-stops-chip-shipments-to-china-as-jensen-huang-faces-congressional-scrutiny/",
+          "publishedAt": "2026-11-20",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "us-china-ai-rivalry",
+      "threadTitle": "The US–China AI rivalry",
+      "threadSummary": "Competition between the United States and China over AI chips, models and export controls."
+    },
+    {
+      "id": "deepmind-cohen-lenstra-proof",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "Google DeepMind says its AI systems proved a 42-year-old prediction in number theory, but the machine-checked proof is not yet public",
+      "category": "AI for mathematics",
+      "region": "Global",
+      "regions": [],
+      "status": "Research result",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "body": "Google DeepMind posted two papers, of 191 and 70 pages, written with the mathematician Carlo Pagano, which claim to settle cases of the Cohen-Lenstra heuristics, predictions made in 1984 about how often certain number structures occur. One claims the average size of a particular piece of these structures is exactly two, as predicted. DeepMind credits an internal Gemini 4 model and agent systems with the discovery and says the main results were checked in the proof software Lean. The papers have not been peer reviewed, and the Lean code has not been released.",
+      "whatChanged": "Google DeepMind claims its AI systems discovered, and helped formally check, a proof of a case of a 42-year-old conjecture.",
+      "whyMatters": "If outside mathematicians confirm it, this would be one of the clearest signs yet that AI systems can produce new, deep results in pure mathematics.",
+      "hook": "A company claim with an unusual promise of machine verification; until the proof code is released and checked, treat it as unconfirmed.",
+      "uncertainty": "No independent mathematician has yet assessed the work, the internal models are not public, and readers cannot check whether the formal statements match the papers until the code appears.",
+      "watchNext": "Release of the Lean proof files, which DeepMind says will come soon without giving a date, and reactions from number theorists.",
+      "keyFacts": [
+        "Two preprints, 191 and 70 pages, posted on GitHub on December 2, 2026",
+        "The Cohen-Lenstra heuristics were proposed in 1984",
+        "DeepMind says the main theorems were formalised in Lean 4 with no extra axioms",
+        "The Lean code has not yet been published"
+      ],
+      "report": [
+        {
+          "heading": "The claim",
+          "paragraphs": [
+            "Henri Cohen and Hendrik Lenstra predicted in 1984 how the class groups of number fields, which measure how far unique factorisation fails, should behave on average. DeepMind’s first paper claims to prove that, for imaginary quadratic fields, the average size of the part of the class group linked to the prime five is exactly two, matching the prediction. The second claims a bound on a related average for the prime three, which reporting says implies that a positive share of quadratic fields have class numbers divisible by three."
+          ]
+        },
+        {
+          "heading": "What the AI did",
+          "paragraphs": [
+            "According to DeepMind, an internal multi-agent system it calls Cogentic made the initial discovery and later advances, using an unreleased Gemini 4 model, and a mathematics agent worked under the guidance of Pagano, a number theorist affiliated with DeepMind and Concordia University. The company says the main theorems were formalised in Lean 4, a system that checks each logical step, without added assumptions."
+          ]
+        },
+        {
+          "heading": "The caveats",
+          "paragraphs": [
+            "The papers were posted to GitHub rather than a preprint server or journal. The repository says the Lean files will be added soon, but until they are, nobody outside DeepMind can verify the formal proof. The work covers specific cases of the heuristics, not the whole conjecture. Reporting found no comment yet from independent mathematicians."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-04/deepmind-cohen-lenstra-proof.svg",
+        "alt": "A thick stack of manuscript pages beside a dashed, closed box topped with a copper checkmark seal, representing long AI-written proofs whose machine verification has not yet been released.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "Radar Digital",
+          "title": "DeepMind says it has proven a case of the Cohen-Lenstra conjecture, but has not yet released the verification code",
+          "url": "https://www.radardigital.ai/en/articles/deepmind-gemini-4-cohen-lenstra-conjecture/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting and analysis"
+        },
+        {
+          "publisher": "Crypto Briefing",
+          "title": "Google DeepMind claims proof of Cohen-Lenstra 5-torsion conjecture using Gemini 4 models",
+          "url": "https://cryptobriefing.com/google-deepmind-cohen-lenstra-conjecture-gemini-4/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ai-and-research",
+      "threadTitle": "AI & scientific research",
+      "threadSummary": "How AI systems are being used to make discoveries in science and mathematics, and how those claims are tested."
+    },
+    {
+      "id": "tirabrutinib-cns-lymphoma-approval",
+      "section": "frontiers",
+      "field": "Medicine",
+      "title": "The FDA approves the first targeted pill for a rare lymphoma of the brain that has come back after treatment",
+      "category": "Drug approval",
+      "region": "North America · United States",
+      "regions": [],
+      "status": "Research result",
+      "eventDate": "2026-12-03",
+      "body": "The US Food and Drug Administration granted accelerated approval to tirabrutinib, sold as Velexbru by Deciphera and Ono, for adults with primary central nervous system lymphoma that has returned or resisted treatment including high-dose methotrexate. It is the first drug of its class, which blocks a protein called BTK, approved in the US for this cancer. In a single-arm trial of 47 patients, 68 percent responded, and responses lasted a median of 9.3 months. Serious infections were a notable risk.",
+      "whatChanged": "Patients in the United States whose brain lymphoma returns now have an approved daily pill, which has been used in Japan since 2020.",
+      "whyMatters": "Up to 45 percent of patients with this rare, aggressive cancer relapse and options after first treatment are limited.",
+      "hook": "A real new option for a small group of patients, approved on response rates in one small study; survival benefit is still unproven.",
+      "uncertainty": "Accelerated approval rests on tumour response, not survival, in a trial with no comparison group, and continued approval depends on a confirmatory study.",
+      "watchNext": "US launch, which the companies say is days away, and results from the randomised phase 3 trial that is now enrolling.",
+      "keyFacts": [
+        "Overall response rate: 68% in 47 patients in the FDA’s efficacy analysis",
+        "Median duration of response: 9.3 months",
+        "Grade 3 or worse serious infections in 13% of patients, fatal in 2%",
+        "Primary CNS lymphoma affects about 5 people per million each year in the US"
+      ],
+      "report": [
+        {
+          "heading": "The approval",
+          "paragraphs": [
+            "The FDA approved tirabrutinib on December 3 at a dose of 480 milligrams taken by mouth once a day, for adults whose primary central nervous system lymphoma has relapsed or not responded after at least one earlier treatment containing high-dose methotrexate. The decision rests on part A of the phase 2 PROSPECT study. The companies reported a complete response rate of 45 percent and a median of one month to respond; the FDA’s summary did not give a complete response figure."
+          ]
+        },
+        {
+          "heading": "Risks",
+          "paragraphs": [
+            "The label warns of serious infections, which reached grade 3 or worse in 13 percent of patients and were fatal in 2 percent, as well as severe skin reactions, low blood counts, bleeding, liver injury and second cancers. The drug has been approved in Japan since 2020, South Korea since 2021 and Taiwan since 2022."
+          ]
+        },
+        {
+          "heading": "What it means",
+          "paragraphs": [
+            "Primary CNS lymphoma is a rare cancer confined to the brain, spinal cord or eyes. Up to 30 percent of patients do not respond to first treatment and up to 45 percent relapse, so a further option matters. But a response rate from a small study without a comparison group is a surrogate measure; whether tirabrutinib helps people live longer will depend on the global randomised trial now enrolling."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-04/tirabrutinib-cns-lymphoma-approval.svg",
+        "alt": "A copper and ice-blue capsule in front of an outline of a human brain, representing a daily pill approved for a lymphoma that starts in the brain.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "OncLive",
+          "title": "FDA Approves Tirabrutinib for PCNSL",
+          "url": "https://www.onclive.com/view/fda-approves-tirabrutinib-for-pcnsl",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Oncology Nursing News",
+          "title": "FDA Grants Accelerated Approval to Tirabrutinib in Previously Treated PCNSL",
+          "url": "https://www.oncnursingnews.com/view/fda-grants-accelerated-approval-to-tirabrutinib-in-previously-treated-pcnsl",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Deciphera and Ono Pharmaceutical (via BioSpace)",
+          "title": "U.S. FDA Approves Deciphera and Ono Pharma’s VELEXBRU (tirabrutinib) for the Treatment of Primary Central Nervous System Lymphoma (PCNSL)",
+          "url": "https://www.biospace.com/press-releases/u-s-fda-approves-deciphera-and-ono-pharmas-velexbru-tirabrutinib-for-the-treatment-of-primary-central-nervous-system-lymphoma-pcnsl",
+          "publishedAt": "2026-12-03",
+          "kind": "Company announcement"
+        }
+      ],
+      "threadId": "blood-cancer-treatment",
+      "threadTitle": "Treating blood cancers",
+      "threadSummary": "New treatments and approvals for leukaemias, lymphomas and other blood cancers."
+    },
+    {
+      "id": "bennu-phosphoesters",
+      "section": "frontiers",
+      "field": "Space",
+      "title": "Grains from asteroid Bennu contain phosphorus bonds of the kind used by DNA, formed without life",
+      "category": "Planetary science",
+      "region": "Global",
+      "regions": [],
+      "status": "Research result",
+      "eventDate": "2026-12-02 / 2026-12-03",
+      "body": "A team led by Yuta Hirakawa reports in Nature that samples from asteroid Bennu, brought back by NASA’s OSIRIS-REx mission, contain methyl and ethyl phosphate, simple molecules with the carbon, oxygen and phosphorus bond that DNA and the energy carrier ATP depend on. The amounts are tiny, billionths of a gram per gram of rock. Grains richer in minerals left by evaporating water held more, and laboratory tests showed drying and heating phosphate with methanol can make such molecules, suggesting they formed on Bennu’s parent body.",
+      "whatChanged": "Phosphoesters made without life have been identified in pristine asteroid material collected in space, rather than in meteorites exposed to Earth.",
+      "whyMatters": "Phosphorus bonds are among the hardest building blocks of life to explain, and finding them made without biology in pristine asteroid rock supports the idea that such chemistry was widespread in the early solar system.",
+      "hook": "A peer-reviewed result on genuinely pristine material, but it concerns the simplest molecules of this kind, not anything close to life.",
+      "uncertainty": "The study shows a plausible mechanism, not proof that it happened on Bennu or was the only route, and amounts vary from grain to grain.",
+      "watchNext": "Further analyses of the Bennu samples; no dates have been announced.",
+      "keyFacts": [
+        "Published in Nature, volume 660, issue dated December 3, 2026",
+        "Molecules found: methyl phosphate and ethyl phosphate",
+        "Concentrations: about 30 to 200 picomoles per gram",
+        "Samples returned by NASA’s OSIRIS-REx mission"
+      ],
+      "report": [
+        {
+          "heading": "What was found",
+          "paragraphs": [
+            "Phosphoesters link phosphate to carbon through oxygen, the connection that holds together the backbone of DNA and RNA and stores energy in ATP. The researchers detected the two simplest examples in Bennu samples at roughly 30 to 200 picomoles per gram. A mottled grain rich in evaporite minerals, which form when salty water dries out, contained more than a mixed, ground-up sample. The rock was collected by NASA’s OSIRIS-REx spacecraft and delivered to Earth in a sealed capsule, and the work appears in the December 3 issue of Nature."
+          ]
+        },
+        {
+          "heading": "How they may have formed",
+          "paragraphs": [
+            "In laboratory experiments, drying and heating phosphate with methanol produced methyl phosphates, and adding urea raised the yield. The authors argue that evaporating brines on Bennu’s parent body could have driven the same reactions. Two researchers at France’s National Museum of Natural History who were not involved wrote in The Conversation that the mechanism is plausible and that similar chemistry could have occurred in alkaline lakes on the early Earth."
+          ]
+        },
+        {
+          "heading": "Limits",
+          "paragraphs": [
+            "Only the simplest phosphoesters were found, and these molecules break down in water, so their survival depends on local conditions. The paper does not show that this route actually operated on Bennu, only that it can work. The finding concerns chemistry, not biology: the molecules formed without any living organism involved."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-04/bennu-phosphoesters.svg",
+        "alt": "A dark rocky asteroid beside a sample-return capsule and a small chain of linked atoms with a copper atom at its centre, representing phosphorus-containing molecules found in grains from asteroid Bennu.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "Nature",
+          "title": "Evidence of abiotic phosphorylation in samples from asteroid Bennu",
+          "url": "https://www.nature.com/articles/s41586-026-11329-2",
+          "publishedAt": "2026-12-03",
+          "kind": "Primary (peer-reviewed paper)"
+        },
+        {
+          "publisher": "Astrobiology.com",
+          "title": "Evidence Of Abiotic Phosphorylation In Samples From Asteroid Bennu",
+          "url": "https://astrobiology.com/2026/12/03/evidence-of-abiotic-phosphorylation-in-samples-from-asteroid-bennu/",
+          "publishedAt": "2026-12-03",
+          "kind": "Reporting (abstract and figures)"
+        },
+        {
+          "publisher": "The Conversation (via New Space Economy)",
+          "title": "Bennu asteroid samples reveal some of life’s essential chemistry, without life",
+          "url": "https://newspaceeconomy.ca/2026/12/03/bennu-asteroid-samples-reveal-some-of-lifes-essential-chemistry-without-life/",
+          "publishedAt": "2026-12-03",
+          "kind": "Independent analysis"
+        }
+      ],
+      "threadId": "asteroid-samples",
+      "threadTitle": "What asteroid samples reveal",
+      "threadSummary": "Findings from rock and dust returned to Earth by missions to asteroids such as Bennu and Ryugu."
+    },
+    {
+      "id": "ebola-deaths-pass-6100-oxfam",
+      "section": "still",
+      "title": "Confirmed Ebola deaths pass 6,100 as Oxfam says aid cuts and neglected water systems gave the outbreak a head start",
+      "category": "Public health",
+      "region": "Africa · DR Congo",
+      "regions": [
+        "africa"
+      ],
+      "status": "Still matters",
+      "eventDate": "2026-12-01 / 2026-12-03",
+      "body": "The US Centers for Disease Control and Prevention now counts 12,515 confirmed cases and 6,166 confirmed deaths in the Bundibugyo Ebola outbreak, almost all in DR Congo, with data to December 1. Congo reported 58 new confirmed cases that day, mostly in North Kivu and Ituri. An Oxfam report said neglected water and sanitation gave the virus a two-month head start, during which nearly 800 people died. A trial of an experimental vaccine has begun in Bunia, and treatment trials are under way.",
+      "whatChanged": "Confirmed deaths rose past 6,100, and Oxfam blamed funding cuts, including an 80 percent cut in US humanitarian aid to Congo in 2025, for slowing the early response.",
+      "whyMatters": "There is no approved vaccine or treatment for the Bundibugyo strain, and transmission continues in conflict areas where water, sanitation and aid are scarce.",
+      "uncertainty": "Suspected cases are temporarily excluded from the count, so the true toll is likely higher, and early vaccine results are not expected for weeks.",
+      "watchNext": "Early treatment trial results, which a Congolese researcher told Reuters could come within about three weeks, and the first data from the vaccine trial.",
+      "keyFacts": [
+        "12,515 confirmed cases and 6,166 confirmed deaths, CDC data to December 1",
+        "DR Congo: 12,484 cases and 6,162 deaths; Uganda, Kenya, Nigeria and France have also had cases",
+        "Water and sanitation funding in Congo fell from about $81 million in 2024 to $36.5 million in 2025, Oxfam said",
+        "Treatment trials aim to enrol 800 to 1,000 people each"
+      ],
+      "report": [
+        {
+          "heading": "The latest figures",
+          "paragraphs": [
+            "The CDC’s situation summary, updated on December 3, lists eight affected provinces in Congo, from Ituri and North Kivu to the Ubangi provinces in the north-west. Uganda has had 20 confirmed cases and no active cases, Kenya nine cases and two deaths, and Nigeria and France one case each. South Kivu has reported no confirmed case since May 29. On December 1 Congo recorded 58 new confirmed cases, 30 of them in North Kivu and 27 in Ituri. Suspected cases in Congo are temporarily left out of the CDC’s totals."
+          ]
+        },
+        {
+          "heading": "Oxfam’s report",
+          "paragraphs": [
+            "Oxfam said on December 2 that poor water and sanitation let the virus spread unnoticed for about two months. Using UN figures, it said funding for these services in Congo had more than halved in a year, and it cited the deep US cut to humanitarian aid. A US health department spokesperson said Washington remains committed to fighting the outbreak."
+          ]
+        },
+        {
+          "heading": "Vaccines and treatments",
+          "paragraphs": [
+            "An efficacy trial of the ChAdOx1 Bundibugyo vaccine, developed in Oxford and made by the Serum Institute of India, has started in Bunia, the capital of Ituri. Separate trials are testing antibody and antiviral treatments, including remdesivir and obeldesivir, in up to 1,000 patients each. None of these is yet proven against this strain."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "US Centers for Disease Control and Prevention",
+          "title": "Ebola Outbreak: Current Situation",
+          "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+          "publishedAt": "2026-12-03 (data to December 1)",
+          "kind": "Primary (official data)"
+        },
+        {
+          "publisher": "Reuters (via TimesLIVE)",
+          "title": "Aids cuts, neglected water systems worsened DRC’s Ebola crisis, says Oxfam",
+          "url": "https://www.timeslive.co.za/news/africa/2026-12-02-aids-cuts-neglected-water-systems-worsened-drcs-ebola-crisis-says-oxfam/",
+          "publishedAt": "2026-12-02",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "CIDRAP",
+          "title": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing",
+          "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+          "publishedAt": "undated (about 2026-12-01)",
+          "kind": "Specialist reporting"
+        },
+        {
+          "publisher": "Outbreak News Today",
+          "title": "Ebola outbreak update as of December 1",
+          "url": "https://outbreaknewstoday.substack.com/p/ebola-outbreak-update-as-of-december",
+          "publishedAt": "2026-12-03",
+          "kind": "Newsletter"
+        }
+      ],
+      "threadId": "ebola-east-africa",
+      "threadTitle": "Ebola outbreak in Africa",
+      "threadSummary": "The Bundibugyo Ebola outbreak centred on DR Congo and the response to it."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Israel’s deadline",
+      "text": "Gadi Eisenkot’s mandate to form a government runs out on Sunday, December 6, unless President Herzog grants an extension of up to 14 days, to December 20."
+    },
+    {
+      "title": "Money and rates in Washington",
+      "text": "Senate leaders want funding bill text out this weekend for a vote early next week before money runs out on Friday, December 11; the Federal Reserve announces its rate decision on Wednesday, December 9."
+    },
+    {
+      "title": "A repair truce at Zaporizhzhia",
+      "text": "Russia proposed a local ceasefire from Saturday, December 5, to repair the last power line to the occupied nuclear plant, which is running on diesel generators; Ukraine has not agreed."
+    }
+  ],
+  "regions": {
+    "north-america": {
+      "summary": "US agencies urged a rapid encryption upgrade over AI discoveries, Nvidia’s chief faced a Senate grilling, and Congress worked toward a funding deal before December 11.",
+      "briefs": [
+        {
+          "title": "Transportation secretary blames a contractor for the November air traffic outage",
+          "text": "Sean Duffy told a Senate subcommittee that a router installed by L3Harris in Arkansas was not configured correctly and that the company’s monitoring was wholly insufficient, and said it had refused to hand over logs. He acknowledged that oversight should have been far better. The November 13 failure caused a four-hour nationwide ground stop and about 20,000 cancellations.",
+          "eventDate": "2026-12-02",
+          "sources": [
+            {
+              "publisher": "Yahoo News",
+              "title": "Transportation Secretary Duffy blames contractor for FAA outage that grounded thousands of flights, acknowledges oversight failures",
+              "url": "https://www.yahoo.com/news/us/article/transportation-secretary-duffy-blames-contractor-for-faa-outage-that-grounded-thousands-of-flights-acknowledges-oversight-failures-165101262.html",
+              "publishedAt": "2026-12-02",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Carney concedes Canada will miss its 2030 climate target",
+          "text": "Prime Minister Mark Carney said Canada is on track to cut emissions by about a quarter from 2005 levels by 2030, short of its 40 to 45 percent pledge, as he launched a plan built around electrification, heat-pump and electric-car rebates, and a 75 percent cut in oil and gas methane. Environmental groups called it a smokescreen; consultation runs until January 15.",
+          "eventDate": "2026-12-03",
+          "sources": [
+            {
+              "publisher": "The Canadian Press (via Global News)",
+              "title": "Canada ‘on track’ to cut emissions but won’t reach climate goals: Carney",
+              "url": "https://globalnews.ca/news/12177408/canada-climate-target/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "Prime Minister of Canada",
+              "title": "Prime Minister Carney launches Net-Zero Action Agenda to cut emissions and build a stronger economy",
+              "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/03/prime-minister-carney-launches-net-zero-action-agenda-cut-emissions",
+              "publishedAt": "2026-12-03",
+              "kind": "Primary (government)"
+            }
+          ]
+        }
+      ]
+    },
+    "latin-america": {
+      "summary": "Haitian and Salvadoran forces took a coast guard base from gangs, and Venezuela signed an oil contract with a US company.",
+      "briefs": [
+        {
+          "title": "Haitian and Salvadoran forces secure a coast guard base held by gangs",
+          "text": "Haitian police and a government task force, backed by Salvadoran troops and drone strikes by a private contractor, launched a sea operation in Carrefour and secured a power facility and the Admiral Killick coast guard base, which gangs had controlled for more than two years. Haiti’s army also retook the National Penitentiary, Reuters reported.",
+          "eventDate": "2026-12-02 / 2026-12-03",
+          "sources": [
+            {
+              "publisher": "Reuters (via WHTC)",
+              "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs",
+              "url": "https://whtc.com/2026/12/03/salvadoran-troops-in-haiti-secure-strategic-facilities-from-gangs/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Venezuela signs an Orinoco oil contract with Continental Resources",
+          "text": "The state oil company PDVSA gave the Oklahoma producer full operating control of the Ayacucho 2 block, and the power utility signed agreements with MasTec on the electricity grid. Interim President Delcy Rodríguez valued the oil deal at 6.4 billion dollars; its terms were not published.",
+          "eventDate": "2026-12-02",
+          "sources": [
+            {
+              "publisher": "teleSUR English",
+              "title": "Venezuela Signs Orinoco Oil Contract, Power Grid Deals With U.S. Firms",
+              "url": "https://www.telesurenglish.net/venezuela-oil-power-grid-deals-us-firms/",
+              "publishedAt": "2026-12-02",
+              "kind": "Reporting (state-aligned)"
+            },
+            {
+              "publisher": "Wisevoter",
+              "title": "Venezuela Signs $6.4B Oil Deal With Continental",
+              "url": "https://wisevoter.com/world/2026/12/04/venezuela-continental-resources-ayacucho-2-oil-contract",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    },
+    "europe": {
+      "summary": "Russia summoned British and French envoys over a disputed transcript, five died at its main nuclear weapons centre, and Europe argued over industrial policy.",
+      "briefs": [
+        {
+          "title": "German job vacancies fall below a million for the first time since 2020",
+          "text": "The IAB labour institute counted 952,100 open positions in the third quarter, down about 7 percent on the quarter and 8 percent on the year. A researcher said employers remain cautious and that better economic signals take time to reach the jobs market.",
+          "eventDate": "2026-12-03",
+          "sources": [
+            {
+              "publisher": "Anadolu (via UA.News)",
+              "title": "German job vacancies fall below 1 million for first time since 2020",
+              "url": "https://ua.news/en/dovkolo-svitu/kilkist-vakansii-u-nimechchini-vpala-nizhche-1-mln-upershe-z-2020-roku-anadolu-agency",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "Dow Jones (via MarketScreener)",
+              "title": "IAB: Zahl offener Stellen in Deutschland sinkt im 3Q unter 1 Million",
+              "url": "https://de.marketscreener.com/boerse-nachrichten/iab-zahl-offener-stellen-in-deutschland-sinkt-im-3q-unter-1-million-ce7851dddb8bfe2d",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting (in German)"
+            }
+          ]
+        },
+        {
+          "title": "EU governments remain split over “Made in Europe” rules",
+          "text": "Industry ministers failed to agree on how strict local-content rules should be, with France opposing the inclusion of Japanese and South Korean components. Renault warned that more than 30 percent of output of three European-built electric models could lose subsidy eligibility from 2028. The Irish presidency wants a decision by December 9.",
+          "eventDate": "2026-12-02 / 2026-12-03",
+          "sources": [
+            {
+              "publisher": "RTÉ (Reuters)",
+              "title": "EU states disagree over ‘Made in Europe’ plans",
+              "url": "https://www.rte.ie/news/business/2026/1203/1601584-eu-europe-manufacturing/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "Reuters (via Euronext Live)",
+              "title": "Renault calls for ‘Made in Europe’ flexibility to accommodate EVs",
+              "url": "https://live.euronext.com/en/financial-news/renault-calls-made-europe-flexibility-accommodate-evs",
+              "publishedAt": "2026-12-02",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "About 40 countries meet in Paris on Russia’s shadow fleet",
+          "text": "France and Britain hosted foreign and defence ministers to tighten sanctions on tankers carrying Russian oil, close loopholes and stop false flagging. Britain and the EU have already sanctioned more than 600 vessels, and Britain’s foreign secretary said more would follow.",
+          "eventDate": "2026-12-04",
+          "sources": [
+            {
+              "publisher": "AFP (via Malay Mail)",
+              "title": "France, UK lead talks to squeeze Russia’s ‘shadow fleet’",
+              "url": "https://www.malaymail.com/news/world/2026/12/04/france-uk-lead-talks-to-squeeze-russias-shadow-fleet/245984",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    },
+    "africa": {
+      "summary": "Confirmed Ebola deaths passed 6,100, fighting resumed north of Uvira in eastern Congo, and a drone hit an aid guesthouse in Sudan.",
+      "briefs": [
+        {
+          "title": "Ethiopia’s parliament approves an executive presidency",
+          "text": "A joint session of both chambers approved constitutional changes merging the posts of prime minister and president into a single presidency elected by parliament for up to two six-year terms, according to regional reporting. Abiy Ahmed is expected to take the post in April 2027. The full amended text has not been published.",
+          "eventDate": "2026-12-03",
+          "sources": [
+            {
+              "publisher": "KT Press",
+              "title": "Ethiopia Replaces Parliamentary System With Executive Presidency, Clearing Way for Abiy Ahmed",
+              "url": "https://www.ktpress.rw/2026/12/ethiopia-replaces-parliamentary-system-with-executive-presidency-clearing-way-for-abiy-ahmed/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "The Rio Times",
+              "title": "Ethiopia Approves Presidency for Abiy Ahmed",
+              "url": "https://www.riotimesonline.com/ethiopia-parliament-approves-presidency-abiy-constitution/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Gunmen kill dozens in Nigeria’s Niger State",
+          "text": "Attacks on three communities in Borgu district killed more than 40 people, according to Reuters, or more than 50 according to an intelligence report cited by AFP. About 200 houses were destroyed and thousands of people displaced; police did not comment.",
+          "eventDate": "2026-11-30 / 2026-12-01",
+          "sources": [
+            {
+              "publisher": "Premium Times (via allAfrica)",
+              "title": "Nigeria: Niger Governor Campaigns As Gunmen Kill Dozens",
+              "url": "https://allafrica.com/stories/202612030122.html",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    },
+    "middle-east": {
+      "summary": "Bennett’s party split as Eisenkot’s deadline neared, Houthi missiles targeted Riyadh again, and Iran claimed more tankers had hit mines.",
+      "briefs": [
+        {
+          "title": "Iraq’s prime minister vows to end weapons outside state control",
+          "text": "Ali al-Zaidi told thousands of people in Baghdad’s Tahrir Square that Iraq would not allow arms outside the state’s authority and thanked the Shia cleric Muqtada al-Sadr for backing his reforms. He has set June 30, 2027, as the deadline for bringing all weapons under state control.",
+          "eventDate": "2026-12-03",
+          "sources": [
+            {
+              "publisher": "TRT World",
+              "title": "Iraq PM vows to end chaos and bring all weapons under state control",
+              "url": "https://www.trtworld.com/article/25a7d69eac00",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "The National",
+              "title": "Iraq’s Al Zaidi and Al Sadr rally supporters for unified Baghdad prayer against corruption",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/04/iraqs-al-zaidi-and-al-sadr-rally-supporters-for-unified-baghdad-prayer-against-corruption/",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Hezbollah supporters protest in Beirut after explosives case",
+          "text": "Protesters threw fireworks and stones toward the government headquarters and blocked a highway for a second night, after the government referred 13 people to court for allegedly smuggling explosives for Hezbollah, its first such step against the group. Separately, Israeli and Lebanese military delegations are due to hold US-mediated talks by video link next week.",
+          "eventDate": "2026-12-01 / 2026-12-03",
+          "sources": [
+            {
+              "publisher": "The Times of Israel",
+              "title": "Hezbollah supporters target Lebanese troops, block highway in second night of unrest",
+              "url": "https://www.timesofisrael.com/hezbollah-supporters-target-lebanese-troops-block-highway-in-second-night-of-unrest/",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "Naharnet",
+              "title": "Lebanese and Israeli military delegations to meet via Zoom next week",
+              "url": "https://mobile.naharnet.com/stories/en/324193-lebanese-and-israeli-military-delegations-to-meet-via-zoom-next-week",
+              "publishedAt": "2026-12-03",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    },
+    "asia": {
+      "summary": "Riots in Indonesia’s Papua killed at least 62, and a Hong Kong court convicted three men of an influencer’s murder.",
+      "briefs": [
+        {
+          "title": "Ex-husband and in-laws convicted of murdering Hong Kong model Abby Choi",
+          "text": "A High Court jury found Alex Kwong, his father and his brother guilty of the 2023 killing, which arose from a property dispute, and all three were sentenced to life in prison. The judge described the killing as butchery and said the father was its driving force.",
+          "eventDate": "2026-12-04",
+          "sources": [
+            {
+              "publisher": "ABC News (Australia)",
+              "title": "Ex-husband and in-laws guilty of killing Hong Kong influencer Abby Choi",
+              "url": "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            },
+            {
+              "publisher": "AFP (via Citizen Digital)",
+              "title": "Court finds ex-husband, in-laws, guilty of Hong Kong influencer’s murder",
+              "url": "https://citizen.digital/article/court-finds-ex-husband-in-laws-guilty-of-hong-kong-influencers-murder-n395053",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Bomb kills three children on the school run in north-west Pakistan",
+          "text": "A crude bomb hit rickshaws carrying children home from school in Bannu, in Khyber Pakhtunkhwa, killing three children and injuring 17, officials said. No group claimed responsibility.",
+          "eventDate": "2026-12-02",
+          "sources": [
+            {
+              "publisher": "Reuters (via Arab News)",
+              "title": "Three children killed in blast in Pakistan, authorities say",
+              "url": "https://www.arabnews.com/world/three-children-killed-in-blast-in-pakistan-authorities-say-3014911",
+              "publishedAt": "2026-12-02",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    },
+    "oceania": {
+      "summary": "Sydney faced the first major heatwave of the bushfire season.",
+      "briefs": [
+        {
+          "title": "Sydney swelters in the first major heatwave of the bushfire season",
+          "text": "Sydney was forecast to reach 39 degrees Celsius on Friday, with western suburbs above 40, and total fire bans were declared for Greater Sydney, the Central Coast and the Blue Mountains. Cooler weather is expected from Saturday, and the weather bureau has warned that a strong El Niño could develop.",
+          "eventDate": "2026-12-04",
+          "sources": [
+            {
+              "publisher": "Reuters (via Yahoo News)",
+              "title": "Sydney swelters as Australia’s first major bushfire-season heatwave takes hold",
+              "url": "https://www.yahoo.com/news/articles/sydney-swelters-australias-first-major-010309515.html",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

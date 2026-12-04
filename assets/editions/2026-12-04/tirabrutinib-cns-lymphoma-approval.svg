@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A copper and ice-blue capsule in front of the outline of a human brain, representing a daily pill approved for a lymphoma of the brain">
+<rect width="800" height="500" fill="#09131d"/>
+<path d="M260 300 C190 300 170 230 205 190 C190 130 250 90 300 110 C320 60 400 55 430 95 C480 60 560 85 565 140 C625 150 640 230 590 265 C600 320 540 350 500 330 C470 370 400 370 380 335 C340 360 280 345 260 300 Z" fill="#0f2130" stroke="#7fa6c4" stroke-width="7" stroke-linejoin="round"/>
+<g fill="none" stroke="#5d7387" stroke-width="5" stroke-linecap="round">
+<path d="M300 150 C340 170 330 210 370 220"/><path d="M430 110 C420 160 460 180 450 230"/><path d="M520 160 C490 190 530 230 500 270"/><path d="M250 240 C290 230 310 270 350 265"/>
+</g>
+<circle cx="455" cy="215" r="34" fill="#b87333" opacity="0.35"/>
+<g transform="rotate(-30 430 380)">
+<rect x="330" y="350" width="200" height="64" rx="32" fill="#a9c7de" stroke="#f0c49a" stroke-width="4"/>
+<path d="M430 350 h68 a32 32 0 0 1 0 64 h-68 Z" fill="#b87333"/>
+</g>
+</svg>

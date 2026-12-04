@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A computer chip half-hidden inside an open shipping crate, with a copper location pin hovering above it">
+<rect width="800" height="500" fill="#09131d"/>
+<path d="M230 250 L400 190 L570 250 L570 410 L400 470 L230 410 Z" fill="#0f2130" stroke="#5d7387" stroke-width="6" stroke-linejoin="round"/>
+<path d="M230 250 L400 310 L570 250 M400 310 V470" fill="none" stroke="#5d7387" stroke-width="6" stroke-linejoin="round"/>
+<path d="M230 250 L170 200 L340 140 L400 190" fill="#132a3c" stroke="#5d7387" stroke-width="6" stroke-linejoin="round"/>
+<g transform="translate(400 255) skewY(-19) skewX(0)">
+<rect x="-80" y="-40" width="160" height="80" fill="#1b3a52" stroke="#a9c7de" stroke-width="5"/>
+<rect x="-45" y="-22" width="90" height="44" fill="#0f2130" stroke="#7fa6c4" stroke-width="4"/>
+</g>
+<g stroke="#a9c7de" stroke-width="5" stroke-linecap="round">
+<path d="M345 220 v-22 M375 210 v-22 M405 200 v-22 M435 190 v-22"/>
+</g>
+<path d="M400 40 C350 40 325 75 325 105 C325 150 400 200 400 200 C400 200 475 150 475 105 C475 75 450 40 400 40 Z" fill="#b87333" stroke="#f0c49a" stroke-width="5"/>
+<circle cx="400" cy="102" r="24" fill="#09131d"/>
+</svg>

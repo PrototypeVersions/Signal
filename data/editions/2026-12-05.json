@@ -1,0 +1,1591 @@
+{
+ "date": "2026-12-05",
+ "number": 46,
+ "cutoff": "2026-12-05T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "A US fighter jet went down near the Strait of Hormuz as Iran claimed more mine strikes, and Russian strikes killed four in Ukraine as a repair truce began at Zaporizhzhia. Militants took hostages at a Pakistani mine, and Hezbollah supporters clashed with Lebanese forces.",
+ "leadStoryId": "hormuz-f16-down-tankers-riyadh",
+ "stories": [
+  {
+   "id": "hormuz-f16-down-tankers-riyadh",
+   "section": "world",
+   "title": "A US F-16 goes down near the Strait of Hormuz and its pilot is rescued, as Iran claims more mine strikes and the Houthis target Riyadh again",
+   "category": "Conflict",
+   "region": "Middle East · Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "A US F-16 fighter went down near the Strait of Hormuz on Friday. The pilot ejected off Oman and was picked up by an uncrewed US boat, and US Central Command is investigating. Iranian outlets said an Iranian air-defence unit shot it down, while Iran’s military separately claimed another US jet hit it by mistake. Iran’s Revolutionary Guards said three more tankers struck mines, a claim no one has verified. Early on Saturday Saudi Arabia intercepted a Houthi ballistic missile aimed at Riyadh, the third night running. Oil prices fell.",
+   "whatChanged": "The United States lost a fighter jet in the Hormuz area for a reason not yet established, while attacks on shipping and on the Saudi capital continued for another night.",
+   "whyMatters": "Whatever the cause, the loss of a jet raises the stakes of the US naval blockade of Iran, which Congress is fighting over as it tries to pass government funding before December 11.",
+   "uncertainty": "The cause of the crash is unknown, and Iran has offered two contradictory accounts. Iran has not named the ships it says hit mines, and there is no independent confirmation of those strikes.",
+   "watchNext": "Central Command’s findings on the crash, and whether talks between Iran and the United States that Pakistan has offered to host in Islamabad take shape.",
+   "keyFacts": [
+    "The pilot ejected off Oman and was recovered by an uncrewed Saronic Corsair boat",
+    "Brent crude settled at $91.63 and US crude at $83.15 on December 4, both down about 1.4%",
+    "Central Command says a US aircraft destroyed a second Iranian mine-laying sea drone on December 3",
+    "Saudi Arabia says it destroyed a Houthi ballistic missile heading for the Riyadh region early on December 5",
+    "Central Command says more than 4,000 ships carrying 2 billion barrels have crossed under US protection"
+   ],
+   "report": [
+    {
+     "heading": "The crash",
+     "paragraphs": [
+      "Fox News reported that the F-16 went down near the strait on Friday and that its pilot ejected off the coast of Oman, where an uncrewed Saronic Corsair boat picked him up. Speaking at the Reagan Library, President Donald Trump said the jet might have been hit or might have had a mechanical problem, and that the pilot was in good shape.",
+      "Iranian accounts conflict. The Mehr news agency said Iran’s 15 Khordad air-defence system brought the jet down; a spokesman for Iran’s Khatam al-Anbiya military headquarters later said a second US F-16 had hit it by mistake. Iran International, citing the Washington Post, reported that Pentagon officials see an Iranian surface-to-air missile as the likely cause. None of these accounts has been confirmed."
+     ]
+    },
+    {
+     "heading": "Mines and shipping",
+     "paragraphs": [
+      "Iranian state television, quoting the Revolutionary Guards navy, said three tankers struck mines overnight into Friday, two north of Khasab in Oman and one off the Musandam peninsula, and that two other ships turned back. AP noted that no vessels were named. Central Command said a US aircraft destroyed a second mine-laying sea drone launched from Iran’s central coast on December 3, and that the main shipping routes were clear of mines.",
+      "Iran International reported tankers struck east of the Emirati port of Fujairah on Friday and again on Saturday. Gulf News said India confirmed that all 33 Indian crew of the tanker Desh Viraat were safe after an unknown projectile hit it; it is not clear whether this was one of the same ships."
+     ]
+    },
+    {
+     "heading": "Riyadh and the markets",
+     "paragraphs": [
+      "Saudi Arabia said it intercepted a Houthi cruise missile over the Riyadh region early on Friday and a ballistic missile early on Saturday, after civil-defence alerts. Gulf News said debris from Thursday’s interception injured four people at an office tower. Oil fell on Friday, which traders linked to a weak US jobs report and rising US crude stocks; the analytics firm Vortexa put Gulf loadings above 80% of pre-war levels."
+     ]
+    },
+    {
+     "heading": "Diplomacy",
+     "paragraphs": [
+      "Pakistan has invited Iran and the United States to talks in Islamabad, and President Masoud Pezeshkian welcomed the offer, according to Iran International. Oman’s foreign minister delivered a letter from Sultan Haitham to Pezeshkian. Trump said on Thursday that he would strike Iran again without a lasting deal."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Hormuz and Riyadh",
+    "bounds": [
+     44,
+     21,
+     61,
+     31
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784",
+     "682"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.5,
+      "lat": 27.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.8,
+      "lat": 24.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf with Iran, Oman, the United Arab Emirates and Saudi Arabia highlighted, and markers at Khasab near the Strait of Hormuz, the port of Fujairah, and Riyadh, where a Houthi missile was intercepted.",
+    "caption": "The Gulf and the Strait of Hormuz · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Khasab",
+     "lon": 56.25,
+     "lat": 26.18
+    },
+    {
+     "label": "Fujairah",
+     "lon": 56.33,
+     "lat": 25.12
+    },
+    {
+     "label": "Riyadh",
+     "lon": 46.72,
+     "lat": 24.71
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "title": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+     "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP (via Spectrum News)",
+     "title": "Iran says 3 tankers struck mines in Strait of Hormuz",
+     "url": "https://spectrumlocalnews.com/us/snplus/international/2026/12/04/tankers-struck-mines-strait-of-hormuz",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
+     "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East War: US fighter jet crashes near Iran, Riyadh targeted for third straight night",
+     "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (live page)"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Live - US rescues F-16 pilot off Oman, Trump warns Iran of strikes without lasting deal",
+     "url": "https://www.iranintl.com/en/liveblog/202612052272",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (opposition-aligned outlet, live page)"
+    },
+    {
+     "publisher": "Reuters (via KFGO)",
+     "title": "Saudi Arabia says it destroyed ballistic missile launched by Yemen’s Houthis towards Riyadh region",
+     "url": "https://kfgo.com/2026/12/04/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "EnergyNow",
+     "title": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63",
+     "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+  },
+  {
+   "id": "kaniv-strikes-zaporizhzhia-repair-truce",
+   "section": "world",
+   "title": "Russian missiles and drones kill four in Ukraine and close a dam crossing on the Dnipro, as a repair truce begins at the Zaporizhzhia nuclear plant",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "Russia attacked Ukraine overnight with 123 drones, 25 cruise missiles and ballistic missiles, President Volodymyr Zelensky said, killing four people in Kyiv and in the town of Kaniv, where the dam carrying the only road across the Dnipro was closed. He said all the cruise missiles were shot down but ballistic missiles got through, and renewed his appeal for Patriot interceptors. On Saturday the UN nuclear watchdog said a local ceasefire had taken effect at the occupied Zaporizhzhia plant so crews could repair a power line. The plant has relied on diesel generators since November 25.",
+   "whatChanged": "A truce brokered by the International Atomic Energy Agency began so the nuclear plant can be reconnected to the grid, even as Russia carried out another large overnight attack.",
+   "whyMatters": "Europe’s largest nuclear plant has been cut off from outside power for ten days and depends on backup generators to keep its reactors cool, while Ukraine says it is short of interceptors against ballistic missiles.",
+   "uncertainty": "The death toll rose through the morning, from two to four. The length of the repair truce has not been announced, Ukraine has not been quoted on it, and no outcome has been reported from Friday’s White House meeting with European security advisers.",
+   "watchNext": "Whether the Ferosplavna-1 line is restored while the truce holds, and a US Senate procedural vote on Monday, December 7, on the House-passed Ukraine Support Act, which senators plan to use to carry stopgap funding.",
+   "keyFacts": [
+    "Zelensky said Russia launched 123 drones and 25 cruise missiles, plus ballistic missiles, overnight into December 5",
+    "Four people were killed in Kyiv and Kaniv, according to Zelensky",
+    "The Zaporizhzhia plant lost all outside power on November 25, its 28th such loss in the war",
+    "It is the ninth local ceasefire the IAEA has brokered for repairs at the plant",
+    "A 100-tonne diesel delivery on December 1 gave the plant more than 10 days of fuel"
+   ],
+   "report": [
+    {
+     "heading": "The overnight attack",
+     "paragraphs": [
+      "AP’s early count, from Kyiv’s emergency services and Mayor Vitali Klitschko, was two dead and at least 17 wounded in the capital, where six private houses in the Dniprovskyi district were partly destroyed. Zelensky later put the national toll at four, in Kyiv and in Kaniv in the Cherkasy region. He credited F-16 pilots and mobile fire teams for downing the cruise missiles. Kyiv Post reported him saying that US Defence Secretary Pete Hegseth had not yet approved the transfer of 48 Patriot missiles that European partners have already paid for through a NATO purchasing scheme.",
+      "Russia’s defence ministry said it carried out a massive strike on military-industrial and transport targets in Kyiv and the Cherkasy region and on energy sites in the Odesa, Kharkiv, Volyn and Sumy regions. It said its forces downed 92 Ukrainian drones."
+     ]
+    },
+    {
+     "heading": "The nuclear plant",
+     "paragraphs": [
+      "IAEA Director General Rafael Grossi said the ceasefire allowed work to start on the Ferosplavna-1 330-kilovolt line, on the northern side of the Dnipro, with agency observers present. Three diesel generators are running. Grossi said he was increasingly concerned about the plant’s off-site power. Russian state media blamed Ukrainian strikes for the November 25 outage."
+     ]
+    },
+    {
+     "heading": "Diplomacy",
+     "paragraphs": [
+      "US envoys Steve Witkoff and Jared Kushner met the British, French and German national security advisers in Washington on Thursday, and Witkoff called it productive. Secretary of State Marco Rubio was scheduled to see them at the White House on Friday; no readout had been published by Saturday morning. Reuters reported that Rubio privately told NATO allies this week that Russia is not serious about a deal. On Friday Britain and France jointly called a purported transcript of a call between their leaders, which Moscow had cited when summoning their ambassadors, a crude piece of disinformation."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Strikes and the nuclear plant",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.2,
+      "lat": 44.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv and Kaniv, where Russian strikes killed four people, and at Enerhodar, site of the occupied Zaporizhzhia nuclear plant where a repair truce began.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Kaniv",
+     "lon": 31.46,
+     "lat": 49.75
+    },
+    {
+     "label": "Zaporizhzhia nuclear plant",
+     "mapLabel": "Nuclear plant",
+     "lon": 34.59,
+     "lat": 47.51
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Kyiv Post",
+     "title": "4 Dead in Russian Missile and Drone Strike on Kyiv and Kaniv – Zelensky",
+     "url": "https://www.kyivpost.com/post/92144",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters (via WNCY)",
+     "title": "Four killed by Russian attacks on Ukraine, Zelenskiy says",
+     "url": "https://wncy.com/2026/12/05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP (via ABC News)",
+     "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
+     "url": "https://abcnews.com/International/wireStory/russia-pummels-kyiv-ballistic-missiles-killing-2-wounding-138686127",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Ukrinform",
+     "title": "Ceasefire in effect near ZNPP to allow repairs to external power line – IAEA",
+     "url": "https://www.ukrinform.net/rubric-economy/4191985-ceasefire-in-effect-near-znpp-to-allow-repairs-to-external-power-line-iaea.html",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (state news agency)"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Localized ceasefire takes effect at Ukraine’s Zaporizhzhia nuclear plant to restore power supply",
+     "url": "https://www.aa.com.tr/en/russia-ukraine-war/localized-ceasefire-takes-effect-at-ukraines-zaporizhzhia-nuclear-plant-to-restore-power-supply/4148847",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TASS",
+     "title": "Grossi says local ceasefire takes effect near Zaporozhye Nuclear Power Plant",
+     "url": "https://tass.com/world/2230073",
+     "publishedAt": "2026-12-05",
+     "kind": "Russian state agency"
+    },
+    {
+     "publisher": "AFP (via Malay Mail)",
+     "title": "US hosts UK, French and German officials for talks on ending Ukraine war",
+     "url": "https://www.malaymail.com/news/world/2026/12/04/us-hosts-uk-french-and-german-officials-for-talks-on-ending-ukraine-war/245872",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters (via Daily Maverick)",
+     "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-04-rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Meduza",
+     "title": "France and Britain say Russia’s fake transcript of a call between Macron and Burnham marks ‘a new low for the Kremlin’",
+     "url": "https://meduza.io/en/news/2026/12/04/france-and-britain-say-russia-s-fake-transcript-of-a-call-between-macron-and-burnham-marks-a-new-low-for-the-kremlin",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+  },
+  {
+   "id": "reko-diq-mine-attack-hostages",
+   "section": "world",
+   "title": "Militants storm Pakistan’s Reko Diq mine project, killing five and holding foreign workers hostage",
+   "category": "Security",
+   "region": "Asia · Pakistan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "Militants attacked a camp at the Reko Diq copper and gold project in Balochistan’s Chagai district late on Friday. The province’s chief minister, Sarfraz Bugti, said four civilians and a security officer were killed, 14 people were wounded and three attackers died. He said forces had rescued about 950 people, but around two dozen hostages, including foreigners, were still held in one part of the camp. Australia said two of its citizens were among about 30 miners reported taken. A separatist group, the Balochistan Liberation Front, claimed the attack.",
+   "whatChanged": "Separatists struck one of Pakistan’s most important foreign-backed investments and took foreign nationals hostage.",
+   "whyMatters": "Reko Diq, half owned by the Canadian miner Barrick, is meant to be a flagship of Pakistan’s mining ambitions, and the attack tests whether the state can protect foreign investment in Balochistan.",
+   "uncertainty": "Hostage numbers differ between Pakistani officials, a military source and the Australian government; other nationalities have not been officially confirmed, and the rescue operation was still under way on Saturday.",
+   "watchNext": "The outcome of the rescue operation, and statements from Barrick and from the governments of the foreign hostages.",
+   "keyFacts": [
+    "Five killed: four civilians and one member of the security forces, officials said",
+    "About 950 people were rescued, according to Balochistan’s chief minister",
+    "Australia says at least two of its citizens are among the hostages",
+    "Barrick owns 50% of the project; Pakistani state companies and Balochistan’s government own the rest",
+    "The site is about 500 kilometres from the provincial capital, Quetta"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "According to AFP, cited by The Federal, a spokesman for the Balochistan Liberation Front said its fighters entered the site after blowing up an entrance gate, and the group released video showing hostages. Bugti told reporters that security forces had cleared most of the camp. A Pakistani military official told Reuters that only three or four people were being held, a figure far below others given, The Independent reported. The Federal said one hostage in the video said he was Australian.",
+      "Bugti blamed a group the government calls Fitna al-Hindustan, its term for militants it says India backs; India denies involvement. Prime Minister Shehbaz Sharif called the recovery of the hostages a top priority."
+     ]
+    },
+    {
+     "heading": "The mine",
+     "paragraphs": [
+      "Barrick confirmed the attack, said the safety of its people was its highest priority and said it was working closely with local authorities, but gave no details of hostages. The project, valued at about $9.1 billion by The Independent, has not yet started production. The conflict-monitoring group ACLED has counted more than 50 attacks on Balochistan’s mining sector this year, killing nearly 50 people, SBS reported, citing AFP."
+     ]
+    },
+    {
+     "heading": "Conflicting counts",
+     "paragraphs": [
+      "Early reports disagree. The Federal, citing Australia’s foreign ministry, said at least 30 people were taken; AP said about two dozen were still held after the rescue of some 950 others; TRT World said only that several people, including foreigners, were held. Officials described the operation as continuing on Saturday morning."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Reko Diq in Balochistan",
+    "bounds": [
+     58,
+     24,
+     72,
+     36
+    ],
+    "countries": [
+     "586"
+    ],
+    "labels": [
+     {
+      "label": "Arabian Sea",
+      "lon": 63.5,
+      "lat": 24.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Pakistan with markers at the Reko Diq mine project in Chagai district near the borders with Iran and Afghanistan, and at Quetta, the capital of Balochistan.",
+    "caption": "Pakistan and its neighbours · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Reko Diq",
+     "lon": 62.0,
+     "lat": 29.1
+    },
+    {
+     "label": "Quetta",
+     "lon": 67.0,
+     "lat": 30.18
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP (via WAMC/NPR)",
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "url": "https://www.wamc.org/2026-12-05/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Federal",
+     "title": "Militants take at least 30 hostage in attack on Pakistan’s Reko Diq mining project",
+     "url": "https://thefederal.com/category/international/militants-take-at-least-30-hostage-in-attack-on-pakistans-reko-diq-mining-project-265052",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (citing AFP)"
+    },
+    {
+     "publisher": "TRT World",
+     "title": "Hostage situation underway as BLA terror group attacks Reko Diq project in Pakistan’s Balochistan",
+     "url": "https://www.trtworld.com/article/24d30bab2c94",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (Turkish state broadcaster)"
+    },
+    {
+     "publisher": "The Independent (via Yahoo News)",
+     "title": "Two Australians among foreign nationals taken hostage in deadly attack on Pakistan gold mine",
+     "url": "https://sg.news.yahoo.com/two-australians-among-foreign-nationals-103215832.html",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "SBS (Korea)",
+     "title": "Armed Group Attacks Pakistan Mine, Leaves 5 Dead and Holds About 20 Hostage",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879208",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (citing Xinhua and AFP)"
+    }
+   ],
+   "threadId": "pakistan-militancy",
+   "threadTitle": "Pakistan’s fight with militants",
+   "threadSummary": "Pakistan’s military campaigns against armed groups in its north-west and Balochistan, and its accusations against Afghanistan."
+  },
+  {
+   "id": "eisenkot-rejects-netanyahu-offer",
+   "section": "world",
+   "title": "Gadi Eisenkot turns down Netanyahu’s power-sharing offer and says he will seek a government next week, as his mandate nears its end",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "Gadi Eisenkot met President Isaac Herzog on Friday for what his party called an update, two days before his 28-day mandate to form a government runs out on Sunday. He said he aims to form the broadest possible government by next week and, according to wire reports, rejected Benjamin Netanyahu’s public offer of a rotation with Eisenkot first, a freeze on the judicial overhaul and a state inquiry into the October 7 attack. Talks with the ultra-Orthodox party United Torah Judaism over military service continue, and no deal has been confirmed.",
+   "whatChanged": "Eisenkot publicly rejected a unity offer from Netanyahu and signalled that he will seek a parliamentary vote next week, with or without a broad coalition.",
+   "whyMatters": "Whether Israel gets a new government or heads toward another election now depends on the next few days, and on whether Eisenkot can win more votes for than against in the Knesset without a 61-seat majority.",
+   "uncertainty": "It is not known whether Eisenkot will ask Herzog for an extension of up to 14 days. Reported terms of a draft deal with United Torah Judaism come from a single outlet and have not been confirmed.",
+   "watchNext": "The deadline on Sunday, December 6, and whether United Torah Judaism’s rabbis approve any agreement.",
+   "keyFacts": [
+    "Eisenkot’s 28-day mandate expires on Sunday, December 6",
+    "Herzog may extend it by up to 14 days",
+    "Eisenkot’s bloc has 48 seats; Netanyahu’s outgoing coalition has 53",
+    "A new government needs more votes for than against, not an absolute majority of 61",
+    "United Torah Judaism holds seven seats"
+   ],
+   "report": [
+    {
+     "heading": "The offer",
+     "paragraphs": [
+      "Netanyahu made his proposal publicly: a rotation in which Eisenkot would serve first, a pause in the judicial overhaul and a state commission of inquiry into October 7. Eisenkot said the public version differed from what had been said privately. Netanyahu said his hand was extended for unity and warned against relying on Arab parties; World Israel News reported that he says the offer still stands. Newsmax’s wire report said Eisenkot plans to put a government to a vote next week even without a broad coalition."
+     ]
+    },
+    {
+     "heading": "The ultra-Orthodox talks",
+     "paragraphs": [
+      "i24NEWS reported on Thursday that Eisenkot’s Yashar party and United Torah Judaism had agreed terms including a Basic Law on Torah study, a target of drafting half of each ultra-Orthodox age group within a few years, a halt to arrests of yeshiva students and an exemption for men 26 and older. The outlet said Eisenkot’s legal adviser, Raz Nizri, called the arrangement absurd. NHK, as carried by NewsBeep, said the party still needs its rabbis’ approval. Some Yashar lawmakers reportedly object to relying on the Arab Joint List."
+     ]
+    },
+    {
+     "heading": "Bennett’s party and the fallback",
+     "paragraphs": [
+      "On Thursday all six of Naftali Bennett’s fellow lawmakers said they would negotiate with Eisenkot on their own after Bennett ruled out a minority government that depends on the Joint List; Bennett reportedly said privately that he would not vote against an Eisenkot government. If talks fail, Eisenkot would seek a vote on a national emergency government. If that also fails, the mandate could pass to another member, possibly Netanyahu, or parliament could dissolve, leading to an election in spring 2027."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel’s coalition talks",
+    "bounds": [
+     33.3,
+     29.3,
+     37.0,
+     33.6
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 33.9,
+      "lat": 32.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel with a marker at Jerusalem, where Gadi Eisenkot met President Isaac Herzog about his effort to form a government.",
+    "caption": "Israel · Jerusalem marked"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Newsmax (via Yahoo News)",
+     "title": "Eisenkot Rejects Netanyahu Offer, Eyes Govt. Vote Next Week",
+     "url": "https://www.yahoo.com/news/politics/articles/eisenkot-rejects-netanyahu-offer-eyes-011426660.html",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "Amid marathon coalition negotiations, Eisenkot meets with Herzog for update",
+     "url": "https://www.timesofisrael.com/liveblog_entry/amid-marathon-coalition-negotiations-eisenkot-meets-with-herzog-for-update/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "Times of Israel",
+     "title": "Eisenkot weighing asking Herzog for more time to form government -- reports",
+     "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "World Israel News",
+     "title": "Bennett’s entire party rebels against him as Eisenkot’s deadline looms",
+     "url": "https://worldisraelnews.com/bennetts-entire-party-rebels-against-him-as-eisenkots-deadline-looms/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "i24NEWS",
+     "title": "EXCLUSIVE: Eisenkot agrees with UTJ on Torah study law, 50% Haredi draft target; adviser calls it ‘absurd’",
+     "url": "https://www.i24news.tv/en/news/israel-election-s-2026/artc-exclusive-eisenkot-agrees-with-utj-on-torah-study-law-50-haredi-draft-target-adviser-calls-it-absurd",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting (single-outlet exclusive)"
+    },
+    {
+     "publisher": "NewsBeep (NHK)",
+     "title": "Israel’s Eisenkot aims to form coalition by next week",
+     "url": "https://www.newsbeep.com/835731/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (aggregated)"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel's national election and the effort to form a government afterwards."
+  },
+  {
+   "id": "lebanon-hezbollah-day-of-rage",
+   "section": "world",
+   "title": "Hezbollah supporters clash with Lebanese forces on a ‘day of rage’ over an explosives case, and the army opens talks with the group",
+   "category": "Politics and security",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-01 / 2026-12-05",
+   "body": "Hezbollah supporters blocked roads and clashed with security forces in Beirut on Friday, the fourth day of protests against a cabinet decision to send the case of 13 people accused of smuggling explosives for the group to Lebanon’s Judicial Council, whose rulings cannot be appealed. Protesters threw rocks and fireworks near government headquarters, and police fired tear gas. By evening the unrest had spread to the Bekaa valley. A senior Hezbollah official said the group would never be disarmed. On Saturday the army chief met a Hezbollah member of parliament.",
+   "whatChanged": "Protests turned into clashes and spread beyond Beirut, prompting direct talks between Lebanon’s army commander and Hezbollah.",
+   "whyMatters": "The case is one of the sharpest tests yet of the Lebanese government’s effort to assert state authority over Hezbollah, and a soldier has already died during the unrest.",
+   "uncertainty": "Counts of wounded soldiers and arrests differ between outlets, and what the army and Hezbollah discussed has not been disclosed.",
+   "watchNext": "Whether Hezbollah calls more protests, and how the government proceeds with the referral to the Judicial Council.",
+   "keyFacts": [
+    "The cabinet referred the case to the Judicial Council on December 1",
+    "About 500 kilograms of explosives were seized at the Dahr al-Baidar checkpoint on October 5, The National reports",
+    "A soldier died on the first night of protests after being hit by a car",
+    "The National reports five soldiers wounded and 13 people arrested; other outlets give lower figures"
+   ],
+   "report": [
+    {
+     "heading": "The case",
+     "paragraphs": [
+      "The dispute stems from the seizure on October 5 of about 500 kilograms of explosives, said to be destined for Hezbollah, at the Dahr al-Baidar checkpoint east of Beirut. On December 1 the cabinet referred the 13 accused to the Judicial Council, whose verdicts cannot be appealed. Counts of the toll from the week’s unrest vary: The National reported five soldiers wounded and 13 people arrested, while other reports gave three wounded and seven arrests."
+     ]
+    },
+    {
+     "heading": "Four days of protest",
+     "paragraphs": [
+      "Reuters reported that supporters gathered outside mosques across Lebanon on Friday after Hezbollah called for sit-ins, following days of protests that blocked streets in Beirut and roads near the airport. Security forces guarded the prime minister’s offices at the Grand Serail and the presidential palace. The Telegraph described clashes between Hezbollah supporters and the army. By Friday evening, The National said, protesters had blocked the highway between Rayak and Baalbek at Temnine in the Bekaa."
+     ]
+    },
+    {
+     "heading": "Hezbollah’s message",
+     "paragraphs": [
+      "Wafiq Safa, a senior Hezbollah official, said the group had entered a new phase of protest, had ended what it called strategic patience and could not be disarmed. The Telegraph reported that an Iranian delegation arrived on Thursday to mediate."
+     ]
+    },
+    {
+     "heading": "The government’s response",
+     "paragraphs": [
+      "Prime Minister Nawaf Salam has said the decision was not made under foreign pressure, and he called the soldier’s death on the first night a criminal act. On Saturday army commander General Rodolphe Haykal met Hassan Fadlallah, a Hezbollah member of parliament, The National reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Protests in Lebanon",
+    "bounds": [
+     34.6,
+     32.9,
+     37.0,
+     34.8
+    ],
+    "countries": [
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.95,
+      "lat": 34.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Lebanon with markers at Beirut, where protesters clashed with security forces, and Temnine in the Bekaa valley, where the unrest spread.",
+    "caption": "Lebanon · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Beirut",
+     "lon": 35.5,
+     "lat": 33.89
+    },
+    {
+     "label": "Temnine",
+     "lon": 35.98,
+     "lat": 33.87
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via Yahoo News)",
+     "title": "Anti-government protesters gather across Lebanon in ‘day of rage’ called by Hezbollah",
+     "url": "https://www.yahoo.com/news/world/articles/anti-government-protesters-gather-across-120313345.html",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Telegraph (via Yahoo News)",
+     "title": "Hezbollah supporters clash with army on ‘day of rage’ in Beirut",
+     "url": "https://www.yahoo.com/news/world/articles/hezbollah-supporters-clash-army-day-153832231.html",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National",
+     "title": "Security forces on Beirut’s streets after Hezbollah calls for ‘day of anger’",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/04/hezbollah-day-of-anger-lebanon-explosives-case/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National",
+     "title": "Lebanese army and Hezbollah hold talks as group’s unrest spreads east",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/05/lebanese-army-and-hezbollah-hold-talks-as-groups-unrest-spreads-east/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Times of Israel (AFP)",
+     "title": "Lebanon PM condemns ‘criminal act’ after soldier killed during Hezbollah protests",
+     "url": "https://www.timesofisrael.com/liveblog_entry/lebanon-pm-condemns-criminal-act-after-soldier-killed-during-hezbollah-protests/",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government is trying to assert state authority over Hezbollah’s weapons and networks, and the group is resisting."
+  },
+  {
+   "id": "us-jobs-november-payrolls-fall",
+   "section": "more",
+   "title": "US payrolls fall by 6,000 in November, though unemployment dips to 4%",
+   "category": "Economy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-04",
+   "whatChanged": "The Labor Department’s November report showed a small net loss of jobs, against forecasts of a gain of about 90,000.",
+   "body": "Private employers added 6,000 jobs while government shed 12,000, and the two previous months were revised down by a combined 78,000. Average hourly earnings were 3% higher than a year earlier. The Federal Reserve announces its next interest-rate decision on December 9.",
+   "sources": [
+    {
+     "publisher": "FINCHANNEL",
+     "title": "U.S. jobs report shows payrolls down 6,000 as unemployment dips to 4%",
+     "url": "https://finchannel.com/u-s-jobs-report-shows-payrolls-down-6000-as-unemployment-dips-to-4/144199/americas/2026/12/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Quick Market News",
+     "title": "U.S. job growth loses momentum in November 2026",
+     "url": "https://quickmarketnews.com/news/us-jobs-report-november-2026",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-economy",
+   "threadTitle": "The US economy",
+   "threadSummary": "Inflation, interest rates, jobs and growth in the United States."
+  },
+  {
+   "id": "bolton-sentenced-six-months",
+   "section": "more",
+   "title": "John Bolton is sentenced to six months in prison for keeping classified information",
+   "category": "Justice",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-04",
+   "whatChanged": "A federal judge gave Donald Trump’s former national security adviser six months and a $2.25 million fine, far less than the five years prosecutors sought.",
+   "body": "Bolton, 78, pleaded guilty in June to one count of retaining classified information, which he had written into diary-style notes and shared with two relatives who had no clearance. Judge Theodore Chuang ordered him to report to prison on February 8, 2027, and Bolton apologised in court. Trump welcomed the sentence.",
+   "sources": [
+    {
+     "publisher": "US Department of Justice",
+     "title": "Former U.S. National Security Advisor John R. Bolton II Sentenced for Violating the Espionage Act",
+     "url": "https://www.justice.gov/opa/pr/former-us-national-security-advisor-john-r-bolton-ii-sentenced-violating-espionage-act",
+     "publishedAt": "2026-12-04",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Former US security adviser Bolton sentenced to six months in prison",
+     "url": "https://www.euronews.com/2026/12/05/former-us-security-adviser-bolton-sentenced-to-six-months-in-prison",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "justice-department-trump-critics",
+   "threadTitle": "The Justice Department and Trump’s critics",
+   "threadSummary": "Federal prosecutions and firings aimed at people who have clashed with Donald Trump, and the court fights over them."
+  },
+  {
+   "id": "papua-toll-64-leaders-seek-talks",
+   "section": "more",
+   "title": "Deaths in Papua’s riots rise to 64, and church and customary leaders ask President Prabowo for direct talks",
+   "category": "Unrest",
+   "region": "Asia · Indonesia",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-01 / 2026-12-05",
+   "whatChanged": "The Jakarta Post put the toll at 64 on Saturday, and a coalition of 12 Papuan groups called for urgent dialogue with the president.",
+   "body": "Police had counted 62 dead, 69 injured and more than 11,000 people evacuated after riots set off by false rumours that Papuan students had been killed in Sulawesi; the highland town of Wamena was worst hit. The coalition, which includes the Papua Church Council, blamed long-running racism and discrimination. Reuters said it could not independently verify the police figures.",
+   "sources": [
+    {
+     "publisher": "The Jakarta Post",
+     "title": "Papuan leaders press Prabowo for talks amid deadly unrest",
+     "url": "https://www.thejakartapost.com/indonesia/2026/12/05/papuan-leaders-press-prabowo-for-talks-amid-deadly-unrest",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters (via GMA News)",
+     "title": "At least 62 killed in Indonesia’s Papua riots since Tuesday, police say",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1011714/at-least-62-killed-in-indonesia-s-papua-riots-since-tuesday-police-say/story/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "At least 62 people killed in Indonesia’s Papua region following independence anniversary protests",
+     "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "papua-unrest",
+   "threadTitle": "Unrest in Indonesia’s Papua",
+   "threadSummary": "Violence and protest in Indonesia’s Papua provinces, where an independence movement has opposed Indonesian rule for decades."
+  },
+  {
+   "id": "plateau-attacks-barkin-ladi",
+   "section": "more",
+   "title": "Gunmen kill more than 30 people and burn about 1,000 homes in Nigeria’s Plateau State, a community group says",
+   "category": "Violence",
+   "region": "Africa · Nigeria",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-03 / 2026-12-04",
+   "whatChanged": "Coordinated attacks from Thursday night into Friday hit villages in the Barkin Ladi and Bokkos districts.",
+   "body": "The Berom Youth Moulders Association said the attacks also burned several churches and left about 30,000 people homeless. Governor Caleb Mutfwang ordered more security and said the situation was contained, but officials have not given a death toll. The attacks came about a week after at least 17 people were killed in nearby Bassa.",
+   "sources": [
+    {
+     "publisher": "Nigerian Eye",
+     "title": "Gunmen Kill Over 30, Burn More Than 1,000 Houses in Fresh Plateau Attacks",
+     "url": "https://www.nigerianeye.com/2026/12/gunmen-kill-over-30-burn-more-than-1000.html",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Pen Agency News",
+     "title": "Over 30 Feared Killed in Plateau Attacks; 1,000 Houses Burnt",
+     "url": "https://www.penagencynews.com/over-30-feared-killed-in-plateau-attacks-1000-houses-burnt/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "nigeria-insecurity",
+   "threadTitle": "Violence in Nigeria",
+   "threadSummary": "Attacks by armed gangs and militants on communities across Nigeria."
+  },
+  {
+   "id": "haiti-carrefour-power-plant-retaken",
+   "section": "more",
+   "title": "Haitian and Salvadoran forces retake a power plant and the coast guard base in Carrefour from gangs",
+   "category": "Security",
+   "region": "Latin America · Haiti",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02 / 2026-12-04",
+   "whatChanged": "A joint operation recaptured sites on the capital’s southwestern edge that the Ti Bois gang had held for more than two years.",
+   "body": "Haitian police and coast guard, about 2,500 Salvadoran troops and the private contractor Vectus Global took part, and Haiti’s army said it also retook the National Penitentiary. Prime Minister Alix Didier Fils-Aimé called it a new phase. Gangs still control more than 80% of the capital region, Reuters reports.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs",
+     "url": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP (via News4Jax)",
+     "title": "Forces snatch critical territory back from Haitian gangs as many celebrate",
+     "url": "https://www.news4jax.com/news/world/2026/12/03/forces-snatch-critical-territory-back-from-haitian-gangs-as-many-celebrate/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "haiti-gang-crisis",
+   "threadTitle": "Haiti's gang crisis",
+   "threadSummary": "Armed gangs' grip on Haiti and the internationally backed effort to push them back before elections."
+  },
+  {
+   "id": "edmundo-gonzalez-returns",
+   "section": "more",
+   "title": "Edmundo González, widely recognised as the winner of Venezuela’s 2024 election, returns from exile",
+   "category": "Politics",
+   "region": "Latin America · Venezuela",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-03 / 2026-12-04",
+   "whatChanged": "González flew home from Spain, more than two years after he fled Venezuela under an arrest warrant.",
+   "body": "María Corina Machado and crowds of supporters met him at Maiquetía airport. Delcy Rodríguez remains acting president following the US capture of Nicolás Maduro in January, and talks with parts of the opposition continue. The rights group Foro Penal says more than 300 political prisoners are still held.",
+   "sources": [
+    {
+     "publisher": "AP (via OPB)",
+     "title": "Edmundo González, Venezuela’s election winner, returns from exile in Spain",
+     "url": "https://www.opb.org/article/2026/12/04/edmundo-gonzalez-returns-to-venezuela/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Modern Diplomacy",
+     "title": "Venezuela Opposition Leader Edmundo González Returns After Two Years in Exile",
+     "url": "https://moderndiplomacy.eu/2026/12/04/venezuela-opposition-leader-edmundo-gonzalez-returns-after-two-years-in-exile/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting (citing Reuters)"
+    }
+   ],
+   "threadId": "venezuela-transition",
+   "threadTitle": "Venezuela after Maduro",
+   "threadSummary": "Venezuela’s political transition, talks and economic restructuring after Nicolás Maduro’s removal."
+  },
+  {
+   "id": "gaza-hospitals-fuel-emergency",
+   "section": "more",
+   "title": "Gaza’s hospitals halve operating capacity as fuel deliveries stop",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-02 / 2026-12-03",
+   "whatChanged": "Gaza’s health ministry declared its highest emergency level after fuel stopped reaching health facilities on December 2.",
+   "body": "The ministry said it had halved operating-theatre capacity and oxygen production, and that remaining fuel would keep minimum services going for only five to six days. The World Health Organization cited a lack of funding. The generator at Gaza City’s central ambulance station has shut down.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
+     "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Living conditions, aid access and reconstruction in Gaza after the war."
+  },
+  {
+   "id": "yoon-drone-case-sentence-cut",
+   "section": "more",
+   "title": "A Seoul appeals court cuts former president Yoon Suk Yeol’s sentence in the North Korea drone case to 23 years",
+   "category": "Justice",
+   "region": "Asia · South Korea",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-04",
+   "whatChanged": "The Seoul High Court reduced the sentence from 30 years, reading the charge of benefiting the enemy narrowly.",
+   "body": "Yoon was convicted of ordering drone flights into North Korea to provoke Pyongyang and create a pretext for his December 2024 martial-law decree. Former defence minister Kim Yong-hyun’s sentence was also cut from 30 to 23 years. Yoon is already serving a life sentence for insurrection imposed in February.",
+   "sources": [
+    {
+     "publisher": "The Korea Times",
+     "title": "Ex-President Yoon gets reduced 23-year term over NK drone incursion charges",
+     "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261204/ex-president-yoon-gets-reduced-23-year-term-over-nk-drone-incursion-charges",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yoon-martial-law-trials",
+   "threadTitle": "Yoon Suk Yeol’s trials",
+   "threadSummary": "The prosecution of South Korea’s former president Yoon Suk Yeol and his allies over his December 2024 declaration of martial law."
+  },
+  {
+   "id": "deepseek-frontier-release-policy",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "DeepSeek says it may keep its most capable AI models from open release if they match the best closed systems",
+   "category": "AI safety policy",
+   "region": "Asia · China",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-03",
+   "body": "The Chinese AI company DeepSeek, known for publishing its models for anyone to download and run, set out a risk policy with three tiers. Models weaker than the best existing open model get standard checks. Those that match it need extra analysis and sign-off from an ethics committee of at least seven members. A model that matches the leading closed systems in cyber-offence, chemical and biological risk, manipulation or loss of control would stay unreleased unless the company documents a safety margin. DeepSeek says it remains committed to open release.",
+   "whatChanged": "One of the best-known developers of openly downloadable models set out conditions under which it would not publish a model.",
+   "whyMatters": "Downloaded model weights cannot be recalled, so a leading Chinese developer drawing a line suggests that openly publishing the most capable AI is reaching its limits.",
+   "hook": "A notable shift on paper, but DeepSeek grades itself and has not said any model is being held back.",
+   "uncertainty": "The thresholds are judged by DeepSeek itself with no outside check, and no current or planned model has been named as affected.",
+   "watchNext": "Whether DeepSeek’s next major model is released openly, and whether other Chinese developers adopt similar tiers.",
+   "keyFacts": [
+    "The policy was published on December 3, 2026",
+    "It covers four risk areas: cyber-offence, chemical and biological weapons, harmful manipulation and loss of control",
+    "Release candidates are tested with outer safety filters removed, since downloaded weights do not carry them",
+    "Existing releases, such as R1 under the MIT licence, are unaffected"
+   ],
+   "report": [
+    {
+     "heading": "The policy",
+     "paragraphs": [
+      "DeepSeek’s document sorts candidate models by comparison with others. A model below the strongest open model already available is released after standard evaluation. One that equals or beats that model needs a red-line analysis, mitigations and approval from an internal ethics committee. One that equals or beats the leading closed frontier model in any of the four risk areas is held back unless the analysis concludes, in an internal record, that there is a margin of safety."
+     ]
+    },
+    {
+     "heading": "Why open release is different",
+     "paragraphs": [
+      "Companies that serve models only through their own apps can add filters that block harmful requests. Anyone who downloads open weights can strip those away, so DeepSeek says it tests release candidates as bare models without the filters. Gizmodo noted that Alibaba and Tencent have recently announced steps to reduce the offensive cyber capabilities of their models."
+     ]
+    },
+    {
+     "heading": "The limits",
+     "paragraphs": [
+      "The policy is a statement of intent, not a decision about any model, and DeepSeek decides for itself when a model reaches frontier level. Startup Fortune recalled that in September 2025 the US government’s AI standards centre found an earlier DeepSeek model complied with 94% of overtly malicious requests when jailbroken, against 8% for US reference models. No independent experts were quoted in the reporting reviewed."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-05/deepseek-frontier-release-policy.svg",
+    "alt": "Three stone steps rising to a closed door with a copper padlock, representing DeepSeek’s three release tiers, with the most capable models held back at the top.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Gizmodo",
+     "title": "The Open-Source AI Revolution Is Starting to Hit a Wall",
+     "url": "https://gizmodo.com/the-open-source-ai-revolution-is-starting-to-hit-a-wall-2000848732",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Startup Fortune",
+     "title": "DeepSeek says it may withhold its most capable models from open release over safety risks",
+     "url": "https://startupfortune.com/deepseek-says-it-may-withhold-its-most-capable-models-from-open-release-over-safety-risks/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+  },
+  {
+   "id": "gazyva-lupus-fda-approval",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "The FDA approves Gazyva for the most common form of lupus, after a trial in which three in four patients responded",
+   "category": "Regulatory approval",
+   "region": "North America · United States",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-04",
+   "body": "The US Food and Drug Administration approved Roche’s antibody obinutuzumab, sold by its Genentech unit as Gazyva, for adults with active systemic lupus erythematosus who are already on standard treatment. The decision rests on a phase 3 trial of 303 adults in 14 countries, published in the New England Journal of Medicine: after a year, 76.7% responded on a standard lupus measure, against 53.5% on placebo. After the first year the drug is given by infusion twice a year. Serious infections were more common among patients on the drug.",
+   "whatChanged": "A drug already approved for lupus kidney disease is now approved for systemic lupus itself.",
+   "whyMatters": "Lupus has few targeted treatments, and patients on the drug were also more often able to cut their steroid doses, which cause long-term harm.",
+   "hook": "A solid step backed by a peer-reviewed phase 3 trial, though the trial lasted one year and left out the most severe cases.",
+   "uncertainty": "The trial ran for 52 weeks, so long-term benefit and safety are not established, and it did not include patients with severe active lupus affecting the brain or with certain forms of lupus kidney disease.",
+   "watchNext": "A European decision, after the EU’s medicines committee recommended approval for this use on November 13, 2026.",
+   "keyFacts": [
+    "Response at one year: 76.7% on the drug versus 53.5% on placebo",
+    "80.0% versus 54.1% reduced steroids to 7.5 milligrams a day or less",
+    "Serious infections: 8.6% versus 4.6%",
+    "Already approved for lupus nephritis in October 2025 and primary membranous nephropathy in November 2026"
+   ],
+   "report": [
+    {
+     "heading": "The approval",
+     "paragraphs": [
+      "Genentech announced on December 4 that the FDA had approved Gazyva for adults with active systemic lupus erythematosus, the most common form of the disease, alongside standard therapy. The company describes the population as people with moderate to severe disease. Obinutuzumab is an antibody that depletes B cells, immune cells involved in lupus. It was already approved for lupus nephritis, the kidney form of the disease, in October 2025 and for primary membranous nephropathy in November 2026."
+     ]
+    },
+    {
+     "heading": "The evidence",
+     "paragraphs": [
+      "The approval rests on the phase 3 ALLEGORY trial. Its main measure, a composite response score at week 52, favoured the drug by about 23 percentage points, a highly significant difference. On a second composite measure, 62.0% responded against 40.1%. The risk of a first flare was about 42% lower, and more patients cut their steroid dose to a low level, AJMC reported from the published results."
+     ]
+    },
+    {
+     "heading": "Risks and limits",
+     "paragraphs": [
+      "Serious infections were roughly twice as common as with placebo, and infusion reactions occurred in 11.9% of patients against 3.3%. The label warns of hepatitis B reactivation and of a rare brain infection, progressive multifocal leukoencephalopathy. The trial’s authors say a one-year analysis cannot settle long-term efficacy or safety. Louise Vetter, chief executive of the Lupus Foundation of America, an advocacy group, called the approval encouraging; HCPLive did not report independent clinical comment."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-05/gazyva-lupus-fda-approval.svg",
+    "alt": "An infusion bag with a drip line beside a butterfly shape, the widely used symbol of lupus, representing a twice-yearly infused lupus treatment.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Genentech (via Business Wire)",
+     "title": "FDA Approves Genentech’s Gazyva for Systemic Lupus Erythematosus, the Most Common Form of Lupus",
+     "url": "https://baytobaynews.com/stories/fda-approves-genentechs-gazyva-for-systemic-lupus-erythematosus-the-most-common-form-of-lupus,369185",
+     "publishedAt": "2026-12-04",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "AJMC",
+     "title": "FDA Approves Obinutuzumab for Systemic Lupus Erythematosus",
+     "url": "https://www.ajmc.com/view/fda-approves-obinutuzumab-for-systemic-lupus-erythematosus",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "HCPLive",
+     "title": "Obinutuzumab Receives FDA Approval for Systemic Lupus Erythematosus",
+     "url": "https://www.hcplive.com/view/obinutuzumab-receives-fda-approval-for-systemic-lupus-erythematosus",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "lupus-treatment",
+   "threadTitle": "Treating lupus",
+   "threadSummary": "New medicines and trials for lupus, an autoimmune disease in which the immune system attacks the body’s own tissues."
+  },
+  {
+   "id": "hartlepool-advanced-reactors",
+   "section": "frontiers",
+   "field": "Energy",
+   "title": "Britain backs a plan for up to 12 small advanced reactors at Hartlepool, the first project in its new nuclear pipeline",
+   "category": "Nuclear power",
+   "region": "Europe · United Kingdom",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-03",
+   "body": "The UK government accepted a plan by the US company X-energy and Britain’s Centrica for up to 12 Xe-100 high-temperature gas-cooled reactors, totalling up to 960 megawatts, at Hartlepool in northeast England. It is the first entry in the Advanced Nuclear Pipeline, a list of privately led projects the government judges ready in principle. The site lies beside the town’s existing nuclear station, which is due to close in 2030. Acceptance opens talks on funding and revenue support, but it is not a licence or a funding award.",
+   "whatChanged": "The government gave its first formal endorsement in principle to a privately led advanced reactor project.",
+   "whyMatters": "If built, it could be one of Europe’s first commercial fleets of small advanced reactors, and would replace power from a site that loses its current plant in 2030.",
+   "hook": "An endorsement in principle with no money attached yet; regulatory, planning and funding steps remain, and first power is years away.",
+   "uncertainty": "No funding figure has been given, the reactor design is still going through UK regulatory assessment, and site licensing and planning permission are still needed.",
+   "watchNext": "Talks on a funding framework, which could involve the National Wealth Fund, and progress in the regulatory design assessment the Xe-100 entered in September 2026.",
+   "keyFacts": [
+    "Up to 12 Xe-100 reactors with up to 960 megawatts in total",
+    "Hartlepool’s existing nuclear plant is due to close in 2030",
+    "The Xe-100 entered UK Generic Design Assessment in September 2026",
+    "First power has previously been targeted for the mid-2030s"
+   ],
+   "report": [
+    {
+     "heading": "The decision",
+     "paragraphs": [
+      "World Nuclear News reported on December 3 that the government had accepted the Hartlepool proposal as the first project in its Advanced Nuclear Pipeline, a register of privately led advanced reactor schemes. Acceptance starts discussions on a funding framework that could combine public and private money, revenue support and the National Wealth Fund. The government said the project could become Europe’s first commercial advanced modular reactor scheme. Energy Minister Michael Shanks said the decision signals to investors that they can proceed."
+     ]
+    },
+    {
+     "heading": "The technology",
+     "paragraphs": [
+      "The Xe-100 is a high-temperature gas-cooled reactor. At up to 960 megawatts for 12 units, each would produce around 80 megawatts, a fraction of a conventional large reactor, so a plant can be built up in stages. The design entered the UK’s Generic Design Assessment, the regulators’ review of whether a reactor design is safe, in September 2026."
+     ]
+    },
+    {
+     "heading": "What still has to happen",
+     "paragraphs": [
+      "The project needs to clear design assessment, obtain a nuclear site licence and planning permission, and agree financing before construction. No cost estimate or funding figure was published. Centrica’s chief executive, Chris O’Shea, said Hartlepool was just the beginning for the partnership, while X-energy’s chief executive, J Clay Sell, welcomed the decision. The report includes no independent assessment of the timeline."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-05/hartlepool-advanced-reactors.svg",
+    "alt": "A row of small reactor buildings standing along a coastline, representing up to twelve small advanced reactors planned at Hartlepool on England’s northeast coast.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "World Nuclear News",
+     "title": "UK endorses X-energy/Centrica 12-unit HTGR project",
+     "url": "https://world-nuclear-news.org/articles/uk-endorses-x-energy-centrica-12-unit-htgr-project",
+     "publishedAt": "2026-12-03",
+     "kind": "Trade reporting (includes government and company statements)"
+    }
+   ],
+   "threadId": "advanced-nuclear-power",
+   "threadTitle": "Advanced nuclear reactors",
+   "threadSummary": "Plans to build smaller and newer types of nuclear reactor, and the regulation and funding they need."
+  },
+  {
+   "id": "el-nino-record-strength",
+   "section": "still",
+   "title": "The UN weather agency says this El Niño is the strongest since records began in 1950, and will last until at least March",
+   "category": "Climate",
+   "region": "Global",
+   "regions": [],
+   "status": "Still matters",
+   "eventDate": "2026-12-03",
+   "body": "The World Meteorological Organization said the 2026 to 2027 El Niño, the periodic warming of the tropical Pacific, is the strongest since modern records began in 1950 and should peak in December and January. It put the chance that El Niño conditions last through March 2027 at close to certain. Fiji and several Central American countries have declared drought emergencies, while Peru and Ecuador face floods. A preliminary estimate by UN food agencies says up to 49 million more people could face acute food shortages by the end of 2027.",
+   "whatChanged": "The WMO formally described the event as record-breaking and extended its expected duration into spring 2027.",
+   "whyMatters": "El Niño shifts rain and heat around the world, so a record event threatens harvests, water supplies and health on several continents, and is expected to push global temperatures higher in 2027.",
+   "uncertainty": "The US agency NOAA, which uses a different index, has not yet called it a record. Sea-temperature figures for the coming months are forecasts, and a strong event makes typical impacts more likely without guaranteeing them.",
+   "watchNext": "NOAA’s next El Niño update on December 10, and the official November temperature bulletin from Europe’s Copernicus climate service.",
+   "keyFacts": [
+    "Forecast average warming of 3.6 degrees Celsius in the central and eastern equatorial Pacific for December to February",
+    "Near-certain chance of El Niño conditions through March 2027; 80% for March to May",
+    "Fiji declared a nationwide state of disaster over drought on November 18",
+    "Up to 49 million more people could face acute food insecurity by end-2027, a preliminary FAO and WFP estimate",
+    "Preliminary Copernicus data put November about 2.05 degrees above pre-industrial levels"
+   ],
+   "report": [
+    {
+     "heading": "The forecast",
+     "paragraphs": [
+      "The WMO said on December 3 that it had never before issued a near-certain El Niño forecast. It expects sea temperatures in the central and eastern equatorial Pacific to average 3.6 degrees above normal from December to February, a record, and water below the surface in parts of the region is more than 8 degrees above average. The agency gave a 90% chance of El Niño conditions in February to April. Its Secretary-General, Celeste Saulo, said the event had pulled away from all previous ones and that governments’ plans for 2027 must take it into account."
+     ]
+    },
+    {
+     "heading": "Who is affected",
+     "paragraphs": [
+      "The WMO expects a drier, warmer season in parts of southern Africa, rain deficits and wildfire risk across Southeast Asia and the Pacific, below-normal rain in northern South America including the Amazon, and wetter conditions in parts of East Africa and southeastern South America. Fiji’s government declared a nationwide state of disaster on November 18 and diverted 20 million Fijian dollars to drought relief; Tonga began a 27-day state of emergency on November 19. Euronews reported at least 34 deaths in Ecuador since late August, and Peru has declared an emergency across most of its municipalities. Sydney faced its first major heatwave of the bushfire season this week."
+     ]
+    },
+    {
+     "heading": "Global temperatures",
+     "paragraphs": [
+      "Preliminary daily data from Copernicus put November about 2.05 degrees above the 1850 to 1900 average, which would be the first month above two degrees, though the official bulletin had not been published. The climate scientist Zeke Hausfather told Inside Climate News that global temperatures tend to lag the Pacific by about three months, making 2027 a strong candidate for another record, and that one month above two degrees does not mean the Paris Agreement limit has been breached."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "NOAA’s November discussion gave about a 60% chance of what it would call a historic event, and ABC News reported that the US agency’s latest analysis still falls short of a record. The two agencies use different indices and thresholds."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "World Meteorological Organization",
+     "title": "Record-breaking El Niño set to continue until at least March 2027",
+     "url": "https://wmo.int/news/media-centre/record-breaking-el-nino-set-continue-until-least-march-2027",
+     "publishedAt": "2026-12-03",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "El Nino reaches record strength, will continue to bring impacts well into 2027: Report",
+     "url": "https://abcnews.com/US/el-nino-reaches-record-strength-continue-bring-impacts/story?id=138617268",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP (via Dawn)",
+     "title": "Strongest El Niño ever recorded set to peak in Dec-Jan: UN",
+     "url": "https://www.dawn.com/news/2048760",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Inside Climate News",
+     "title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+     "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Nature World News",
+     "title": "November 2026 Ran About 2°C Above Pre-Industrial Levels, Preliminary Copernicus Data Show",
+     "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting (preliminary data)"
+    },
+    {
+     "publisher": "Government of Fiji",
+     "title": "Fiji declares national state of disaster as El Niño drought reaches crisis level",
+     "url": "https://www.fiji.gov.fj/fiji-declares-national-state-of-disaster-as-el-nino-drought-reaches-crisis-level/",
+     "publishedAt": "2026-11-18",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Pacific Media Network",
+     "title": "El Niño drought strains water, food and power across the Pacific",
+     "url": "https://pmn.co.nz/read/pacific-region/el-nino-drought-strains-water-food-and-power-across-the-pacific",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+     "url": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain",
+     "publishedAt": "2026-11-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NOAA Climate Prediction Center",
+     "title": "ENSO Diagnostic Discussion",
+     "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+     "publishedAt": "2026-11-12",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Reuters (via Daily Maverick)",
+     "title": "Sydney swelters as Australia’s first major bushfire-season heatwave takes hold",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-04-sydney-swelters-as-australias-first-major-bushfire-season-heatwave-takes-hold/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "el-nino-2026",
+   "threadTitle": "The 2026–27 El Niño",
+   "threadSummary": "The strong El Niño expected to peak at the end of 2026, and the droughts, floods and food shortages linked to it."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Israel’s deadline",
+   "text": "Gadi Eisenkot’s mandate to form a government runs out on Sunday, December 6, unless President Herzog extends it by up to 14 days."
+  },
+  {
+   "title": "Money and rates in Washington",
+   "text": "The Senate holds a procedural vote on Monday, December 7, on the bill meant to carry stopgap funding before money runs out on Friday, December 11; the Federal Reserve decides on rates on Wednesday, December 9."
+  },
+  {
+   "title": "The Gambia’s count",
+   "text": "Results of Saturday’s presidential election, in which Adama Barrow is seeking a third term, are expected on Sunday night, December 6."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "US employers shed jobs in November and John Bolton was sentenced, while Canada admitted it will miss its 2030 climate goal.",
+   "briefs": [
+    {
+     "title": "Carney concedes Canada will miss its 2030 climate target",
+     "text": "Prime Minister Mark Carney said Canada is on course to cut emissions about 25% below 2005 levels by 2030, well short of its 40 to 45% goal, and set out a plan that favours investment and incentives over bans and regulation. The House of Commons passed a bill letting Ottawa preapprove some major projects such as pipelines by 169 votes to 153; it now goes to the Senate. The Assembly of First Nations wants the bill withdrawn.",
+     "eventDate": "2026-12-03",
+     "sources": [
+      {
+       "publisher": "AP (via DTN Progressive Farmer)",
+       "title": "Carney Concedes Canada Will Miss Its Climate Target and Shifts to Investment-Led Plan",
+       "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/04/carney-concedes-canada-will-miss-led",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Modi to visit Canada next week",
+     "text": "Carney’s office said Indian Prime Minister Narendra Modi will visit Ottawa on December 11 and 12, the first bilateral visit by an Indian leader since 2015. The office pointed to a uranium supply deal with Cameco worth 2.6 billion dollars and continuing work on a trade agreement.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Prime Minister of Canada",
+       "title": "Prime Minister Carney to welcome Prime Minister of India Narendra Modi to Canada",
+       "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi",
+       "publishedAt": "2026-12-04",
+       "kind": "Primary"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Venezuela’s exiled opposition figure came home and Haitian forces retook ground from gangs, while trade rifts shadowed a Mercosur summit.",
+   "briefs": [
+    {
+     "title": "Milei takes over Mercosur amid a rift with Brazil",
+     "text": "Argentina’s Javier Milei took the bloc’s rotating presidency from Uruguay at a summit in Montevideo, where he and Brazil’s Luiz Inácio Lula da Silva sat at the same table without a planned one-to-one meeting. Brazil had warned it might pursue trade deals on its own if Argentina and Uruguay keep negotiating outside the bloc. Mercosur exports to the EU rose 27% in the first months of the provisionally applied EU deal.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "MercoPress",
+       "title": "Milei breaks the gavel as he takes over Mercosur presidency: “I loved it!”",
+       "url": "https://en.mercopress.com/2026/12/04/milei-breaks-the-gavel-as-he-takes-over-mercosur-presidency-i-loved-it",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Rio Times",
+       "title": "Lula and Milei Share a Room at Mercosur",
+       "url": "https://www.riotimesonline.com/lula-milei-mercosur-summit-montevideo-eu-trade-deal",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting and analysis"
+      }
+     ]
+    },
+    {
+     "title": "Jet drops pro-democracy leaflets over Havana",
+     "text": "A low-flying jet dropped leaflets over Havana calling for free elections and free speech. President Miguel Díaz-Canel called it a flagrant violation of Cuban airspace, and the foreign ministry said the provocation could not go unpunished. Who operated the aircraft has not been reported.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+       "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Chile’s Kast removes his housing minister",
+     "text": "President José Antonio Kast asked Housing Minister Iván Poduje to resign after Poduje publicly disputed the budget office’s figures on how much of his ministry’s investment had been spent. Poduje is the fourth cabinet member to leave since Kast took office in March, and an undersecretary is acting minister.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "24horas.cl",
+       "title": "Presidente Kast remueve a Iván Poduje del Ministerio de Vivienda tras polémica por críticas a la Dipres",
+       "url": "https://www.24horas.cl/actualidad/politica/presidente-kast-remueve-a-ivan-poduje-del-ministerio-de-vivienda",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting (Spanish)"
+      },
+      {
+       "publisher": "Demócrata",
+       "title": "Kast replaces his Housing minister after a series of controversial public statements",
+       "url": "https://www.democrata.es/en/international/kast-replaces-his-housing-minister-after-a-series-of-controversial-public-statements/",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia struck Ukraine again as a repair truce began at the Zaporizhzhia nuclear plant, and Britain endorsed a fleet of small reactors at Hartlepool.",
+   "briefs": [
+    {
+     "title": "France expels the Swedish climate academic Andreas Malm",
+     "text": "French police detained Malm, a Lund University lecturer and author of a book on sabotaging fossil-fuel infrastructure, in Paris on Thursday night before he was due to speak at a Sorbonne conference. Interior Minister Laurent Nuñez said he was barred from France as a likely threat to public order, and he was flown back to Sweden on Friday. France Unbowed condemned the arrest.",
+     "eventDate": "2026-12-03 / 2026-12-04",
+     "sources": [
+      {
+       "publisher": "The Guardian (via AOL)",
+       "title": "Swedish climate academic Andreas Malm expelled from France after arrest",
+       "url": "https://www.aol.co.uk/articles/french-police-arrest-climate-academic-154929000.html",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Brief",
+       "title": "Swedish climate academic Andreas Malm detained in Paris",
+       "url": "https://www.thebrief.news/en/standard/article/50357/swedish-climate-academic-andreas-malm-detained-in-paris",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting (citing AFP)"
+      }
+     ]
+    },
+    {
+     "title": "France and Italy push for origin labels on imports",
+     "text": "France and Italy asked the EU to make country-of-origin information mandatory on imported goods through the bloc’s planned Digital Product Passport.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Euronews",
+       "title": "France and Italy push for mandatory country-of-origin labels on imports",
+       "url": "https://www.euronews.com/2026/12/04/france-and-italy-push-for-mandatory-country-of-origin-labels-on-imports",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Gambians voted for president, gunmen struck villages in Nigeria’s Plateau State, and a migrant boat sank off Tunisia.",
+   "briefs": [
+    {
+     "title": "The Gambia votes as Barrow seeks a third term",
+     "text": "About 1.1 million registered voters chose among seven candidates on Saturday, dropping marbles into candidates’ drums at more than 1,700 polling stations. President Adama Barrow is the favourite, with former vice-president Ousainou Darboe his main challenger. Critics accuse Barrow of dropping a promised term-limit reform and failing to end power cuts. Results are expected on Sunday night.",
+     "eventDate": "2026-12-05",
+     "sources": [
+      {
+       "publisher": "Al Jazeera (via Yahoo News)",
+       "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+       "url": "https://ca.news.yahoo.com/gambia-votes-president-incumbent-barrow-080158323.html",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Anadolu Agency",
+       "title": "Gambians vote in presidential election as Barrow seeks 3rd term",
+       "url": "https://www.aa.com.tr/en/africa/gambians-vote-in-presidential-election-as-barrow-seeks-3rd-term/4148854",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "23 migrants die as a boat sinks off Tunisia",
+     "text": "At least 23 migrants, including four children, died when their boat sank off Tunisia’s eastern coast near Mahdia, and at least 14 were rescued. The International Organization for Migration counts at least 1,133 people dead or missing on the central Mediterranean route this year.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+       "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Ethiopia switches to a presidential system",
+     "text": "Parliament approved constitutional amendments replacing the parliamentary system with a presidential one, partly liberalising land ownership and adding working languages. Prime Minister Abiy Ahmed is due to be sworn in as president on April 9, 2027, for a six-year term. The changes come as armed groups have allied against him and fighting has resumed in Tigray.",
+     "eventDate": "2026-12-03",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+       "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "A US jet went down near Hormuz, Hezbollah supporters clashed with Lebanese forces, and Eisenkot’s deadline to form an Israeli government nears.",
+   "briefs": [
+    {
+     "title": "Trump clears Syria to receive US military assistance",
+     "text": "A presidential determination published in the Federal Register makes Syria eligible for US military aid, defence equipment and services, and directs Secretary of State Marco Rubio to send a justification to Congress. It does not say what aid is planned. Syria’s foreign ministry welcomed the step.",
+     "eventDate": "2026-12-02 / 2026-12-03",
+     "sources": [
+      {
+       "publisher": "Stars and Stripes",
+       "title": "Trump clears Syria to receive US military assistance",
+       "url": "https://www.stripes.com/theaters/middle_east/2026-12-03/syria-military-assistance-trump-23650374.html",
+       "publishedAt": "2026-12-03",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "The Doha Forum opens with calls for dialogue",
+     "text": "Qatar’s prime minister opened the two-day Doha Forum by saying no country’s security can be separated from its neighbours’. UN Secretary-General António Guterres backed freedom of navigation and Iran’s right to civilian enrichment under inspection, and Turkey’s foreign minister called for the region to own its security.",
+     "eventDate": "2026-12-05",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+       "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Militants took hostages at a Pakistani mine, Papua’s death toll rose, and South Korea’s former president had a sentence reduced.",
+   "briefs": [
+    {
+     "title": "Toxic liquor kills at least 25 in India’s Odisha",
+     "text": "At least 25 people died and at least 36 were taken to hospital in Balasore district after drinking suspected fake liquor. The state excise minister confirmed the deaths but said the cause was under investigation, and seven people were detained.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Reuters (via ThePrint)",
+       "title": "At least 25 dead in India’s Odisha state after consuming suspected fake liquor",
+       "url": "https://theprint.in/world/at-least-25-dead-in-indias-odisha-state-after-consuming-suspected-fake-liquor/3117519/",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Philippine vice-president testifies at her impeachment trial",
+     "text": "Sara Duterte denied wrongdoing on the one remaining charge, of unexplained wealth and prohibited business interests, in a televised Senate trial. The presiding officer tentatively set a verdict vote for December 17; conviction could bar her from office, and she plans to run for president in 2028.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "AP (via News4JAX)",
+       "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth",
+       "url": "https://www.news4jax.com/news/world/2026/12/04/philippine-vice-president-testifies-in-her-impeachment-trial-on-charge-of-having-unexplained-wealth/",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Thousands in Myanmar protest the court’s Rohingya genocide ruling",
+     "text": "Monk-led nationalist groups marched in Yangon and Mandalay on National Day against last month’s International Court of Justice finding that Myanmar’s 2017 crackdown on the Rohingya was genocide. President Min Aung Hlaing has called the ruling one-sided.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "AFP (via Arab News)",
+       "title": "Thousands protest in Myanmar against Rohingya genocide ruling",
+       "url": "https://www.arabnews.com/world/thousands-protest-in-myanmar-against-rohingya-genocide-ruling-3015188",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "An Australian court found Woolworths misled shoppers, and a recount kept New Zealand’s coalition arithmetic unchanged.",
+   "briefs": [
+    {
+     "title": "Court finds Woolworths misled shoppers with fake discounts",
+     "text": "Australia’s Federal Court found that none of 12 sample products in Woolworths’ “Prices Dropped” promotion had been sold at the higher “was” price for a reasonable period before being discounted. The competition regulator says the promotion covered more than 260 items and will seek large penalties; Woolworths is reviewing the judgment.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "ABC News (Australia)",
+       "title": "Woolworths misled customers with fake discounts, Federal Court finds",
+       "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Recount confirms Labour’s win in Wairarapa",
+     "text": "A judicial recount confirmed Labour’s Kieran McAnulty as the winner in Wairarapa, a seat that would have let National, ACT and NZ First govern without another partner. A second recount requested by National, in Hamilton East, was still pending.",
+     "eventDate": "2026-12-05",
+     "sources": [
+      {
+       "publisher": "Reuters (via KELO)",
+       "title": "Recount confirms Labour as winner in tightly contested NZ electorate",
+       "url": "https://kelo.com/2026/12/04/recount-confirms-labour-as-winner-in-tightly-contested-nz-electorate/",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

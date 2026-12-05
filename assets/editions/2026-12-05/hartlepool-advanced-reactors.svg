@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A row of small reactor buildings standing along a coastline, representing up to twelve small advanced reactors planned at Hartlepool">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.5"><circle cx="100" cy="60" r="2"/><circle cx="690" cy="50" r="2"/><circle cx="420" cy="90" r="2"/><circle cx="250" cy="40" r="2"/></g>
+<circle cx="660" cy="110" r="34" fill="#1f3140" stroke="#5d7387" stroke-width="4"/>
+<path d="M0 330 H800 V500 H0 Z" fill="#0f2130"/>
+<path d="M0 400 C120 385 220 415 340 400 S580 385 800 405" fill="none" stroke="#5d7387" stroke-width="4" opacity="0.7"/>
+<path d="M0 440 C140 425 260 455 400 440 S640 425 800 445" fill="none" stroke="#5d7387" stroke-width="4" opacity="0.5"/>
+<path d="M0 330 H800" stroke="#7fa6c4" stroke-width="5"/>
+<g stroke="#a9c7de" stroke-width="4" fill="#1b2a36">
+<path d="M60 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M120 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M180 330 v-70 a25 25 0 0 1 50 0 v70 Z"/>
+<path d="M240 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M300 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M360 330 v-70 a25 25 0 0 1 50 0 v70 Z"/>
+<path d="M420 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M480 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M540 330 v-70 a25 25 0 0 1 50 0 v70 Z"/>
+<path d="M600 330 v-70 a25 25 0 0 1 50 0 v70 Z"/><path d="M660 330 v-70 a25 25 0 0 1 50 0 v70 Z"/>
+</g>
+<path d="M720 330 v-70 a25 25 0 0 1 50 0 v70 Z" fill="#b87333" stroke="#f0c49a" stroke-width="4"/>
+</svg>

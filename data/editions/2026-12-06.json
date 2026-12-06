@@ -1,0 +1,1171 @@
+{
+ "date": "2026-12-06",
+ "number": 47,
+ "cutoff": "2026-12-06T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "Iran said five more tankers caught fire near Hormuz and claimed a captured US drone boat, and Israel killed the head of Hamas’s armed wing. Pakistan ended the Reko Diq siege with eight hostages dead, and Gadi Eisenkot’s deadline to form a government expires tonight.",
+ "leadStoryId": "hormuz-five-tankers-drone-boat-seized",
+ "stories": [
+  {
+   "id": "hormuz-five-tankers-drone-boat-seized",
+   "section": "world",
+   "title": "Iran says five more tankers caught fire near Hormuz and that it seized the US drone boat used in Friday’s pilot rescue",
+   "category": "Conflict",
+   "region": "Middle East · Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-04 / 2026-12-06",
+   "body": "Iran’s Revolutionary Guards said five oil tankers exploded and caught fire east of the Strait of Hormuz on Saturday while moving crude between ships on routes Iran has not approved. Britain’s maritime security agency reported three vessels struck, at least two of them burning near the Emirati port of Fujairah. The Guards also said they seized the uncrewed US boat that picked up the pilot of the F-16 lost on Friday. Neither claim has been independently confirmed. At a forum in Doha, Iran’s foreign minister said talks with Washington remain possible.",
+   "whatChanged": "Attacks on shipping spread to tankers transferring oil outside the strait, and Iran claimed its first capture of a US vessel in the conflict, a day after a US jet went down.",
+   "whyMatters": "Ship-to-ship transfers off the Emirati coast have been one way to keep Gulf oil moving, so strikes there threaten the trade that the US naval blockade and escorts are meant to protect.",
+   "uncertainty": "Iran named no ships and gave no cause or casualties; Associated Press could not verify its footage, and the US military did not comment on either claim. It is unclear whether the three vessels Britain reported are among the five Iran described.",
+   "watchNext": "Whether US Central Command confirms the loss of the drone boat or names the struck tankers, and whether Qatar’s and Pakistan’s efforts to arrange talks produce a date.",
+   "keyFacts": [
+    "The Revolutionary Guards navy says five tankers exploded and caught fire east of the strait on December 5",
+    "Britain’s UKMTO reported three vessels struck, at least two on fire near Fujairah",
+    "Iran says it seized the uncrewed Saronic Corsair after jamming its link on the evening of December 4",
+    "The Guards’ navy commander says traffic has fallen from more than 3,600 ships a month before the war to five or six a day, a figure not independently checked"
+   ],
+   "report": [
+    {
+     "heading": "The tanker claims",
+     "paragraphs": [
+      "In a statement carried by state broadcaster IRIB, the Guards’ navy said the five tankers were transferring crude to larger ships with their tracking systems switched off and on a route it had not authorised, and warned shipowners and captains to heed its notices. It did not say what caused the explosions or whether anyone was hurt. AP reported that UKMTO, the British agency that logs maritime security incidents, recorded three ships struck in the area, and that the US military declined to comment. On Thursday and Friday the Guards had claimed that other tankers hit mines inside the strait."
+     ]
+    },
+    {
+     "heading": "The drone boat and the F-16",
+     "paragraphs": [
+      "The Guards said they jammed the communications of the Saronic Corsair, an uncrewed surface vessel, on Friday evening and steered it into Iranian waters. The boat had been used to recover the pilot of a US F-16 that went down near the strait the same day. Iran’s Khatam al-Anbiya military headquarters repeated its claim that another US jet shot the F-16 down by mistake; the US says the cause is under investigation and that the pilot is in good condition."
+     ]
+    },
+    {
+     "heading": "Talk of talks",
+     "paragraphs": [
+      "Speaking at the Doha Forum on Saturday, Foreign Minister Abbas Araghchi said diplomatic channels with the United States stay open if Washington shows it is serious, and that Iran’s plan to reopen the strait and end hostilities is still on the table, with a memorandum agreed in June as a possible basis. Qatar’s prime minister said Qatar, Pakistan and other partners are working to move talks forward. The Guards’ navy commander, Ali Azmaei, struck a harder line, telling state television that the strait remains closed and the US blockade will be broken."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Hormuz, Fujairah and Doha",
+    "bounds": [
+     49.5,
+     22.5,
+     60.5,
+     29
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 52.3,
+      "lat": 27.0,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.6,
+      "lat": 24.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf with Iran, Oman and the United Arab Emirates highlighted, and markers at Fujairah on the Gulf of Oman, where vessels were reported burning, the Strait of Hormuz, and Doha, where Iran’s foreign minister spoke about talks.",
+    "caption": "The Strait of Hormuz and the Gulf of Oman · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Fujairah",
+     "lon": 56.33,
+     "lat": 25.12
+    },
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Hormuz",
+     "lon": 56.45,
+     "lat": 26.55
+    },
+    {
+     "label": "Doha",
+     "lon": 51.53,
+     "lat": 25.29
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP (via GSM Global News)",
+     "title": "IRGC Says Five More Tankers Exploded East of Hormuz on Saturday; UK Maritime Agency Reports Three Vessels Struck",
+     "url": "https://gsmglobalnews.com/article/d20261205-hormuzsat1.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NewsBeep",
+     "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran",
+     "url": "https://www.newsbeep.com/836593/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (relays IRGC statement)"
+    },
+    {
+     "publisher": "Trend News Agency",
+     "title": "Iran's IRGC announces seizure of US unmanned vessel in Strait of Hormuz",
+     "url": "https://www.trend.az/iran/4254489.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (relays IRGC statement)"
+    },
+    {
+     "publisher": "CGTN",
+     "title": "Iran signals openness to talks with US amid tensions in Strait of Hormuz",
+     "url": "https://news.cgtn.com/news/2026-12-06/Iran-signals-openness-to-talks-with-US-amid-Strait-of-Hormuz-tensions-1SE3MAxy8cU/p.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (Chinese state broadcaster, citing IRNA)"
+    },
+    {
+     "publisher": "The National",
+     "title": "Middle East latest: IRGC claims five tankers exploded and caught fire near Strait of Hormuz",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/06/live-iran-war-tankers-fire-hormuz/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (live page)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+  },
+  {
+   "id": "gaza-qassam-chief-killed",
+   "section": "world",
+   "title": "Israel kills the head of Hamas’s armed wing in a Gaza City strike that also killed two children, medics say",
+   "category": "Conflict",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-06",
+   "body": "Israel’s military said an overnight air strike on an apartment in Gaza City killed Nafez Sbeih, commander of Hamas’s armed wing, the Qassam Brigades. Hamas confirmed his death. The strike hit a tower block housing hundreds of displaced people, according to AFP. Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said they ordered the strike and that no Hamas leader would be immune. Six people died, among them two children.",
+   "whatChanged": "Israel killed the fifth head of Hamas’s military wing since October 2023, despite the US-brokered ceasefire.",
+   "whyMatters": "The strike tests a fragile truce just as an international force prepares to deploy to disarm Hamas, and it comes days before Netanyahu may lose power.",
+   "uncertainty": "Early tolls ranged from four to six dead, and reports give different ages for the second child. Hamas has not said how it will respond.",
+   "watchNext": "Any Hamas retaliation, statements from the ceasefire’s mediators, and the planned arrival of the stabilisation force.",
+   "keyFacts": [
+    "Six killed, including children aged 6 and 16 or 17, according to Gaza health officials and Al-Shifa Hospital",
+    "Israel says Sbeih is the fifth Qassam Brigades commander it has killed since October 7, 2023",
+    "His predecessor, Mohammed Odeh, was killed in May",
+    "Gaza health officials count more than 1,700 Palestinians killed since the October 2025 ceasefire"
+   ],
+   "report": [
+    {
+     "heading": "The strike",
+     "paragraphs": [
+      "AFP reported that the pre-dawn strike hit an apartment in the Jerusalem Tower in Gaza City’s Al-Daraj neighbourhood, a building where hundreds of displaced people live. Reuters, citing Gaza’s health ministry, said six people were killed and 12 wounded; the Palestinian education ministry named the children as Elias Zughra, 6, and Bilal Abu Shaaban, whom Reuters gave as 17 and AFP as 16. Hamas sources told Reuters that another senior official, Malek Shubair, was also killed. Al Jazeera’s earliest report, from a hospital source, said at least four were dead."
+     ]
+    },
+    {
+     "heading": "What each side said",
+     "paragraphs": [
+      "In a joint statement Netanyahu and Katz said Sbeih had for years directed attacks on Israelis and that Israel would settle accounts with every Hamas leader. An Israeli military spokesperson said precision weapons and other measures were used to limit harm to civilians. Hamas spokesperson Bassem Naim called his death a grave tragedy. Sbeih took over the armed wing in May after Israel killed Mohammed Odeh days into his command."
+     ]
+    },
+    {
+     "heading": "The ceasefire",
+     "paragraphs": [
+      "Israel has struck Gaza almost daily since the US-mediated ceasefire took hold in October 2025. Gaza health officials say more than 1,700 Palestinians have been killed in that time; Reuters counted five Israeli soldiers killed and AFP seven soldiers and a contractor. AFP noted that the commander of the planned International Stabilisation Force, US Major General Jasper Jeffers, hopes to deploy up to 500 troops within two months."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Gaza City",
+    "bounds": [
+     33.6,
+     30.6,
+     35.9,
+     32.6
+    ],
+    "countries": [
+     "275",
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.0,
+      "lat": 32.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel and the Palestinian territories with a marker at Gaza City, where an Israeli strike killed the head of Hamas’s armed wing.",
+    "caption": "Gaza and Israel · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Gaza City",
+     "lon": 34.46,
+     "lat": 31.52
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via Al-Monitor)",
+     "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP (via Yahoo News)",
+     "title": "Israel kills Hamas military chief in Gaza",
+     "url": "https://www.yahoo.com/news/world/articles/israel-kills-hamas-military-chief-094319760.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gaza-ceasefire-strikes",
+   "threadTitle": "Gaza’s fragile ceasefire",
+   "threadSummary": "Israeli strikes and Hamas’s response in Gaza since the US-mediated ceasefire of October 2025."
+  },
+  {
+   "id": "reko-diq-mine-attack-hostages",
+   "section": "world",
+   "title": "Pakistan ends the Reko Diq siege with all seven attackers dead, after militants killed eight hostages including three foreigners",
+   "category": "Security",
+   "region": "Asia · Pakistan",
+   "regions": [
+    "asia",
+    "oceania"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-04 / 2026-12-06",
+   "body": "Pakistani army commandos ended the attack on the Reko Diq copper and gold project in Balochistan late on Saturday, killing all seven militants and freeing more than 1,000 workers, the government said. Pakistan’s Foreign Office said the attackers had killed eight people: five Pakistanis, including a member of the security forces, one Australian and two South Africans. The operator, Barrick, said on Sunday that four employees and four contractors died and that it had suspended all work at the site. A separatist group, the Balochistan Liberation Front, claimed the attack.",
+   "whatChanged": "The hostage crisis ended with foreign workers among the dead, and the project halted.",
+   "whyMatters": "Reko Diq is Pakistan’s flagship foreign mining investment, and the killing of Australian and South African staff makes it harder to persuade foreign companies that Balochistan is safe.",
+   "uncertainty": "Officials gave both eight and nine as the death toll, depending on whether a soldier who died in the first exchange of fire is counted separately. How the hostages died has not been explained.",
+   "watchNext": "How long Barrick keeps the site closed, and statements from Australia and South Africa about their citizens.",
+   "keyFacts": [
+    "Seven attackers killed and more than 1,000 workers evacuated, the government says",
+    "The Foreign Office lists the dead as five Pakistanis, one Australian and two South Africans",
+    "Barrick says four employees and four contractors were killed and all operations are suspended",
+    "Barrick owns half of the project; Pakistani state entities own the rest"
+   ],
+   "report": [
+    {
+     "heading": "How it ended",
+     "paragraphs": [
+      "A federal government statement said the army’s Special Service Group had concluded the operation after attackers who stormed the camp late on Friday tried to take foreigners hostage, managing to hold some local and a few foreign staff. Dawn described it as a day-long clearance; Indian news agency PTI said it lasted more than 24 hours. On Friday the Balochistan chief minister, Sarfraz Bugti, had said about two dozen people were still held after some 950 were brought out."
+     ]
+    },
+    {
+     "heading": "The victims",
+     "paragraphs": [
+      "Prime Minister Shehbaz Sharif offered condolences to Australia and South Africa and said three foreign nationals, five Pakistani civilians and a soldier had died, which would make nine. The Foreign Office count of eight includes the security officer among the five Pakistanis. Pakistan’s foreign secretary met Australia’s high commissioner and South Africa’s acting high commissioner. During the siege the group released video in which an Australian hostage urged the army not to attack."
+     ]
+    },
+    {
+     "heading": "Blame and consequences",
+     "paragraphs": [
+      "The government blamed what it calls Fitna al-Hindustan, its term for militants it says India sponsors; India has denied involvement in such attacks. Bugti called on Western countries to act against what he described as militant safe havens. Barrick, which had already slowed the project this year over regional security, said it stood with those affected and was treating injured staff."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Reko Diq in Balochistan",
+    "bounds": [
+     58,
+     24,
+     72,
+     36
+    ],
+    "countries": [
+     "586"
+    ],
+    "labels": [
+     {
+      "label": "Arabian Sea",
+      "lon": 63.5,
+      "lat": 24.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Pakistan with markers at the Reko Diq mine project in Chagai district near the Iranian and Afghan borders, and at Quetta, Balochistan’s capital.",
+    "caption": "Pakistan and its neighbours · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Reko Diq",
+     "lon": 62.0,
+     "lat": 29.1
+    },
+    {
+     "label": "Quetta",
+     "lon": 67.0,
+     "lat": 30.18
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Dawn",
+     "title": "Over 1,000 rescued as Reko Diq op ends with all seven terrorists dead",
+     "url": "https://www.dawn.com/news/2049360/over-1000-rescued-as-reko-diq-op-ends-with-all-seven-terrorists-dead",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Express Tribune",
+     "title": "8 people killed, 7 terrorists neutralised, over 1,000 employees rescued as Reko Diq operation concludes",
+     "url": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "PTI (via The Tribune)",
+     "title": "9 killed, over 1,000 rescued after terrorist attack on Pakistan's Reko Diq mine",
+     "url": "https://www.tribuneindia.com/news/pakistan/9-killed-over-1000-rescued-after-terrorist-attack-on-pakistans-reko-diq-mine/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Free Press Journal",
+     "title": "Pakistan: BLF Releases Video Of Australian, South African Hostages; Rescue Operation Underway At Reko Diq Mine",
+     "url": "https://www.freepressjournal.in/world/pakistan-blf-releases-video-of-australian-south-african-hostages-rescue-operation-underway-at-reko-diq-mine",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "pakistan-militancy",
+   "threadTitle": "Pakistan’s fight with militants",
+   "threadSummary": "Pakistan’s military campaigns against armed groups in its north-west and Balochistan, and its accusations against Afghanistan."
+  },
+  {
+   "id": "eisenkot-deadline-day",
+   "section": "world",
+   "title": "Gadi Eisenkot is expected to tell Israel’s president he can form a government as his mandate runs out tonight, without an answer from the ultra-Orthodox",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-05 / 2026-12-06",
+   "body": "Gadi Eisenkot’s mandate to form Israel’s next government expires at 11:59 tonight, Israel time. Israeli media report that he will not seek an extension and will instead tell President Isaac Herzog that he has a government, even though United Torah Judaism, whose seven seats could decide the outcome, has not answered his offer on military service. The party’s senior rabbis met overnight without announcing a decision. Six lawmakers who broke from Naftali Bennett are joining Eisenkot’s party, and reported cabinet names have begun to circulate.",
+   "whatChanged": "Eisenkot appears set to declare a government rather than ask for more time, betting he can win a Knesset vote within the following week.",
+   "whyMatters": "A successful declaration would start the clock on a confidence vote that could end Benjamin Netanyahu’s time in office.",
+   "uncertainty": "Eisenkot has not yet made the declaration, and it remains unclear whether he can win more votes than he loses without the ultra-Orthodox or with Arab parties abstaining.",
+   "watchNext": "The midnight deadline, and the date of a Knesset confidence vote, which can come as early as a day after the government is presented and no later than a week after Herzog is told.",
+   "keyFacts": [
+    "The mandate expires at 11:59 pm Israel time on December 6, which is 21:59 GMT",
+    "Eisenkot’s bloc holds 48 of 120 seats; Netanyahu’s holds 53; Arab-led parties hold 19",
+    "United Torah Judaism has seven seats and Ra’am eight",
+    "After telling Herzog, Eisenkot has up to a week to present his government to the Knesset"
+   ],
+   "report": [
+    {
+     "heading": "The final day",
+     "paragraphs": [
+      "The Times of Israel, citing Hebrew media, reported that Eisenkot plans to announce he can form a government even if United Torah Judaism gives no final answer, and to keep negotiating with the party after a government is sworn in. Al Jazeera said Israeli media reported he would not seek the extension of up to 14 days that Herzog could grant. Reports on Sunday named Liran Avisar Ben Horin as a likely finance minister."
+     ]
+    },
+    {
+     "heading": "The ultra-Orthodox decision",
+     "paragraphs": [
+      "Party chairman Yaakov Asher presented Eisenkot’s latest proposal to the party’s spiritual leaders, Rabbis Dov Landau and Moshe Hillel Hirsch. According to i24NEWS, cited by Al Jazeera, it would freeze arrests of draft evaders and grant retroactive exemptions to men aged 26 and over. VINnews reported that two of the party’s lawmakers had hired lawyers to review the framework and that Netanyahu wrote personally to the Gur Rebbe, leader of a large Hasidic movement, urging him not to join. Right-wing protesters clashed with ultra-Orthodox youths outside Rabbi Hirsch’s home in Bnei Brak on Saturday."
+     ]
+    },
+    {
+     "heading": "The arithmetic",
+     "paragraphs": [
+      "Eisenkot has signed deals with Yisrael Beiteinu, the Democrats and the Bennett-Lapid alliance, and remains 13 seats short of 61. A national emergency government needs only more votes for than against, so abstentions by United Torah Judaism or Arab parties could carry it. The Joint List has said it cannot meet Eisenkot’s conditions but may offer support from outside. If he fails, Herzog can give another lawmaker 28 days; after that the Knesset would dissolve and an election would follow within about 90 days."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Seats in Israel’s Knesset",
+    "measure": "Seats held after the October 27 election",
+    "unit": "seats",
+    "values": [
+     {
+      "label": "Netanyahu’s bloc",
+      "value": 53
+     },
+     {
+      "label": "Eisenkot’s bloc",
+      "value": 48
+     },
+     {
+      "label": "Arab-led parties",
+      "value": 19
+     }
+    ],
+    "alt": "Bar chart of Knesset seats: Netanyahu’s bloc 53, Eisenkot’s bloc 48, Arab-led parties 19, out of 120; 61 is a majority.",
+    "caption": "Seats out of 120 after the October 27 election; 61 is a majority",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+   },
+   "sources": [
+    {
+     "publisher": "Times of Israel",
+     "title": "Eisenkot expected to declare today that he can form government, even without answer from UTJ",
+     "url": "https://timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israeli ultra-Orthodox leaders discuss Eisenkot's coalition proposal",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "December 6 deadline looms for Israel's government: Where do things stand?",
+     "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+     "publishedAt": "2026-12-05",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "VINnews",
+     "title": "Eisenkot's Final Hours To Form Government, As Charedi Leaders Delay Crucial Decision",
+     "url": "https://vinnews.com/2026/12/06/eisenkots-final-hours-to-form-government-as-charedi-leaders-delay-crucial-decision/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel's national election and the effort to form a government afterwards."
+  },
+  {
+   "id": "fujian-tunnel-fire",
+   "section": "world",
+   "title": "A burning lorry trailer kills 26 people in a motorway tunnel in China’s Fujian province, most of them on a bus trapped behind it",
+   "category": "Disaster",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "Twenty-six people died after a lorry caught fire late on Friday inside a tunnel on the Shenyang–Haikou expressway near Fuding, in China’s Fujian province, state media said. The truck’s tyres ignited about 600 metres from the exit and flames spread to its cargo of plastic goods, filling the tunnel with smoke. The driver unhitched his cab and drove out, leaving the burning trailer blocking a long-distance bus behind. Ten people were in hospital, two in intensive care. Police detained five people, including the truck and bus drivers.",
+   "whatChanged": "China suffered one of the deadliest road-tunnel fires anywhere in years, and the central government has taken charge of the investigation.",
+   "whyMatters": "Most victims appear to have been trapped in smoke rather than flames, which puts tunnel ventilation, escape routes and hazardous cargo rules under scrutiny on one of the world’s largest motorway networks.",
+   "uncertainty": "AP reported that all of the dead were bus passengers, while AFP said most were. No charges have been announced, and officials have not said whether the truck driver raised the alarm.",
+   "watchNext": "Findings from the Fujian investigation team and the national inspections ordered after the fire.",
+   "keyFacts": [
+    "26 dead: 22 at the scene and four after reaching hospital",
+    "The fire began at about 11:50 pm on Friday, December 4, and was out by 5:25 am on Saturday",
+    "The tunnel is about 2.4 kilometres long; the bus carried about 40 passengers",
+    "Five people detained, including both drivers"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Citing the state broadcaster CCTV, AFP reported that the fire started at about 11:50 pm in the Jikeng tunnel on the Fuding section of the expressway. A preliminary investigation found the truck’s tyres caught fire, and the flames then reached woven bags and plastic goods it was carrying, which gave off thick smoke. A 68-year-old survivor, Wei Yusheng, told the Xinhua news agency the tunnel was pitch dark and full of smoke; survivors told AP the drivers at first did not open the bus door."
+     ]
+    },
+    {
+     "heading": "The response",
+     "paragraphs": [
+      "The State Council’s work safety committee will supervise the case, and Fujian’s provincial government set up an investigation team to establish the cause and hold those responsible to account. National emergency officials held a video meeting on Saturday and called for in-depth inspections to prevent major accidents. One-way traffic resumed through the tunnel shortly after noon on Saturday."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "AFP described the fire as the deadliest in a road tunnel worldwide in years, and recalled a 2022 tunnel fire near Seoul that killed five and the 1999 Mont Blanc tunnel fire, which killed 39. The truck carried plates from Guangdong province, AP reported. Latin Times noted that officials had not named the other three people detained, announced charges or said whether the truck driver alerted tunnel operators before leaving."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Fuding in Fujian",
+    "bounds": [
+     114,
+     22.5,
+     124.5,
+     31
+    ],
+    "countries": [
+     "156"
+    ],
+    "labels": [
+     {
+      "label": "East China Sea",
+      "lon": 123.2,
+      "lat": 28.5,
+      "kind": "water"
+     },
+     {
+      "label": "Taiwan Strait",
+      "lon": 119.6,
+      "lat": 24.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of south-eastern China with a marker at Fuding in northern Fujian province, near where a lorry fire in an expressway tunnel killed 26 people.",
+    "caption": "South-eastern China · approximate location of the tunnel"
+   },
+   "locations": [
+    {
+     "label": "Fuding",
+     "lon": 120.2,
+     "lat": 27.33
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP (via WFDD/NPR)",
+     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+     "url": "https://www.wfdd.org/world-news/2026-12-06/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP (via Citizen Digital)",
+     "title": "China tunnel fire kills 26, world's deadliest in years",
+     "url": "https://citizen.digital/article/china-tunnel-fire-kills-26-worlds-deadliest-in-years-n395146",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Latin Times",
+     "title": "China Tunnel Fire Kills 26 as Driver Unhooks Cab and Leaves Burning Trailer Blocking Bus Behind",
+     "url": "https://www.latintimes.com/china-fujian-tunnel-fire-kills-26-602276",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "fujian-tunnel-fire-2026",
+   "threadTitle": "The Fujian tunnel fire",
+   "threadSummary": "A lorry fire in an expressway tunnel in China’s Fujian province that killed 26 people in December 2026, and the investigation into it."
+  },
+  {
+   "id": "ukraine-toll-12-kaniv-zaporizhzhia",
+   "section": "world",
+   "title": "Russian attacks kill at least 12 in Ukraine on Saturday, including four in Zaporizhzhia, and the EU says they may be war crimes",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-05 / 2026-12-06",
+   "body": "At least 12 people were killed by Russian attacks across Ukraine on Saturday, Reuters reported, citing updated Ukrainian figures. A strike on a residential district of Zaporizhzhia killed four, a glide bomb killed two in the frontline village of Balabyne, and deaths were also reported in Kyiv and the Rivne and Kharkiv regions. Ukraine’s prime minister said the Kaniv hydroelectric plant was a primary target, and the road over its dam remains closed. Overnight into Sunday Russia launched 127 drones, of which Ukraine said it stopped 117. The EU’s Kaja Kallas condemned the attacks.",
+   "whatChanged": "The toll from Saturday’s attacks tripled from the four first reported, and Russia struck again overnight into St Nicholas Day.",
+   "whyMatters": "Russia is targeting power plants and river crossings as winter sets in, while Ukraine says it lacks interceptors for the ballistic missiles that got through on Saturday.",
+   "uncertainty": "No breakdown of the national toll has been published, and early reports differed on whether anyone was killed in Kaniv itself. Injury counts from Sunday’s attack are preliminary.",
+   "watchNext": "When the Kaniv dam road reopens, progress on repairing the Zaporizhzhia nuclear plant’s outside power line under the local truce.",
+   "keyFacts": [
+    "At least 12 killed on December 5, according to updated Ukrainian figures reported by Reuters",
+    "Zelensky said Russia fired 25 cruise missiles, all shot down, and 123 drones, plus ballistic missiles",
+    "The Kaniv dam carries the town’s only road across the Dnipro and is closed to traffic",
+    "Overnight into December 6, the air force said it downed or jammed 117 of 127 drones"
+   ],
+   "report": [
+    {
+     "heading": "Saturday’s toll",
+     "paragraphs": [
+      "Zaporizhzhia’s regional head, Mykhailo Semikin, said the afternoon strike on the city’s Shevchenkivskyi district partly destroyed two residential buildings, with the toll rising from two to four through the day, Kyiv Post reported. Earlier, two drones hit a central square near a New Year tree, wounding five people including two small children, and guided bombs struck Balabyne, killing two people beside a school shelter. Reuters also reported one death in Rivne and a drone strike that killed one in Izium."
+     ]
+    },
+    {
+     "heading": "The Kaniv plant",
+     "paragraphs": [
+      "Ukrainian outlets reported that about four missiles were directed at Kaniv, on the Dnipro in the Cherkasy region, where traffic across the hydroelectric dam was suspended. Officials said the plant serves no military purpose. A missile had already hit a bridge in Cherkasy on December 1, leaving the Kaniv dam as one of the recommended detours."
+     ]
+    },
+    {
+     "heading": "Sunday and the reaction",
+     "paragraphs": [
+      "Ukraine’s air force said 127 drones were launched overnight from the Oryol, Millerovo and Primorsko-Akhtarsk areas of Russia and from Hvardiiske in occupied Crimea, with impacts recorded at six locations and falling debris at five more. The state-backed outlet UNITED24 reported 24 people injured in Zaporizhzhia, including four children, and two in Ivano-Frankivsk. The EU’s foreign policy chief, Kaja Kallas, said the attacks may amount to war crimes."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kaniv, Kyiv and Zaporizhzhia",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.2,
+      "lat": 44.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv, at Kaniv on the Dnipro where the hydroelectric dam was targeted, and at Zaporizhzhia, where a strike killed four people.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Kaniv",
+     "lon": 31.46,
+     "lat": 49.75
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters (via GSM Global News)",
+     "title": "Update: Death Toll From Russian Attacks on Ukraine Rises to at Least 12; Kaniv Dam Roadway Closed",
+     "url": "https://gsmglobalnews.com/article/d20261206-gap0027-kaniv1.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post",
+     "title": "Death Toll From Russian Strike on Zaporizhzhia's Shevchenkivskyi District Rises to 4",
+     "url": "https://kyivpost.com/post/92163",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "h.ua",
+     "title": "Russia launches mass missile and drone attack on Cherkasy region, damaging Kaniv hydropower plant",
+     "url": "https://en.h.ua/index.php/2026/12/05/russian-attack-cherkasy-oblast-injures-two",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (aggregated from Ukrainian outlets)"
+    },
+    {
+     "publisher": "LB.ua",
+     "title": "Ukraine says air defences downed 117 of 127 drones in overnight attack",
+     "url": "https://en.lb.ua/news/2026/12/06/53068_air_defences_destroy_117_127.html",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (citing Ukraine's air force)"
+    },
+    {
+     "publisher": "UNITED24 Media",
+     "title": "On St. Nicholas Day, Russian Attacks Across Ukraine Leave at Least 24 Injured, Including Four Children",
+     "url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (Ukrainian state-backed outlet)"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+  },
+  {
+   "id": "lebanon-hezbollah-protests-indefinite",
+   "section": "more",
+   "title": "Hezbollah’s leader vows open-ended protests, and Lebanon’s prime minister says more than 80 soldiers and police have been hurt",
+   "category": "Politics and security",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-05",
+   "whatChanged": "Naim Qassem said in a televised speech that protests against the government would continue indefinitely, as unrest entered a fifth day.",
+   "body": "Qassem demanded that the cabinet reverse its referral of an explosives case to the Judicial Council, said Hezbollah was defending its existence, and said it did not want to clash with the army. Prime Minister Nawaf Salam said more than 60 soldiers and 20 security personnel had been hurt since Tuesday and called the unrest warfare rather than protest. Protesters again blocked the airport road, and security forces put up barbed wire near the presidential palace.",
+   "sources": [
+    {
+     "publisher": "AFP (via Al-Monitor)",
+     "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Naharnet",
+     "title": "Qassem vows to continue protests against government decisions",
+     "url": "https://www.naharnet.com/stories/en/324236-qassem-vows-to-continue-protests-against-government-decisions",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Arab News",
+     "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
+     "url": "https://www.arabnews.com/middle-east/hezbollah-vows-to-protest-government-decisions-indefinitely-3015335",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government is trying to assert state authority over Hezbollah’s weapons and networks, and the group is resisting."
+  },
+  {
+   "id": "gambia-election-count",
+   "section": "more",
+   "title": "Adama Barrow leads early results in The Gambia’s presidential election, with a national result expected tonight",
+   "category": "Elections",
+   "region": "Africa · The Gambia",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-05 / 2026-12-06",
+   "whatChanged": "Partial constituency results posted by the electoral commission put the president ahead of Ousainou Darboe as he seeks a third term.",
+   "body": "On the first eight of 53 constituency sheets, Barrow had about 50% of valid votes to Darboe’s 29%, with Talib Ahmed Bensouda third; a later tally of 16 constituencies also showed Barrow ahead in 13. Darboe won Kombo East, Kiang West and Jarra East. The commission had not declared a winner by Sunday morning. The winner needs only the most votes in a single round.",
+   "sources": [
+    {
+     "publisher": "3News",
+     "title": "Barrow leads as Gambia's IEC declares 8 of 53 constituencies",
+     "url": "https://3news.com/news/world/gambia-presidential-election-barrow-results",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFREEQUE",
+     "title": "Gambian presidential election: Barrow leads in 13 constituencies",
+     "url": "https://afreeque.com/en/news/gambian-presidential-election-barrow-leads-in-13-constituencies",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (citing IEC figures via Senego)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+     "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gambia-election-2026",
+   "threadTitle": "The Gambia’s 2026 election",
+   "threadSummary": "The Gambia’s December 2026 presidential election, in which President Adama Barrow sought a third term."
+  },
+  {
+   "id": "nidal-hasan-executed",
+   "section": "more",
+   "title": "The US Army executes the Fort Hood gunman Nidal Hasan by firing squad, its first execution since 1961",
+   "category": "Justice",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-05",
+   "whatChanged": "Hasan, who killed 13 people at the Texas base in 2009, was put to death at Fort Hood after the Supreme Court refused to intervene.",
+   "body": "The Army said he was pronounced dead at 1:17 pm local time. Fourteen volunteer soldiers formed the firing squad, the military’s first since 1945, and the Army said 55 victims and relatives watched. President Trump approved the method in October; a federal judge briefly halted the execution before an appeals court lifted the stay this week.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-death-penalty",
+   "threadTitle": "The death penalty in the US",
+   "threadSummary": "Executions, court rulings and policy changes on capital punishment in the United States."
+  },
+  {
+   "id": "nvidia-late-quarterly-filing",
+   "section": "more",
+   "title": "Nvidia misses its quarterly filing deadline and reports weaknesses in its internal controls, tied to the inquiry into Jensen Huang",
+   "category": "Business",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-04",
+   "whatChanged": "The chipmaker told regulators its quarterly report would be late for the first time since 2006, and that earlier assurances about its controls should no longer be relied on.",
+   "body": "Nvidia said senior managers failed to report personal relationships as its conflict-of-interest policy requires, issues uncovered by a board investigation of Huang that is also reviewing possible export-control breaches. It said no past figures were wrong and that it is re-examining some shipments of controlled products to Taiwan. It has until Wednesday, December 9, to file. Its shares fell almost 8% on Friday.",
+   "sources": [
+    {
+     "publisher": "Stock Analysis",
+     "title": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls, citing the Huang investigation",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting (based on SEC filing)"
+    },
+    {
+     "publisher": "CASRAI",
+     "title": "Nvidia tells SEC its 10-Q is late, citing control weaknesses and a probe that covers export rules",
+     "url": "https://casrai.org/news/nvidia-12b-25-late-10-q-material-weaknesses-huang-probe-taiwan-shipments-2026",
+     "publishedAt": "2026-12-05",
+     "kind": "Analysis (based on SEC filing)"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules governing them."
+  },
+  {
+   "id": "nz-recounts-labour-holds",
+   "section": "more",
+   "title": "Recounts confirm Labour wins in two New Zealand seats, leaving the governing parties one seat short of a majority",
+   "category": "Elections",
+   "region": "Oceania · New Zealand",
+   "regions": [
+    "oceania"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-05",
+   "whatChanged": "A judge confirmed Labour’s Georgie Dansey in Hamilton East with a larger margin, after Wairarapa was also confirmed for Labour.",
+   "body": "Dansey’s lead over National’s Ryan Hamilton grew from 173 to 189 votes, while Kieran McAnulty’s margin in Wairarapa narrowed from 81 to 71. Winning either seat would have let National, ACT and NZ First govern without another partner. The official list of elected members is due to be returned on December 7.",
+   "sources": [
+    {
+     "publisher": "Otago Daily Times (RNZ)",
+     "title": "Labour holds on to Wairarapa, Hamilton East after recounts",
+     "url": "https://www.odt.co.nz/news/national/labour-holds-on-to-wairarapa-hamilton-east-after-recounts-jzkk1kmg",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Brief",
+     "title": "Labour holds Wairarapa and Hamilton East after recounts",
+     "url": "https://www.thebrief.news/en/standard/article/50587/labour-holds-wairarapa-and-hamilton-east-after-recounts",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting (citing RNZ)"
+    }
+   ],
+   "threadId": "new-zealand-election-2026",
+   "threadTitle": "New Zealand’s 2026 election",
+   "threadSummary": "New Zealand’s 2026 general election and the formation of its next government."
+  },
+  {
+   "id": "ai-labs-post-quantum-deadline",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic and OpenAI say they will move their own systems to quantum-resistant encryption by mid-2027, after their AI models found weaknesses",
+   "category": "AI and security",
+   "region": "Global",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-05",
+   "body": "In a joint statement, Anthropic and OpenAI said researchers at both companies, while testing unreleased models, separately found weaknesses in some long-used internet encryption. They said the findings pose no immediate public threat and do not affect the US government’s new post-quantum standards, and that they reported them to US officials. Both companies will now finish moving their own systems to post-quantum encryption in the first half of 2027, years earlier than planned. They have not said which systems are affected or how the flaws were found.",
+   "whatChanged": "Two leading AI developers set themselves a deadline of mid-2027 to replace vulnerable encryption, three days after US security agencies urged a faster switch.",
+   "whyMatters": "If AI systems can now find flaws in widely used cryptography, every organisation that relies on it faces pressure to upgrade sooner than expected.",
+   "hook": "A serious signal from the companies themselves, but with the technical details withheld, outsiders cannot yet judge how severe the weaknesses are.",
+   "uncertainty": "Neither company has named the weakened systems, published methods or allowed independent review, so the scale of the risk rests on their own description.",
+   "watchNext": "Whether governments or standards bodies publish guidance naming the affected algorithms, and whether other large companies set similar deadlines.",
+   "keyFacts": [
+    "The joint statement was published on December 5, 2026",
+    "Both companies will complete their move to post-quantum encryption in the first half of 2027",
+    "They say the findings do not affect NIST’s post-quantum standards",
+    "They say the findings are unrelated to Anthropic’s recent papers on lattice cryptography"
+   ],
+   "report": [
+    {
+     "heading": "What the companies said",
+     "paragraphs": [
+      "According to the statement, as summarised by Welcome.AI, the discoveries came from internal testing of models that have not been released. The companies said they consulted US officials about what to disclose and when, and that the government referred to the discoveries in its announcement on December 2. Plans that had been several years away are now set for the first half of 2027, with the most critical systems first. Kotak Neo reported a target date of June 30, 2027, which other reports did not repeat."
+     ]
+    },
+    {
+     "heading": "Why it follows last week’s warning",
+     "paragraphs": [
+      "On December 2 the National Security Agency urged owners of national security systems to accelerate their move to post-quantum cryptography, and eight technology companies including Anthropic and OpenAI backed the call, AI Affairs reported. Post-quantum algorithms are designed to resist attacks by future quantum computers, and switching to them would also replace the older methods the companies now say are weaker than believed."
+     ]
+    },
+    {
+     "heading": "What is not known",
+     "paragraphs": [
+      "The companies have restricted access to the findings and say they are adding safeguards so their models do not help others build attacks. Citing the cryptographer Shafi Goldwasser, they argued that suppressing such research would not stop adversaries from finding the same weaknesses. Without the technical details, no independent expert has been able to assess the claims."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-06/ai-labs-post-quantum-deadline.svg",
+    "alt": "An old open padlock lying on its side next to a new, heavier closed copper padlock, representing the companies replacing their encryption with stronger post-quantum protection.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Welcome.AI (summary of the Anthropic and OpenAI statement)",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.welcome.ai/content/joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography",
+     "publishedAt": "2026-12-05",
+     "kind": "Summary of company announcement"
+    },
+    {
+     "publisher": "AI Affairs",
+     "title": "Anthropic and OpenAI bring forward encryption upgrades to June 2027",
+     "url": "https://www.aiaffairs.com/technology/anthropic-openai-post-quantum-migration-june-2027/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (automated newsroom)"
+    },
+    {
+     "publisher": "Kotak Neo",
+     "title": "Anthropic and OpenAI Pledge Shift to Post-Quantum Encryption by June 2027 After Security Findings",
+     "url": "https://www.kotakneo.com/news/global-markets/anthropic-openai-pledge-post-quantum-encryption-june-2027-security-findings/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How increasingly capable AI systems are changing the balance between cyber attackers and defenders."
+  },
+  {
+   "id": "openai-poincare-disproof-claim",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI posts manuscripts claiming its AI disproved the smooth four-dimensional Poincaré conjecture, a famous open problem in topology",
+   "category": "AI and mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-04 / 2026-12-05",
+   "body": "OpenAI added six manuscripts, about 465 pages in all, to its public mathematics repository, claiming that an unreleased model found shapes that look like a four-dimensional sphere but cannot be smoothly reshaped into one. If correct, that would settle the smooth Poincaré conjecture in four dimensions, the last open case of a question mathematicians have pursued for more than a century. Only the headline statement has been written in Lean, a language that lets computers check proofs, and no independent topologist had publicly assessed the work by Saturday.",
+   "whatChanged": "An AI company has claimed a solution to one of the best-known open problems in geometry and topology.",
+   "whyMatters": "A verified result would be the most significant mathematical discovery yet credited to an AI system, and the volume of output is testing how mathematicians check machine-written proofs.",
+   "hook": "Potentially historic, but for now it is a company claim awaiting expert review, and one part already appears to conflict with published work.",
+   "uncertainty": "The Lean proof covers only one statement and follows a different route from the papers, and OpenAI notes that its repository contains results at different stages of checking that may contain errors.",
+   "watchNext": "Assessments from specialists in four-dimensional topology, and whether the full arguments are formally verified.",
+   "keyFacts": [
+    "Six manuscripts, led by a 177-page paper, were added on December 4 and 5",
+    "The papers claim two independent constructions of an exotic four-sphere",
+    "The Lean formalisation covers only the existence of one such sphere",
+    "OpenAI’s repository now lists 736 manuscripts in 376 families of results"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "The lead paper, credited only to OpenAI, opens by stating that it disproves the smooth four-dimensional Poincaré conjecture. According to OfficeChai and an analysis by Pasquale Pillitteri, the manuscripts use two routes, one based on Khovanov homology, a tool from knot theory, and one on gauge theory, to show there are four-dimensional shapes that are topologically the same as a sphere but smoothly different. OpenAI researcher Dan Roberts announced the update online. Mathematicians long suspected the conjecture was false, so the claim is about providing a proof rather than overturning expectations."
+     ]
+    },
+    {
+     "heading": "How much has been checked",
+     "paragraphs": [
+      "The accompanying pull request said Lean and its comparison tool were not run when it was prepared, and the formal proof covers only the main existence statement, not the papers’ further claims, such as that there are infinitely many such spheres. Pillitteri noted that the third manuscript claims a result about knotted spheres that conflicts with a published corollary by the mathematician Akio Kawauchi, so at least one of the two contains an error."
+     ]
+    },
+    {
+     "heading": "Track record",
+     "paragraphs": [
+      "OpenAI’s earlier batches have drawn mixed reactions: a disproof of an Erdős conjecture in May was praised by leading mathematicians, while some October manuscripts were dismissed as weak. The company describes the repository as raw research data."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-06/openai-poincare-disproof-claim.svg",
+    "alt": "A sphere with a twisted copper band knotted around it beside a tall stack of manuscript pages, representing OpenAI’s lengthy claimed proof about unusual four-dimensional spheres.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "OfficeChai",
+     "title": "OpenAI Says It Has Disproved The Smooth 4D Poincaré Conjecture, The Last Open Piece Of Math's Most Famous Shape Problem",
+     "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Pasquale Pillitteri",
+     "title": "OpenAI claims a disproof of the 4D Poincaré conjecture, still unverified",
+     "url": "https://pasqualepillitteri.it/en/news/39335/openai-4d-poincare-conjecture-disproof-claim",
+     "publishedAt": "2026-12-05",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "DEV Community",
+     "title": "OpenAI Says Its AI Disproved the Smooth 4D Poincaré Conjecture: What We Actually Know",
+     "url": "https://dev.to/paullovelace/openai-says-its-ai-disproved-the-smooth-4d-poincare-conjecture-what-we-actually-know-1on4",
+     "publishedAt": "2026-12-06",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check discoveries in mathematics and science."
+  },
+  {
+   "id": "radar-kidney-cancer-ai",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "A Cambridge AI tool spots every confirmed kidney cancer on routine low-dose scans in a screening trial of about 4,000 people",
+   "category": "AI in diagnosis",
+   "region": "Europe · United Kingdom",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-04",
+   "body": "Researchers at the University of Cambridge reported in Nature Health that their AI tool, RADAR, identified all 13 confirmed kidney cancers among almost 4,000 people in the Yorkshire Kidney Screening Trial. The tool reads the non-contrast CT scans already taken for lung cancer screening, which normally make kidney tumours hard to see. It also flagged a 2.3-centimetre mass the trial had missed, but missed four of eight smaller lesions that needed follow-up. The team says more validation is needed before routine use.",
+   "whatChanged": "An AI tool has been tested on real screening scans rather than hospital data, and found every confirmed kidney cancer.",
+   "whyMatters": "Kidney cancer often causes no symptoms until late, and adding it to existing lung screening could catch tumours earlier without extra scans.",
+   "hook": "An encouraging peer-reviewed result, but 13 cancers is a small number, and the tool has not yet been tested on other scanners or populations.",
+   "uncertainty": "With only 13 cancers, the true detection rate is uncertain, and projected savings in cost and radiation come from a simulation, not practice.",
+   "watchNext": "Validation in other hospitals and screening programmes, and any decision on adding kidney checks to England’s lung screening.",
+   "keyFacts": [
+    "13 of 13 confirmed kidney cancers detected among almost 4,000 participants",
+    "Trained on 1,300 pairs of scans taken with and without contrast dye",
+    "The four missed lesions were all 18 millimetres or smaller",
+    "A simulation suggests AI triage could cut screening costs by about 44%"
+   ],
+   "report": [
+    {
+     "heading": "The study",
+     "paragraphs": [
+      "RADAR was built at Cambridge’s Early Cancer Institute to find kidney tumours on CT scans taken without contrast dye, the kind used in lung screening. It was trained on 1,300 paired scans with and without contrast, then tested on scans from the Yorkshire Kidney Screening Trial, which is assessing whether lung screening can also check the kidneys. Besides the 13 cancers, it flagged five benign tumours and a previously missed 2.3-centimetre mass now under follow-up."
+     ]
+    },
+    {
+     "heading": "What it could change",
+     "paragraphs": [
+      "The researchers modelled using the tool to decide which scans need a specialist’s review and estimated it could reduce screening costs by about 44% and radiation from further scans by about 29%. Lead author Zeyu Gao said more validation is needed; Professor Grant Stewart, a urologist at Addenbrooke’s Hospital, is among the senior researchers. Mireia Crispin-Ortuzar of the Early Cancer Institute also led the work. The trial was funded by Yorkshire Cancer Research, and the AI research by Cancer Research UK, the International Alliance for Cancer Early Detection, the Mark Foundation for Cancer Research and the NIHR Cambridge Biomedical Research Centre."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The release did not report independent comment. The Brighter Side of News noted that the small number of cancers leaves the estimate imprecise, that the missed lesions were small, and that the cost projections depend on assumptions about staffing and follow-up."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-06/radar-kidney-cancer-ai.svg",
+    "alt": "A CT scanner ring framing a cross-section with two kidneys, one with a small spot circled in copper, representing an AI tool flagging kidney cancer on routine scans.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "ecancer (University of Cambridge release)",
+     "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial",
+     "url": "https://ecancer.org/en/news/29322-ai-tool-detects-all-confirmed-kidney-cancers-in-real-world-uk-cancer-screening-trial",
+     "publishedAt": "2026-12-04",
+     "kind": "Institutional announcement"
+    },
+    {
+     "publisher": "The Brighter Side of News (via Yahoo News)",
+     "title": "Cambridge AI tool correctly identified 100% of kidney cancer cases in screening trial",
+     "url": "https://www.yahoo.com/news/science/articles/cambridge-ai-tool-correctly-identified-170700192.html",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-in-cancer-screening",
+   "threadTitle": "AI in cancer screening",
+   "threadSummary": "Tests of AI tools that help find cancers earlier on scans and screening images."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Israel’s midnight deadline",
+   "text": "Gadi Eisenkot must tell President Herzog by 11:59 tonight, Israel time, Sunday December 6, whether he can form a government; a Knesset vote would follow within a week."
+  },
+  {
+   "title": "The Gambia’s result",
+   "text": "The electoral commission is expected to declare the presidential result on Sunday night, December 6, with Adama Barrow ahead in early counts."
+  },
+  {
+   "title": "Nvidia and the Fed",
+   "text": "Nvidia must file its delayed quarterly report by Wednesday, December 9, the same day the Federal Reserve announces its interest-rate decision."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The Army executed the Fort Hood gunman by firing squad, and Nvidia delayed a quarterly filing as an inquiry into its chief executive widened.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Peruvians in several regions vote on Sunday in runoffs for governor.",
+   "briefs": [
+    {
+     "title": "Peru holds regional runoffs for governor",
+     "text": "Peru’s electoral authority set Sunday, December 6, for runoff votes for regional governor and vice-governor wherever no ticket won at least 30% of valid votes in October. The top two tickets compete and a simple majority wins; municipal races have no second round. A partial count in October suggested up to 15 regions, including Arequipa, Cajamarca, La Libertad and Piura, could need a runoff.",
+     "eventDate": "2026-12-06",
+     "sources": [
+      {
+       "publisher": "Andina",
+       "title": "Segunda vuelta 2026: cuándo será y en qué regiones se realizará",
+       "url": "https://andina.pe/agencia/noticia-segunda-vuelta-2026-cuando-sera-y-que-regiones-se-realizara-1094687.aspx",
+       "publishedAt": "2026-10-27",
+       "kind": "Reporting (Peruvian state news agency, Spanish)"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russian attacks killed at least 12 people in Ukraine on Saturday, and the EU’s foreign policy chief said they may amount to war crimes.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "Gambians await the result of Saturday’s presidential vote, with President Barrow ahead in early counts.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Iran claimed more tanker fires near Hormuz, Israel killed Hamas’s military chief, Hezbollah vowed open-ended protests, and Eisenkot’s deadline arrives tonight.",
+   "briefs": [
+    {
+     "title": "Rubio aide who led Israel–Lebanon talks resigns",
+     "text": "Dan Holler, counselor of the State Department and an aide to Secretary of State Marco Rubio, announced his resignation. He had led US delegations in talks between Israel and Lebanon, and two US officials said a replacement is likely in January. He is the seventh senior State Department official to leave since mid-October, the Times of Israel reported.",
+     "eventDate": "2026-12-05",
+     "sources": [
+      {
+       "publisher": "Times of Israel",
+       "title": "Liveblog, December 5, 2026",
+       "url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
+       "publishedAt": "2026-12-05",
+       "kind": "Reporting (live blog)"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Pakistan ended the Reko Diq siege, a tunnel fire killed 26 in China, and India’s central bank raised rates sharply.",
+   "briefs": [
+    {
+     "title": "India’s central bank raises rates by half a point",
+     "text": "The Reserve Bank of India raised its main policy rate from 5.5% to 6% after inflation rose above the top of its tolerance band of 6%. Governor Sanjay Malhotra said the six-member committee kept its stance of calibrated tightening. The bank expects inflation of about 6% this quarter and 5.7% the next.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Gulf News",
+       "title": "RBI hikes repo rate 50 bps to 6% as inflation busts cap",
+       "url": "https://gulfnews.com/1.500770926",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "South Korea’s senior judges oppose impeaching the chief justice",
+     "text": "Forty-six chief judges met in Seoul for more than four hours and said they firmly oppose the governing Democratic Party’s push to impeach Supreme Court Chief Justice Cho Hee-dae. The party adopted impeachment as official policy on November 20, after the court partly overturned a 15-year sentence given to former prime minister Han Duck-soo over the 2024 martial-law bid.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "The Korea Times (Yonhap)",
+       "title": "Chief judges nationwide firmly oppose ruling party's push to impeach chief justice",
+       "url": "https://www.koreatimes.co.kr/southkorea/politics/20261204/chief-judges-nationwide-firmly-oppose-ruling-partys-push-to-impeach-chief-justice",
+       "publishedAt": "2026-12-04",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Recounts kept two New Zealand seats with Labour, and an Australian was among the hostages killed at Pakistan’s Reko Diq mine.",
+   "briefs": []
+  }
+ }
+}

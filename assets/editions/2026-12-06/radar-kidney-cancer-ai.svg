@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A CT scanner ring with a cross-section image inside showing two kidneys, one with a small spot circled in copper, representing an AI tool that flags kidney cancers on routine scans">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.5"><circle cx="80" cy="70" r="2"/><circle cx="720" cy="60" r="2"/><circle cx="700" cy="420" r="1.6"/><circle cx="110" cy="420" r="1.6"/></g>
+<circle cx="400" cy="250" r="200" fill="#1b2a36" stroke="#5d7387" stroke-width="8"/>
+<circle cx="400" cy="250" r="150" fill="#09131d" stroke="#7fa6c4" stroke-width="5"/>
+<ellipse cx="400" cy="255" rx="120" ry="90" fill="#132a3c" stroke="#3b5a73" stroke-width="3"/>
+<circle cx="400" cy="300" r="16" fill="#3b5a73"/>
+<path d="M330 215 c-30 0 -42 30 -36 55 c6 28 34 40 50 26 c10 -9 2 -22 4 -34 c2 -14 14 -20 8 -34 c-5 -10 -14 -13 -26 -13z" fill="#5d7387" stroke="#a9c7de" stroke-width="3"/>
+<path d="M470 215 c30 0 42 30 36 55 c-6 28 -34 40 -50 26 c-10 -9 -2 -22 -4 -34 c-2 -14 -14 -20 -8 -34 c5 -10 14 -13 26 -13z" fill="#5d7387" stroke="#a9c7de" stroke-width="3"/>
+<circle cx="487" cy="250" r="8" fill="#f0c49a"/>
+<circle cx="487" cy="250" r="24" fill="none" stroke="#b87333" stroke-width="5"/>
+<path d="M200 470 H600" stroke="#5d7387" stroke-width="4"/>
+</svg>

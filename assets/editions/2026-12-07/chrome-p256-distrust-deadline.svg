@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A browser window whose padlock icon is cracked, with an elliptic curve traced behind it, representing browsers withdrawing trust from certificates built on the P-256 curve">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.45"><circle cx="70" cy="60" r="2"/><circle cx="730" cy="80" r="2"/><circle cx="650" cy="440" r="1.6"/><circle cx="110" cy="430" r="1.6"/></g>
+<path d="M120 380 C 230 380 260 120 400 120 C 540 120 570 380 680 380" fill="none" stroke="#5d7387" stroke-width="3" stroke-dasharray="8 8" opacity="0.8"/>
+<rect x="190" y="110" width="420" height="290" rx="16" fill="#122230" stroke="#a9c7de" stroke-width="4"/>
+<path d="M190 160 H610" stroke="#a9c7de" stroke-width="3"/>
+<circle cx="220" cy="135" r="7" fill="#5d7387"/><circle cx="244" cy="135" r="7" fill="#5d7387"/><circle cx="268" cy="135" r="7" fill="#5d7387"/>
+<rect x="300" y="124" width="280" height="22" rx="11" fill="#09131d" stroke="#5d7387" stroke-width="2"/>
+<path d="M360 270 v-38 a40 40 0 0 1 80 0 v38" fill="none" stroke="#f0c49a" stroke-width="14"/>
+<rect x="335" y="265" width="130" height="105" rx="14" fill="#b87333" stroke="#f0c49a" stroke-width="5"/>
+<circle cx="400" cy="305" r="11" fill="#09131d"/><rect x="395" y="310" width="10" height="28" rx="3" fill="#09131d"/>
+<path d="M372 265 L392 292 L380 312 L404 350 L398 370" fill="none" stroke="#09131d" stroke-width="5" stroke-linejoin="round"/>
+</svg>

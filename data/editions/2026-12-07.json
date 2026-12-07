@@ -1,0 +1,1036 @@
+{
+  "date": "2026-12-07",
+  "number": 48,
+  "cutoff": "2026-12-07T12:10:00Z",
+  "cutoffLabel": "6:10 AM CT",
+  "opening": "Gadi Eisenkot told Israel’s president he has a minority government, setting up a Knesset vote that could unseat Netanyahu. US forces disabled a blockade-running tanker, Lebanon counted 111 injured troops and police, and Nigeria’s Plateau State toll reached 98.",
+  "leadStoryId": "eisenkot-forms-minority-government",
+  "stories": [
+    {
+      "id": "eisenkot-forms-minority-government",
+      "section": "world",
+      "title": "Gadi Eisenkot tells Israel’s president he has formed a minority government, setting up a Knesset vote that could end Netanyahu’s time in office",
+      "category": "Politics",
+      "region": "Middle East · Israel",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-06 / 2026-12-07",
+      "body": "With less than three hours left on his mandate on Sunday night, Gadi Eisenkot phoned President Isaac Herzog to say he had put together a government. It is a minority coalition of about 47 lawmakers from four parties that would rely on the Arab-led parties Ra’am and the Joint List, with 19 seats between them, to vote for it or abstain. Only a simple majority is needed. Eisenkot called it an emergency government and said he would keep trying to bring in United Torah Judaism and Likud.",
+      "whatChanged": "Eisenkot declared success instead of asking for more time, so the decision now passes to a Knesset confidence vote that must be held within a week of lawmakers being formally notified.",
+      "whyMatters": "If the vote passes, Benjamin Netanyahu, who remains caretaker prime minister until then, would leave office, replaced by a government whose survival depends on outside backing from Arab parties and on keeping its own lawmakers in line.",
+      "uncertainty": "Reports differ on whether the coalition has 46 or 47 members and on whether the Joint List will vote in favour or abstain. Several of Eisenkot’s own lawmakers have threatened to resign or vote against, and United Torah Judaism has warned it would oppose a minority government before a deal.",
+      "watchNext": "The speaker’s formal notice to the Knesset, which starts a seven-day clock; Hebrew media say a vote is unlikely before Thursday, December 10, and it must happen by Sunday, December 13.",
+      "keyFacts": [
+        "Eisenkot informed Herzog on Sunday, December 6, less than three hours before his mandate expired",
+        "His coalition has about 47 of the Knesset’s 120 seats; Ra’am holds 8 and the Joint List 11",
+        "A government needs only a simple majority, not 61 votes, to win confidence",
+        "Netanyahu’s camp won 53 seats in the October 27 election, including United Torah Judaism’s seven"
+      ],
+      "report": [
+        {
+          "heading": "The announcement",
+          "paragraphs": [
+            "Eisenkot told Herzog he had brought four parties together as the basis of Israel’s 38th government; Al Jazeera named them as Yashar, Yesh Atid, Yisrael Beytenu and the Democrats. He described it as an emergency government that he had no choice but to form first and widen afterwards, invited Likud to join, and said talks with United Torah Judaism would continue. He accused Netanyahu’s government of using security and state institutions for political ends and said a unity government had not been possible, though not because of him. His numbers had been strengthened by six lawmakers who left Naftali Bennett’s B’Yachad list for Eisenkot’s Yashar after Bennett withdrew his support."
+          ]
+        },
+        {
+          "heading": "The arithmetic",
+          "paragraphs": [
+            "The Times of Israel puts the coalition at 47 lawmakers; Al Jazeera says 46. Ra’am, with eight seats, is expected to vote in favour, although Eisenkot has said it will not sit in his government. One Times of Israel report says the Joint List, with 11 seats, is expected to abstain, while another says it is prepared to vote yes if needed. With a simple majority required, support or abstention from both would be enough, barring defections. United Torah Judaism’s chairman, Yaakov Asher, reportedly warned that all seven of its lawmakers would vote against a minority government if a vote came before a coalition agreement; the party’s rabbis remain divided over a framework on military service for yeshiva students."
+          ]
+        },
+        {
+          "heading": "The reaction",
+          "paragraphs": [
+            "Likud said Eisenkot had allied himself with supporters of terrorism and never wanted unity, and urged Yashar lawmakers not to resign or abstain but to vote the government down. Bezalel Smotrich of Religious Zionism said those who backed it would be remembered in the darkest pages of history. Al Jazeera reported that thousands rallied in Jerusalem after Netanyahu called an emergency protest against a coalition supported by Arab parties."
+          ]
+        },
+        {
+          "heading": "What comes next",
+          "paragraphs": [
+            "Once Speaker Matan Kahana, a Yashar member, formally informs the Knesset, it has seven days to hold the confidence vote, and coalition agreements must be filed at least a day beforehand. If the government fails, Herzog can task another lawmaker or the country moves to new elections within 90 days. The Times of Israel reported that Eisenkot told his faction he could call early elections under his own premiership if the coalition cannot be widened quickly."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Israel and Jerusalem",
+        "bounds": [
+          33.6,
+          29.3,
+          36.6,
+          33.5
+        ],
+        "countries": [
+          "376"
+        ],
+        "labels": [
+          {
+            "label": "Mediterranean Sea",
+            "lon": 34.2,
+            "lat": 32.6,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the Knesset will hold the confidence vote on Eisenkot’s proposed government.",
+        "caption": "Israel · the Knesset sits in Jerusalem"
+      },
+      "locations": [
+        {
+          "label": "Jerusalem",
+          "lon": 35.21,
+          "lat": 31.77
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Times of Israel",
+          "title": "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
+          "url": "https://www.timesofisrael.com/with-hours-to-spare-eisenkot-announces-he-has-formed-a-government-paving-the-way-to-oust-netanyahu/",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Times of Israel",
+          "title": "Eisenkot announced he formed a government. What happens now?",
+          "url": "https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now/",
+          "publishedAt": "2026-12-07",
+          "kind": "Explainer"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Ex-general Eisenkot forms Israeli government. What’s next?",
+          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting and analysis"
+        },
+        {
+          "publisher": "The Jerusalem Post",
+          "title": "Live Updates: Eisenkot informs Herzog he has formed gov’t, poised to be sworn in as Israel’s next prime minister",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-06/live-updates-917220",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting (live page)"
+        }
+      ],
+      "threadId": "israel-election-2026",
+      "threadTitle": "Israel's 2026 election",
+      "threadSummary": "Israel's national election and the effort to form a government afterwards."
+    },
+    {
+      "id": "hormuz-fogas-disabled-coast-attacks",
+      "section": "world",
+      "title": "A US aircraft disables a tanker trying to run the Iran blockade, as ships are hit off the Emirati and Omani coasts and Iran claims two more mine strikes",
+      "category": "Conflict",
+      "region": "Middle East · Gulf of Oman",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-06",
+      "body": "US Central Command said one of its aircraft struck the Angola-flagged tanker Fogas with precision munitions in the Gulf of Oman on Sunday, after warning the crew, because it had left an Iranian port and repeatedly tried to evade US forces. Nobody was hurt. It is the seventh ship disabled since July; 166 others have been turned back. Britain’s maritime security agency reported a tanker hit by an unknown projectile at anchor off Khor Fakkan, and a separate incident off Sohar. Iran said two tankers struck mines.",
+      "whatChanged": "The United States used force to stop another blockade runner, and the British agency logged new incidents along the Emirati and Omani coasts, outside the strait itself.",
+      "whyMatters": "Ports and anchorages along the Gulf of Oman are where shipping has gathered while the strait is effectively shut, so attacks there spread the risk, while the strike on the Fogas shows Washington tightening enforcement as talks stall.",
+      "uncertainty": "Iran named no ships, and the US has said it cleared mines from the main routes. Nobody has said who fired at the tanker off Khor Fakkan or what happened off Sohar. A tanker-tracking firm’s claim that the Fogas supplied the Houthis was not made by the US military.",
+      "watchNext": "Whether the US military or the British agency names the vessels hit on Sunday, and whether Qatari and Pakistani mediation produces a date for talks.",
+      "keyFacts": [
+        "Central Command says it disabled the M/T Fogas in the Gulf of Oman on December 6, with no injuries",
+        "The US says it has redirected 166 commercial vessels and disabled seven since July",
+        "Britain’s UKMTO counts six tanker incidents since Friday, five of them classed as attacks",
+        "Iran’s army and Revolutionary Guards each claimed a tanker caught fire after hitting a mine on December 6"
+      ],
+      "report": [
+        {
+          "heading": "The blockade strike",
+          "paragraphs": [
+            "According to Central Command, a US military aircraft fired precision munitions at the Fogas after warning its civilian crew, having watched it try several times to slip past US forces after leaving an Iranian port. The command said no crew members were injured. News of Bahrain reported US claims that enforcement of the blockade has stopped Iran exporting more than 35 billion dollars’ worth of crude by sea this year. Fox News cited the private firm TankerTrackers.com, which describes the Fogas as an Iran-linked liquefied gas carrier that it says supplied the Houthis as recently as September."
+          ]
+        },
+        {
+          "heading": "Ships hit along the coast",
+          "paragraphs": [
+            "On Sunday the UK Maritime Trade Operations centre reported a tanker struck by an unknown projectile while at anchor off Khor Fakkan in the United Arab Emirates, with all crew safe and no pollution, and hours later an incident involving a liquefied gas tanker and military forces off Sohar in Oman, with no casualties reported. Iran’s army said a tanker sailing with its tracking system off hit a mine in a restricted area of the western Gulf of Oman, and the Revolutionary Guards said another tanker exploded and caught fire on an unauthorised route in the southern part of the strait. AFP noted that Iran has made many such claims in recent weeks, often without naming vessels."
+          ]
+        },
+        {
+          "heading": "The jet and the talks",
+          "paragraphs": [
+            "Central Command also said the F-16 lost near the strait on Friday went down because of incorrect targeting by another US aircraft; its pilot was rescued. ABC News reported that talks between Washington and Tehran remain stalled despite a memorandum of understanding signed in June."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "The Gulf of Oman",
+        "bounds": [
+          52.5,
+          22.0,
+          60.5,
+          28.0
+        ],
+        "countries": [
+          "364",
+          "512",
+          "784"
+        ],
+        "labels": [
+          {
+            "label": "Gulf of Oman",
+            "lon": 58.8,
+            "lat": 24.2,
+            "kind": "water"
+          },
+          {
+            "label": "Persian Gulf",
+            "lon": 53.6,
+            "lat": 26.9,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Iran, Oman and the United Arab Emirates highlighted around the Gulf of Oman, with markers at the Strait of Hormuz, at Khor Fakkan, where a tanker at anchor was hit, and at Sohar, where another incident was reported. The Fogas was struck somewhere in the Gulf of Oman; its exact position was not given.",
+        "caption": "The Gulf of Oman · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Strait of Hormuz",
+          "mapLabel": "Hormuz",
+          "lon": 56.45,
+          "lat": 26.55
+        },
+        {
+          "label": "Khor Fakkan",
+          "lon": 56.35,
+          "lat": 25.34
+        },
+        {
+          "label": "Sohar",
+          "lon": 56.71,
+          "lat": 24.35
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Iran live updates: CENTCOM says it disabled commercial tanker “trying to violate the naval blockade against Iran”",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting (live page, quoting CENTCOM and UKMTO)"
+        },
+        {
+          "publisher": "Fox News",
+          "title": "US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings",
+          "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "News of Bahrain",
+          "title": "US forces disable Angola-flagged tanker in Gulf of Oman over Iran blockade",
+          "url": "https://www.newsofbahrain.com/en/article/us-forces-disable-angola-flagged-tanker-in-gulf-of-oman-over-iran-blockade",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "GMA News (AFP)",
+          "title": "Iran says two tankers on fire after hitting mines in Hormuz",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting (relays Iranian statements)"
+        }
+      ],
+      "threadId": "iran-gulf-war",
+      "threadTitle": "The Iran war and Gulf security",
+      "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+    },
+    {
+      "id": "lebanon-protests-111-security-injured",
+      "section": "world",
+      "title": "Lebanon says 111 soldiers and police have been hurt in pro-Hezbollah protests, as President Aoun warns against escalation",
+      "category": "Politics and security",
+      "region": "Middle East · Lebanon",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-06",
+      "body": "Prime Minister Nawaf Salam said on Sunday that 86 soldiers and close to 30 internal security officers had been injured in days of protests by Hezbollah supporters, and promised action after masked men on motorcycles opened fire on Beirut’s airport road. President Joseph Aoun said protest is a right but must not threaten stability, and that the state is not in a fight with its own citizens. Demonstrators again blocked roads with burning tyres in Beirut, Baalbek and Hermel, and security forces fired tear gas near Choueifat.",
+      "whatChanged": "The government raised its injury count to 111 security personnel, said some protesters had used firearms and grenades, and the president made a public appeal for restraint as the unrest continued into Sunday night.",
+      "whyMatters": "The protests pit Lebanon’s government and army directly against the country’s most powerful armed movement over the prosecution of a seized explosives shipment, and a spiral of street violence could test the army’s cohesion and the state’s resolve.",
+      "uncertainty": "No figure has been given for injured protesters; Salam said security casualties may be ten times higher. Accounts differ on how many days the unrest has lasted and on whether roads were briefly open on Sunday afternoon.",
+      "watchNext": "Whether the cabinet keeps the explosives case with the Judicial Council, as Hezbollah’s leader Naim Qassem demands it reverse, and whether the army moves to clear blocked roads.",
+      "keyFacts": [
+        "Salam said 86 army personnel and between 25 and 30 internal security officers had been injured",
+        "The protests followed the cabinet’s December 1 decision to send the explosives case to the Judicial Council",
+        "The truck was seized at the Dahr al-Baydar checkpoint on October 5, and 13 people were charged on October 30",
+        "Interior Minister Ahmad al-Hajjar banned the sale of fireworks nationwide on Sunday"
+      ],
+      "report": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "After visiting the Defence Ministry and meeting the defence and interior ministers and the army commander, Rodolphe Haykal, Salam visited injured personnel in two Beirut hospitals and said violence could not be tolerated in any circumstances. The day before, he had accused protesters of throwing explosives, using Molotov cocktails and nail-packed firecrackers, and shooting. The interior minister said hand grenades had been thrown at security forces. Xinhua, citing local media, reported burning tyres on the ring bridge and the airport highway in Beirut, clashes in Choueifat and near the Hazmieh bridge, and marches in Tyre despite heavy rain, while the army reinforced roads to the presidential palace."
+          ]
+        },
+        {
+          "heading": "The case behind the protests",
+          "paragraphs": [
+            "In October, security forces stopped a truck loaded with explosives at the Dahr al-Baydar checkpoint, and Hezbollah acknowledged that it belonged to the group. Prosecutors charged 13 people, including two men arrested while transporting it. The cabinet’s decision on December 1 to refer the case to the Judicial Council, a special court for crimes against state security, set off the protests; Hezbollah calls the move an attempt to target it."
+          ]
+        },
+        {
+          "heading": "Hezbollah and its backers",
+          "paragraphs": [
+            "Qassem said on Saturday that protests would continue indefinitely and called for a campaign to defend the group’s existence, demanding that the government reverse the referral and free those detained. A senior official, Wafiq Safa, threatened anyone who targets the party’s members or weapons. In Tehran, parliament speaker Mohammad Bagher Ghalibaf called his Lebanese counterpart and declared support for what he called the Islamic resistance in Lebanon."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Protests across Lebanon",
+        "bounds": [
+          34.6,
+          32.9,
+          37.0,
+          34.8
+        ],
+        "countries": [
+          "422"
+        ],
+        "labels": [
+          {
+            "label": "Mediterranean Sea",
+            "lon": 34.95,
+            "lat": 33.6,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Lebanon highlighted, with markers at Beirut, where roads were blocked and the airport road saw gunfire, at Baalbek and Hermel in the Bekaa, and at Tyre in the south, where protesters marched.",
+        "caption": "Lebanon · approximate protest locations"
+      },
+      "locations": [
+        {
+          "label": "Beirut",
+          "lon": 35.5,
+          "lat": 33.89
+        },
+        {
+          "label": "Baalbek",
+          "lon": 36.21,
+          "lat": 34.01
+        },
+        {
+          "label": "Hermel",
+          "lon": 36.38,
+          "lat": 34.39
+        },
+        {
+          "label": "Tyre",
+          "lon": 35.2,
+          "lat": 33.27
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Lebanon’s PM vows action against perpetrators as pro-Hezbollah protests injure 111 security personnel",
+          "url": "https://www.arabnews.com/middle-east/lebanons-pm-vows-action-against-perpetrators-as-pro-hezbollah-protests-injure-111-security-personnel-3015473",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al-Monitor (AFP)",
+          "title": "Lebanon’s Aoun warns against escalation as pro-Hezbollah protests flare",
+          "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-warns-against-escalation-pro-hezbollah-protests-flare",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Star (Xinhua)",
+          "title": "Hezbollah supporters continue protests across Lebanon, clash with security forces",
+          "url": "https://www.thestar.com.my/news/world/2026/12/07/hezbollah-supporters-continue-protests-across-lebanon-clash-with-security-forces",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "lebanon-hezbollah-standoff",
+      "threadTitle": "Lebanon’s standoff with Hezbollah",
+      "threadSummary": "Lebanon’s government is trying to assert state authority over Hezbollah’s weapons and networks, and the group is resisting."
+    },
+    {
+      "id": "plateau-toll-98-tinubu-offensive",
+      "section": "world",
+      "title": "The death toll from attacks in Nigeria’s Plateau State rises to 98, and President Tinubu orders troops and an investigation",
+      "category": "Violence",
+      "region": "Africa · Nigeria",
+      "regions": [
+        "africa"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-06 / 2026-12-07",
+      "body": "A Berom youth association said on Sunday that 98 people had been killed in attacks on communities in Barkin Ladi, in Nigeria’s Plateau State, up from 76, with 11 still missing; nine members of one family were among the dead, who were buried together. President Bola Tinubu ordered more soldiers, police and intelligence officers to the area, an offensive operation and a full investigation, and said five security personnel had been killed. Governor Caleb Mutfwang restricted motorcycle traffic after 5 pm and fuel sales in containers.",
+      "whatChanged": "The reported toll has roughly tripled since a community group counted more than 30 dead on Friday, and the president has ordered a military offensive.",
+      "whyMatters": "Both Christian community groups and the main herders’ association say their people were among the dead, so how security forces respond will shape whether the killing spreads into reprisals across a state with a long history of such cycles.",
+      "uncertainty": "The figures come from a community group and local officials and have not been independently verified. Reports differ on whether more than 1,000 or more than 2,000 homes were destroyed, and no group has been identified as responsible.",
+      "watchNext": "Whether searches in areas still cut off raise the toll further, and what Tinubu’s investigation says about who carried out the attacks.",
+      "keyFacts": [
+        "The Berom Youth Moulders Association put the toll at 98 dead and 11 missing on December 6",
+        "Local council chairman Stephen Gyang Pwajok said 80 bodies were recovered, 52 in one community and 28 in the Gashish area",
+        "Tinubu said five security personnel were among those killed",
+        "The herders’ association MACBAN said more than 40 Fulani were also killed, according to Leadership newspaper"
+      ],
+      "report": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The attacks hit several communities in Barkin Ladi local government area, including the Gashish and Ropp districts, according to reports compiled by AFREEQUE from Nigerian newspapers. The council chairman said searches were continuing in places that remain hard to reach, with roads around Gashish controlled by attackers and residents trapped. Three people were reported killed in Zargwok while the governor was visiting, and a church and homes were set on fire in Bet. The youth association said thousands of residents had fled."
+          ]
+        },
+        {
+          "heading": "The response",
+          "paragraphs": [
+            "In a statement issued by his spokesman, Bayo Onanuga, Tinubu said he had told the army chief, the police inspector-general and intelligence heads to send more personnel to Barkin Ladi and had ordered the military to begin a serious offensive. He also ordered a comprehensive investigation. Governor Mutfwang announced restrictions on movement in the affected area."
+          ]
+        },
+        {
+          "heading": "Competing accounts",
+          "paragraphs": [
+            "The council chairman told Reuters that most of the dead were Christians, while noting that Christians and Muslims live in the affected communities. The Miyetti Allah Cattle Breeders Association said Fulani civilians had also been killed. The youth association said more than 2,000 homes had been destroyed; other reports cited by AFREEQUE put the figure at more than 1,000 homes, churches and food stores. Neither the authorities nor the community groups have named the attackers."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Barkin Ladi, Plateau State",
+        "bounds": [
+          2.5,
+          4.0,
+          14.8,
+          14.0
+        ],
+        "countries": [
+          "566"
+        ],
+        "alt": "Map of Nigeria highlighted, with a marker at Barkin Ladi in Plateau State, where the attacks took place, and at the capital, Abuja, where the president ordered the military response.",
+        "caption": "Nigeria · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Barkin Ladi",
+          "lon": 8.9,
+          "lat": 9.53
+        },
+        {
+          "label": "Abuja",
+          "lon": 7.49,
+          "lat": 9.06
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The ICIR",
+          "title": "Plateau killings: Death toll climbs to 98, nine from one family",
+          "url": "https://www.icirnigeria.org/plateau-killings-death-toll-climbs-to-98-nine-from-one-family/",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "AFREEQUE",
+          "title": "Nigeria’s Tinubu orders investigation as death toll in Barkin Ladi reaches 98",
+          "url": "https://afreeque.com/en/news/nigeria-s-tinubu-orders-investigation-as-plateau-death-toll-reaches-98",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting (citing Premium Times and others)"
+        }
+      ],
+      "threadId": "nigeria-insecurity",
+      "threadTitle": "Violence in Nigeria",
+      "threadSummary": "Attacks by armed gangs and militants on communities across Nigeria."
+    },
+    {
+      "id": "ukraine-drones-kryvyi-rih-blackouts",
+      "section": "world",
+      "title": "Russian drones hit Kryvyi Rih and Kharkiv overnight as freezing weather brings rolling blackouts across Ukraine",
+      "category": "Conflict",
+      "region": "Europe · Ukraine",
+      "regions": [
+        "europe"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-06 / 2026-12-07",
+      "body": "Russia launched 114 drones at Ukraine overnight into Monday, killing one person and injuring six in an apartment building in Kryvyi Rih and injuring ten in Kharkiv, including two children, according to preliminary figures. A night earlier it sent 127 drones. In Zaporizhzhia, a drone on Saturday hit people gathered around the city’s Christmas tree, wounding five, among them a two-year-old girl and her baby brother. With Kharkiv near minus 18 degrees Celsius, the grid operator scheduled power cuts in most regions on Sunday.",
+      "whatChanged": "Russia kept up nightly drone waves into the week as temperatures fell, forcing blackouts across most of the country, while the head of the CIA said Putin might only turn to diplomacy if his winter offensive fails.",
+      "whyMatters": "Strikes on homes and the power grid during a severe cold spell raise the human cost of the war for civilians far from the front, and suggest no let-up before spring.",
+      "uncertainty": "Casualty and drone figures are preliminary Ukrainian ones and vary slightly between outlets; one Ukrainian outlet counted 144 drones overnight rather than 114. Russia does not publish comparable figures.",
+      "watchNext": "Whether repairs hold at the Zaporizhzhia nuclear plant, which was running on emergency diesel after losing its outside power line, and how long the blackout schedules last.",
+      "keyFacts": [
+        "Ukraine says Russia launched 114 drones overnight into December 7 and that 88 were stopped by 8 am",
+        "One person was killed and six injured in Kryvyi Rih; ten were injured in two Kharkiv districts",
+        "Five people, including two small children, were hurt when a drone hit the Christmas tree crowd in Zaporizhzhia on December 5",
+        "Overnight into December 6, Ukraine said it downed or jammed 117 of 127 drones"
+      ],
+      "report": [
+        {
+          "heading": "The latest attacks",
+          "paragraphs": [
+            "The overnight attack began at 6 pm on Sunday, with drones launched from Russia’s Oryol region, Primorsko-Akhtarsk, occupied Crimea and occupied Donetsk; Ukraine reported strikes at 19 locations and said the raid was still under way on Monday morning. The Kyiv Independent, compiling regional reports, said attacks in the 24 hours to Sunday afternoon killed 13 people and injured 62, with five dead in the Zaporizhzhia region and four in Donetsk. Emergency services in Zaporizhzhia counted 24 people injured in late Saturday strikes that partly destroyed apartments."
+          ]
+        },
+        {
+          "heading": "Cold and power",
+          "paragraphs": [
+            "Vatican News reported temperatures near minus 18 degrees Celsius in Kharkiv and said the grid operator scheduled rolling blackouts in most regions on Sunday after Russian strikes damaged the energy system. Ukraine, for its part, struck a factory at Redkino in Russia’s Tver region, about 130 kilometres north-west of Moscow, causing a fire and disrupting heating and power in nearby homes; Ukrainian media described it as a chemical plant."
+          ]
+        },
+        {
+          "heading": "Diplomacy",
+          "paragraphs": [
+            "Speaking at a defence forum in California on Saturday, CIA Director John Ratcliffe said he expected Putin to keep attacking through the winter but that he could reconsider diplomacy if the offensive fails. President Zelensky said Russia was aiming at children after the Christmas tree attack and called for an international response."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Kryvyi Rih, Kharkiv and Zaporizhzhia",
+        "bounds": [
+          22,
+          44,
+          41,
+          53
+        ],
+        "countries": [
+          "804"
+        ],
+        "labels": [
+          {
+            "label": "Black Sea",
+            "lon": 31.2,
+            "lat": 44.7,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Ukraine highlighted, with markers at Kryvyi Rih, where an apartment building was hit, at Kharkiv, where ten people were injured, and at Zaporizhzhia, where a drone struck the Christmas tree crowd.",
+        "caption": "Ukraine · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Kryvyi Rih",
+          "lon": 33.39,
+          "lat": 47.91
+        },
+        {
+          "label": "Kharkiv",
+          "lon": 36.23,
+          "lat": 49.99
+        },
+        {
+          "label": "Zaporizhzhia",
+          "lon": 35.14,
+          "lat": 47.84
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "h.ua",
+          "title": "Russia launches large overnight drone attack on Ukraine: 114 drones, 19 impact sites, one killed",
+          "url": "https://en.h.ua/2026/12/07/russia-drone-attack-ukraine-114-drones-december-7",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting (Ukrainian air force and officials)"
+        },
+        {
+          "publisher": "The Kyiv Independent",
+          "title": "Russian attacks kill 13 and injure 62 over past day as drones target crowd near Christmas tree",
+          "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting (regional officials)"
+        },
+        {
+          "publisher": "Vatican News",
+          "title": "Russian strikes hit Ukraine as freezing weather deepens hardship",
+          "url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-russia-winter-zaporizhzhia-strikes-war-conflict-peace.html",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "UNITED24 Media",
+          "title": "On St. Nicholas Day, Russian attacks across Ukraine leave at least 24 injured, including four children",
+          "url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting (Ukrainian state media)"
+        }
+      ],
+      "threadId": "russia-ukraine-security",
+      "threadTitle": "Russia, Ukraine & European security",
+      "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+    },
+    {
+      "id": "gambia-barrow-wins-third-term",
+      "section": "more",
+      "title": "Adama Barrow wins a third term as president of The Gambia with 39% of the vote",
+      "category": "Elections",
+      "region": "Africa · The Gambia",
+      "regions": [
+        "africa"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-06",
+      "whatChanged": "The electoral commission declared Barrow re-elected on Sunday evening, ahead of Ousainou Darboe by about 37,500 votes.",
+      "body": "Barrow received 309,774 votes, or 39.3%, to 272,222 for Darboe, or 34.5%, with Talib Ahmed Bensouda third on 13.2%; turnout was 68.8%. The commission’s chairman, Joseph Colley, announced the result in a live broadcast. Barrow’s party said Darboe telephoned to concede, though Darboe’s party had issued no statement by Sunday night. West African observers called the vote calm and peaceful.",
+      "sources": [
+        {
+          "publisher": "allAfrica (Premium Times)",
+          "title": "Gambia: President Adama Barrow Re-Elected for Third Term in the Gambia",
+          "url": "https://allafrica.com/stories/202612070164.html",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Daily News Egypt Africa",
+          "title": "Barrow wins Gambia presidential election with 39.3%, Darboe concedes",
+          "url": "https://africa.dailynewsegypt.com/gambia-presidential-election-barrow-wins/",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "gambia-election-2026",
+      "threadTitle": "The Gambia’s 2026 election",
+      "threadSummary": "The Gambia’s December 2026 presidential election, in which President Adama Barrow sought a third term."
+    },
+    {
+      "id": "schumer-will-not-run-2028",
+      "section": "more",
+      "title": "Chuck Schumer, the Senate Democratic leader, says he will not seek re-election in 2028",
+      "category": "US politics",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-06",
+      "whatChanged": "Schumer, 76, announced at a news conference in Manhattan that his Senate career will end in 2028, days after winning a contested vote to stay on as leader.",
+      "body": "Schumer, who has led Senate Democrats since 2017, said his own future should not distract from the party’s work over the next two years and its effort to win the presidency in 2028. He remains leader and will head a 56-seat majority from January. The decision opens a New York Senate seat; Representative Alexandria Ocasio-Cortez, seen as a possible contender, praised him in a statement.",
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Sen. Chuck Schumer announces he will not run for reelection in 2028",
+          "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "senate-democratic-leadership",
+      "threadTitle": "Who leads Senate Democrats",
+      "threadSummary": "The leadership of the Democratic caucus in the US Senate, which takes the majority in January 2027."
+    },
+    {
+      "id": "mh370-search-resumes",
+      "section": "more",
+      "title": "The seabed search for Malaysia Airlines Flight MH370 resumes in the southern Indian Ocean",
+      "category": "Aviation",
+      "region": "Asia · Malaysia",
+      "regions": [
+        "asia"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-06 / 2026-12-07",
+      "whatChanged": "Ocean Infinity restarted its hunt for the wreck on Sunday, more than 12 years after the plane disappeared with 239 people on board.",
+      "body": "Malaysia’s Transport Ministry said the vessel Armada 86-05 is searching the area judged most likely to hold the aircraft, intermittently over a total of 60 days. Ocean Infinity is paid 70 million dollars only if it finds the wreck, under a contract running to June 30, 2027. Its previous phase covered about 7,571 square kilometres before ending in January. Families said they remain hopeful.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Vibes",
+          "title": "MH370 search resumes after 12 years as families renew hope of finding wreckage",
+          "url": "https://www.thevibes.com/index.php/articles/news/130430/mh370-search-resumes-after-12-years-as-families-renew-hope-of-finding-wreckage",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "mh370-search",
+      "threadTitle": "The search for MH370",
+      "threadSummary": "Efforts to find Malaysia Airlines Flight MH370, which disappeared on March 8, 2014, on its way from Kuala Lumpur to Beijing."
+    },
+    {
+      "id": "philippines-water-cannon-ilocos-norte",
+      "section": "more",
+      "title": "A Chinese coast guard ship fires water cannon at the Philippines’ coast guard flagship off Ilocos Norte",
+      "category": "Maritime dispute",
+      "region": "Asia · Philippines",
+      "regions": [
+        "asia"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-05 / 2026-12-06",
+      "whatChanged": "China’s coast guard used water cannon on the BRP Teresa Magbanua as it tried to stop a Chinese research ship working in Philippine waters without permission.",
+      "body": "The Philippine coast guard said the incident happened on Saturday more than 100 nautical miles off Burgos, where the research vessel Tan Suo Er Hao has operated since late November. Manila filed a diplomatic protest, and the United States condemned what it called repeated aggressive actions. China’s coast guard said the survey was in Chinese waters and that its measures were necessary. No injuries were reported.",
+      "sources": [
+        {
+          "publisher": "AP (via ClickOnDetroit)",
+          "title": "US and Philippines condemn China’s use of a water cannon against a Manila coast guard ship",
+          "url": "https://clickondetroit.com/news/world/2026/12/07/us-and-philippines-condemn-chinas-use-of-a-water-cannon-against-a-manila-coast-guard-ship",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Philippine Star",
+          "title": "China blasts water cannon at PCG vessel off Ilocos Norte",
+          "url": "https://www.philstar.com/headlines/2026/12/06/2574947/china-blasts-water-cannon-pcg-vessel-ilocos-norte",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "south-china-sea-disputes",
+      "threadTitle": "Disputes in the South China Sea",
+      "threadSummary": "Confrontations between China and its neighbours, especially the Philippines, over waters and features in and around the South China Sea."
+    },
+    {
+      "id": "nz-bendigo-ophir-mine-draft-approval",
+      "section": "more",
+      "title": "A New Zealand fast-track panel provisionally approves the Bendigo-Ophir gold mine in Central Otago",
+      "category": "Environment and mining",
+      "region": "Oceania · New Zealand",
+      "regions": [
+        "oceania"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-04",
+      "whatChanged": "An expert panel voted five to two to grant draft consent, with strict conditions, for an open-cast mine near Cromwell.",
+      "body": "The Australian company Santana Minerals plans four open pits, the largest about a kilometre wide. The 526-page draft decision is open for comment, with a final ruling targeted for January 20. The project has faced disputes over Treaty issues and the fate of about 600,000 protected lizards, and the Green Party says it would revoke any consent.",
+      "sources": [
+        {
+          "publisher": "1News (RNZ)",
+          "title": "Central Otago gold mine secures provisional fast-track approval",
+          "url": "https://www.1news.co.nz/2026/12/04/central-otago-gold-mine-secures-provisional-fast-track-approval/",
+          "publishedAt": "2026-12-04",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "nz-fast-track-mining",
+      "threadTitle": "New Zealand’s fast-track mining approvals",
+      "threadSummary": "Projects, especially mines, seeking approval under New Zealand’s fast-track consenting law."
+    },
+    {
+      "id": "chrome-p256-distrust-deadline",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "Chrome will stop trusting certificates from P-256 authorities in March, the first big web change since AI labs reported flaws in encryption maths",
+      "category": "AI and encryption",
+      "region": "Global",
+      "regions": [],
+      "status": "This week",
+      "eventDate": "2026-12-04 / 2026-12-07",
+      "body": "Google says that from March 15, 2027, Chrome will show a full-page warning on websites whose certificate chain includes an authority key on the widely used P-256 curve. Microsoft plans a similar change for Windows in February, and Mozilla says it now assumes at least one common encryption system may be within reach of well-resourced states, though it has set no date. The moves follow last week’s statement by OpenAI and Anthropic that unreleased AI models found weaknesses in encryption’s mathematics.",
+      "whatChanged": "Browser makers have moved from warnings to a deadline, giving websites about 100 days to switch to certificates from authorities that do not use P-256 keys.",
+      "whyMatters": "About a quarter of the certificates Chrome trusts depend on affected authorities, so the change touches a large slice of the web, although Google says nearly all of those certificates expire before the deadline anyway.",
+      "hook": "A concrete, dated response to findings that are still unpublished; nobody has publicly shown a working attack on P-256.",
+      "uncertainty": "Neither lab has named the affected algorithms. Bruce Schneier says a reliable source told him P-256 has been broken, while others stress that a mathematical weakness need not make real attacks feasible; Google has not published which authorities are affected.",
+      "watchNext": "Mozilla’s plan for Firefox, the list of affected certificate authorities, and whether America’s standards agency, NIST, speeds up the retirement of older algorithms as it says it is reviewing.",
+      "keyFacts": [
+        "Chrome will distrust chains containing a P-256 authority key from March 15, 2027",
+        "Microsoft plans to remove trust in P-256 roots from its Windows program in February 2027",
+        "One analysis found 27.5% of the 629 million certificates issued in November were signed by P-256 authority keys",
+        "Cloudflare brought its post-quantum target forward from 2029 to the end of 2027"
+      ],
+      "report": [
+        {
+          "heading": "The change",
+          "paragraphs": [
+            "The rule turns on the certificate authority’s key, not the website’s own key: a site whose certificate is issued by an authority using P-256 will trigger the warning even if nothing else changes. Google says it has contacted the affected authorities and estimates there are eight operators; as of December 2, about a quarter of unexpired certificates trusted by Chrome relied on them, but more than 99% of those were due to expire before March. Named issuers with P-256 keys include Google’s own trust service, which now recommends RSA certificates instead. The Hacker News reported that a small survey found well-known sites, including Coinbase, Signal and Visa, chaining through such keys."
+          ]
+        },
+        {
+          "heading": "Why now",
+          "paragraphs": [
+            "On December 5 OpenAI and Anthropic said their unreleased models had separately found weaknesses in the mathematical foundations of current public-key cryptography, that the flaws do not affect the newer post-quantum standards, and that there is no immediate public threat. Google’s announcement cites growing urgency rather than any specific finding. Mozilla describes an immediate but narrow threat to high-value targets and is considering stronger curves or a full move to post-quantum methods."
+          ]
+        },
+        {
+          "heading": "The caveats",
+          "paragraphs": [
+            "Cryptographer Filippo Valsorda reads the official wording as implying that 256-bit curves are likely broken or weaker than thought, but calls that an inference. Schneier notes that a mathematical breakthrough does not automatically make practical attacks possible. Google’s longer-term replacement, Merkle Tree Certificates, is still in interoperability testing and is not needed to meet the March deadline."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-07/chrome-p256-distrust-deadline.svg",
+        "alt": "A browser window whose copper padlock icon has a crack running through it, with a dashed curve traced behind, representing browsers withdrawing trust from certificates built on the P-256 elliptic curve.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "The Hacker News",
+          "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+          "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+          "publishedAt": "2026-12-05",
+          "kind": "Reporting and analysis"
+        },
+        {
+          "publisher": "SecurityWeek",
+          "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ai-cybersecurity-acceleration",
+      "threadTitle": "AI and the cybersecurity race",
+      "threadSummary": "How increasingly capable AI systems are changing the balance between cyber attackers and defenders."
+    },
+    {
+      "id": "nsa-weighs-ai-cryptography-curbs",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "The NSA is weighing security clearances and a first look at AI code-breaking discoveries, Reuters reports",
+      "category": "AI governance",
+      "region": "North America · United States",
+      "regions": [],
+      "status": "This week",
+      "eventDate": "2026-12-06",
+      "body": "The US National Security Agency is considering requiring government security clearances for AI company staff doing sensitive cryptography work, limits on commercial users probing encryption with AI, and a rule giving the agency first sight of major AI-driven code-breaking findings, Reuters reported on Sunday, citing two people familiar with the matter. Google, OpenAI and Anthropic have paused such research at the agency’s request, the report said. It is unclear whether the ideas would become binding or who would enforce them.",
+      "whatChanged": "Washington’s response to AI-found weaknesses in encryption may move beyond urging faster upgrades to controlling who can do the research and who sees the results first.",
+      "whyMatters": "A clearance requirement would be the strictest US limit on cryptography research since the 1990s, when the government tried and failed to control strong encryption software, and would decide whether findings like these are published or kept secret.",
+      "hook": "For now a proposal described by unnamed sources; no rule has been issued, and critics argue that maths cannot be fenced in.",
+      "uncertainty": "The NSA, Anthropic and Google did not comment to Reuters, and how widely any rules would apply is unknown. Critics say foreign labs would simply do the same work.",
+      "watchNext": "Any formal statement from the NSA or the White House, and whether the companies resume the paused research.",
+      "keyFacts": [
+        "Reuters cites two people familiar with the matter; the NSA has shared proposed rules with AI companies",
+        "Google effectively stopped AI cryptography work in November, and Anthropic has been on hold since October, the report says",
+        "One source said the pause had cost Anthropic nearly two months",
+        "OpenAI and Anthropic have said that slowing legitimate research will not stop adversaries"
+      ],
+      "report": [
+        {
+          "heading": "What is being considered",
+          "paragraphs": [
+            "According to Reuters, the ideas under discussion include clearances for AI industry staff working on sensitive cryptography, measures to stop commercial users of AI models from finding holes in encryption algorithms, and a mandate for the NSA to see significant AI-assisted code-breaking results before anyone else. Reuters could not establish whether these would be formal requirements or which agency would police them. The push follows a joint warning from the NSA and technology companies urging a faster move to post-quantum encryption."
+          ]
+        },
+        {
+          "heading": "The pause and its critics",
+          "paragraphs": [
+            "Sources told Reuters that researchers and cryptographers are frustrated by the pause, with one saying it had cost Anthropic nearly two months. The technologist Christopher Soghoian told Reuters there is no way to keep a monopoly over mathematics. In their joint statement on December 5, OpenAI and Anthropic said American labs are not the only ones capable of such work. OpenAI’s chief executive, Sam Altman, has said encryption is a special case where government should lead, and that he knows of no imminent crisis."
+          ]
+        },
+        {
+          "heading": "Context",
+          "paragraphs": [
+            "SecurityWeek reported that both companies have restricted access to their findings and added safeguards against their models helping develop new attacks. Browser makers, meanwhile, are already acting on the warnings: Chrome will stop trusting certificates from authorities using P-256 keys from March 2027."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-07/nsa-ai-cryptography-curbs.svg",
+        "alt": "A closed research notebook with curves drawn on its cover, held shut by a strap and a copper padlock, representing proposed government limits on AI-powered cryptography research.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "Reuters (via Yahoo News)",
+          "title": "US NSA weighs sweeping restrictions on AI-powered cryptography research",
+          "url": "https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting (two unnamed sources)"
+        },
+        {
+          "publisher": "Decrypt",
+          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+          "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting (follows Reuters)"
+        },
+        {
+          "publisher": "SecurityWeek",
+          "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+          "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+          "publishedAt": "2026-12-07",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ai-security-governance",
+      "threadTitle": "Governing advanced AI risks",
+      "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+    },
+    {
+      "id": "ebola-supply-drivers-killed-who-warning",
+      "section": "still",
+      "title": "Two drivers carrying Ebola supplies are killed in eastern Congo, and the WHO warns fighting could make the outbreak nearly impossible to contain",
+      "category": "Public health",
+      "region": "Africa · DR Congo",
+      "regions": [
+        "africa"
+      ],
+      "status": "Still matters",
+      "eventDate": "2026-12-06",
+      "body": "WHO Director-General Tedros Adhanom Ghebreyesus said on Sunday that two men transporting supplies for the Ebola response were killed in overnight attacks by armed groups. He called insecurity the biggest obstacle to ending the Bundibugyo outbreak, which has infected more than 12,000 people and killed more than 6,000, and has no approved vaccine or treatment. North Kivu now accounts for more than 95% of new cases. New clashes have displaced about 74,000 people there and 40,000 in Ituri.",
+      "whatChanged": "Violence has now killed people carrying the response’s supplies, and the WHO has said publicly that containment may become almost impossible if fighting continues.",
+      "whyMatters": "This is the fastest-growing Ebola outbreak on record, and every displacement scatters patients and contacts beyond the reach of tracing teams.",
+      "uncertainty": "The WHO did not say where the drivers were killed or who attacked them, and the case and death totals were not given with a date.",
+      "watchNext": "Whether responders can return to the health zones they left, and progress of the experimental Bundibugyo vaccines now being tested in Congo and Uganda.",
+      "keyFacts": [
+        "Two drivers working for a WHO transport contractor were killed in overnight attacks, announced December 6",
+        "More than 12,000 infections and more than 6,000 deaths, according to AP",
+        "North Kivu reports more than 95% of new cases",
+        "The WHO evacuated or moved 31 staff cut off from seven health zones in Ituri last week"
+      ],
+      "report": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "Tedros said relentless fighting in eastern Congo is actively derailing the response, as health workers and communities are cut off and people are displaced almost daily. He said attacks on civilians and health workers are speeding up transmission and that front-line teams have had to limit their movements. The two men killed worked for a company the WHO uses to move supplies. The WHO’s Africa director, Mohamed Janabi, said health must never be a target."
+          ]
+        },
+        {
+          "heading": "The wider picture",
+          "paragraphs": [
+            "Three weeks earlier, attacks in Cantine killed 94 people and forced 34,000 to flee, among them five confirmed Ebola patients and more than 1,000 high-risk contacts; about four in five residents have since cautiously returned. Fresh clashes have uprooted another 74,000 people in North Kivu and 40,000 in Ituri. Besides the Ituri evacuations, the WHO also pulled staff back in Wamba, in Haut-Uele, and in Uvira. The outbreak, declared in May, spans Ituri, Haut-Uele and North Kivu provinces."
+          ]
+        },
+        {
+          "heading": "Why it is so hard to stop",
+          "paragraphs": [
+            "The outbreak is caused by the Bundibugyo strain, for which no vaccine or treatment has been approved, so containment depends on finding cases and tracing their contacts. That work requires teams to move freely and communities to stay put, both of which the fighting is undermining. The WHO has called it the biggest obstacle the response faces."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "UN News",
+          "title": "Deadly fighting derails Ebola response in DR Congo",
+          "url": "https://news.un.org/en/story/2026/12/1168941",
+          "publishedAt": "2026-12-06",
+          "kind": "Primary (UN)"
+        },
+        {
+          "publisher": "STAT (Associated Press)",
+          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+          "publishedAt": "2026-12-06",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ebola-east-africa",
+      "threadTitle": "Ebola outbreak in Africa",
+      "threadSummary": "The Bundibugyo Ebola outbreak centred on DR Congo and the response to it."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Israel’s confidence vote",
+      "text": "The Knesset must vote on Eisenkot’s government by Sunday, December 13; Hebrew media expect it no earlier than Thursday, December 10."
+    },
+    {
+      "title": "Nvidia and the Fed",
+      "text": "Nvidia’s delayed quarterly report is due by Wednesday, December 9, the same day the Federal Reserve announces its interest-rate decision."
+    },
+    {
+      "title": "Washington’s funding deadline",
+      "text": "US government funding runs out on Friday, December 11, with the Iran blockade among the hardest issues for a deal."
+    }
+  ],
+  "regions": {
+    "north-america": {
+      "summary": "Chuck Schumer said he will not run again in 2028, and Reuters reported that the NSA is weighing curbs on AI-powered cryptography research.",
+      "briefs": []
+    },
+    "latin-america": {
+      "summary": "Attacks on power plants continue in Colombia, Chile’s president faces low approval, and Peru counts regional runoff votes.",
+      "briefs": [
+        {
+          "title": "Explosives halt a hydropower plant in Colombia",
+          "text": "Explosive devices placed at the water intake of Celsia’s 19.9-megawatt Alto Tuluá hydropower plant in Valle del Cauca forced the company to suspend it on Thursday, December 3; nobody was hurt. It was the second attack on a Celsia plant in 23 days, after the Amaime plant near Palmira was hit on November 10. No suspect has been named, and the company warned of supply risks during El Niño.",
+          "eventDate": "2026-12-03",
+          "sources": [
+            {
+              "publisher": "The Rio Times",
+              "title": "Celsia Halts Colombian Plant After Blast",
+              "url": "https://riotimesonline.com/celsia-alto-tulua-hydropower-plant-attack-colombia",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "Chile’s President Kast at 22% approval",
+          "text": "A weekly Criteria poll published on Sunday put President José Antonio Kast’s approval at 22% and disapproval at 70%. Two days earlier he asked his housing minister, Iván Poduje, to resign after a public dispute with the budget office.",
+          "eventDate": "2026-12-04 / 2026-12-06",
+          "sources": [
+            {
+              "publisher": "The Rio Times",
+              "title": "Latin American Pulse for Monday, December 7, 2026",
+              "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-7-2026/",
+              "publishedAt": "2026-12-07",
+              "kind": "Regional roundup (citing BioBioChile and Andina)"
+            }
+          ]
+        },
+        {
+          "title": "Peru holds governor runoffs in 15 regions",
+          "text": "Peruvians in 15 regions voted on Sunday in runoffs for regional governor. The national electoral court says final results will be confirmed before December 31.",
+          "eventDate": "2026-12-06",
+          "sources": [
+            {
+              "publisher": "The Rio Times",
+              "title": "Latin American Pulse for Monday, December 7, 2026",
+              "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-7-2026/",
+              "publishedAt": "2026-12-07",
+              "kind": "Regional roundup (citing BioBioChile and Andina)"
+            }
+          ]
+        }
+      ]
+    },
+    "europe": {
+      "summary": "Russian drones hit Kryvyi Rih and Kharkiv overnight as freezing weather forced rolling blackouts across Ukraine.",
+      "briefs": []
+    },
+    "africa": {
+      "summary": "Adama Barrow won a third term in The Gambia, the Plateau State toll in Nigeria reached 98, and the WHO said fighting in Congo is derailing the Ebola response.",
+      "briefs": []
+    },
+    "middle-east": {
+      "summary": "Eisenkot says he has a government to replace Netanyahu’s, US forces disabled a blockade runner in the Gulf of Oman, and Lebanon’s unrest continued.",
+      "briefs": []
+    },
+    "asia": {
+      "summary": "The MH370 search resumed in the Indian Ocean, and a Chinese coast guard ship fired water cannon at a Philippine vessel off Ilocos Norte.",
+      "briefs": []
+    },
+    "oceania": {
+      "summary": "A New Zealand panel gave draft approval to a large Central Otago gold mine, and Bondi began a fortnight of commemorations a year after its terror attack.",
+      "briefs": [
+        {
+          "title": "Bondi begins marking a year since its terror attack",
+          "text": "More than 6,000 hand-made clay vessels, each holding a solar light, went on display in Archer Park, Bondi, on Friday for ten days, ahead of the first anniversary of the December 14, 2025 attack during Hanukkah. A minute’s silence is planned at 6:42 pm on December 14, the time of the shootings. Prime Minister Anthony Albanese said he hoped Jewish Australians would be comforted by the outpouring of solidarity, and police presence has been increased.",
+          "eventDate": "2026-12-04 / 2026-12-06",
+          "sources": [
+            {
+              "publisher": "The Nightly (AAP)",
+              "title": "Bondi terrorist attack: Australians prepare to remember the horrors one year on",
+              "url": "https://thenightly.com.au/australia/bondi-terrorist-attack-australians-prepare-to-remember-the-horrors-one-year-on-c-23250232",
+              "publishedAt": "2026-12-04",
+              "kind": "Reporting"
+            }
+          ]
+        },
+        {
+          "title": "New Zealand’s coalition talks move slowly",
+          "text": "A month after the election, Prime Minister Christopher Luxon had met each of his prospective partners’ leaders formally only once by Saturday, according to The Post. The new Parliament first sits on January 14.",
+          "eventDate": "2026-12-05 / 2026-12-06",
+          "sources": [
+            {
+              "publisher": "The Democracy Project",
+              "title": "News Briefing: Top 10 for 6 December 2026",
+              "url": "https://www.democracyproject.org.nz/p/news-briefing-7-december-2026",
+              "publishedAt": "2026-12-06",
+              "kind": "News roundup (citing The Post)"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

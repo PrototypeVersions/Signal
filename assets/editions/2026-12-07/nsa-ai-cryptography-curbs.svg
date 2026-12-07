@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A closed research notebook with an elliptic curve drawn on its cover, held shut by a strap and padlock, representing proposed government limits on AI-powered cryptography research">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.45"><circle cx="90" cy="80" r="2"/><circle cx="700" cy="60" r="2"/><circle cx="660" cy="420" r="1.6"/><circle cx="140" cy="400" r="1.6"/></g>
+<path d="M70 430 H730" stroke="#5d7387" stroke-width="4"/>
+<rect x="250" y="90" width="300" height="330" rx="10" fill="#1b2a36" stroke="#a9c7de" stroke-width="5"/>
+<path d="M275 90 V420" stroke="#5d7387" stroke-width="4"/>
+<path d="M310 300 C 350 300 360 170 410 170 C 460 170 470 300 510 300" fill="none" stroke="#a9c7de" stroke-width="4"/>
+<path d="M310 200 C 350 200 360 330 410 330 C 460 330 470 200 510 200" fill="none" stroke="#a9c7de" stroke-width="4" opacity="0.55"/>
+<rect x="232" y="235" width="336" height="34" fill="#5d7387"/>
+<path d="M375 250 v-30 a25 25 0 0 1 50 0 v30" fill="none" stroke="#f0c49a" stroke-width="10"/>
+<rect x="358" y="245" width="84" height="72" rx="10" fill="#b87333" stroke="#f0c49a" stroke-width="4"/>
+<circle cx="400" cy="272" r="8" fill="#09131d"/><rect x="396" y="276" width="8" height="20" rx="2" fill="#09131d"/>
+</svg>

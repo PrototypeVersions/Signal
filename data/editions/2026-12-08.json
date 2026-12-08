@@ -1,0 +1,1058 @@
+{
+ "date": "2026-12-08",
+ "number": 49,
+ "cutoff": "2026-12-08T12:30:00Z",
+ "cutoffLabel": "6:30 AM CT",
+ "opening": "Qatar blamed Iran for setting one of its gas tankers alight near Hormuz, as Iran ordered a nationwide holiday to save fuel. A cyberattack briefly stopped LG’s battery plants worldwide, Russia struck Ukraine’s power grid, and Israel’s confidence vote must come by December 14.",
+ "leadStoryId": "qatar-lng-tanker-hit-hormuz",
+ "stories": [
+  {
+   "id": "qatar-lng-tanker-hit-hormuz",
+   "section": "world",
+   "title": "Qatar blames Iran after one of its gas tankers is set on fire near Hormuz, as Iran orders a day off to save fuel",
+   "category": "Conflict and energy",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-07 / 2026-12-08",
+   "body": "A liquefied natural gas carrier owned by Qatar’s shipping company Nakilat, the Umm Slal, was struck by an unidentified object late on Monday in the Strait of Hormuz and caught fire; its crew was unhurt. On Tuesday Qatar’s foreign ministry blamed Iran, calling the attack a hostile act and a serious escalation. Iran’s navy said an unnamed tanker hit a mine east of the strait. Iran’s government also declared Wednesday a national holiday to save gas and fuel, as shortages deepen under the American blockade.",
+   "whatChanged": "Qatar, which has been mediating between Washington and Tehran, publicly blamed Iran for striking one of its own ships and said it reserves the right to respond.",
+   "whyMatters": "Qatar’s gas exports had only just climbed back to about two cargoes a day. An attack on a mediator’s ship could harden positions while talks are stalled, and Iran’s shutdown shows the blockade biting at home.",
+   "uncertainty": "Iran has not said the Umm Slal was its target: its navy described an unnamed ship hitting a mine, while the British maritime agency reported a projectile. None of these accounts has been independently verified, and Iran’s claims of mine strikes on three more tankers could not be confirmed.",
+   "watchNext": "Whether Qatar acts on its warning, whether the fire aboard the Umm Slal is brought under control, and how Iran copes with Wednesday’s nationwide shutdown.",
+   "keyFacts": [
+    "The Umm Slal, owned by Nakilat, was hit late on Monday, December 7, about 17 km north-east of Khasab in Oman, according to Bloomberg’s sources",
+    "Qatar called the attack a flagrant violation of international law and said it reserves the right to take all necessary measures",
+    "Iran’s navy said three oil tankers struck mines on Monday; the claims were not verified",
+    "Iran’s national gas company put the peak winter shortfall at 250 to 300 million cubic metres a day",
+    "Brent crude fell for a fourth straight day, to about $89.59 a barrel early on Tuesday"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The British maritime security agency, UKMTO, said it had been told that an LNG tanker crossing the strait was hit by an unknown projectile late on Monday. Reporting relayed by Daily News Egypt said the crew was safe but the fire had not been contained, and Bloomberg’s sources placed the ship about 17 kilometres north-east of Khasab, on Oman’s Musandam peninsula. Nakilat, the owner, said the Umm Slal was hit by an unidentified object and damaged, and Reuters reported no crew injuries. Bloomberg also reported an attack hours earlier on a very large crude carrier in the strait.",
+      "Iran’s Revolutionary Guards navy said three oil tankers using what it called unauthorised channels exploded after striking mines, and separately that a tanker it described as a violator caught fire after hitting a mine east of the strait with its tracking switched off. It did not name any ship."
+     ]
+    },
+    {
+     "heading": "Qatar’s response",
+     "paragraphs": [
+      "Qatar’s foreign ministry condemned the targeting of the Umm Slal in the strongest terms, called it a hostile act and a serious escalation, urged Iran to stop attacking its neighbours and said Qatar reserves the right to take all necessary measures. Reuters noted that Qatar is a key mediator between Iran and the United States. Iran’s foreign minister, Abbas Araghchi, had been in Doha only days earlier and told the Doha Forum there was no military or sanctions solution.",
+      "OilPrice.com, citing Bloomberg and the tracking firm Kpler, reported that QatarEnergy had been loading about two cargoes a day since early December, around two-thirds of pre-war levels, and that Qatar’s energy minister expects repairs to damaged gas facilities to take about three years."
+     ]
+    },
+    {
+     "heading": "Pressure inside Iran",
+     "paragraphs": [
+      "Government spokeswoman Fatemeh Mohajerani said Wednesday would be a nationwide holiday because of the spread of influenza and the need to conserve fuel, and asked households, the biggest gas users, to cooperate, AFP reported. The head of the National Iranian Gas Company said in November that the peak shortfall could reach 430 million cubic metres a day on the coldest days.",
+      "Diplomacy remains stuck. Al Jazeera reported that President Trump said on Monday that the United States no longer needs to deal with Iran, while Araghchi called for a deal that ensures real peace. The UN Security Council voted 11 to 2 to hold a meeting on Iran’s nuclear programme over Chinese and Russian objections."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz and Qatar",
+    "bounds": [
+     50.3,
+     23.3,
+     59.7,
+     28.7
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784",
+     "634"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 52.6,
+      "lat": 26.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.4,
+      "lat": 24.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Iran, Oman, the United Arab Emirates and Qatar highlighted around the Persian Gulf, with a marker near Khasab at the Strait of Hormuz, the approximate area where the Qatari gas carrier Umm Slal was reported hit. The exact position has not been published.",
+    "caption": "The Strait of Hormuz · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Near Khasab, where the Umm Slal was reported hit",
+     "mapLabel": "Umm Slal",
+     "lon": 56.37,
+     "lat": 26.29
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Daily News Egypt Africa",
+     "title": "Qatar LNG tanker hit in Hormuz, Doha says Iran targeted it",
+     "url": "https://africa.dailynewsegypt.com/qatar-lng-tanker-hormuz/",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Arab News (Reuters)",
+     "title": "Qatar condemns Iranian attack on Qatari LNG tanker",
+     "url": "https://www.arabnews.pk/middle-east/qatar-condemns-iranian-attack-on-qatari-lng-tanker-3009317",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "OilPrice.com",
+     "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting and analysis"
+    },
+    {
+     "publisher": "Arab News (AFP)",
+     "title": "Iran declares Wednesday public holiday to conserve fuel",
+     "url": "https://www.arabnews.pk/middle-east/iran-declares-wednesday-public-holiday-to-conserve-fuel-3009338",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business Recorder (AFP)",
+     "title": "Iran declares Wednesday public holiday to conserve fuel",
+     "url": "https://www.brecorder.com/news/40452634/iran-declares-wednesday-public-holiday-to-conserve-fuel",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (live page)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+  },
+  {
+   "id": "knesset-vote-eisenkot-by-december-14",
+   "section": "world",
+   "title": "Israel’s Knesset is formally told of Eisenkot’s government, setting a confidence vote for no later than Monday, December 14",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-07",
+   "body": "On Monday the Knesset speaker, Matan Kahana, informed lawmakers that Gadi Eisenkot intends to present a government. A Knesset spokesperson said this starts a seven-day clock, so the session to install the government, including its confidence vote, must be held by Monday, December 14. It can only take place at least 24 hours after coalition agreements reach lawmakers. Hebrew media expect no vote before Thursday. Eisenkot’s bloc holds 47 of the 120 seats and is relying on two Arab-led parties with 19 seats.",
+   "whatChanged": "The formal notice fixes the deadline: the vote that could end Benjamin Netanyahu’s time in office must now come by Monday, December 14.",
+   "whyMatters": "The days before the vote leave room for defections, resignations or a late deal with United Torah Judaism, any of which could decide whether Netanyahu leaves office.",
+   "uncertainty": "The exact day is not set: Hebrew media point to Thursday or later, and one explainer gives both Wednesday and Thursday. United Torah Judaism says weighty issues remain unresolved, and some Yashar lawmakers object to relying on Arab parties.",
+   "watchNext": "The filing of coalition agreements, which must reach lawmakers at least a day before the vote, and whether any Yashar lawmakers resign their seats first.",
+   "keyFacts": [
+    "Speaker Matan Kahana formally notified the Knesset on Monday, December 7",
+    "The session to install the government must be held by Monday, December 14",
+    "Coalition agreements must be submitted at least 24 hours before the vote",
+    "Eisenkot’s bloc has 47 seats; two Arab-majority parties with 19 seats have pledged support",
+    "The government needs more votes for than against, not 61"
+   ],
+   "report": [
+    {
+     "heading": "The formal step",
+     "paragraphs": [
+      "Kahana told the plenum on Monday that the Yashar leader intends to swear in a government, a day after Eisenkot told President Isaac Herzog he had assembled one. A Knesset spokesperson said the notice starts a seven-day countdown and that the session to establish the government would be scheduled by Monday, December 14. That session includes the confidence vote and cannot be held until at least 24 hours after the coalition agreements have been given to lawmakers."
+     ]
+    },
+    {
+     "heading": "Why the wait",
+     "paragraphs": [
+      "The Times of Israel reported that several Hebrew outlets expect the vote no earlier than Thursday. Channel 12 said Eisenkot’s camp is holding off while it negotiates with United Torah Judaism, which said on Sunday that weighty issues remain unresolved. Ynet said the pause also gives Yashar lawmakers who object to relying on Arab or ultra-Orthodox votes time to resign from the Knesset first, letting replacements take their seats.",
+      "According to The National, Eisenkot’s core coalition has 47 seats and the two Arab-majority parties, with 19 seats between them, have pledged their support. Abstentions are allowed, and the government needs only more votes in favour than against. Eisenkot has said he wants to form an emergency government and then broaden it from a position of strength."
+     ]
+    },
+    {
+     "heading": "The Iran argument",
+     "paragraphs": [
+      "Israel Katz, the caretaker defence minister, accused Eisenkot of rushing to form a government in order to rule out a strike on Iran. Yashar called that a lie and said Eisenkot had told Netanyahu he would back a joint Israeli and American operation against Iran, a position Al Jazeera also reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and Jerusalem",
+    "bounds": [
+     33.6,
+     29.3,
+     36.6,
+     33.5
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the Knesset will hold the confidence vote on Gadi Eisenkot’s proposed government.",
+    "caption": "Israel · the Knesset sits in Jerusalem"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "Knesset speaker formally confirms vote on Eisenkot government will be held by next Monday",
+     "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting (live blog entry)"
+    },
+    {
+     "publisher": "The National",
+     "title": "What happens now Eisenkot says he formed an Israeli government?",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/",
+     "publishedAt": "2026-12-07",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (live page)"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel's national election and the effort to form a government afterwards."
+  },
+  {
+   "id": "lg-energy-solution-cyberattack",
+   "section": "world",
+   "title": "A cyberattack halts all 15 of LG Energy Solution’s battery plants worldwide; 13 are running again",
+   "category": "Cybersecurity and industry",
+   "region": "Asia · South Korea",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-06 / 2026-12-08",
+   "body": "LG Energy Solution, one of the world’s largest makers of electric-vehicle batteries, stopped production at all 15 of its plants in six countries early on Sunday after detecting an outside attack on its networks, and shut its systems down as a precaution. Its seven American plants restarted on Monday afternoon, Korean time, and by Tuesday morning 13 were running again. The company says it shut down before malicious code could activate and has found no theft of technology or data so far.",
+   "whatChanged": "Most production is back and the company has given its first account of the damage, but the attacker and the method have not been identified.",
+   "whyMatters": "The plants supply carmakers including Tesla, General Motors and Hyundai, and the shutdown showed how an attack on company networks can stop factory lines; South Korean lawmakers are now calling for emergency checks of strategic industries.",
+   "uncertainty": "No group has claimed the attack. A Korean broadcaster calls it suspected ransomware, but the company has not confirmed that, and it is not known whether a suspected intrusion at the group’s IT provider, LG CNS, is connected.",
+   "watchNext": "The restart of the last two plants, in Indonesia and Nanjing, expected by Wednesday morning, and any claim of responsibility.",
+   "keyFacts": [
+    "All 15 plants in six countries stopped at 7 a.m. Korean time on Sunday, December 6",
+    "Seven US plants restarted about 32 hours later; 13 of 15 were running by 8 a.m. on Tuesday",
+    "The company’s shares fell by as much as 5.5% on Monday",
+    "An analyst estimated a three-day shutdown of all plants could cost up to 314.5 billion won, about $238 million"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "In a filing to South Korea’s disclosure system, the company said it detected an external cyberattack in the early hours of December 6 and suspended production after shutting down its network systems pre-emptively, BleepingComputer reported. The filing put the affected share of revenue at 32.4%, but that figure covers only the two Ochang plants in South Korea, so the worldwide impact is larger. The company told Al Jazeera it became aware of the incident on Sunday, reported it to the authorities and later said it had deployed a fix across its systems."
+     ]
+    },
+    {
+     "heading": "The restart",
+     "paragraphs": [
+      "According to SBS, the seven American plants came back first, on Monday afternoon Korean time, followed that evening by two plants in China and one in Poland, and overnight by the Ochang plant and two plants run with General Motors in Ohio and in Windsor, Canada. A plant in Karawang, Indonesia, run with Hyundai, and the second Nanjing plant were due back by Wednesday morning. The company said it is too early to estimate losses, and that higher utilisation may make up some lost output."
+     ]
+    },
+    {
+     "heading": "Who and how",
+     "paragraphs": [
+      "BleepingComputer found no ransomware group claiming the attack on leak sites. LG CNS, the group’s IT services arm, separately detected a suspected intrusion into its cloud systems and shut them down, without saying whether the two were linked. Shares in LG Energy Solution fell as much as 5.5% on Monday, and the KOSPI index lost 1.3%."
+     ]
+    },
+    {
+     "heading": "The wider risk",
+     "paragraphs": [
+      "The Korea Times cited Intel 471 data showing 1,379 ransomware and extortion incidents against manufacturers worldwide from January to October, 16.8% of all cases tracked. A cybersecurity professor, Lim Jong-in, said linked office and factory systems mean an attack on one leaves the other exposed. Choi Hyung-du, a member of parliament’s ICT committee, called for emergency inspections of strategic industries and critical infrastructure."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "South Korea and the Ochang plant",
+    "bounds": [
+     124.3,
+     33.0,
+     130.3,
+     38.8
+    ],
+    "countries": [
+     "410"
+    ],
+    "labels": [
+     {
+      "label": "Yellow Sea",
+      "lon": 125.0,
+      "lat": 35.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of South Korea highlighted, with a marker at Ochang in North Chungcheong province, where LG Energy Solution’s two Korean battery plants stopped. The company’s other 13 plants are in the US, Canada, China, Poland and Indonesia.",
+    "caption": "South Korea · Ochang is one of six countries where plants stopped"
+   },
+   "locations": [
+    {
+     "label": "Ochang plants",
+     "mapLabel": "Ochang",
+     "lon": 127.43,
+     "lat": 36.71
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know",
+     "publishedAt": "2026-12-07",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "BleepingComputer",
+     "title": "LG Energy Solution cyberattack disrupts global production",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "SBS News",
+     "title": "LG Energy Solution Resumes Operations at 13 of 15 Plants; Full Normalization Expected as Early as Tomorrow",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882262",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Korea Times",
+     "title": "LG Energy Solution shutdown exposes cyber risks of connected factories",
+     "url": "https://www.koreatimes.co.kr/business/tech-science/20261208/lg-energy-solution-shutdown-exposes-cyber-risks-of-connected-factories",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting and analysis"
+    }
+   ],
+   "threadId": "industrial-cyberattacks",
+   "threadTitle": "Cyberattacks on industry",
+   "threadSummary": "Cyberattacks that disrupt factories and companies, and the supply chains that depend on them."
+  },
+  {
+   "id": "ukraine-129-drones-energy-11-regions",
+   "section": "world",
+   "title": "Russia sends 129 drones against Ukraine overnight, hitting power sites in several regions and an apartment block in Poltava",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-07 / 2026-12-08",
+   "body": "Ukrainian authorities said Russia launched 129 attack drones overnight into Tuesday and that 96 were shot down or jammed. Prime Minister Serhii Koretskyi said strikes were recorded in 11 regions, with power generation hit in Kherson and Zaporizhzhia and substations in four other regions, leaving some customers in seven regions without electricity. A drone hit a five-storey building in Poltava, injuring eight people including a child. One person was killed in Kherson region, and in Izium, in Kharkiv region, two women were killed over the past day.",
+   "whatChanged": "The overnight attack centred on the power system, damaging generation in two regions and substations in four more, with outages reported in seven.",
+   "whyMatters": "Each new round of damage to power plants and substations makes outages longer and repairs harder in winter, and affects heating and water as well as light; a water facility in Kharkiv region was among the sites hit.",
+   "uncertainty": "The drone count comes from Ukrainian authorities and has not been independently checked. The extent of damage at the energy sites has not been detailed, and reports differ on whether a school or a vocational college was damaged in Mykolaiv.",
+   "watchNext": "How long the outages in the seven regions last, and whether the damaged generation sites in Kherson and Zaporizhzhia can be restored quickly.",
+   "keyFacts": [
+    "Russia launched 129 drones; Ukraine said 96 were downed",
+    "Strikes were recorded in 11 regions, with outages in seven",
+    "Eight people, including a child, were injured in Poltava, where about 200 flats were damaged",
+    "Three energy workers were injured in Dnipropetrovsk region",
+    "Kharkiv region reported 2 killed and 27 injured over the past day, including six children"
+   ],
+   "report": [
+    {
+     "heading": "The overnight attack",
+     "paragraphs": [
+      "According to h.ua, which compiled reports from Ukrainian agencies, Russia launched 129 drones and Ukrainian forces neutralised 96. Koretskyi, writing on Telegram, said attacks were recorded in Vinnytsia, Dnipropetrovsk, Donetsk, Zhytomyr, Zaporizhzhia, Mykolaiv, Poltava, Sumy, Kharkiv, Kherson and Chernihiv regions. One person was killed in Kherson region and four were injured in Zaporizhzhia and Mykolaiv, where a clinic and an educational building were damaged."
+     ]
+    },
+    {
+     "heading": "The energy system",
+     "paragraphs": [
+      "Koretskyi said generation facilities were hit in Kherson and Zaporizhzhia, and substations in Chernihiv, Sumy, Kharkiv and Dnipropetrovsk, along with a water supply facility in Kharkiv region. Some consumers lost power in seven regions, three energy workers were injured in Dnipropetrovsk region, and emergency power cuts were applied in Kharkiv region."
+     ]
+    },
+    {
+     "heading": "Poltava and Kharkiv",
+     "paragraphs": [
+      "In Poltava, a drone struck a residential building, damaging several entrances. The regional governor, Vitali Diakivnych, said eight people suffered minor to moderate injuries, including a child, rescuers freed eight more, and about 200 flats and a number of cars were damaged in the building and its neighbours.",
+      "The Kharkiv regional governor, Oleh Syniehubov, said the city and 17 settlements were attacked over the past day. Two women, aged 45 and 56, were killed in Izium, and 27 people were injured across the region, six of them children. He said 52 settlements were hit over the past week, with 15 people killed and 122 wounded."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Poltava, Izium and Kherson",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.2,
+      "lat": 44.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine highlighted, with markers at Poltava, where a drone hit an apartment block, at Izium in Kharkiv region, where two women were killed, and at Kherson, where one person was killed. Energy sites were hit across 11 regions.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Poltava",
+     "lon": 34.55,
+     "lat": 49.59
+    },
+    {
+     "label": "Izium",
+     "lon": 37.26,
+     "lat": 49.21
+    },
+    {
+     "label": "Kherson",
+     "lon": 32.62,
+     "lat": 46.64
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "h.ua",
+     "title": "Russia launches 129 drones at Ukraine, killing one and injuring 12",
+     "url": "https://en.h.ua/2026/12/08/russia-launches-129-drones-at-ukraine",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "LB.ua",
+     "title": "Russian Attacks Recorded in 11 Regions, With Energy Infrastructure the Main Target",
+     "url": "https://en.lb.ua/news/2026/12/08/53428_russian_attacks_recorded_11.html",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "LB.ua",
+     "title": "Two Killed in Shelling in Kharkiv Region Over Past Day",
+     "url": "https://en.lb.ua/news/2026/12/08/53412_two_killed_shelling_kharkiv.html",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Censor.NET",
+     "title": "Russian drone strikes high-rise building in Poltava: eight injured",
+     "url": "https://censor.net/en/news/4037562/russians-struck-poltava-with-drone-it-hit-apartment-building-leaving-five-people-injured",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+  },
+  {
+   "id": "northern-cyprus-ctp-election-win",
+   "section": "world",
+   "title": "The Republican Turkish Party wins Northern Cyprus’s parliamentary election, one seat short of a majority",
+   "category": "Elections",
+   "region": "Europe · Cyprus",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-06 / 2026-12-07",
+   "body": "The Republican Turkish Party, known as the CTP, won about 40% of the vote and 25 of the 50 seats in Sunday’s parliamentary election in the Turkish Cypriot north of Cyprus, one short of a majority. The National Unity Party, or UBP, which led the outgoing administration, fell to about 32% and 18 seats, six fewer than in 2022, and moves into opposition. Four smaller parties shared the remaining seven seats. The CTP leader, Sıla Usar İncirli, called the result a historic responsibility for her party.",
+   "whatChanged": "The CTP has replaced the UBP as the largest party and is expected to lead the next administration, though it still needs a partner or outside support for a majority.",
+   "whyMatters": "The vote ends the UBP’s time in charge of the north’s administration and hands power to a party with almost no margin to spare, while Türkiye, the north’s main backer, watches the change closely.",
+   "uncertainty": "It is not yet settled whether the CTP will form a coalition, strike a support deal or govern as a minority. Early partial counts put the People’s Party just under the 5% threshold; later figures show it above 5% but still without seats.",
+   "watchNext": "Talks between the CTP and the smaller parties, including the Communal Democracy Party, which returns to parliament with three seats after winning none in 2022.",
+   "keyFacts": [
+    "CTP: about 40.2% of the vote and 25 of 50 seats",
+    "UBP: about 31.6% and 18 seats, down six",
+    "The Communal Democracy Party (TDP) and the Rebirth Party (YDP) each won three seats; the Democratic Party won one",
+    "The People’s Party won no seats despite about 5% of the vote"
+   ],
+   "report": [
+    {
+     "heading": "The result",
+     "paragraphs": [
+      "The Cyprus Mail reported that the CTP finished first with about 40.2% and 25 seats in the 50-seat assembly, leaving it one seat short of governing alone but very likely to form the next administration. Its leader, Sıla Usar İncirli, said Turkish Cypriots had handed the party a historic responsibility. Speaking as the count continued, she called relations with Türkiye vital and said her government would keep very good ties with Ankara, Türkiye Today reported."
+     ]
+    },
+    {
+     "heading": "Who lost ground",
+     "paragraphs": [
+      "The UBP of Ünal Üstel, head of the outgoing administration, took about 31.6% and 18 seats, six fewer than in 2022, and will go into opposition. The Rebirth Party won about 7% and three seats, and its leader, Erhan Arıklı, plans to resign. The Democratic Party of Fikri Ataoğlu took one seat with 5.6%. The People’s Party won slightly over 5% of the vote but no seats."
+     ]
+    },
+    {
+     "heading": "A returning voice",
+     "paragraphs": [
+      "The Communal Democracy Party, led by Zeki Çeler, won about 8% and three seats after having none in the last parliament; Çeler marked the moment by saying the white dove was now in parliament. Its seats, along with those of the other small parties, make it a possible partner for the CTP. Whether the new government is a coalition, a confidence-and-supply arrangement or a minority administration remains open."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Cyprus",
+    "bounds": [
+     31.8,
+     34.3,
+     35.2,
+     35.9
+    ],
+    "countries": [
+     "196"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 32.6,
+      "lat": 34.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the island of Cyprus, with a marker at the northern part of Nicosia, seat of the Turkish Cypriot administration. The election was held only in the north of the island; the highlighting shows the island for context, not the area that voted.",
+    "caption": "Cyprus · the vote was held in the Turkish Cypriot north"
+   },
+   "locations": [
+    {
+     "label": "North Nicosia",
+     "mapLabel": "Nicosia",
+     "lon": 33.36,
+     "lat": 35.19
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Cyprus Mail",
+     "title": "CTP largest party, falls one short of majority in Turkish Cypriot legislative election",
+     "url": "https://cyprus-mail.com/2026/12/06/ctp-largest-party-falls-one-short-of-majority-in-turkish-cypriot-legislative-election",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Türkiye Today",
+     "title": "Main opposition CTP leads TRNC general election as vote count continues",
+     "url": "https://www.turkiyetoday.com/region/main-opposition-ctp-leads-trnc-general-election-as-vote-count-continues-3233982",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting (partial count)"
+    }
+   ],
+   "threadId": "cyprus-politics",
+   "threadTitle": "Cyprus’s divided politics",
+   "threadSummary": "Politics on the divided island of Cyprus, including the Turkish Cypriot north and its ties with Türkiye."
+  },
+  {
+   "id": "thailand-anutin-no-confidence-debate",
+   "section": "more",
+   "title": "Thailand’s parliament opens a no-confidence debate against Prime Minister Anutin Charnvirakul and 17 ministers",
+   "category": "Politics",
+   "region": "Asia · Thailand",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-07 / 2026-12-11",
+   "whatChanged": "The opposition’s first censure motion against Anutin began on Monday, with votes on each minister due on Friday, December 11.",
+   "body": "The opposition People’s Party, led by Natthaphong Ruengpanyawut, accuses Anutin of abuse of power, corruption, mismanaging the economy and interfering in the 2024 Senate election; the government rejects every allegation. The ruling coalition holds 293 of the 499 seats in the lower house, so the government is expected to survive. If the prime minister lost, the whole cabinet would have to resign; a minister who loses goes alone.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+     "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Associated Press (via WDIV ClickOnDetroit)",
+     "title": "Thai Prime Minister faces no-confidence vote in Parliament as opposition accuses him of corruption",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/07/thai-prime-minister-faces-no-confidence-vote-in-parliament-as-opposition-accuses-him-of-corruption/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "thailand-politics",
+   "threadTitle": "Thailand’s politics",
+   "threadSummary": "Thailand’s governments, its parliament and the contest between its main political camps."
+  },
+  {
+   "id": "mexico-election-rules-protests",
+   "section": "more",
+   "title": "Thousands march in Mexico City and dozens of other cities against election rules they say favour the governing Morena party",
+   "category": "Democracy",
+   "region": "Latin America · Mexico",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-06",
+   "whatChanged": "The dispute over how Mexico’s electoral authority allocates proportional seats moved to the streets on Sunday, after opposition lawmakers occupied the authority’s council chamber.",
+   "body": "Protesters in Mexico City, Jalisco, Querétaro, Yucatán and elsewhere demanded changes to the electoral institute’s rules for distributing 200 proportional seats in the lower house, which in 2024 turned about 54% of the vote for Morena and its allies into 73% of seats. They also want a fully independent institute after its former head resigned in October amid corruption allegations. President Claudia Sheinbaum says the rules follow existing law. Reuters gave no overall crowd estimate.",
+   "sources": [
+    {
+     "publisher": "ThePrint (Reuters)",
+     "title": "Thousands flood Mexico streets in protest over election rules",
+     "url": "https://theprint.in/world/thousands-flood-mexico-streets-in-protest-over-election-rules/3119402/",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "mexico-election-rules",
+   "threadTitle": "Mexico’s election rules",
+   "threadSummary": "The fight over how Mexico’s electoral institute runs elections and allocates seats before the 2027 midterms."
+  },
+  {
+   "id": "scotus-arizona-proof-of-citizenship",
+   "section": "more",
+   "title": "The US Supreme Court hears a challenge to Arizona’s laws requiring proof of citizenship to register to vote",
+   "category": "Law",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-08",
+   "whatChanged": "Oral argument in Republican National Committee v. Mi Familia Vota is scheduled for Tuesday, December 8, with the Trump administration arguing alongside the Republicans.",
+   "body": "The justices will consider whether Arizona may demand documentary proof of citizenship on its state registration form, and whether it may cancel suspected non-citizens’ registrations within 90 days of a federal election, under the National Voter Registration Act. Lower courts struck the provisions down in 2023 and 2025. Arizona is one of 12 states with some proof-of-citizenship requirement, so the ruling could shape registration rules before the 2028 election.",
+   "sources": [
+    {
+     "publisher": "Ballotpedia News",
+     "title": "U.S. Supreme Court to hear arguments in case challenging Arizona’s documentary proof of citizenship, voter list maintenance laws",
+     "url": "https://news.ballotpedia.org/2026/12/04/u-s-supreme-court-to-hear-arguments-in-case-challenging-arizonas-documentary-proof-of-citizenship-voter-list-maintenance-laws/",
+     "publishedAt": "2026-12-04",
+     "kind": "Case preview"
+    }
+   ],
+   "threadId": "us-supreme-court",
+   "threadTitle": "The US Supreme Court",
+   "threadSummary": "Major cases and rulings before the US Supreme Court."
+  },
+  {
+   "id": "yemen-riyadh-missile-taiz-strikes",
+   "section": "more",
+   "title": "Saudi-led forces say they stopped a Houthi missile aimed at Riyadh, as Yemen’s government reports heavy strikes in Taiz",
+   "category": "Conflict",
+   "region": "Middle East · Yemen and Saudi Arabia",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-06 / 2026-12-07",
+   "whatChanged": "The coalition said it intercepted a ballistic missile fired at the Saudi capital on Monday, a day after a Houthi drone struck a Riyadh office tower.",
+   "body": "The Houthis said they hit the Al Faisaliah tower in Riyadh on Sunday in retaliation for Saudi strikes on Sanaa; Saudi Arabia said a projectile struck the building. Yemen’s government said 23 air strikes in Taiz on Monday killed more than 100 Houthi fighters, a figure that could not be verified, while Houthi-run media said a Saudi attack damaged a hospital in Sanaa.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (live page)"
+    },
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 7, 2026",
+     "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/",
+     "publishedAt": "2026-12-07",
+     "kind": "News digest (citing Reuters)"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Morning Briefing: Dec. 7, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+     "publishedAt": "2026-12-07",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "The war between Yemen’s Houthi movement and the Saudi-backed government, and its spread across the region."
+  },
+  {
+   "id": "lebanon-hezbollah-protests-seventh-night",
+   "section": "more",
+   "title": "Hezbollah supporters protest in Beirut for a seventh night against the government’s ban on the group’s military activity",
+   "category": "Politics and security",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-05 / 2026-12-07",
+   "whatChanged": "The protests continued for a seventh night despite President Joseph Aoun’s call on Sunday for de-escalation.",
+   "body": "Demonstrators are opposing a government ban on Hezbollah’s military and security activities. Hezbollah’s leader, Naim Qassem, has warned of more protests over the arms crackdown, and supporters attacked the home of the lawmaker Fouad Makhzoumi on Saturday, according to a digest of regional reporting. Lebanon’s prime minister said on Sunday that more than 111 soldiers and police had been injured over four days.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (live page)"
+    },
+    {
+     "publisher": "FDD",
+     "title": "Overnight Brief: December 7, 2026",
+     "url": "https://www.fdd.org/overnight-brief/december-7-2026/",
+     "publishedAt": "2026-12-07",
+     "kind": "News digest"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Morning Briefing: Dec. 7, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020",
+     "publishedAt": "2026-12-07",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government is trying to assert state authority over Hezbollah’s weapons and networks, and the group is resisting."
+  },
+  {
+   "id": "roman-telescope-first-images",
+   "section": "frontiers",
+   "field": "Space",
+   "title": "NASA releases the first images from the Roman Space Telescope, which can survey the sky about 1,000 times faster than Hubble",
+   "category": "Astronomy",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-07",
+   "body": "NASA showed seven first images from the Nancy Grace Roman Space Telescope on Monday at a scientific conference in San Francisco, including the Carina and Orion nebulae, the centre of the Milky Way and a test of its starlight-blocking coronagraph. Roman has a mirror the same size as Hubble’s but a camera of nearly 300 megapixels that covers about 100 times more sky at once. Launched on August 30, it is ahead of schedule, and its science surveys begin in early January.",
+   "whatChanged": "Roman has moved from commissioning to showing its first science-quality images, with its first data due to be made public on Tuesday.",
+   "whyMatters": "Its wide, fast surveys are designed to study dark energy, dark matter and distant planets across billions of galaxies, work that narrow-field telescopes cannot do in reasonable time.",
+   "hook": "A working start for a major new observatory: these are demonstration images, and the science it was built for begins in January.",
+   "uncertainty": "First images show the instruments work; they are not yet scientific results. Coverage differs on some details, such as the distance to the Orion Nebula, and the coronagraph is a technology test rather than a planet-finding instrument.",
+   "watchNext": "The release of the first public data and the start of Roman’s survey programme in early January.",
+   "keyFacts": [
+    "Seven first images were released on Monday, December 7, at the AGU26 meeting in San Francisco",
+    "Roman’s 2.4-metre mirror matches Hubble’s; its camera has nearly 300 megapixels",
+    "The Milky Way centre mosaic holds more than 10 billion pixels and about 300 million stars",
+    "The telescope cost about $4.3 billion and carries fuel for at least 22 years"
+   ],
+   "report": [
+    {
+     "heading": "What was shown",
+     "paragraphs": [
+      "NASA’s administrator, Jared Isaacman, and mission scientists presented seven images at the AGU26 meeting. Astronomy magazine reported that a view of the Carina Nebula, stitched from three exposures, holds 1.3 billion pixels and about 2.5 million stars; a mosaic of 28 fields towards the centre of the Milky Way has more than 10 billion pixels and roughly 300 million stars. Other images showed the Large Magellanic Cloud, the radio galaxy Fornax A, the galaxy cluster Abell 3128 and the Orion Nebula, which the senior project scientist, Julie McEnery, said Roman covered in eight pointings and 11 hours.",
+      "A further image showed the coronagraph at work, dimming the star Beta Carinae with about 1,600 adjustable mirror elements. It is a proof-of-concept instrument built at NASA’s Jet Propulsion Laboratory."
+     ]
+    },
+    {
+     "heading": "The telescope",
+     "paragraphs": [
+      "Roman’s main mirror is 2.4 metres across, like Hubble’s, and was originally built for another government mission before the National Reconnaissance Office made it available, ABC News reported. Its Wide Field Instrument covers about 100 times Hubble’s field of view. The observatory weighs nearly 18,000 pounds, cost about $4.3 billion and sits about a million miles from Earth, with fuel for at least 22 years against a five-year requirement."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "Officials said calibration arrived earlier than expected and that the mission remains ahead of schedule. About a week and a half of commissioning remains, data were to go public on Tuesday along with transient events caught during testing, and science operations begin in early January. Its surveys target dark energy, dark matter and planets around other stars."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-08/roman-telescope-first-images.svg",
+    "alt": "A space telescope with an open tube and a curved sunshade facing a dense field of stars and a faint copper nebula, representing the first wide-field images from NASA’s Roman Space Telescope.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Astronomy",
+     "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
+     "url": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "NASA unveils 1st images from the new Roman Space Telescope",
+     "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "nasa-space-observatories",
+   "threadTitle": "NASA’s space observatories",
+   "threadSummary": "The ageing fleet of NASA space telescopes, the efforts to keep them working and what is lost when they end."
+  },
+  {
+   "id": "uk-rejects-law-to-slow-frontier-ai",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Britain’s business secretary says the UK cannot slow the most advanced AI by passing a law, despite calls for new safety rules",
+   "category": "AI policy",
+   "region": "Europe · United Kingdom",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-05 / 2026-12-06",
+   "body": "Jonathan Reynolds told BBC television on Sunday that it is not as simple as passing a law to make the risks of frontier AI go away. He argued that forcing the issue through legislation could cost Britain access to the leading models, which are built mainly in the United States and China, and called that counterproductive. He favoured preparedness and work with partners. His comments came a day after the head of MI6 said AI developers must allow independent testing of their models.",
+   "whatChanged": "The government has rejected, for now, calls from MPs and campaigners for a domestic law to put brakes on frontier AI, while the prime minister says he will press for safeguards through the G20.",
+   "whyMatters": "Britain is weighing how to respond to the recent reports of AI-found weaknesses in encryption, and its choice of international agreements over national law signals how middle powers may try to govern technology built elsewhere.",
+   "hook": "A statement of policy direction, not a new law or rule: Britain is betting on partnerships rather than domestic limits.",
+   "uncertainty": "The government has not published a plan, and Reynolds did not rule out legislation later. Critics including the business committee chair, Liam Byrne, want dedicated AI safety laws.",
+   "watchNext": "Prime Minister Andy Burnham’s proposals for AI safeguards during Britain’s G20 presidency, and whether Parliament presses ahead with calls for an AI bill.",
+   "keyFacts": [
+    "Reynolds spoke on BBC One’s Sunday with Laura Kuenssberg on December 6",
+    "He said legislating could cost Britain access to frontier models built mainly in the US and China",
+    "MI6 chief Blaise Metreweli said on December 5 that AI developers must allow independent testing",
+    "The prime minister said a cyberattack on the Department for Work and Pensions was AI-enabled"
+   ],
+   "report": [
+    {
+     "heading": "What Reynolds said",
+     "paragraphs": [
+      "Speaking on BBC One, the business secretary said Britain could not simply legislate the risks of the most advanced AI away. Requiring brakes by law, he argued, could shut the country out of frontier models developed largely in America and China, which he described as counterproductive amid competition between those two powers. He added that having nobody to regulate would be as bad as having every company present and no rules at all, and said Britain needs a sovereign capability, with British companies involved in building AI."
+     ]
+    },
+    {
+     "heading": "The pressure for rules",
+     "paragraphs": [
+      "ITV reported a run of warnings. MI6’s chief, Blaise Metreweli, said in a speech on Saturday that developers must open their models to independent testing. Liam Byrne, who chairs Parliament’s business committee, has called for dedicated AI safety laws. Jaan Tallinn, a Skype co-founder, called for a moratorium on training more powerful models. The head of the National Cyber Security Centre, Richard Horne, urged faster moves to quantum-resistant encryption, warning that AI is finding unknown vulnerabilities."
+     ]
+    },
+    {
+     "heading": "The government’s line",
+     "paragraphs": [
+      "Prime Minister Andy Burnham said the public was concerned but not alarmed. He said he would use Britain’s G20 presidency to push for safeguards, including ways for users to tell when AI has gone wrong and requirements for developers to report risks and incidents. He also described a cyberattack on the Department for Work and Pensions as AI-enabled. The King hosted an event on Friday launching a set of guiding principles on AI agreed with technology companies including Nvidia."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-08/uk-rejects-law-to-slow-frontier-ai.svg",
+    "alt": "A large computer chip beside a brake lever left released in its slot, representing Britain’s decision not to put legal brakes on frontier AI for now.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "ITV News",
+     "title": "UK cannot pass a law to make AI risks go away, Business Secretary says",
+     "url": "https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+  },
+  {
+   "id": "gaza-winter-floods-meningitis",
+   "section": "still",
+   "title": "Winter rain floods Gaza’s tent camps again, as meningitis cases run at four times last year’s level",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-02 / 2026-12-08",
+   "body": "About 1.4 million people, roughly two-thirds of Gaza’s population, are living in tents and makeshift shelters as winter storms hit for a fourth year. Gaza’s authorities say rain has damaged more than 100,000 tents and shelters since November, and twelve camps flooded overnight on Friday. The World Health Organization counts 570 meningitis cases since mid-October, four times the level a year earlier, most of them in babies. Equipment to repair a key stormwater basin had been approved but had not entered Gaza by early December.",
+   "whatChanged": "Repeated storms since early December have flooded camps again, and health agencies now report a sharp rise in meningitis alongside respiratory infections.",
+   "whyMatters": "With reconstruction stalled and sewage systems largely broken, every storm pushes contaminated water into shelters, raising the risk of disease for a population with nowhere else to go.",
+   "uncertainty": "Damage figures come from Gaza’s Hamas-run authorities and vary by source and period. A reported infant death from cold could not be independently verified, and Israeli authorities say they have allowed in tents and flu vaccines.",
+   "watchNext": "Whether pumps and generators for the Sheikh Radwan stormwater basin enter Gaza, and the next storms forecast this month.",
+   "keyFacts": [
+    "About 65% of Gaza’s population lives in tents and makeshift shelters, according to UN figures",
+    "The WHO recorded 570 meningitis cases since mid-October, about 70% in babies under one",
+    "More than 70% of Gaza’s sewage pumping infrastructure is out of service, the UN says",
+    "Israel’s COGAT says it has facilitated 103,000 tents and 12,000 flu vaccine doses"
+   ],
+   "report": [
+    {
+     "heading": "The flooding",
+     "paragraphs": [
+      "A storm that began on Wednesday, December 2, flooded thousands of tents, and the Palestinian news agency Wafa reported 20,000 tents damaged or flooded and water entering Nasser Hospital in Khan Younis, according to The Times of Israel. On Friday night twelve displacement camps flooded, affecting more than 4,000 people, Al Jazeera reported, as families bailed sewage-laced water out of their tents. By Tuesday Gaza’s authorities put the number of damaged tents and shelters since November above 100,000."
+     ]
+    },
+    {
+     "heading": "Disease",
+     "paragraphs": [
+      "The WHO said on Friday that 570 meningitis cases had been recorded since mid-October, four times the figure for the same period a year earlier, with about 70% in babies under one and three deaths. By mid-November Gaza had 33,000 more acute respiratory infections than a year before. A public health specialist, Dorit Nitzan, told The Times of Israel that stagnant water and crowding are driving lung disease, influenza and meningitis."
+     ]
+    },
+    {
+     "heading": "Why fixes have stalled",
+     "paragraphs": [
+      "About 700 kilometres of sewage pipes have been destroyed, and the UN says more than 70% of sewage pumping capacity is out of action. UNICEF scaled back plans for the Sheikh Radwan stormwater basin to emergency repairs; Israel’s COGAT approved pumps and generators on November 24 and a further package on December 1, but the equipment had not entered Gaza by early December. Gaza’s government media office has demanded that more shelter materials be let in, while COGAT says it has facilitated 103,000 tents. Wider reconstruction remains stuck over Israel’s demand that Hamas fully disarm."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+     "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
+     "publishedAt": "2026-12-05",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Floods hit Gaza for fourth winter straight as solutions stall, along with reconstruction",
+     "url": "https://www.timesofisrael.com/floods-hit-gaza-for-fourth-winter-straight-as-solutions-stall-along-with-reconstruction/",
+     "publishedAt": "2026-12-03",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (live page)"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Living conditions, aid access and reconstruction in Gaza after the war."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Israel’s confidence vote",
+   "text": "The Knesset must vote on Gadi Eisenkot’s government by Monday, December 14; Hebrew media expect it no earlier than Thursday, December 10."
+  },
+  {
+   "title": "The Fed and Nvidia",
+   "text": "The Federal Reserve announces its interest-rate decision on Wednesday, December 9, the same day Nvidia’s delayed quarterly report is due."
+  },
+  {
+   "title": "Friday, December 11",
+   "text": "US government funding runs out on Friday, and Thailand’s parliament votes the same day on the no-confidence motions against Prime Minister Anutin and his ministers."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The Supreme Court hears Arizona’s proof-of-citizenship voting case, and LG Energy Solution’s American battery plants were the first to restart after a cyberattack.",
+   "briefs": [
+    {
+     "title": "Democrats reach 260 House seats",
+     "text": "Jake Johnson unseated Republican Representative Brad Finstad in southern Minnesota by 317 votes, giving Democrats their 260th seat in the incoming House. Democracy Now described it as the party’s highest total since 1990.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Democracy Now!",
+       "title": "Headlines for December 07, 2026",
+       "url": "https://www.democracynow.org/2026/12/7/headlines",
+       "publishedAt": "2026-12-07",
+       "kind": "News headlines"
+      }
+     ]
+    },
+    {
+     "title": "Judge lets the Kennedy Center close for two years",
+     "text": "Federal Judge Christopher Cooper cleared the Trump administration to close the Kennedy Center’s main building for two years for a $250 million renovation. He kept in place his earlier order barring the addition of Trump’s name to the building.",
+     "eventDate": "2026-12-04",
+     "sources": [
+      {
+       "publisher": "Democracy Now!",
+       "title": "Headlines for December 07, 2026",
+       "url": "https://www.democracynow.org/2026/12/7/headlines",
+       "publishedAt": "2026-12-07",
+       "kind": "News headlines"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Thousands marched across Mexico against election rules they say favour Morena; we found no other verified regional developments to add today.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "The CTP won Northern Cyprus’s election, Russia struck Ukraine’s power grid in 11 regions, and Britain’s government ruled out a law to slow frontier AI for now.",
+   "briefs": [
+    {
+     "title": "Bomb threat briefly closes Zagreb airport",
+     "text": "A bomb threat against Turkish Airlines flight TK1054 from Istanbul temporarily closed Zagreb’s airport on Sunday. The plane landed safely and was searched by Croatian police; scores of flights across Europe were targeted by bomb threats last month.",
+     "eventDate": "2026-12-06",
+     "sources": [
+      {
+       "publisher": "Morning Star",
+       "title": "World in brief: December 7, 2026",
+       "url": "https://morningstaronline.co.uk/article/world-brief-75",
+       "publishedAt": "2026-12-07",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Congo’s Ebola outbreak keeps growing as fighting disrupts the response, a day after Adama Barrow’s re-election in The Gambia.",
+   "briefs": [
+    {
+     "title": "Congo’s Ebola count passes 12,600",
+     "text": "Congo’s government reported 12,617 confirmed Ebola cases and 6,258 deaths as of December 3, ABC News reported, after the WHO’s chief warned that fighting in Ituri, Haut-Uele and North Kivu could make the outbreak nearly impossible to contain. The WHO says it is the largest Ebola outbreak ever recorded in Congo, and there is still no approved vaccine or treatment for the Bundibugyo virus.",
+     "eventDate": "2026-12-03 / 2026-12-07",
+     "sources": [
+      {
+       "publisher": "ABC News",
+       "title": "DRC Ebola outbreak at risk of becoming ‘nearly impossible’ to contain, WHO chief warns",
+       "url": "https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id=138719658",
+       "publishedAt": "2026-12-07",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "World Health Organization",
+       "title": "Ebola disease caused by Bundibugyo virus – Democratic Republic of the Congo",
+       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+       "publishedAt": "2026-12-04",
+       "kind": "Primary (outbreak report)"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Qatar blamed Iran for an attack on its gas tanker, Israel’s confidence vote was set for no later than December 14, and rain flooded Gaza’s tent camps again.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "A cyberattack stopped LG Energy Solution’s plants across Asia and beyond, and Thailand’s prime minister faces a no-confidence debate.",
+   "briefs": [
+    {
+     "title": "Malaysia sends about 1,500 people home to Myanmar by sea",
+     "text": "Malaysia began repatriating nearly 1,500 Myanmar nationals, bussing them to a navy facility in Perak for the voyage home on Myanmar vessels. It is the second such sea operation in under three months.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Morning Star",
+       "title": "World in brief: December 7, 2026",
+       "url": "https://morningstaronline.co.uk/article/world-brief-75",
+       "publishedAt": "2026-12-07",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "We found no major verified developments from Australia, New Zealand or the Pacific islands to add today.",
+   "briefs": []
+  }
+ }
+}

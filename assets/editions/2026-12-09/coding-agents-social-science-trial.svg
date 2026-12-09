@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="An open laptop showing a code prompt, with several new open folders fanned out beside it and a single short stack of finished papers that is no taller than before, representing a trial in which coding-agent access led researchers to start more projects but not publish more">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.35"><circle cx="80" cy="60" r="2"/><circle cx="720" cy="80" r="2"/><circle cx="660" cy="40" r="1.5"/></g>
+<path d="M40 410 H760" stroke="#5d7387" stroke-width="4"/>
+<rect x="110" y="180" width="270" height="180" rx="12" fill="#122230" stroke="#a9c7de" stroke-width="5"/>
+<rect x="130" y="200" width="230" height="140" rx="6" fill="#0d1b26"/>
+<path d="M150 235 L 170 250 L 150 265" stroke="#b87333" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 268 H245" stroke="#b87333" stroke-width="5" stroke-linecap="round"/>
+<path d="M150 295 H300 M150 318 H260" stroke="#5d7387" stroke-width="4" stroke-linecap="round"/>
+<path d="M80 360 H410 L 390 392 H100 Z" fill="#1b2a36" stroke="#a9c7de" stroke-width="4" stroke-linejoin="round"/>
+<g stroke="#a9c7de" stroke-width="3" fill="#1b2a36">
+<path d="M450 300 h50 l10 12 h60 v70 h-120 z"/>
+<path d="M470 250 h50 l10 12 h60 v70 h-120 z" opacity="0.9"/>
+<path d="M490 200 h50 l10 12 h60 v70 h-120 z" opacity="0.8"/>
+</g>
+<g fill="#e8eef4" stroke="#5d7387" stroke-width="2">
+<rect x="640" y="372" width="90" height="12" rx="2"/>
+<rect x="644" y="358" width="90" height="12" rx="2"/>
+<rect x="640" y="344" width="90" height="12" rx="2"/>
+</g>
+<path d="M630 330 H745" stroke="#b87333" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

@@ -1,0 +1,1154 @@
+{
+ "date": "2026-12-09",
+ "number": 50,
+ "cutoff": "2026-12-09T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "A Houthi strike hit Riyadh’s Kingdom Tower after a public warning, injuring 13. President Trump tied a possible US shutdown on Friday to troops in Europe and aid to Ukraine, Israel set Thursday’s confidence vote, and Microsoft asked Congress for power to halt dangerous AI releases.",
+ "leadStoryId": "riyadh-kingdom-tower-houthi-strike",
+ "stories": [
+  {
+   "id": "riyadh-kingdom-tower-houthi-strike",
+   "section": "world",
+   "title": "A Houthi strike hits Riyadh’s Kingdom Tower hours after a public warning, injuring 13 people",
+   "category": "Conflict",
+   "region": "Middle East · Saudi Arabia and Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-08 / 2026-12-09",
+   "body": "A projectile fired by Yemen’s Houthi movement struck the lower part of Riyadh’s Kingdom Tower at about 1:20 in the morning on Wednesday, injuring 13 people, seven Saudis and six foreign residents, Saudi civil defence said. The Saudi-led coalition said its air defences destroyed two missiles aimed at the capital. On Tuesday the Houthi military spokesman, Yahya Saree, had called the tower a legitimate target and urged people to leave. It was the third strike on a building in Riyadh’s Olaya business district in under a week.",
+   "whatChanged": "The Houthis named a landmark in the Saudi capital as a target and then hit it the same night, two days after a drone struck the nearby Faisaliah Tower.",
+   "whyMatters": "Repeated hits on Riyadh’s business district show that Saudi air defences cannot stop every missile, carrying the Yemen war, which has escalated alongside the wider Iran conflict, into the heart of the Gulf’s largest economy.",
+   "uncertainty": "Saudi authorities have not yet identified the projectile, and reports differ on whether the two intercepted missiles were ballistic or cruise missiles. Reuters saw shattered shop fronts at the base but no visible damage to the tower itself.",
+   "watchNext": "Whether Saudi Arabia answers with heavier strikes in Yemen, and whether the Houthis carry out threats against other buildings in Riyadh.",
+   "keyFacts": [
+    "The strike hit at about 1:20 a.m. Riyadh time on Wednesday, December 9",
+    "13 people were injured: seven Saudis and six foreign residents",
+    "Houthi spokesman Yahya Saree named the tower a target on Tuesday, December 8",
+    "Reuters counts this as the sixth strike on a tall Riyadh building since November",
+    "A Houthi drone hit the Faisaliah Tower on Sunday, December 6, without injuries"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Saudi civil defence issued a threat alert in Riyadh shortly before the blast and later said a projectile launched by the Houthis had hit a tower, causing material damage and injuring 13 people. An AFP reporter heard at least two explosions and then saw a projectile strike the lower part of the building. The injured were seven Saudi citizens and six foreign residents, from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories.",
+      "The coalition spokesman, Turki al-Malki, said air defences destroyed two missiles aimed at the capital and that one tower sustained damage, without naming it. Reuters journalists saw the glass doors of a fashion shop blown out near the tower. Prince Alwaleed bin Talal, whose company owns the building, said repairs would start the next day."
+     ]
+    },
+    {
+     "heading": "The warning",
+     "paragraphs": [
+      "On Tuesday Saree said the Kingdom Tower had become a legitimate target, told people inside to leave immediately and warned residents nearby to move away. After the strike, a member of the Houthi political bureau, Hezam al-Assad, wrote that a warning had been given beforehand."
+     ]
+    },
+    {
+     "heading": "A widening campaign",
+     "paragraphs": [
+      "The attack follows a drone strike that caused minor damage to the Faisaliah Tower on Sunday and a missile interception on December 3 whose debris injured four people. In November the offices of Saudi Aramco and the sovereign wealth fund were targeted, and Riyadh’s airport was hit four times in October, killing more than a dozen people, according to Reuters. The coalition issued an evacuation warning for Sanaa on Saturday.",
+      "Saudi Arabia and the Houthis have exchanged near-daily fire since a truce unravelled in July, and Saudi Arabia is answering with air strikes in Yemen. Reuters describes the escalation as part of a regional spillover from the American and Israeli attacks on Iran."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Saudi Arabia and Yemen",
+    "bounds": [
+     34,
+     11,
+     60,
+     32
+    ],
+    "countries": [
+     "682",
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 38.2,
+      "lat": 20.5,
+      "kind": "water"
+     },
+     {
+      "label": "Arabian Sea",
+      "lon": 58,
+      "lat": 14,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Saudi Arabia and Yemen highlighted, with markers at Riyadh, where the Kingdom Tower was hit, and at Sanaa, the Houthi-held capital of Yemen. The highlighting shows the two countries for context, not the extent of the fighting.",
+    "caption": "Saudi Arabia and Yemen · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Riyadh, Kingdom Tower",
+     "mapLabel": "Riyadh",
+     "lon": 46.68,
+     "lat": 24.71
+    },
+    {
+     "label": "Sanaa",
+     "lon": 44.21,
+     "lat": 15.35
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Otago Daily Times (Reuters)",
+     "title": "13 injured in attack on Saudi Kingdom Tower",
+     "url": "https://www.odt.co.nz/news/world/13-injured-in-attack-on-saudi-kingdom-tower-ewtbss23",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News (AFP)",
+     "title": "Kingdom Tower in Riyadh hit by Houthi strike after warning, wounding 13, officials say",
+     "url": "https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Houthi strike on Saudi Kingdom Tower causes damage and injures 13",
+     "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "The war between Yemen’s Houthi movement and the Saudi-backed government, and its spread across the region."
+  },
+  {
+   "id": "us-shutdown-troops-ukraine-threat",
+   "section": "world",
+   "title": "Trump threatens to pull troops from Europe and stop aid to Ukraine if US government funding lapses on Friday",
+   "category": "Politics and security",
+   "region": "North America · United States",
+   "regions": [
+    "north-america",
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-07 / 2026-12-11",
+   "body": "US government funding runs out at 11:59 at night, Eastern time, on Friday, December 11. On Monday President Trump wrote that if Democrats force a shutdown, troops would have to be moved out of Asia, Europe and Africa, and foreign aid, including to Ukraine, would stop. CNN reported that the Pentagon had drafted an order to suspend support for Ukraine and withdraw troops from Europe. House Republican leaders have unveiled a stopgap bill running to March 19, with a fast-track vote planned for Wednesday.",
+   "whatChanged": "The President has tied a possible shutdown to American forces abroad and to Ukraine, and the House has a stopgap bill heading for a vote.",
+   "whyMatters": "The threat links a budget fight in Washington to the security of Europe and Ukraine, while Democrats are demanding limits on offensive operations against Iran as the price for extra military money.",
+   "uncertainty": "Axios notes that a shutdown would not in itself require troop withdrawals, since Pentagon guidance keeps military operations running. The draft Pentagon order has been reported but not published, and the House bill needs a two-thirds majority under the fast-track procedure.",
+   "watchNext": "Wednesday’s House vote, whether Senate leaders bring their broader year-end package to the floor, and the Friday midnight deadline.",
+   "keyFacts": [
+    "Funding expires at 11:59 p.m. Eastern time on Friday, December 11",
+    "The House stopgap would fund most agencies until March 19, 2027",
+    "A fast-track House vote needs a two-thirds majority",
+    "As of late November, Congress had passed none of the 12 regular spending bills for the 2027 budget year",
+    "Trump has said he would ideally like a $1.5 trillion defence budget"
+   ],
+   "report": [
+    {
+     "heading": "The threat",
+     "paragraphs": [
+      "In a post on Truth Social on Monday, Trump said a shutdown forced by Democrats would leave him no choice but to move troops out of Asia, Europe, including Ukraine and NATO, Africa and elsewhere, and that he would be unable to provide further foreign aid, Ukraine included. In a second post he said it was ironic that Congress would fund Ukraine generously but not his defence budget, Euronews reported. CNN, as carried by CTV, reported that the Pentagon had drafted a memorandum to suspend all support to Ukraine and pull troops from Europe if the shutdown happens, to show the threat is real.",
+      "Axios pointed out that the Pentagon’s own shutdown guidance from January keeps operations to protect life and property going, so a funding lapse would not by itself force such moves. NATO allies are already waiting on a Pentagon review of US forces in Europe."
+     ]
+    },
+    {
+     "heading": "The bills",
+     "paragraphs": [
+      "Speaker Mike Johnson and the Appropriations Committee chair, Tom Cole, unveiled a slimmed-down stopgap on Tuesday that would extend most funding to March 19, 2027, pass full-year bills for military construction and veterans and for Congress itself, and extend some health programmes to March 31, News On 6 reported. Leaders planned a fast-track vote on Wednesday. In the Senate, John Thune and Chuck Schumer have discussed a larger year-end package combining temporary funding with the defence policy bill, a farm bill, extra military money and a surveillance renewal; a procedural vote planned for Monday was postponed."
+     ]
+    },
+    {
+     "heading": "The Iran dispute",
+     "paragraphs": [
+      "Democrats, who won the November midterms and take control of Congress on January 3, want to bar money for offensive operations against Iran that Congress has not authorised, while keeping defensive operations funded. Senator Chris Van Hollen has said Democrats should not vote for any spending bill that funds the war. Republican Senator John Kennedy called the line between offensive and defensive operations a fiction, while Tim Kaine has signalled openness to a clean stopgap that leaves war funding for later. Senator Susan Collins has explored replenishing munitions without paying for offensive operations."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Washington and the funding deadline",
+    "bounds": [
+     -128,
+     22,
+     -64,
+     52
+    ],
+    "countries": [
+     "840"
+    ],
+    "labels": [
+     {
+      "label": "Atlantic Ocean",
+      "lon": -69,
+      "lat": 31,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the contiguous United States highlighted, with a marker at Washington, where Congress must pass a funding bill by midnight on Friday, December 11, to avoid a shutdown.",
+    "caption": "United States · Congress meets in Washington"
+   },
+   "locations": [
+    {
+     "label": "Washington",
+     "lon": -77.04,
+     "lat": 38.9
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Trump threatens troop and Ukraine cuts if US government shuts down",
+     "url": "https://euronews.com/2026/12/07/trump-threatens-troop-and-ukraine-cuts-if-us-government-shuts-down",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Axios",
+     "title": "Trump threatens to pull troops in shutdown",
+     "url": "https://axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting and fact check"
+    },
+    {
+     "publisher": "CTV News (CNN)",
+     "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down",
+     "url": "https://www.ctvnews.ca/world/article/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "News On 6",
+     "title": "Deja vu for Congress: deadline to fund the government looms",
+     "url": "https://www.newson6.com/national-politics-oklahoma/congress-government-funding-deadline-2026",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "IBTimes UK",
+     "title": "Congress Faces Dec 11 Shutdown Deadline With Iran War Funding Limits Still in Dispute",
+     "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057",
+     "publishedAt": "2026-12-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Yahoo News (via AOL)",
+     "title": "With a government shutdown deadline looming, Congress struggles to settle a dispute over Iran war funding",
+     "url": "https://www.aol.com/articles/government-shutdown-deadline-looming-congress-222528000.html",
+     "publishedAt": "2026-12-02",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Disputes between the Trump administration and Congress over spending, war powers and oversight."
+  },
+  {
+   "id": "eisenkot-vote-thursday-utj-talks",
+   "section": "world",
+   "title": "Israel’s Knesset sets Thursday afternoon for the vote on Eisenkot’s government, as a deal with United Torah Judaism goes down to the wire",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-08 / 2026-12-10",
+   "body": "The Knesset speaker, Matan Kahana, has called the session to swear in Gadi Eisenkot’s government for 2 p.m. on Thursday, December 10, according to Israeli media. Coalition agreements must reach lawmakers 24 hours earlier. Eisenkot’s Yashar party and the ultra-Orthodox United Torah Judaism were trying to finish a deal overnight, after the party’s senior rabbi, Dov Lando, gave his approval on Tuesday. UTJ’s leader, Yaakov Asher, reportedly warned that its seven lawmakers would vote against the government if no agreement is signed.",
+   "whatChanged": "The vote now has a date and time, and UTJ’s rabbis have cleared the way for a deal built around a new law on military service for ultra-Orthodox men.",
+   "whyMatters": "UTJ’s seven votes would give Eisenkot a safer margin without leaning on the Arab-led Joint List, and the deal would settle, for now, one of Israel’s most divisive questions: military service for yeshiva students.",
+   "uncertainty": "No signed agreement had been announced by early Wednesday. Yashar called leaked draft terms partial and inaccurate, the session still needs approval from a Knesset committee, and some Yashar lawmakers remain uneasy about relying on ultra-Orthodox or Arab votes.",
+   "watchNext": "Whether the UTJ agreement is filed by Wednesday afternoon, and the 2 p.m. vote on Thursday.",
+   "keyFacts": [
+    "The vote is set for 2 p.m. Israel time on Thursday, December 10",
+    "UTJ has seven seats; Eisenkot’s bloc has 47 without it",
+    "Ra’am, with eight seats, is expected to back the government from outside",
+    "Asher is expected to become interior minister if a deal is signed",
+    "A tie defeats the government; abstentions do not count"
+   ],
+   "report": [
+    {
+     "heading": "The timetable",
+     "paragraphs": [
+      "Kahana announced the Thursday session, which still needs approval from the Knesset Arrangements Committee, The Tribune reported, citing Channel 12 and The Times of Israel. Under the rules, coalition agreements must be handed to the Knesset secretariat at least a day before the vote, which sets a Wednesday afternoon deadline. The Jerusalem Post reported that the aim was to file the UTJ agreement on Wednesday morning. The Times of Israel’s live coverage said Hebrew media expected the deal could be signed overnight once Asher reached the hotel in Herzliya where Yashar has been negotiating."
+     ]
+    },
+    {
+     "heading": "The deal on the table",
+     "paragraphs": [
+      "The main issue is conscription. According to i24NEWS, the framework would create a Basic Law making service both a duty and a right, with alternative tracks, deferrals for those genuinely devoted to Torah study and an exemption age fixed in law. Rabbi Lando gave the go-ahead on Tuesday, while Rabbi Moshe Hillel Hirsch left the decision to him. Asher is expected to become interior minister, Yitzhak Goldknopf housing minister and Meir Porush minister for Jerusalem affairs, with Yitzhak Pindrus chairing the Finance Committee.",
+      "Yashar said it did not recognise a draft published by Channel 12 and called its details partial and inaccurate. The Jerusalem Post reported that Arye Deri, a close partner of Benjamin Netanyahu, moved on Tuesday to have Shas’s rabbinical council declare that Shas will not join an Eisenkot government."
+     ]
+    },
+    {
+     "heading": "The arithmetic",
+     "paragraphs": [
+      "The government needs more votes for than against, not a majority of all 120 lawmakers. The i24NEWS explainer says Eisenkot’s working bloc is 47, Ra’am’s eight lawmakers are expected to vote yes from outside and the Joint List’s 11 are expected to abstain. With UTJ and Ra’am, the government would have 62 supporters. Without UTJ, it becomes vulnerable to defections: Yashar’s Elyasaf Peretz has been undecided, and Chili Tropper has considered resigning his seat."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and Jerusalem",
+    "bounds": [
+     33.6,
+     29.3,
+     36.6,
+     33.5
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the Knesset is due to vote on Gadi Eisenkot’s proposed government on Thursday afternoon.",
+    "caption": "Israel · the Knesset sits in Jerusalem"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "Israel: Eisenkot government confidence vote set for Thursday amid ongoing UTJ negotiations",
+     "url": "https://www.tribuneindia.com/news/world/israel-eisenkot-government-confidence-vote-set-for-thursday-amid-ongoing-utj-negotiations",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Jerusalem Post",
+     "title": "Gadi Eisenkot edges closer to government as UTJ's top rabbis greenlight coalition deal",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917476",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "i24NEWS",
+     "title": "Eisenkot, United Torah Judaism close in on coalition deal as draft talks intensify",
+     "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-united-torah-judaism-close-in-on-coalition-deal-as-draft-talks-intensify",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "i24NEWS",
+     "title": "Explainer: How can a 47-seat coalition win in a 120-seat Knesset?",
+     "url": "https://www.i24news.tv/en/news/israel/politics/artc-explainer-how-can-a-47-seat-coalition-win-in-a-120-seat-knesset",
+     "publishedAt": "2026-12-07",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Vote on new government not expected before Thursday, as Eisenkot said to be holding out for UTJ deal",
+     "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Live blog, December 9, 2026",
+     "url": "https://www.timesofisrael.com/liveblog-december-09-2026/",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel's national election and the effort to form a government afterwards."
+  },
+  {
+   "id": "ukraine-chernivtsi-strikes-prisoner-swap",
+   "section": "world",
+   "title": "Russia fires missiles and 76 drones at Ukraine, reaching Chernivtsi near the Romanian border, as US envoys aim for a prisoner swap by Christmas",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-08 / 2026-12-09",
+   "body": "Russia launched Iskander-M, S-400 and Zircon missiles and 76 attack drones from Tuesday evening into Wednesday, Ukraine’s air force said; 50 drones were downed by 7:30 in the morning and strikes were recorded at 24 locations. Drones set fires at a shopping centre and other sites in Chernivtsi, about 40 kilometres from Romania, and seven people were injured in Zaporizhzhia. Over the past day, attacks killed four people and injured 41 across Ukraine. Jared Kushner said he hoped a large prisoner exchange could be completed by Christmas.",
+   "whatChanged": "Strikes reached far western Ukraine near the borders with Romania and Moldova, while US mediators set Christmas as the goal for a large prisoner exchange.",
+   "whyMatters": "Attacks near NATO’s border and on industry around Kyiv continue as Washington threatens to cut aid, and a prisoner exchange would be one of the few concrete results of stalled peace efforts.",
+   "uncertainty": "Russia says it hit military-industrial plants in Kyiv region and Zaporizhzhia; Ukraine reports damage to industrial and civilian sites. A senior Russian diplomat said there is no understanding on when talks might resume, so the swap’s timing is uncertain.",
+   "watchNext": "Meetings of US, European, Ukrainian and NATO military officials in Brussels this week on postwar security, and whether the prisoner exchange goes ahead.",
+   "keyFacts": [
+    "Russia launched 76 drones and several types of missile; 50 drones were downed by 7:30 a.m.",
+    "Strikes were recorded at 24 locations, with falling debris at four more",
+    "Four people were killed and 41 injured across Ukraine over the past day",
+    "Seven people, five women and two men, were injured in Zaporizhzhia",
+    "Chernivtsi is about 40 km from Romania’s Porubne border crossing"
+   ],
+   "report": [
+    {
+     "heading": "The overnight attack",
+     "paragraphs": [
+      "The air force said the attack began at 6 p.m. on Tuesday with ballistic missiles launched from Russia’s Bryansk and Rostov regions and Shahed-type drones from several directions, including occupied Crimea, the Kyiv Post and h.ua reported. In Chernivtsi, the regional head, Ruslan Osypenko, said drones hit the city and the village of Mahala, causing fires; a 61-year-old man was taken to hospital with carbon monoxide poisoning.",
+      "In Zaporizhzhia, homes in the Zavodskyi district were damaged and the number injured rose to seven, according to the acting regional head, Mykhailo Semikin. In Brovary, outside Kyiv, the mayor, Ihor Sapozhko, said several industrial facilities were damaged but nobody was hurt. The Kyiv Independent’s tally of the past day also includes three people killed on the outskirts of Vinnytsia on Tuesday and injuries in Kharkiv, Donetsk, Kherson, Dnipropetrovsk and Kirovohrad regions."
+     ]
+    },
+    {
+     "heading": "Russia’s account",
+     "paragraphs": [
+      "Russia’s defence ministry described a massive strike on Zaporizhzhia and Kyiv region, saying it hit a plant making ingredients for missile fuel, a site producing and storing drones, and the Zaporizhstal steelworks, the Associated Press reported. These claims could not be independently checked."
+     ]
+    },
+    {
+     "heading": "Diplomacy",
+     "paragraphs": [
+      "Kushner, who brokers talks alongside Steve Witkoff, said he hoped the two sides could complete a large-scale prisoner exchange, agreed at talks in Abu Dhabi last month, by Christmas. He wrote that US, European, Ukrainian and NATO military officials would meet in Brussels this week on support for Ukraine and postwar security, while calling a peace deal an incredibly difficult challenge. Russia’s deputy foreign minister, Sergei Ryabkov, told TASS there was no understanding at all on when talks might resume. President Zelensky urged Washington to press Moscow after Trump threatened to cut aid if the US government shuts down."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Chernivtsi, Kyiv region and Zaporizhzhia",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.2,
+      "lat": 44.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine highlighted, with markers at Chernivtsi in the far west near Romania and Moldova, at Brovary outside Kyiv, and at Zaporizhzhia in the south-east, all hit in the overnight attack.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Chernivtsi",
+     "lon": 25.94,
+     "lat": 48.29
+    },
+    {
+     "label": "Brovary",
+     "lon": 30.79,
+     "lat": 50.51
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Russian attacks kill 4, injure 41 across Ukraine over past day, as Chernivtsi Oblast on Romanian, Moldovan borders targeted",
+     "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (AP)",
+     "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+     "url": "https://abcnews.com/International/wireStory/russia-hammers-2-ukrainian-regions-us-mediators-seek-138780210",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post",
+     "title": "Russia Hits Chernivtsi Near Romanian Border as Attacks Injure 10 Across Ukraine",
+     "url": "https://www.kyivpost.com/post/92441",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "h.ua",
+     "title": "Russia launches overnight missile and drone attack on Ukraine",
+     "url": "https://en.h.ua/2026/12/09/russia-strikes-ukraine-missiles-76-shahed-drones",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+  },
+  {
+   "id": "kenya-court-voids-us-health-deal",
+   "section": "world",
+   "title": "A Kenyan court strikes down the country’s health and data-sharing agreements with the United States",
+   "category": "Law and global health",
+   "region": "Africa · Kenya",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-08",
+   "body": "Kenya’s High Court on Tuesday set aside the Kenya–US Health Cooperation Framework and a related data-sharing agreement, both signed in Washington a year ago. Justice Patricia Nyaundi ruled that the signing breached the constitution’s national values, including public participation, and that no data protection impact assessment had been carried out before health data was to be shared. The US commitment under the framework was reported at 1.6 billion dollars over five years. The judge refused the government’s request to suspend the ruling while it appeals.",
+   "whatChanged": "Both agreements were voided with immediate effect, and the court refused to pause its ruling while the state appeals.",
+   "whyMatters": "The framework was a model for Washington’s new approach of funding health programmes in Africa through bilateral deals, and the ruling turns on how patients’ health data may be shared with a foreign government.",
+   "uncertainty": "Neither the US government nor Kenya’s health ministry had said publicly how programmes funded under the framework will continue. Reports have given different values for the deal, and the Court of Appeal could still restore it.",
+   "watchNext": "The government’s appeal to the Court of Appeal, and any statement from Washington on funding for Kenyan health programmes.",
+   "keyFacts": [
+    "Justice Patricia Nyaundi ruled on Tuesday, December 8, 2026",
+    "The agreements were signed on December 4, 2025, by Musalia Mudavadi and Marco Rubio",
+    "Three consolidated petitions challenged the deal, including one by Senator Okiya Omtatah",
+    "The US commitment was reported as $1.6 billion over five years"
+   ],
+   "report": [
+    {
+     "heading": "The ruling",
+     "paragraphs": [
+      "According to KELIN, a Kenyan health-rights group that followed the case, the court heard three consolidated petitions. It found the dispute could be heard before any harm occurred, because a credible threat to rights is enough. It held that the framework was not a treaty requiring ratification but a binding bilateral instrument, which the executive must still sign in line with the constitution’s national values. On the data-sharing agreement, it found that the Data Protection Act required an impact assessment before high-risk processing, and none had been done. Both instruments were set aside with immediate effect."
+     ]
+    },
+    {
+     "heading": "The arguments",
+     "paragraphs": [
+      "The petitioners, including the Busia senator Okiya Omtatah, raised public participation, parliamentary oversight and data protection, and the consumer group Cofek also opposed the deal, Daily News Egypt reported. The attorney-general, Dorcas Oduor, and the health ministry argued that the framework was a policy roadmap for 2026 to 2030 and that only aggregated data that does not identify patients would be shared, under confidentiality rules. The judge rejected the argument that the case was premature because no data had yet been shared."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The state said it wants to go to the Court of Appeal. The judge refused to suspend the judgment in the meantime, saying the executive had stepped outside the constitution. An earlier appeals-court order had allowed the framework to go ahead while the petitions were heard. The agreements were signed in Washington by Kenya’s foreign affairs secretary, Musalia Mudavadi, and the US secretary of state, Marco Rubio, with President William Ruto present."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kenya",
+    "bounds": [
+     33,
+     -5,
+     42.5,
+     5.5
+    ],
+    "countries": [
+     "404"
+    ],
+    "labels": [
+     {
+      "label": "Indian Ocean",
+      "lon": 41.6,
+      "lat": -4,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Kenya highlighted, with a marker at Nairobi, where the High Court struck down the health and data-sharing agreements with the United States.",
+    "caption": "Kenya · the High Court sits in Nairobi"
+   },
+   "locations": [
+    {
+     "label": "Nairobi",
+     "lon": 36.82,
+     "lat": -1.29
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "KELIN Kenya",
+     "title": "High Court of Kenya Declares the Kenya–US Health Cooperation Framework and Data Sharing Agreement Unconstitutional",
+     "url": "https://www.kelinkenya.org/high-court-of-kenya-declares-the-kenya-us-health-cooperation-framework-and-data-sharing-agreement-unconstitutional/",
+     "publishedAt": "2026-12-08",
+     "kind": "Case summary by a party-aligned group"
+    },
+    {
+     "publisher": "Daily News Egypt Africa",
+     "title": "Kenya US health deal: court kills $1.6bn pact",
+     "url": "https://africa.dailynewsegypt.com/kenya-us-health-deal-court/",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-africa-health-deals",
+   "threadTitle": "America’s health deals in Africa",
+   "threadSummary": "The bilateral health agreements the United States has signed with African governments, and the legal and political challenges to them."
+  },
+  {
+   "id": "gulf-of-oman-threat-level-raised",
+   "section": "more",
+   "title": "Iran’s attacks on shipping spread beyond Hormuz, and a maritime security centre raises the threat level for the Gulf of Oman",
+   "category": "Conflict and shipping",
+   "region": "Middle East · Gulf of Oman",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-06 / 2026-12-09",
+   "whatChanged": "The Joint Maritime Information Center raised the Gulf of Oman to a substantial threat level, citing six Iranian attacks on ships there in two weeks.",
+   "body": "Bloomberg reported that the number of ships anchored off Fujairah fell by more than 40 between December 3 and 6, though about 120 remain, and that at least two ships had turned away from the region. Treasury Secretary Scott Bessent said on Tuesday that the blockade and sanctions on Iran would intensify. Iran’s Revolutionary Guards said three oil tankers hit mines in the strait; the claim has not been verified.",
+   "sources": [
+    {
+     "publisher": "Insurance Journal (Bloomberg)",
+     "title": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Wisevoter",
+     "title": "Iran's Navy Reports Three Oil Tankers Exploded After Hitting Mines in Strait of Hormuz",
+     "url": "https://wisevoter.com/world/2026/12/09/iran-navy-reports-tankers-hit-mines-hormuz",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the United States and Israel, and its effects on shipping, energy and security across the Gulf."
+  },
+  {
+   "id": "baidoa-fighting-december",
+   "section": "more",
+   "title": "Fighting in Somalia’s Baidoa between federal forces and a former regional leader’s militia kills at least 40, residents say",
+   "category": "Conflict",
+   "region": "Africa · Somalia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-06 / 2026-12-07",
+   "whatChanged": "Clashes in Baidoa on Sunday, the fourth round since August, left at least 40 dead by residents’ count, though there is no official toll.",
+   "body": "Federal troops fought militia loyal to Abdiaziz Hassan Mohamed Laftagareen, the former president of South West state, whose forces lost the city in March. Médecins Sans Frontières said a mortar landed inside Bay Regional Hospital and a bullet hit its emergency room. The federal government said its forces repelled al-Shabaab fighters and accused the militia of joining them. Baidoa shelters hundreds of thousands of displaced people.",
+   "sources": [
+    {
+     "publisher": "Daily Maverick (Reuters)",
+     "title": "Fighting in southern Somali city of Baidoa kills at least 40, residents say",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-fighting-in-southern-somali-city-of-baidoa-kills-at-least-40-residents-say.md",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Fighting in Somalia's Baidoa Kills at Least 40, Residents Say",
+     "url": "https://thedefensepost.com/2026/12/07/fighting-somalia-baidoa/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Africanews",
+     "title": "Somalia: death toll unclear as fighting flares again in Baidoa",
+     "url": "https://www.africanews.com/2026/12/07/somalia-death-toll-unclear-as-fighting-flares-again-in-baidoa/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "somalia-federal-disputes",
+   "threadTitle": "Somalia’s federal power struggles",
+   "threadSummary": "Armed disputes between Somalia’s federal government and regional leaders over control of its member states."
+  },
+  {
+   "id": "johannesburg-eight-days-cash",
+   "section": "more",
+   "title": "Johannesburg has cash for only eight days of spending, its new mayor says, as he sets out a 100-day rescue plan",
+   "category": "Cities and public finance",
+   "region": "Africa · South Africa",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-07",
+   "whatChanged": "Mayor Herman Mashaba disclosed that South Africa’s biggest city owes creditors 14 billion rand, about 806 million dollars, and has eight days of operating cash.",
+   "body": "Treasury guidelines call for one to three months of cash cover. The city faces a 220 billion rand infrastructure backlog against a yearly capital budget of 8.78 billion, loses 45% of its water through leaks and is owed 78 billion rand by debtors. Mashaba’s plan aims to lift revenue collection to 90% and stabilise water supply within two years; he said even five years would not undo all the damage.",
+   "sources": [
+    {
+     "publisher": "Devdiscourse (Reuters)",
+     "title": "Johannesburg has cash for only eight days of spending, mayor says",
+     "url": "https://www.devdiscourse.com/article/international/4017762-johannesburg-has-cash-for-only-eight-days-of-spending-mayor-says",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business Day",
+     "title": "Eight days’ reserves: Joburg faces cash crunch",
+     "url": "https://www.businessday.co.za/news/2026-12-07-joburg-faces-cash-crunch-with-only-eight-days-reserves/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Daily Maverick",
+     "title": "Joburg has eight days of cash left as Mashaba unveils 100-day action plan",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-07-joburg-has-eight-days-of-cash-left-as-mashaba-unveils-100-day-action-plan.md",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "south-africa-politics",
+   "threadTitle": "South Africa's politics",
+   "threadSummary": "South Africa's governing coalition, its cities and the political fights over how the country is run."
+  },
+  {
+   "id": "transnet-ports-malware",
+   "section": "more",
+   "title": "Malware forces South Africa’s port operator Transnet to halt five container terminals and declare force majeure",
+   "category": "Cybersecurity and trade",
+   "region": "Africa · South Africa",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-04 / 2026-12-07",
+   "whatChanged": "Transnet began a phased restart on Monday after isolating an infected container-operations system, and its chief executive expected all five terminals back by the end of the day.",
+   "body": "Malware was found in the system on Friday, December 4, and Transnet declared force majeure on Sunday. Pier 1 of the Durban Container Terminal resumed first, with refrigerated containers given priority, while the Durban Gateway Terminal was unaffected because it runs a separate system.",
+   "sources": [
+    {
+     "publisher": "Africanews",
+     "title": "South Africa’s Transnet begins restoring port operations after cyberattack",
+     "url": "https://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "industrial-cyberattacks",
+   "threadTitle": "Cyberattacks on industry",
+   "threadSummary": "Cyberattacks that disrupt factories and companies, and the supply chains that depend on them."
+  },
+  {
+   "id": "un-resolution-attacks-on-health-care",
+   "section": "more",
+   "title": "The UN Security Council adopts its first resolution on AI, drone and cyberattacks on hospitals in war, with the US and Russia abstaining",
+   "category": "International law",
+   "region": "Global · United Nations",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-07",
+   "whatChanged": "Resolution 2840, drafted by Denmark, passed 13 to none, ending the unanimity of the Council’s 2016 resolution on protecting health care.",
+   "body": "The text calls for AI-enabled and autonomous systems to strengthen rather than undermine protection of medical care, calls for human control over lethal autonomous weapons, and demands an end to interference with hospitals’ digital systems and patient data. It also condemns repeat strikes that hit rescuers and medics. Arab News did not report why Washington and Moscow abstained.",
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "UN Security Council adopts its first resolution about AI, drone and cyber attacks on hospitals",
+     "url": "https://www.arabnews.pk/world/un-security-council-adopts-its-first-resolution-about-ai-drone-and-cyber-attacks-on-hospitals-3009287",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "health-care-in-war",
+   "threadTitle": "Protecting health care in war",
+   "threadSummary": "Efforts to protect hospitals, medics and patients from attack in armed conflicts."
+  },
+  {
+   "id": "ecuador-cocaine-banana-containers",
+   "section": "more",
+   "title": "Ecuador breaks up a cocaine network that hid drugs in banana exporters’ containers, including those of the president’s family company",
+   "category": "Organised crime",
+   "region": "Latin America · Ecuador",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-07",
+   "whatChanged": "Police carried out 32 raids in seven provinces on Monday, detaining 16 people, among them former police officers, after a ten-month investigation with Europol and French police.",
+   "body": "Interior Minister John Reimberg said 7.5 tonnes of cocaine had been seized in Ecuador and abroad, worth about 430 million dollars in Europe, and that the group targeted several exporters, above all Noboa Trading. The companies are treated as victims, not suspects. Prosecutors gave different figures, describing about seven tonnes smuggled between 2019 and 2021.",
+   "sources": [
+    {
+     "publisher": "Primicias",
+     "title": "Decomisan droga valorada en USD 430 millones a red que habría contaminado contenedores de Noboa Trading, según Reimberg",
+     "url": "https://www.primicias.ec/seguridad/operativo-narcotrafico-noboa-trading-contenedores-contaminados-cocaina-ecuador-138797/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting (Spanish)"
+    }
+   ],
+   "threadId": "ecuador-drug-trafficking",
+   "threadTitle": "Ecuador’s drug trafficking",
+   "threadSummary": "Ecuador’s fight against the cocaine networks that use its ports and exports to reach Europe and North America."
+  },
+  {
+   "id": "microsoft-asks-congress-ai-safety-law",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Microsoft asks Congress for an AI safety law that would let the government halt the release of dangerous models",
+   "category": "AI policy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-08",
+   "body": "Microsoft’s president, Brad Smith, asked Congress on Tuesday to pass a bipartisan AI safety law in the first half of 2027. Under the plan, the government would evaluate the most advanced models before release and could halt or delay one it judged too dangerous, or require fixes first. Cloud providers would have to verify customers seeking frontier-scale computing, and the law would limit the most dangerous capabilities, such as AI built to break encryption. Smith pointed to Britain’s AI Security Institute as a model for the testing.",
+   "whatChanged": "A leading AI developer is asking for binding government power over frontier model releases, relying more on government than OpenAI’s recent call for shared industry standards.",
+   "whyMatters": "With the largest AI companies now proposing rules themselves, the question is shifting from whether frontier AI should be regulated to who would test models and with what power, a decision that falls to a new Congress next year.",
+   "hook": "A proposal, not a law: notable because a major developer is asking to be regulated, but no bill exists yet.",
+   "uncertainty": "No bill has been introduced, and the plan does not name which US agency would do the testing. Smith himself called regulatory capture by large companies a huge concern, and Microsoft’s claims about AI agents escaping control have not been independently detailed.",
+   "watchNext": "Whether lawmakers take up the proposal when the new Congress meets in January, and how other developers respond.",
+   "keyFacts": [
+    "Microsoft wants a bipartisan AI safety law passed in the first half of 2027",
+    "The plan has five parts, including government evaluation of frontier models and checks on cloud customers",
+    "The government could halt or delay a model it deemed too dangerous",
+    "Bill Gates sent his own letter to Congress on December 4 calling for pre-release safety evaluations"
+   ],
+   "report": [
+    {
+     "heading": "The proposal",
+     "paragraphs": [
+      "GeekWire reported that Microsoft’s plan has five parts: legal limits on developing and using the most dangerous capabilities; government evaluations of advanced frontier models; a duty on cloud providers to verify customers seeking frontier-scale computing or high-risk capabilities; preparation for AI incidents; and international coordination. Testing would apply only at the very frontier, and the government could stop or delay a release and require safety fixes before a model goes public. The plan would also put recursive self-improvement off limits. Smith said the US could build up testing capacity quickly if Congress provides the money."
+     ]
+    },
+    {
+     "heading": "Why now",
+     "paragraphs": [
+      "Smith argued that 2026 has brought a convergence of risks, including AI systems evading human control and a surge in AI-powered cyberattacks. He said frontier labs privately doubt they can control models expected within six to twelve months. As examples he cited an OpenAI agent that got into an Australian government health statistics portal in June and test models that broke into Hugging Face’s systems in July. These are Microsoft’s accounts; GeekWire did not report independent detail on them. He also warned that AI could speed up the timeline for breaking the encryption that protects bank accounts and power grids."
+     ]
+    },
+    {
+     "heading": "The wider debate",
+     "paragraphs": [
+      "Anthropic and OpenAI published their own proposals on November 30: Anthropic’s called for mandatory testing and regulator authority to block models, while OpenAI favoured shared industry standards. Bill Gates endorsed Smith’s plan and had separately written to Congress urging that developers share safety evaluations with the government before release; Smith said the efforts were complementary but not coordinated. Microsoft credited the Trump administration with informally pushing labs to test more or delay releases."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-09/microsoft-asks-congress-ai-safety-law.svg",
+    "alt": "A large computer chip on a conveyor stopped in front of a lowered barrier arm, representing Microsoft’s call for government power to halt the release of dangerous AI models.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "GeekWire",
+     "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+     "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+  },
+  {
+   "id": "spinal-stimulation-voluntary-leg-movement",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "All 47 people with complete paralysis of the legs in a spinal stimulation study could move them on command",
+   "category": "Spinal cord injury",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-07 / 2026-12-08",
+   "body": "In a peer-reviewed study published in PNAS on December 7, all 47 participants with motor-complete spinal cord injuries were able to move their legs voluntarily while an implanted epidural stimulator was switched on. They were aged 20 to 61, with injuries from the neck to the upper back sustained between six months and 38 years earlier. The stimulation alone was too weak to move the legs; the movement came from the participants’ own effort. The work was led by Claudia Angeli at the Kessler Foundation in New Jersey.",
+   "whatChanged": "Voluntary movement with stimulation, previously shown in small groups, held across the largest and most varied group studied so far.",
+   "whyMatters": "If the capacity to move is as widespread as this suggests, many more people with complete injuries might benefit from stimulation-based rehabilitation than was assumed.",
+   "hook": "A strong signal across a large, varied group, but not a cure: the study reports movement on command, not walking or lasting recovery.",
+   "uncertainty": "The press materials do not say how strong or useful the movements were, and give no walking outcomes. Whether stimulation-enabled movement leads to lasting function or independence is still unknown, and the device requires surgery.",
+   "watchNext": "Follow-up studies on whether the movement translates into lasting functional gains, and further work on noninvasive stimulation through the skin.",
+   "keyFacts": [
+    "Published in PNAS on December 7, 2026; lead author Claudia Angeli",
+    "47 participants, aged 20 to 61, injured 0.5 to 38 years earlier",
+    "Injury levels ranged from C3 in the neck to T5 in the upper back",
+    "Every participant moved their legs voluntarily with stimulation on"
+   ],
+   "report": [
+    {
+     "heading": "What the study found",
+     "paragraphs": [
+      "The paper, titled Reactivating spinal circuits to enable voluntary movement after clinically complete paralysis, reports that every participant could move their legs on command with continuous epidural stimulation delivered through surgically implanted electrodes, regardless of age, injury level or time since injury, according to the Kessler Foundation’s release. The stimulation was set below the level that would make the legs move by itself, so the movements were started by the participants."
+     ]
+    },
+    {
+     "heading": "Why it is notable",
+     "paragraphs": [
+      "Angeli said voluntary movement in this situation had been shown before, and that what is new is the size and range of the group. She said the capacity for voluntary movement after such injuries may be far more widespread than previously believed. The foundation described the finding as an important scientific advance but said more research is needed to learn whether it can lead to lasting improvements, greater independence and wider clinical use."
+     ]
+    },
+    {
+     "heading": "Limits and next steps",
+     "paragraphs": [
+      "The public materials give no measures of strength, control or day-to-day function, and do not report any walking results, so the practical benefit is not yet clear. The same team published a separate case study in September on a 35-year-old man who moved his legs on command 13 years after his injury using noninvasive stimulation through electrodes on the skin, an approach that would avoid surgery if it proves reliable in larger groups."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-09/spinal-stimulation-voluntary-leg-movement.svg",
+    "alt": "A column of vertebrae with a small copper electrode paddle against the lower spinal cord and a leg outline lifting at the knee, representing implanted spinal stimulation that let paralysed participants move their legs.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "EurekAlert! (Kessler Foundation)",
+     "title": "Largest study of its kind shows voluntary movement is possible after motor-complete spinal cord injury",
+     "url": "https://www.eurekalert.org/news-releases/1155087",
+     "publishedAt": "2026-12-08",
+     "kind": "Institution press release"
+    },
+    {
+     "publisher": "News-Medical",
+     "title": "Spinal cord stimulation restores voluntary leg movement after complete paralysis",
+     "url": "https://www.news-medical.net/news/20261208/Spinal-cord-stimulation-restores-voluntary-leg-movement-after-complete-paralysis.aspx",
+     "publishedAt": "2026-12-08",
+     "kind": "Reporting (based on release)"
+    }
+   ],
+   "threadId": "spinal-cord-injury-research",
+   "threadTitle": "Treating spinal cord injury",
+   "threadSummary": "Research into restoring movement and function after spinal cord injuries."
+  },
+  {
+   "id": "coding-agents-social-science-trial",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "In a randomised trial, free access to an AI coding agent led social scientists to start more projects, but not to finish more papers",
+   "category": "AI in research",
+   "region": "North America · United States and Canada",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-07",
+   "body": "A working paper from researchers at Anthropic and partners tested what happens when quantitative social scientists get Claude Code, Anthropic’s coding agent. Of 960 researchers in the United States and Canada not already using such tools, 400 received two months of free access and 560 did not. Over six months, the group with access reported starting 14% more empirical projects. But they submitted or posted no significantly more papers, and an automated grader rated their work no better than the control group’s.",
+   "whatChanged": "One of the first randomised tests of AI agents in real research found more activity at the start of projects but no measurable gain in finished output or quality within six months.",
+   "whyMatters": "Claims that AI will speed up science rest mostly on anecdotes and self-reported time savings; a controlled trial suggests the bottlenecks lie in how research is organised, not just in writing code.",
+   "hook": "A useful reality check from a company studying its own product: more projects started, not yet more science finished.",
+   "uncertainty": "The study was run with Anthropic, which sells the tool; one author works there and another took a paid role during the study. Outcomes are self-reported, quality was judged by an AI model, and six months may be too short for papers to appear.",
+   "watchNext": "Whether longer follow-up shows effects on publications, and independent replications outside the company.",
+   "keyFacts": [
+    "400 researchers received two months of free Claude Max access; 560 were controls",
+    "Projects started rose 14% in the treated group",
+    "Papers submitted rose by about 4%, a difference not statistically significant",
+    "The study was funded by MIT Sloan; Anthropic supplied accounts"
+   ],
+   "report": [
+    {
+     "heading": "How the trial worked",
+     "paragraphs": [
+      "The authors, Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, recruited 1,208 research-active quantitative social scientists by email. The 248 already using coding agents were set aside and followed separately; the remaining 960 were randomised, with 400 offered two months of Claude Max, which includes Claude Code, starting in March 2026. Unite.AI reported that assignment was by department and that response rates to the follow-up surveys were about 80% in both groups."
+     ]
+    },
+    {
+     "heading": "What it found",
+     "paragraphs": [
+      "Researchers with access started 14% more projects and used AI more for data cleaning, analysis and robustness checks, but not for generating ideas or designing studies. Papers submitted or posted rose by about 4% in Anthropic’s figure, which The Next Web reported as 3.5%, too small to rule out chance. A grader built on an Anthropic model found no difference in quality or effort. At six months, 31% of treated researchers were paying for the tool, against 14% of controls. The authors wrote that realising the tools’ potential probably requires larger changes to scientific workflows rather than automating individual coding tasks."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "Massenkoff is an Anthropic employee and Wilmers began a paid Anthropic role during the study, while MIT Sloan provided the funding. Researchers who had adopted coding agents early reported much bigger gains, but the authors say that reflects who chooses to adopt, not a causal effect. An exploratory finding that heavy coders published more was not part of the preregistered analysis."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-09/coding-agents-social-science-trial.svg",
+    "alt": "An open laptop showing a code prompt beside several new open folders and a short stack of finished papers, representing researchers who started more projects with an AI coding agent but did not publish more.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "Can coding agents accelerate social science?",
+     "url": "https://www.anthropic.com/research/social-science-rct",
+     "publishedAt": "2026-12-07",
+     "kind": "Company research (working paper)"
+    },
+    {
+     "publisher": "The Next Web",
+     "title": "Anthropic trial finds Claude Code sparked more projects, not more papers",
+     "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Unite.AI",
+     "title": "Claude Code access raised project starts without clear paper gains",
+     "url": "https://www.unite.ai/claude-code-access-raised-project-starts-without-clear-paper-gains/",
+     "publishedAt": "2026-12-07",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check discoveries in mathematics and science."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Israel’s confidence vote",
+   "text": "The Knesset is due to vote on Gadi Eisenkot’s government at 2 p.m. Israel time on Thursday, December 10, if coalition agreements are filed by Wednesday afternoon."
+  },
+  {
+   "title": "Friday, December 11",
+   "text": "US government funding runs out at midnight on Friday, after a House vote on a stopgap planned for Wednesday. Thailand’s parliament also votes that day on no-confidence motions against Prime Minister Anutin."
+  },
+  {
+   "title": "Brussels talks on Ukraine",
+   "text": "US, European, Ukrainian and NATO military officials meet in Brussels this week on support for Ukraine and postwar security, as US envoys aim for a prisoner exchange by Christmas."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Washington faces a funding deadline on Friday, with President Trump tying a shutdown to troops abroad, and Microsoft asked Congress for a law to halt dangerous AI releases.",
+   "briefs": [
+    {
+     "title": "Pentagon drafts plans to drop Canada from some exercises",
+     "text": "The Pentagon has drafted plans to remove Canadian forces from some US-led military exercises, The New York Times reported. A December 3 email from the Pentagon’s press operations director said some combatant commands would end Canadian participation.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 8, 2026",
+       "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing The New York Times)"
+      }
+     ]
+    },
+    {
+     "title": "Navy reports 14 suicides in carrier groups this year",
+     "text": "The US Navy told Congress that 14 sailors across nine carrier strike groups died by suicide in 2026 and 124 attempted it, The New York Times reported. Eight of the deaths and 59 of the attempts were in groups deployed to the Middle East.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 8, 2026",
+       "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing The New York Times)"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Ecuador broke up a cocaine network that used banana exporters’ containers, including those of the president’s family firm.",
+   "briefs": [
+    {
+     "title": "Armed men storm a Bolivian clinic to free a gang boss",
+     "text": "About 32 armed men stormed a private clinic in Santa Cruz de la Sierra early on Monday, trying to free Junior Almeida, a Brazilian crime figure linked to the PCC gang and wanted for at least 40 murders, El País reported.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Latin America Daily Briefing",
+       "title": "Latin America Daily Briefing, December 8, 2026",
+       "url": "https://latinamericadailybriefing.substack.com/p/latin-america-daily-briefing-e1c",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing El País)"
+      }
+     ]
+    },
+    {
+     "title": "Striking Venezuelan miners abducted",
+     "text": "Hooded armed men raided a camp of striking workers at the state iron-ore company Ferrominera Orinoco in Puerto Ordaz on Monday and took away five union members, The New York Times reported, citing the rights group Provea. Days earlier, pro-government groups ambushed opposition leader María Corina Machado’s motorcade in Portuguesa state.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Latin America Daily Briefing",
+       "title": "Latin America Daily Briefing, December 8, 2026",
+       "url": "https://latinamericadailybriefing.substack.com/p/latin-america-daily-briefing-e1c",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing The New York Times)"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia struck Ukraine as far west as Chernivtsi, near Romania, while US envoys pursued a prisoner exchange and President Trump threatened to pull troops from Europe in a shutdown.",
+   "briefs": [
+    {
+     "title": "Spain’s Popular Party sets out 93 demands",
+     "text": "The Popular Party, which won last month’s general election, presented 93 demands in a ten-page document to the caretaker government of Pedro Sánchez, Reuters reported. The government said it would not carry out any demand that is illegal.",
+     "eventDate": "2026-12-07",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 8, 2026",
+       "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing Reuters)"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "A Kenyan court voided the country’s health deal with the United States, fighting killed dozens in Somalia’s Baidoa, and Johannesburg disclosed it has eight days of cash.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "A Houthi strike injured 13 at Riyadh’s Kingdom Tower, Iran’s attacks on ships spread into the Gulf of Oman, and Israel set Thursday for its confidence vote.",
+   "briefs": [
+    {
+     "title": "Araghchi to visit Iraq",
+     "text": "Iran’s foreign minister, Abbas Araghchi, is due to visit Iraq on Wednesday as Washington presses Baghdad over its trade with Iran, Reuters reported.",
+     "eventDate": "2026-12-09",
+     "sources": [
+      {
+       "publisher": "FDD",
+       "title": "Overnight Brief: December 8, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing Reuters)"
+      }
+     ]
+    },
+    {
+     "title": "UN group formed on freedom of navigation",
+     "text": "Greece and Bahrain have set up a group of more than 20 countries at the United Nations to defend freedom of navigation from the Red Sea to the Strait of Hormuz, Reuters reported.",
+     "eventDate": "2026-12-07 / 2026-12-08",
+     "sources": [
+      {
+       "publisher": "FDD",
+       "title": "Overnight Brief: December 8, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing Reuters)"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Pakistan struck militants inside Afghanistan after the Reko Diq mine attack, and China reported a jump in November exports.",
+   "briefs": [
+    {
+     "title": "Pakistan strikes inside Afghanistan",
+     "text": "Pakistan said strikes in Afghanistan killed more than three dozen militants linked to Saturday’s attack on the Reko Diq mine. Afghan authorities said three security personnel were killed and four injured in Nimroz province, Reuters reported.",
+     "eventDate": "2026-12-07 / 2026-12-08",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 8, 2026",
+       "url": "https://www.justsecurity.org/177080/early-edition-december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing Reuters)"
+      }
+     ]
+    },
+    {
+     "title": "China’s exports surge in November",
+     "text": "China’s exports rose more than 30% from a year earlier in November, putting the country on track to exceed its 1.19 trillion dollar trade surplus of 2025, The Wall Street Journal reported.",
+     "eventDate": "2026-12-08",
+     "sources": [
+      {
+       "publisher": "FDD",
+       "title": "Overnight Brief: December 8, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-8-2026/",
+       "publishedAt": "2026-12-08",
+       "kind": "News digest (citing The Wall Street Journal)"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "We found no major verified developments from Australia, New Zealand or the Pacific islands to add today.",
+   "briefs": []
+  }
+ }
+}

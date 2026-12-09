@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A column of vertebrae with a small copper electrode paddle placed against the lower spinal cord, beside a leg outline lifting at the knee, representing implanted spinal stimulation enabling voluntary leg movement">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.35"><circle cx="70" cy="60" r="2"/><circle cx="730" cy="70" r="2"/><circle cx="700" cy="450" r="1.5"/></g>
+<path d="M300 40 C 296 160, 310 300, 300 460" stroke="#5d7387" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g fill="#1b2a36" stroke="#a9c7de" stroke-width="4">
+<rect x="250" y="50" width="100" height="40" rx="14"/>
+<rect x="250" y="102" width="100" height="40" rx="14"/>
+<rect x="252" y="154" width="100" height="40" rx="14"/>
+<rect x="254" y="206" width="100" height="40" rx="14"/>
+<rect x="256" y="258" width="100" height="40" rx="14"/>
+<rect x="256" y="310" width="100" height="40" rx="14"/>
+<rect x="254" y="362" width="100" height="40" rx="14"/>
+<rect x="252" y="414" width="100" height="40" rx="14"/>
+</g>
+<rect x="326" y="290" width="26" height="80" rx="8" fill="#b87333"/>
+<g fill="#09131d"><circle cx="339" cy="305" r="3"/><circle cx="339" cy="322" r="3"/><circle cx="339" cy="339" r="3"/><circle cx="339" cy="356" r="3"/></g>
+<path d="M352 330 C 420 330, 430 250, 500 250" stroke="#b87333" stroke-width="3" fill="none" stroke-dasharray="6 6"/>
+<path d="M500 150 L 520 300 L 640 240 L 660 262 L 540 340 Q 505 345 495 310 L 470 160 Z" fill="#122230" stroke="#e8eef4" stroke-width="5" stroke-linejoin="round"/>
+<path d="M600 200 A 70 70 0 0 1 660 240" stroke="#a9c7de" stroke-width="3" fill="none"/>
+<path d="M652 228 L 662 242 L 646 244" stroke="#a9c7de" stroke-width="3" fill="none"/>
+</svg>

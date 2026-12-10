@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A stack of blank draft pages with four coloured index tabs and a pen resting across them, representing a draft government risk framework with four core functions open for public comment">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="90" cy="70" r="2"/><circle cx="710" cy="60" r="2"/><circle cx="650" cy="110" r="1.5"/><circle cx="160" cy="420" r="1.5"/></g>
+<rect x="270" y="110" width="280" height="330" rx="8" fill="#1b2a36" stroke="#5d7387" stroke-width="3" transform="rotate(-4 410 275)"/>
+<rect x="260" y="90" width="280" height="330" rx="8" fill="#122230" stroke="#a9c7de" stroke-width="4"/>
+<g fill="#e8eef4"><rect x="540" y="120" width="34" height="46" rx="6"/></g>
+<g fill="#a9c7de"><rect x="540" y="180" width="34" height="46" rx="6"/></g>
+<g fill="#5d7387"><rect x="540" y="240" width="34" height="46" rx="6"/></g>
+<g fill="#b87333"><rect x="540" y="300" width="34" height="46" rx="6"/></g>
+<g stroke="#5d7387" stroke-width="6" stroke-linecap="round">
+<path d="M300 150 H500 M300 190 H470 M300 230 H500 M300 270 H440 M300 310 H490 M300 350 H460"/>
+</g>
+<g transform="rotate(-32 420 330)">
+<rect x="300" y="315" width="240" height="26" rx="10" fill="#b87333"/>
+<path d="M540 315 L585 328 L540 341 Z" fill="#e8eef4"/>
+</g>
+</svg>

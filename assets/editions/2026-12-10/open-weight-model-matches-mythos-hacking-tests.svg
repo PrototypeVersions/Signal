@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A large download arrow pours into an open box beside a small network of three connected computers, one of which has an open padlock, showing that hacking ability once held in restricted models can now be downloaded">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="80" cy="60" r="2"/><circle cx="720" cy="70" r="2"/><circle cx="660" cy="30" r="1.5"/><circle cx="140" cy="120" r="1.5"/></g>
+<path d="M230 60 V250" stroke="#e8eef4" stroke-width="26" stroke-linecap="round"/>
+<path d="M160 200 L230 280 L300 200" fill="none" stroke="#e8eef4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120 320 H340 L320 440 H140 Z" fill="#122230" stroke="#a9c7de" stroke-width="5" stroke-linejoin="round"/>
+<path d="M120 320 L90 280 M340 320 L370 280" stroke="#a9c7de" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#5d7387" stroke-width="4">
+<path d="M520 200 L650 200 M520 200 L585 330 M650 200 L585 330"/>
+</g>
+<g fill="#122230" stroke="#a9c7de" stroke-width="4">
+<rect x="475" y="165" width="90" height="62" rx="6"/>
+<rect x="605" y="165" width="90" height="62" rx="6"/>
+<rect x="540" y="300" width="90" height="62" rx="6"/>
+</g>
+<g stroke="#5d7387" stroke-width="4"><path d="M505 240 H535 M635 240 H665 M570 375 H600"/></g>
+<rect x="562" y="398" width="46" height="38" rx="6" fill="#b87333"/>
+<path d="M572 398 V380 A13 13 0 0 1 598 380 V372" fill="none" stroke="#b87333" stroke-width="7" stroke-linecap="round"/>
+</svg>

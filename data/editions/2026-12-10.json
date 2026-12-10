@@ -1,0 +1,951 @@
+{
+  "date": "2026-12-10",
+  "number": 51,
+  "cutoff": "2026-12-10T12:05:00Z",
+  "cutoffLabel": "6:05 AM CT",
+  "opening": "The Federal Reserve raised interest rates for the second time this year and signalled more increases in 2027. The House passed a stopgap to avoid a shutdown on Friday, Israel’s Knesset votes on Eisenkot’s government today, and Saudi-backed air strikes on Sanaa intensified.",
+  "leadStoryId": "fed-raises-rates-december-2026",
+  "stories": [
+    {
+      "id": "fed-raises-rates-december-2026",
+      "section": "world",
+      "title": "The Federal Reserve raises interest rates for the second time this year and signals two more increases in 2027",
+      "category": "Economy",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-09",
+      "body": "The Federal Reserve lifted its benchmark rate by a quarter of a percentage point on Wednesday, to a range of 4 to 4.25 percent, in a unanimous 12 to 0 vote. It was the second increase since September. The central bank said inflation remains elevated while the economy grows strongly. The median official now expects the rate to reach about 4.6 percent by the end of 2027. President Trump attacked the decision within hours, saying the Fed should be cutting rates instead.",
+      "whatChanged": "The Fed moved from a single tightening step to a sustained campaign, with officials now projecting two more increases next year rather than holding steady.",
+      "whyMatters": "Borrowing costs for mortgages, car loans and credit cards will stay higher for longer, and the Fed under Kevin Warsh is openly defying the president who appointed him, at a time when war-driven energy prices are keeping inflation near 4 percent.",
+      "uncertainty": "November payrolls unexpectedly fell, and some analysts argue falling oil prices will pull inflation down quickly, which could make further increases unnecessary. Projections are not commitments, and Warsh says he plans to change how the Fed communicates them in 2027.",
+      "watchNext": "November consumer price figures on Thursday morning, and the next Fed decision on January 27, 2027.",
+      "keyFacts": [
+        "The new target range is 4 to 4.25 percent, up a quarter point",
+        "The vote was 12 to 0, with no dissents",
+        "The median projection is about 4.6 percent at the end of 2027, up from 4.1 percent in September",
+        "October PCE inflation was 3.8 percent, against a 2 percent goal",
+        "November payrolls fell by 6,000; unemployment was 4.0 percent"
+      ],
+      "report": [
+        {
+          "heading": "The decision",
+          "paragraphs": [
+            "The Federal Open Market Committee raised the federal funds target range by 25 basis points to 4 to 4.25 percent at the end of its two-day meeting on Wednesday, December 9. Every voting member backed the move. In its statement the committee described economic activity as expanding at a strong pace, with robust investment and productivity, and said inflation was still elevated; it presented the increase as a way to bring inflation back to 2 percent in a timely way.",
+            "The step follows a first quarter-point increase in September, the first in three years, and a pause in October, when two officials had already wanted to tighten again. Markets had priced the move almost fully beforehand."
+          ]
+        },
+        {
+          "heading": "Projections and the chair’s message",
+          "paragraphs": [
+            "Officials’ new projections put the median policy rate at about 4.6 percent at the end of 2027, implying two more quarter-point increases, before easing to 4.1 percent in 2028. Seventeen of eighteen participants expect rates to be higher at the end of next year. Forecasts for growth and core inflation in 2027 were revised up.",
+            "At his press conference, Chair Kevin Warsh, in the post since May, said he believed the Fed was on the right track and that ordinary businesses and households need stable money even if tightening is costly in the short run. He acknowledged that housing is suffering more than other markets and said he expects changes to the Fed’s communications next year."
+          ]
+        },
+        {
+          "heading": "Pressure from the White House",
+          "paragraphs": [
+            "Before the meeting, an aide to President Trump reportedly emailed Fed officials urging lower rates. Warsh said he had not received such an email and described his relationship with the president as good, adding that independence does not mean isolation. After the decision Trump wrote on social media that the Fed was trying to damage the economy and should be lowering rates."
+          ]
+        },
+        {
+          "heading": "The economic backdrop",
+          "paragraphs": [
+            "The personal consumption expenditures price index rose 3.8 percent in the year to October, up from 3.6 percent, with energy costs pushed up since the Iran war began in February. The labour picture is softer: payrolls fell by 6,000 in November, with earlier months revised down, although unemployment edged down to 4.0 percent."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "bars",
+        "title": "Where Fed officials expect rates to go",
+        "measure": "Median projected federal funds rate at year end",
+        "unit": "%",
+        "values": [
+          {
+            "label": "End-2026",
+            "value": 4.1
+          },
+          {
+            "label": "End-2027",
+            "value": 4.6
+          },
+          {
+            "label": "End-2028",
+            "value": 4.1
+          },
+          {
+            "label": "End-2029",
+            "value": 3.6
+          }
+        ],
+        "alt": "Bar chart of the median projection of Federal Reserve officials for the policy rate at the end of each year: 4.1 percent for 2026, 4.6 percent for 2027, 4.1 percent for 2028 and 3.6 percent for 2029.",
+        "caption": "Median of officials’ projections published December 9, 2026 · projections, not commitments",
+        "sourceUrl": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+      },
+      "sources": [
+        {
+          "publisher": "StockAnalysis",
+          "title": "Fed raises rates by 0.25% to 4-4.25%, projects two more hikes in 2027",
+          "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting (citing Federal Reserve statement and projections)"
+        },
+        {
+          "publisher": "Yahoo Finance",
+          "title": "Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html",
+          "publishedAt": "2026-12-09",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "Advisor Perspectives",
+          "title": "Fed’s Interest Rate Decision: December 9, 2026",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=real-estate",
+          "publishedAt": "2026-12-09",
+          "kind": "Analysis (quoting FOMC statement)"
+        },
+        {
+          "publisher": "Kiplinger",
+          "title": "December Fed Meeting: Updates and Commentary",
+          "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary",
+          "publishedAt": "2026-12-09",
+          "kind": "Live reporting"
+        },
+        {
+          "publisher": "ABC News",
+          "title": "Federal Reserve expected to raise interest rates as inflation ratchets up",
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting (preview)"
+        }
+      ],
+      "threadId": "us-economy",
+      "threadTitle": "The US economy",
+      "threadSummary": "Inflation, interest rates, jobs and growth in the United States."
+    },
+    {
+      "id": "house-passes-stopgap-senate-stalls",
+      "section": "world",
+      "title": "The House passes a stopgap to keep the US government open to March 19, but the Senate has yet to act before Friday’s deadline",
+      "category": "US politics",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-09 / 2026-12-11",
+      "body": "The House of Representatives voted 344 to 74 on Wednesday for a stopgap bill that would keep most of the federal government funded at current levels until March 19. In the Senate, a Republican attempt to attach the stopgap to a much larger package, including the annual defence bill and a farm bill, failed 45 to 50, short of the 60 votes needed. Majority Leader John Thune then began the steps to take up the House bill. Funding runs out at 11:59 p.m. Eastern time on Friday.",
+      "whatChanged": "The House cleared a simple, bipartisan stopgap, and the Senate’s bigger package failed its first test, leaving the House bill as the likeliest way to avoid a shutdown.",
+      "whyMatters": "A lapse would stop pay for federal workers just before the holidays, a year after a record 43-day shutdown, and President Trump has tied the fight to threats to pull troops from Europe and cut aid to Ukraine.",
+      "uncertainty": "It is not yet clear whether the Senate can schedule a final vote before Friday night, or whether Democrats will insist on limits on spending for the Iran war.",
+      "watchNext": "Senate votes before the 11:59 p.m. Eastern deadline on Friday, December 11, and a House vote on Thursday on a resolution calling for US forces to withdraw from the Iran war.",
+      "keyFacts": [
+        "The House vote was 344 to 74",
+        "The stopgap funds most agencies at current levels until March 19",
+        "The Senate Republicans’ larger package failed 45 to 50",
+        "Funding expires at 11:59 p.m. Eastern on Friday, December 11"
+      ],
+      "report": [
+        {
+          "heading": "What happened",
+          "paragraphs": [
+            "The House approved the stopgap on Wednesday under a fast-track procedure that required a two-thirds majority, which it cleared comfortably with support from both parties. The bill keeps most agency budgets flat until March 19 and provides full-year money for military construction, veterans’ programmes and Congress itself. It contains no limit on funding for the war with Iran.",
+            "Speaker Mike Johnson said the House had given the Senate a vehicle to avoid a shutdown at midnight on Friday."
+          ]
+        },
+        {
+          "heading": "The Senate",
+          "paragraphs": [
+            "Senate Republicans had wanted to pair the stopgap with the defence authorisation bill for the 2027 fiscal year, a five-year farm bill and a renewal of surveillance powers. That package fell short in a 45 to 50 procedural vote. Thune said he was considering his options and, late on Wednesday, began the procedural steps for the House bill, which could allow a vote before the deadline, NBC News reported.",
+            "Democratic leader Chuck Schumer said his party wanted to avoid a shutdown and accused Republicans of forcing a vote on a sprawling bill without agreement."
+          ]
+        },
+        {
+          "heading": "The wider fight",
+          "paragraphs": [
+            "Democrats want to bar money for offensive operations against Iran without approval from Congress, and Senator Tammy Duckworth said on Tuesday the two sides were very close to a deal. Representatives Thomas Massie and Ro Khanna failed to block the House bill and plan a separate vote on Thursday on a resolution calling for US forces to withdraw.",
+            "President Trump has threatened to withdraw American troops from Europe, Asia and Africa and to cut aid to Ukraine if lawmakers do not make a deal. Republicans lose control of both chambers when the new Congress meets on January 3, and Democrats prefer a short stopgap so they can set spending on their own terms."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Washington and the funding deadline",
+        "bounds": [
+          -128,
+          22,
+          -64,
+          52
+        ],
+        "countries": [
+          "840"
+        ],
+        "labels": [
+          {
+            "label": "Atlantic Ocean",
+            "lon": -69,
+            "lat": 31,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of the contiguous United States highlighted, with a marker at Washington, where the Senate must pass a funding bill by 11:59 p.m. on Friday, December 11, to avoid a shutdown.",
+        "caption": "United States · Congress sits in Washington"
+      },
+      "locations": [
+        {
+          "label": "Washington",
+          "lon": -77.04,
+          "lat": 38.9
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "The Eastern Herald",
+          "title": "House Passes Stopgap; Senate Stalls Before Shutdown",
+          "url": "https://easternherald.com/2026/12/10/house-passes-stopgap-senate-shutdown-deadline-friday/",
+          "publishedAt": "2026-12-10",
+          "kind": "Reporting (citing AFP and NBC News)"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "US House passes stopgap funding bill as government shutdown looms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "white-house-and-congress",
+      "threadTitle": "The White House and Congress",
+      "threadSummary": "Disputes between the Trump administration and Congress over spending, war powers and oversight."
+    },
+    {
+      "id": "eisenkot-utj-deal-confidence-vote",
+      "section": "world",
+      "title": "Eisenkot signs a deal with United Torah Judaism hours before Israel’s Knesset votes on his government",
+      "category": "Politics",
+      "region": "Middle East · Israel",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-09 / 2026-12-10",
+      "body": "Gadi Eisenkot announced a coalition agreement with the ultra-Orthodox United Torah Judaism party on Wednesday, ahead of a Knesset confidence vote on his government on Thursday. The session is due to begin at 5:30 p.m. Israel time. The deal promises to write into law both a principle of service for all and the status of religious students. But the outcome remains uncertain: one United Torah Judaism lawmaker named to the cabinet was reportedly told to vote against, and another was still undecided.",
+      "whatChanged": "Eisenkot secured the ultra-Orthodox deal he had been holding out for, and the Knesset fixed the start of Thursday’s session, but defections inside the new partner now threaten his margin.",
+      "whyMatters": "If the vote passes, it ends Benjamin Netanyahu’s time in power and installs a government that would rely on Arab-led parties from outside, with major consequences for Israel’s conduct of the war with Iran and its policy on military service.",
+      "uncertainty": "Accounts of his likely majority differ, from about 54 supporters to 62. A government needs more votes for than against, not 61, so abstentions and absences could decide it. This edition was published before the vote.",
+      "watchNext": "The vote and swearing-in on Thursday evening, and how the conscription promises are written into law.",
+      "keyFacts": [
+        "The Knesset session is due at 5:30 p.m. Israel time on Thursday, December 10",
+        "The proposed government has 26 ministers and would be Israel’s 38th",
+        "Avigdor Lieberman would be defence minister and Yair Lapid foreign minister",
+        "United Torah Judaism’s Elyakim Stark was reportedly told to vote against"
+      ],
+      "report": [
+        {
+          "heading": "The deal",
+          "paragraphs": [
+            "Eisenkot, whose Yashar party leads a bloc with Yesh Atid, Yisrael Beiteinu and the Democrats, announced the agreement with United Torah Judaism on Wednesday. According to Al Jazeera, it commits the government to legislate a principle of service for all while also formalising the status of yeshiva students, a balance that sits awkwardly with his campaign pledge to end blanket exemptions from military service. Eisenkot said he was convinced the framework could deliver a historic breakthrough.",
+            "Under the proposed line-up, Avigdor Lieberman would run defence, Yair Lapid foreign affairs and Yair Golan internal security. United Torah Judaism’s Yitzhak Goldknopf would take housing, and Meir Porush a ministry covering Jerusalem, the Negev, the Galilee and Jewish tradition."
+          ]
+        },
+        {
+          "heading": "The arithmetic",
+          "paragraphs": [
+            "Reports diverge. Jewish News counted 62 likely supporters in the 120-seat chamber when United Torah Judaism and the Arab-led Ra’am party are added to Eisenkot’s bloc. Al Jazeera said he looked to have as many as 54, enough for a minority government, and that the vote could come down to a single lawmaker.",
+            "On Wednesday night, i24NEWS reported that Elyakim Stark, named for a post in the prime minister’s office, had been instructed to vote against, and that Porush remained undecided. Hili Tropper resigned from the Knesset on Tuesday; his replacement is expected to back the government."
+          ]
+        },
+        {
+          "heading": "The opposition",
+          "paragraphs": [
+            "Netanyahu called on supporters to protest outside the Knesset against what he called a government of destruction, but Israeli media reported he pulled out of attending, citing security. Defence Minister Israel Katz accused Eisenkot of rushing to block an American and Israeli attack on Iran, a claim Eisenkot’s camp denied."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Israel and Jerusalem",
+        "bounds": [
+          33.6,
+          29.3,
+          36.6,
+          33.5
+        ],
+        "countries": [
+          "376"
+        ],
+        "labels": [
+          {
+            "label": "Mediterranean Sea",
+            "lon": 34.2,
+            "lat": 32.6,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the Knesset votes on Gadi Eisenkot’s proposed government on Thursday evening.",
+        "caption": "Israel · the Knesset sits in Jerusalem"
+      },
+      "locations": [
+        {
+          "label": "Jerusalem",
+          "lon": 35.21,
+          "lat": 31.77
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Israel’s Eisenkot seeks Knesset approval for his government on Thursday",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Jewish News",
+          "title": "Eisenkot secures United Torah Judaism deal ahead of Knesset confidence vote",
+          "url": "https://www.jewishnews.co.uk/eisenkot-secures-united-torah-judaism-deal-ahead-of-knesset-confidence-vote/",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "i24NEWS",
+          "title": "Eisenkot faces decisive Knesset vote in bid to replace Netanyahu",
+          "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-faces-decisive-knesset-vote-in-bid-to-replace-netanyahu-live-blog",
+          "publishedAt": "2026-12-10",
+          "kind": "Live reporting"
+        }
+      ],
+      "threadId": "israel-election-2026",
+      "threadTitle": "Israel's 2026 election",
+      "threadSummary": "Israel's national election and the effort to form a government afterwards."
+    },
+    {
+      "id": "sanaa-air-strikes-intensify",
+      "section": "world",
+      "title": "Saudi-backed forces say they carried out 133 air strikes on Sanaa in a day, after the Houthi attack on Riyadh’s Kingdom Tower",
+      "category": "Conflict",
+      "region": "Middle East · Yemen and Saudi Arabia",
+      "regions": [
+        "middle-east"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-08 / 2026-12-10",
+      "body": "Yemen’s government said coalition aircraft struck Houthi targets in Sanaa 133 times over 24 hours, hitting what it called command centres, weapons depots and a site making missile fuel and drones. Strikes were also reported in Hodeidah, Saada, Marib and al-Jawf. The Houthi-run health ministry said 59 people were killed or wounded in attacks on the capital on Wednesday. The Houthis said a strike on a Sanaa power substation on Tuesday killed eight, and they hit a gas plant in southwest Saudi Arabia, injuring four workers.",
+      "whatChanged": "The Saudi-led coalition answered the strike on Riyadh with its heaviest reported bombardment of Sanaa in this round of fighting, and the Houthis widened attacks to Saudi energy sites.",
+      "whyMatters": "Both sides are now hitting each other’s capitals and infrastructure, and the escalation is driving up civilian casualties in Yemen, where electricity and health services were already badly damaged.",
+      "uncertainty": "Strike counts and casualty figures come from the warring parties and have not been independently verified; the government’s claim about a missile-fuel plant is unconfirmed. The coalition has not commented on several strikes the Houthis reported.",
+      "watchNext": "Whether the Houthis carry out further strikes on Riyadh or on Saudi energy sites, and whether the toll from Sanaa rises.",
+      "keyFacts": [
+        "Yemen’s government reported 133 air strikes on Sanaa in 24 hours",
+        "The Houthi-run health ministry reported 59 killed or wounded in Sanaa on Wednesday",
+        "A strike on Sanaa’s al-Hafa substation on Tuesday killed eight, the Houthis said",
+        "A Houthi attack on a gas plant in Khamis Mushait injured four workers, Saudi Arabia said"
+      ],
+      "report": [
+        {
+          "heading": "The bombardment",
+          "paragraphs": [
+            "A military statement from Yemen’s internationally recognised government said aircraft struck Houthi targets in Sanaa 133 times in 24 hours, naming a facility in the Beit Baws area it said produced ballistic missile fuel and assembled drones. Al Jazeera’s correspondent in Sanaa reported strikes on the capital, Hodeidah, the port of Mocha, Saada, al-Jawf and Marib. Government forces said they had carried out 675 operations nationwide by air, artillery and drone.",
+            "The Houthis said a strike on the al-Hafa electricity substation and nearby homes in Sanaa on Tuesday killed eight people and wounded 51, and that other strikes hit a tax authority building, two fuel stations in Taiz and a telecoms network in Saada. In Taiz, the aid group Premiere Urgence Internationale said a health centre near the front line was destroyed, with no injuries; it is unclear who was responsible."
+          ]
+        },
+        {
+          "heading": "Attacks on Saudi Arabia",
+          "paragraphs": [
+            "Saudi Arabia’s energy ministry said a Houthi attack on Tuesday evening on the al-Ahliya gas plant in Khamis Mushait injured four workers, one critically, and caused a fire that was contained. The coalition said it destroyed a ballistic missile launcher in Saada used against Jazan. The Houthis said the Kingdom Tower strike on Wednesday morning, which injured 13 people, was retaliation for Saudi air strikes in areas they control."
+          ]
+        },
+        {
+          "heading": "Context",
+          "paragraphs": [
+            "The Houthis have attacked targets across Saudi Arabia since a truce collapsed in July and have focused on Riyadh since late November. Government ground forces backed by coalition aircraft are also fighting around Taiz, Marib, al-Jawf and Lahij."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Yemen and southern Saudi Arabia",
+        "bounds": [
+          38,
+          11,
+          56,
+          26
+        ],
+        "countries": [
+          "887",
+          "682"
+        ],
+        "labels": [
+          {
+            "label": "Red Sea",
+            "lon": 39.5,
+            "lat": 17.5,
+            "kind": "water"
+          },
+          {
+            "label": "Arabian Sea",
+            "lon": 53,
+            "lat": 13,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Yemen and Saudi Arabia highlighted, with markers at Sanaa, the Houthi-held capital under heavy air strikes, and at Khamis Mushait in southwest Saudi Arabia, where a gas plant was hit. The highlighting gives context, not the extent of the fighting.",
+        "caption": "Yemen and Saudi Arabia · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Sanaa",
+          "lon": 44.21,
+          "lat": 15.35
+        },
+        {
+          "label": "Khamis Mushait gas plant",
+          "mapLabel": "Khamis Mushait",
+          "lon": 42.73,
+          "lat": 18.31
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows",
+          "publishedAt": "2026-12-10",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "yemen-war",
+      "threadTitle": "Yemen’s war",
+      "threadSummary": "The war between Yemen’s Houthi movement and the Saudi-backed government, and its spread across the region."
+    },
+    {
+      "id": "putin-zaporizhzhia-taganrog-strike",
+      "section": "world",
+      "title": "Putin vows to take all of Zaporizhzhia as a Ukrainian strike on Russia’s Taganrog kills eight",
+      "category": "Conflict",
+      "region": "Europe · Ukraine and Russia",
+      "regions": [
+        "europe"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-09",
+      "body": "President Vladimir Putin said on Wednesday that Russia would take the whole of Ukraine’s Zaporizhzhia region in time, after his army chief said troops were less than two kilometres from the regional capital and planned to enter its suburbs this month. Russia hit the Zaporizhstal steel works and industrial sites near Kyiv. The same afternoon, a Ukrainian attack on Taganrog in southern Russia killed eight people and sent 78 for medical help, the regional governor said. Ukraine disputes Russia’s battlefield claims.",
+      "whatChanged": "Moscow publicly set the capture of Zaporizhzhia city as a near-term goal, while Ukraine’s strikes inside Russia caused one of their deadliest single tolls in recent weeks.",
+      "whyMatters": "A Russian push into the city of Zaporizhzhia, a regional capital, would mark a major escalation on the southern front just as the United States and Europe try to shape the terms of any ceasefire.",
+      "uncertainty": "Russia’s claims of territory taken, including the town of Orikhiv, could not be verified by AP and were disputed by Ukraine’s General Staff. It is not clear what was hit in Taganrog.",
+      "watchNext": "Whether Russian forces reach Zaporizhzhia’s outskirts this month, and the next round of US, European and Ukrainian talks.",
+      "keyFacts": [
+        "Russia’s army chief said troops were under 2 kilometres from Zaporizhzhia city",
+        "Russia claims more than 85 percent of the Zaporizhzhia region, which Ukraine disputes",
+        "The Taganrog attack killed eight and 78 people sought medical help",
+        "Seven people were injured by Russian strikes in Zaporizhzhia region, its governor said"
+      ],
+      "report": [
+        {
+          "heading": "Moscow’s claims",
+          "paragraphs": [
+            "In a televised meeting with Valery Gerasimov, the chief of the general staff, Putin said taking all of the Donetsk region remained one of the highest priorities and that Russia would take the rest of Zaporizhzhia. Gerasimov said Ukraine held only about 8 percent of Donetsk, that Russian forces had captured Orikhiv and two villages, and that they were preparing to storm Zaporizhzhia city. He said Russia was taking about 1,000 square kilometres a month. AP could not verify these claims, and Ukraine’s General Staff disputed them.",
+            "Putin told commanders to keep hitting Ukraine’s defence industry and logistics. Russia’s defence ministry said it struck the Zaporizhstal works and a locomotive in Zaporizhzhia, and, with ballistic missiles, plants in the Kyiv region it said made missile fuel ingredients and drones. The mayor of Brovary reported damage but no injuries."
+          ]
+        },
+        {
+          "heading": "Strikes inside Russia",
+          "paragraphs": [
+            "Rostov regional governor Yuri Slyusar said the Ukrainian attack on Taganrog on Wednesday afternoon killed eight people, damaged eight apartment buildings, a college and a factory workshop, and left 27 people in hospital, ten of them seriously. In Krasnodar region a drone attack wounded six overnight, and Ukraine’s SBU security service said it set an oil depot on fire."
+          ]
+        },
+        {
+          "heading": "Diplomacy",
+          "paragraphs": [
+            "US envoys Steve Witkoff and Jared Kushner are trying to finalise a large prisoner exchange, agreed in Abu Dhabi last month, by Christmas. Russian Deputy Foreign Minister Sergei Ryabkov said there was no understanding on when talks would resume."
+          ]
+        }
+      ],
+      "visual": {
+        "type": "map",
+        "title": "Zaporizhzhia and Taganrog",
+        "bounds": [
+          28,
+          44,
+          42,
+          52
+        ],
+        "countries": [
+          "804",
+          "643"
+        ],
+        "labels": [
+          {
+            "label": "Sea of Azov",
+            "lon": 36.6,
+            "lat": 46.1,
+            "kind": "water"
+          },
+          {
+            "label": "Black Sea",
+            "lon": 32.5,
+            "lat": 44.6,
+            "kind": "water"
+          }
+        ],
+        "alt": "Map of Ukraine and western Russia highlighted, with markers at Zaporizhzhia city, which Russia says it is preparing to storm, at Brovary near Kyiv, and at Taganrog in Russia’s Rostov region, where a Ukrainian attack killed eight. Highlighting shows countries for context, not front lines.",
+        "caption": "Ukraine and Russia · approximate reporting locations"
+      },
+      "locations": [
+        {
+          "label": "Zaporizhzhia",
+          "lon": 35.14,
+          "lat": 47.84
+        },
+        {
+          "label": "Brovary",
+          "lon": 30.79,
+          "lat": 50.51
+        },
+        {
+          "label": "Taganrog",
+          "lon": 38.9,
+          "lat": 47.21
+        }
+      ],
+      "sources": [
+        {
+          "publisher": "ClickOrlando (AP)",
+          "title": "Russia hammers 2 Ukrainian regions as US mediators seek a prisoner swap by Christmas",
+          "url": "https://www.clickorlando.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Putin pledges to take Donetsk, Zaporizhia before US-Europe-Ukraine talks",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting (Reuters)"
+        }
+      ],
+      "threadId": "russia-ukraine-security",
+      "threadTitle": "Russia, Ukraine & European security",
+      "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+    },
+    {
+      "id": "ukraine-allies-agree-negotiating-positions",
+      "section": "more",
+      "title": "Ukraine, the US and European allies agree positions for the next round of peace talks, as Rubio calls Zelenskyy ungrateful",
+      "category": "Diplomacy",
+      "region": "Europe · Ukraine",
+      "regions": [
+        "europe",
+        "north-america"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-09 / 2026-12-10",
+      "whatChanged": "Ukraine’s chief negotiator said officials from Ukraine, the United States, Europe and NATO agreed their positions for coming negotiations with Russia.",
+      "body": "Rustem Umerov said the officials discussed security guarantees and a plan for Ukraine’s postwar economy at a meeting on Wednesday. US envoy Jared Kushner said significant challenges remained, and Secretary of State Marco Rubio called President Zelenskyy’s recent remarks ungrateful and said the war was not near an end. A meeting between President Macron and Zelenskyy planned for Thursday was postponed.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+          "publishedAt": "2026-12-10",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "russia-ukraine-security",
+      "threadTitle": "Russia, Ukraine & European security",
+      "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+    },
+    {
+      "id": "colombia-pasto-drone-attack",
+      "section": "more",
+      "title": "A drone crashes near Colombia’s president during a visit to Pasto, killing a woman, in what he calls a terrorist attack",
+      "category": "Security",
+      "region": "Latin America · Colombia",
+      "regions": [
+        "latin-america"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-09",
+      "whatChanged": "President Abelardo de la Espriella said a drone aimed at his helicopter and security team crashed a short distance from a helipad in Pasto.",
+      "body": "One woman was killed and another critically wounded, the president said, describing it as a terrorist attack according to initial investigations. He did not immediately say which group he believed was responsible, and the investigation is at an early stage.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "One killed in drone attack that Colombian president says targeted him",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "colombia-politics",
+      "threadTitle": "Colombia’s politics",
+      "threadSummary": "President Abelardo de la Espriella’s government and the opposition to its economic programme."
+    },
+    {
+      "id": "paraguay-storm-asuncion",
+      "section": "more",
+      "title": "A storm kills at least 11 people in Paraguay and leaves 800,000 in the capital without drinking water",
+      "category": "Disaster",
+      "region": "Latin America · Paraguay",
+      "regions": [
+        "latin-america"
+      ],
+      "status": "Major development",
+      "eventDate": "2026-12-08 / 2026-12-09",
+      "whatChanged": "President Pedro Alliana declared a 30-day emergency in Asuncion and five departments after an overnight storm.",
+      "body": "Winds gusting to about 100 kilometres an hour cut power to roughly 80 percent of the Asuncion metropolitan area, and the state water company said more than 800,000 people in the capital had no drinking water. At least 11 people died.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Thunderstorm leaves 11 dead and 800,000 without drinking water in Paraguay",
+          "url": "https://www.aljazeera.com/news/2026/12/9/thunderstorm-leaves-11-dead-and-800000-without-drinking-water-in-paraguay",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "paraguay-severe-weather",
+      "threadTitle": "Paraguay’s severe weather",
+      "threadSummary": "Storms and other extreme weather in Paraguay and the emergency response to them."
+    },
+    {
+      "id": "ebola-ituri-clashes-worsen",
+      "section": "more",
+      "title": "The WHO warns Congo’s Ebola outbreak will worsen as fighting in Ituri cuts off supplies and empties health centres",
+      "category": "Health",
+      "region": "Africa · DR Congo",
+      "regions": [
+        "africa"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-08",
+      "whatChanged": "WHO said fighting on the road to Bunia blocked medical supplies for two weeks and forced the closure of 18 health facilities in Nizi.",
+      "body": "The WHO’s Catherine Smallwood said about 80 percent of people in the Nizi area had fled the violence. WHO figures as of December 2 count 12,550 cases and 6,209 deaths in the Bundibugyo Ebola outbreak. Two workers for a WHO transport contractor were killed in an attack on December 5.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+          "url": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns",
+          "publishedAt": "2026-12-08",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ebola-east-africa",
+      "threadTitle": "Ebola outbreak in Africa",
+      "threadSummary": "The Bundibugyo Ebola outbreak centred on DR Congo and the response to it."
+    },
+    {
+      "id": "rsf-south-kordofan-raids",
+      "section": "more",
+      "title": "Rapid Support Forces raids on villages in Sudan’s South Kordofan kill at least 14 civilians",
+      "category": "Conflict",
+      "region": "Africa · Sudan",
+      "regions": [
+        "africa"
+      ],
+      "status": "Meaningful update",
+      "eventDate": "2026-12-08",
+      "whatChanged": "RSF fighters attacked villages in the Al-Mureib district, looting homes and forcing thousands to flee west.",
+      "body": "The area is nominally under army control but has no soldiers stationed there, Al Jazeera reported. The raids are part of the war between Sudan’s army and the RSF, which has spread into the Kordofan region.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+          "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee",
+          "publishedAt": "2026-12-08",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "sudan-war-humanitarian-crisis",
+      "threadTitle": "Sudan’s war and humanitarian crisis",
+      "threadSummary": "The war between Sudan’s army and the Rapid Support Forces and the humanitarian emergency it has caused."
+    },
+    {
+      "id": "open-weight-model-matches-mythos-hacking-tests",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "A downloadable Chinese AI model matches Anthropic’s restricted Mythos in UK government hacking tests",
+      "category": "AI security evaluation",
+      "region": "Europe · United Kingdom",
+      "regions": [],
+      "status": "Research result",
+      "eventDate": "2026-12-09",
+      "body": "Britain’s AI Security Institute said Moonshot AI’s Kimi K3.1 Pro, whose weights anyone can download, performed comparably to Anthropic’s restricted Claude Mythos 5 on simulated network attacks. On one test range defended by real-time antivirus, Kimi completed the attack in three of ten attempts and Mythos in two. Neither solved the hardest range. Researchers said Kimi did not refuse any of the cyber tasks and needed no jailbreak. The institute said frontier capabilities from June were now openly available.",
+      "whatChanged": "For the first time, a government evaluator found an open-weight model performing at the level of the most restricted frontier system on autonomous hacking tests, about four and a half months after that system’s release.",
+      "whyMatters": "Access controls on the most capable models buy time only until open models catch up; this result suggests that window is now months, which shifts the burden onto defenders to patch faster.",
+      "hook": "A real but bounded finding: comparable results on small simulated networks, not evidence of attacks on hardened real-world systems.",
+      "uncertainty": "The ranges have no active defenders and few attempts per test, and the institute says it cannot rule out modest differences between models. Details come from press accounts of the report; Moonshot has not commented, and says it deliberately reduced the model’s cyber ability before release.",
+      "watchNext": "Whether other developers hold back open releases, and how US and UK officials respond to the narrowing gap.",
+      "keyFacts": [
+        "On the antivirus-protected range, Kimi succeeded in 3 of 10 attempts and Mythos 5 in 2 of 10",
+        "Neither model solved the hardest range, called Zero Energy",
+        "Successful runs cost about 42 dollars each, according to The Next Web",
+        "Kimi K3.1 Pro was released in October 2026, with weights published by early November"
+      ],
+      "report": [
+        {
+          "heading": "What the institute found",
+          "paragraphs": [
+            "The UK AI Security Institute tested Kimi K3.1 Pro, released by the Chinese company Moonshot AI, on its cyber ranges, which simulate corporate networks. According to reporting on the findings, Kimi completed an end-to-end attack on a small network running real-time antivirus on every machine in three of ten attempts, against two for Claude Mythos 5. On a harder version it broke in once, and on the hardest range, which OpenAI’s latest models have solved, neither managed it.",
+            "The institute said an open-weight model can now autonomously attack small simulated networks with basic security controls, including working around antivirus, and that frontier capability from June is now openly available. Researchers said they used the model as released, without modification."
+          ]
+        },
+        {
+          "heading": "Why the timing matters",
+          "paragraphs": [
+            "Silicon UK reported that the gap between Mythos and Kimi was about four and a half months, at the short end of the four to seven months the institute estimated in July. Mythos 5 is available only to vetted organisations through Anthropic’s verification programmes; once a model’s weights are public, such controls cannot be applied.",
+            "Moonshot said at launch that it had removed cyber-related data from training and that the open model’s offensive capability was below what its pipeline could produce, a claim about capability, not refusals."
+          ]
+        },
+        {
+          "heading": "Limits",
+          "paragraphs": [
+            "The test ranges contain no active defenders, carry no penalty for setting off alarms and include a planted attack path, and each range had only ten to twelve attempts. The institute noted Kimi might do better with expert help. The British security minister, Dan Jarvis, said AI was accelerating the discovery of weaknesses in computer systems."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-10/open-weight-model-matches-mythos-hacking-tests.svg",
+        "alt": "A large download arrow pours into an open box beside three connected computers, one with an open padlock, showing that hacking ability once confined to a restricted model can now be downloaded.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "Silicon UK",
+          "title": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic",
+          "url": "https://www.silicon.co.uk/cloud/ai/moonshot-anthropic-cyber-632641",
+          "publishedAt": "2026-12-10",
+          "kind": "Reporting"
+        },
+        {
+          "publisher": "The Outpost",
+          "title": "A model anyone can download now hacks as well as one the US briefly banned from export",
+          "url": "https://theoutpost.ai/news-story/a-model-anyone-can-download-now-hacks-as-well-as-one-the-us-briefly-banned-from-export-34892/",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting digest (citing The Guardian and The Next Web)"
+        },
+        {
+          "publisher": "Moonshot AI",
+          "title": "Introducing Kimi K3.1 Pro",
+          "url": "https://kimi.com/en/blog/kimi-k3-1-pro",
+          "publishedAt": "2026-10",
+          "kind": "Company announcement"
+        }
+      ],
+      "threadId": "ai-cybersecurity-acceleration",
+      "threadTitle": "AI and the cybersecurity race",
+      "threadSummary": "How increasingly capable AI systems are changing the balance between cyber attackers and defenders."
+    },
+    {
+      "id": "nist-superintelligence-risk-framework-draft",
+      "section": "frontiers",
+      "field": "AI",
+      "title": "NIST publishes a draft framework for managing the risks of superintelligence, replacing its 2023 AI guidance",
+      "category": "AI policy",
+      "region": "North America · United States",
+      "regions": [
+        "north-america"
+      ],
+      "status": "This week",
+      "eventDate": "2026-12-09",
+      "body": "The US National Institute of Standards and Technology released a draft Super Intelligence Risk Management Framework on Wednesday, the first update to the voluntary AI risk framework it published in early 2023. It keeps the four core functions of govern, map, measure and manage, aims to be easier to use, and adds a recommendation that organisations track how often people override AI outputs. NIST will take public comments until February 8, 2027, and holds a webinar on December 15.",
+      "whatChanged": "The government’s main voluntary risk standard for AI is being rewritten around superintelligence, with an explicit new measure of human overrides.",
+      "whyMatters": "Many companies and agencies use the NIST framework as their default rulebook for AI risk, so changes to it shape practice even without legislation.",
+      "hook": "A draft voluntary standard, not a regulation: its influence depends on who adopts it.",
+      "uncertainty": "The draft is open to revision, and it is not yet clear how much of its substance differs from the 2023 version beyond its terminology and the override measure. No independent reactions had been published at the cutoff.",
+      "watchNext": "The NIST webinar on December 15 and comments due by February 8, 2027.",
+      "keyFacts": [
+        "NIST released the draft on December 9, 2026",
+        "Public comments are open until February 8, 2027",
+        "It keeps four core functions: govern, map, measure and manage",
+        "It recommends tracking how often people override AI outputs"
+      ],
+      "report": [
+        {
+          "heading": "What NIST released",
+          "paragraphs": [
+            "NIST’s Information Technology Laboratory published an initial public draft of the Super Intelligence Risk Management Framework, version 2.0, on December 9. It is the first update to the AI Risk Management Framework 1.0, a voluntary guide that organisations use to identify and manage risks from AI systems. NIST says companion materials will be revised once a final version is issued, and the original framework remains available in the meantime.",
+            "According to CDO Magazine, NIST says the revision responds to the White House AI Action Plan of July 2025 and to feedback from users, and is meant to be more readable while keeping the overall structure."
+          ]
+        },
+        {
+          "heading": "What is new",
+          "paragraphs": [
+            "The draft keeps the four functions that organise the original. One addition is a recommendation that organisations record and measure cases in which people override the outputs of AI systems, which treats human intervention as a signal to be tracked rather than an afterthought. The terminology shifts throughout from artificial intelligence to super intelligence. As with the 2023 version, the framework is voluntary: no organisation is required to adopt it, and its weight comes from agencies and companies choosing to follow it."
+          ]
+        },
+        {
+          "heading": "How to respond",
+          "paragraphs": [
+            "Comments can be sent by email until February 8, 2027, and NIST says they will be made public. It is holding an informational webinar on December 15."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-10/nist-superintelligence-risk-framework-draft.svg",
+        "alt": "A stack of blank draft pages with four coloured index tabs and a pen across them, representing a draft risk framework with four core functions open for public comment.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "NIST",
+          "title": "Super Intelligence Risk Management Framework",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+          "publishedAt": "2026-12-09",
+          "kind": "Primary"
+        },
+        {
+          "publisher": "CDO Magazine",
+          "title": "NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework",
+          "url": "https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework",
+          "publishedAt": "2026-12-09",
+          "kind": "Reporting"
+        }
+      ],
+      "threadId": "ai-security-governance",
+      "threadTitle": "Governing advanced AI risks",
+      "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+    },
+    {
+      "id": "retatrutide-gray-market-reddit-study",
+      "section": "frontiers",
+      "field": "Medicine",
+      "title": "Reddit posts show thousands taking an unapproved weight-loss drug, retatrutide, and reporting side effects the trials did not highlight",
+      "category": "Drug safety",
+      "region": "North America · United States",
+      "regions": [],
+      "status": "Research result",
+      "eventDate": "2026-12-09",
+      "body": "Researchers at the University of Pennsylvania used AI to analyse nearly 150,000 Reddit posts and comments from about 40,000 users discussing retatrutide, an experimental obesity drug still in late-stage trials. About 14,000 users said they had taken it, bought outside the approved system, and 7,823 described at least one symptom beyond expected weight loss. The most common was increased appetite, whereas trials had mostly found nausea and digestive problems. The peer-reviewed study appears in JAMA Network Open.",
+      "whatChanged": "The study documents, at scale, a gray market for a drug that is not yet approved, and a side-effect pattern that differs from the clinical trials.",
+      "whyMatters": "Demand for new weight-loss drugs is outrunning regulation, and people buying unapproved versions face unknown doses and purity; social media monitoring can flag problems that trials may miss.",
+      "hook": "An early warning signal from self-reports, not proof that the drug causes these symptoms.",
+      "uncertainty": "The authors stress that users may not be taking genuine retatrutide, formulations vary, and many take other experimental compounds, so the findings cannot show cause. The sample is self-selected.",
+      "watchNext": "Results from the phase 3 trials and any regulatory action against online sellers.",
+      "keyFacts": [
+        "Nearly 150,000 Reddit posts and comments from about 40,000 users were analysed",
+        "About 14,000 users said they had taken unapproved retatrutide",
+        "7,823 described at least one symptom beyond expected weight loss",
+        "Retatrutide is in phase 3 trials and is not approved by the FDA"
+      ],
+      "report": [
+        {
+          "heading": "What the researchers did",
+          "paragraphs": [
+            "A University of Pennsylvania team used AI tools to sort through Reddit discussions of retatrutide, a drug that acts on three hormone pathways and has produced large weight losses in trials. Of roughly 40,000 users posting about it, about 14,000 said they had taken it, even though it is not approved and can only be bought outside regulated channels. The study is observational and was published in JAMA Network Open."
+          ]
+        },
+        {
+          "heading": "What they found",
+          "paragraphs": [
+            "Some 7,823 users described at least one symptom beyond the weight loss they expected. Increased appetite was mentioned most often, which contrasts with phase 2 trials, where nausea and digestive problems led the list. The posts also contained proportionally more reports of sleep disturbance, a raised heart rate and changes in muscle."
+          ]
+        },
+        {
+          "heading": "Limits",
+          "paragraphs": [
+            "The authors say the differences do not show that retatrutide causes these symptoms. People buying it on the gray market may not receive the real compound, products vary, and many users take other experimental peptides at the same time. Reddit users are also not a representative group. The value of the work is as a signal for regulators and clinicians, not as a measure of the drug’s safety, which the ongoing phase 3 trials are designed to establish."
+          ]
+        }
+      ],
+      "image": {
+        "asset": "assets/editions/2026-12-10/retatrutide-gray-market-reddit-study.svg",
+        "alt": "An unlabelled injection pen surrounded by blank speech bubbles, representing people describing their experiences of an unapproved weight-loss drug in online posts.",
+        "credit": "Editorial illustration"
+      },
+      "sources": [
+        {
+          "publisher": "ScienceDaily (University of Pennsylvania)",
+          "title": "Gray-market retatrutide users report side effects in Reddit posts analysed with AI",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+          "publishedAt": "2026-12-09",
+          "kind": "Research release (JAMA Network Open study)"
+        }
+      ],
+      "threadId": "obesity-diabetes-drugs",
+      "threadTitle": "Obesity and diabetes drugs",
+      "threadSummary": "The race to develop hormone-based medicines that treat type 2 diabetes and obesity, and the evidence on how well they work."
+    }
+  ],
+  "watch": [
+    {
+      "title": "Israel’s confidence vote",
+      "text": "The Knesset session on Gadi Eisenkot’s government is due to begin at 5:30 p.m. Israel time on Thursday, December 10, which is 9:30 a.m. Central."
+    },
+    {
+      "title": "US inflation figures",
+      "text": "November consumer price figures are due at 8:30 a.m. Eastern on Thursday, December 10, the morning after the Fed’s rate increase."
+    },
+    {
+      "title": "Friday, December 11",
+      "text": "US government funding expires at 11:59 p.m. Eastern on Friday unless the Senate passes the House stopgap or another bill."
+    }
+  ],
+  "regions": {
+    "north-america": {
+      "summary": "The Federal Reserve raised rates and signalled more to come, the House passed a stopgap to avert a Friday shutdown, and NIST published a draft framework for superintelligence risks.",
+      "briefs": []
+    },
+    "latin-america": {
+      "summary": "A drone attack near Colombia’s president killed a woman in Pasto, and a storm in Paraguay killed at least 11 and cut water to 800,000 people.",
+      "briefs": []
+    },
+    "europe": {
+      "summary": "Putin vowed to take all of Zaporizhzhia, a Ukrainian strike killed eight in Russia’s Taganrog, and Ukraine and its allies agreed positions for future talks.",
+      "briefs": []
+    },
+    "africa": {
+      "summary": "The WHO warned that fighting in Ituri will worsen Congo’s Ebola outbreak, and RSF raids killed at least 14 civilians in Sudan’s South Kordofan.",
+      "briefs": []
+    },
+    "middle-east": {
+      "summary": "Saudi-backed forces reported heavy air strikes on Sanaa after the Houthi attack on Riyadh, and Israel’s Knesset votes on Eisenkot’s government today.",
+      "briefs": []
+    },
+    "asia": {
+      "summary": "We found no major verified developments from Asia to add today.",
+      "briefs": []
+    },
+    "oceania": {
+      "summary": "Drought is drying up water supplies in Tonga’s Ha’apai islands, and Pacific states mark 40 years of the regional nuclear-free-zone treaty.",
+      "briefs": [
+        {
+          "title": "Drought in Tonga’s Ha’apai islands",
+          "text": "Water supplies are running out in Tonga’s Ha’apai group as drought kills crops and livestock, according to a report carried by the PACNEWS service. One resort said it may have to close within a month.",
+          "eventDate": "2026-12-10",
+          "sources": [
+            {
+              "publisher": "Islands Business (PACNEWS)",
+              "title": "PACNEWS 2: Thursday 10 December 2026",
+              "url": "https://islandsbusiness.com/pacnews/pacnews-two-10-december-2026/",
+              "publishedAt": "2026-12-10",
+              "kind": "News service bulletin"
+            }
+          ]
+        },
+        {
+          "title": "Pacific nuclear-free-zone treaty turns 40",
+          "text": "States that are party to the Rarotonga Treaty, which created the South Pacific Nuclear Free Zone, are meeting in Suva this week ahead of its 40th anniversary on December 11. The campaign group ICAN noted that the United States and China tested long-range missiles in the Pacific this year.",
+          "eventDate": "2026-12-10 / 2026-12-11",
+          "sources": [
+            {
+              "publisher": "Islands Business (PACNEWS)",
+              "title": "PACNEWS 2: Thursday 10 December 2026",
+              "url": "https://islandsbusiness.com/pacnews/pacnews-two-10-december-2026/",
+              "publishedAt": "2026-12-10",
+              "kind": "News service bulletin"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="An unlabelled injection pen surrounded by several blank speech bubbles, representing people describing their experiences of an unapproved weight-loss drug in online posts">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="80" cy="440" r="2"/><circle cx="730" cy="450" r="2"/><circle cx="700" cy="40" r="1.5"/></g>
+<g transform="rotate(-28 400 260)">
+<rect x="200" y="235" width="330" height="56" rx="24" fill="#122230" stroke="#a9c7de" stroke-width="5"/>
+<rect x="530" y="245" width="50" height="36" rx="8" fill="#b87333"/>
+<rect x="580" y="252" width="40" height="22" rx="6" fill="#5d7387"/>
+<path d="M200 263 H160" stroke="#e8eef4" stroke-width="5" stroke-linecap="round"/>
+<rect x="300" y="248" width="110" height="30" rx="8" fill="#1b2a36" stroke="#5d7387" stroke-width="3"/>
+</g>
+<g fill="#122230" stroke="#a9c7de" stroke-width="4" stroke-linejoin="round">
+<path d="M90 70 H250 A18 18 0 0 1 268 88 V150 A18 18 0 0 1 250 168 H140 L110 196 L114 168 H90 A18 18 0 0 1 72 150 V88 A18 18 0 0 1 90 70 Z"/>
+<path d="M560 60 H700 A18 18 0 0 1 718 78 V128 A18 18 0 0 1 700 146 H650 L630 172 L626 146 H560 A18 18 0 0 1 542 128 V78 A18 18 0 0 1 560 60 Z"/>
+<path d="M560 360 H720 A18 18 0 0 1 738 378 V430 A18 18 0 0 1 720 448 H600 L580 470 L578 448 H560 A18 18 0 0 1 542 430 V378 A18 18 0 0 1 560 360 Z"/>
+</g>
+<g stroke="#5d7387" stroke-width="6" stroke-linecap="round">
+<path d="M100 105 H230 M100 133 H200 M575 92 H685 M575 118 H650 M575 393 H705 M575 418 H660"/>
+</g>
+</svg>

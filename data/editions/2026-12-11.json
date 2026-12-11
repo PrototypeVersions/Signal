@@ -1,0 +1,1053 @@
+{
+ "date": "2026-12-11",
+ "number": 52,
+ "cutoff": "2026-12-11T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "Gadi Eisenkot was sworn in as Israel’s prime minister, ending Benjamin Netanyahu’s rule. Wall Street fell about 3 percent as Nvidia warned of strains among its data-centre partners, Putin said Russia would take all of the Donbas, and South Korea impeached its chief justice.",
+ "leadStoryId": "eisenkot-sworn-in-prime-minister",
+ "stories": [
+  {
+   "id": "eisenkot-sworn-in-prime-minister",
+   "section": "world",
+   "title": "Gadi Eisenkot is sworn in as Israel’s prime minister after winning the Knesset vote 58 to 50, ending Benjamin Netanyahu’s rule",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-10",
+   "body": "Israel’s parliament approved Gadi Eisenkot’s government by 58 votes to 50 on Thursday evening, with 12 members abstaining or absent, and he and his ministers were sworn in straight away. The former army chief leads a minority coalition that relies on outside support from the Arab-led Ra’am party. Avigdor Lieberman becomes defence minister and Yair Lapid foreign minister. Benjamin Netanyahu, who walked out with most of his bloc before the result, now leads the opposition and promised the new government would fall quickly.",
+   "whatChanged": "The vote that was pending yesterday took place: Eisenkot won it and took office, and Netanyahu moved to the opposition benches.",
+   "whyMatters": "Israel has a new leader for the first time in years, in the middle of a war with Iran and a fragile Gaza ceasefire, and his government can be toppled by small defections because it lacks its own majority.",
+   "uncertainty": "Two of the seven United Torah Judaism members and three lawmakers from Eisenkot’s own bloc voted against him, so it is unclear how reliably the coalition can pass legislation, including on military service for religious students.",
+   "watchNext": "Whether Eisenkot sets up a state commission of inquiry into the October 7 attacks within his first week, as he pledged, and his first contacts with the Trump administration.",
+   "keyFacts": [
+    "The Knesset approved the government 58 to 50 on December 10, 2026",
+    "Twelve lawmakers abstained or were absent, including the Joint List",
+    "Lieberman is defence minister, Lapid foreign minister and Yair Golan national security minister",
+    "Eisenkot also holds the interior ministry",
+    "It is a minority government that depends on outside votes from Ra’am"
+   ],
+   "report": [
+    {
+     "heading": "The vote",
+     "paragraphs": [
+      "After hours of speeches on Thursday, December 10, the Knesset backed Gadi Eisenkot’s cabinet by 58 votes to 50. Al Jazeera counted 11 abstentions and one absentee, mostly from the Arab-led Joint List. Eisenkot and his ministers took the oath immediately afterwards. Netanyahu and most of his allies left the chamber before the count was announced, singing the national anthem.",
+      "The coalition brings together Eisenkot’s Yashar party, Yesh Atid, the Democrats, Yisrael Beytenu, six lawmakers who broke away from Naftali Bennett’s list, and United Torah Judaism, which won concessions on enlistment, education and religious affairs. The Times of Israel describes it as a minority government; the Arab-led Ra’am voted for it from outside. Two UTJ members, Bennett and two members of Eisenkot’s own bloc voted against."
+     ]
+    },
+    {
+     "heading": "Eisenkot’s priorities",
+     "paragraphs": [
+      "In his speech Eisenkot promised unifying leadership and a state commission of inquiry into the October 7, 2023 attacks, which Al Jazeera reports he wants set up in his first week. He said the fronts with Hamas and Iran remain open and vowed to keep Iran from nuclear capability, while adding that he sees no immediate need to resume US-Israeli strikes on Iran. He urged young Israelis to enlist and condemned attacks on Arab citizens. Eisenkot has previously called a two-state solution a mistake."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Netanyahu, who faces corruption charges in three cases, called the new government evil and dangerous, said it depends on Arab lawmakers and vowed to fight it every day until it falls. President Trump said before the vote that Eisenkot would do a great job. Hamas said a change of government would not change Israel’s nature and called on it to honour the ceasefire and withdraw from Gaza."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and Jerusalem",
+    "bounds": [
+     33.6,
+     29.3,
+     36.6,
+     33.5
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the Knesset approved Gadi Eisenkot’s government on Thursday evening.",
+    "caption": "Israel · the Knesset sits in Jerusalem"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "Gadi Eisenkot sworn in as Israel’s 15th prime minister, ending Netanyahu era",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era",
+     "publishedAt": "2026-12-10",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel's 2026 election and the struggle to form a government after Benjamin Netanyahu's long tenure."
+  },
+  {
+   "id": "wall-street-falls-ai-financing-fears",
+   "section": "world",
+   "title": "Wall Street’s main indexes fall about 3 percent as Nvidia warns its data-centre partners are struggling to raise money",
+   "category": "Markets",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-09 / 2026-12-10",
+   "body": "The Dow Jones industrial average fell more than 1,500 points on Thursday, and the S&P 500 and Nasdaq each lost about 3 percent. Chipmakers fell almost 5 percent. Investors were digesting the Federal Reserve’s rate increase and its signal of two more next year, inflation figures showing prices still up 3.7 percent on a year earlier, and a filing in which Nvidia said some of its data-centre partners were struggling to find financing, land and power. Nvidia shares fell 5.5 percent.",
+   "whatChanged": "A day after the Fed’s increase, stocks had their worst session in weeks, with the selling concentrated in companies tied to the build-out of AI data centres.",
+   "whyMatters": "The AI building boom has carried much of the US stock market and business investment; a warning from its most important supplier that customers cannot finance projects raises questions about how long that spending can continue.",
+   "uncertainty": "One day’s fall does not establish a trend, and strategists also cited year-end tax selling. Nvidia says it has made no payments under its guarantees for partners, and analysts disagree on how serious the new risks are.",
+   "watchNext": "Whether the selling continues on Friday, more news on stalled data-centre projects, and the Fed’s next decision on January 27, 2027.",
+   "keyFacts": [
+    "The Dow closed at 49,148.59, down 1,586.58 points or 3.13 percent",
+    "The S&P 500 fell 2.91 percent and the Nasdaq 3.03 percent",
+    "November consumer prices were 3.7 percent higher than a year earlier, and 2.9 percent excluding food and energy",
+    "Nvidia’s quarterly filing lists 11 risk factors, up from three",
+    "Nvidia shares fell 5.5 percent, their sixth decline in seven sessions"
+   ],
+   "report": [
+    {
+     "heading": "The sell-off",
+     "paragraphs": [
+      "Every sector of the S&P 500 ended lower on Thursday, December 10. The index fell 2.91 percent to 7,046.57, its steepest drop since November 20, and the Dow’s fall of 3.13 percent was its largest since November 5. The Philadelphia semiconductor index lost 4.7 percent, and the Cboe volatility index closed at 26.23, its highest since late November. Caterpillar, a supplier to data-centre builders, fell almost 8 percent and the cloud provider Nebius nearly 10 percent."
+     ]
+    },
+    {
+     "heading": "Nvidia’s warnings",
+     "paragraphs": [
+      "Nvidia’s delayed quarterly filing, released on Wednesday, says some of the specialist cloud companies that buy its chips have had trouble raising capital, securing land and power and finishing data centres on time, and that Nvidia may have to take on capacity they cannot resell. TechCrunch notes that the number of risk factors grew from three to 11. Investing.com puts Nvidia’s maximum exposure under guarantees at 118 billion dollars, though no payments have been made. Reuters and Seoul Economic Daily also linked the slide to a pause on a large West Virginia data-centre project by Nscale, an Nvidia-backed company, while it seeks financing."
+     ]
+    },
+    {
+     "heading": "Rates and inflation",
+     "paragraphs": [
+      "The Labor Department reported on Thursday that consumer prices fell 0.1 percent in November as gasoline dropped 8.6 percent, but were still 3.7 percent above a year earlier. Prices excluding food and energy rose 0.2 percent in the month and 2.9 percent over the year. Coming a day after the Fed raised its target range to 4 to 4.25 percent, the figures did little to ease expectations of further increases; Reuters reported that Morgan Stanley and Barclays now expect at least two in 2027."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "How far the indexes fell on December 10",
+    "measure": "One-day fall at the close",
+    "unit": "%",
+    "values": [
+     {
+      "label": "Dow",
+      "value": 3.13
+     },
+     {
+      "label": "S&P 500",
+      "value": 2.91
+     },
+     {
+      "label": "Nasdaq",
+      "value": 3.03
+     },
+     {
+      "label": "Chip stocks",
+      "value": 4.69
+     }
+    ],
+    "alt": "Bar chart of one-day declines on December 10, 2026: the Dow fell 3.13 percent, the S&P 500 2.91 percent, the Nasdaq Composite 3.03 percent and the Philadelphia semiconductor index 4.69 percent.",
+    "caption": "Closing declines, Thursday, December 10, 2026 · chip stocks are the Philadelphia semiconductor index",
+    "sourceUrl": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq"
+   },
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo Finance",
+     "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "U.S. Stocks Tumble on Rate Fears, AI Funding Strains; Nasdaq Falls 3%",
+     "url": "https://en.sedaily.com/world/2026/12/11/us-stocks-tumble-on-rate-fears-ai-funding-strains-nasdaq",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting (machine-translated from Korean)"
+    },
+    {
+     "publisher": "US Bureau of Labor Statistics",
+     "title": "Consumer Price Index Summary, November 2026",
+     "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+     "publishedAt": "2026-12-10",
+     "kind": "Primary (official statistics)"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "Nvidia just issued a slew of new warnings about problems with its business",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Investing.com via Yahoo Finance",
+     "title": "Nvidia’s 10-Q: The bad, the ugly and what the market may be getting wrong",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-bad-ugly-175306779.html",
+     "publishedAt": "2026-12-10",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-stock-selloff",
+   "threadTitle": "The AI stock sell-off",
+   "threadSummary": "Investors' doubts about the cost and payoff of the AI building boom, and the swings they cause in stock markets."
+  },
+  {
+   "id": "putin-donbas-strikes-kill-six",
+   "section": "world",
+   "title": "Putin says taking all of Donbas is inevitable, as Russian missiles and drones kill six across Ukraine overnight",
+   "category": "Conflict",
+   "region": "Europe · Ukraine and Russia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-10 / 2026-12-11",
+   "body": "At his four-hour year-end news conference on Thursday, Vladimir Putin said Russia’s capture of the whole Donbas was inevitable and only its timing was open, and that he wanted the Donetsk region taken by spring. He gave no timeline for peace talks. Overnight, Russian strikes killed six people, two each near Kyiv, in Dnipro and in Sumy, and set a Kherson power plant on fire. Ukrainian drones killed two people in Russia’s Belgorod region and caused a fire at the Baltic port of Ust-Luga.",
+   "whatChanged": "Putin set out his war aims publicly for the coming months, and Russia followed with a heavy overnight attack, including 16 ballistic missiles fired at Kyiv and Dnipro within an hour.",
+   "whyMatters": "Putin’s insistence on taking territory Ukraine still holds leaves little room for the US-led talks, while strikes on power plants and bridges threaten Ukraine’s cities as winter sets in.",
+   "uncertainty": "Putin claimed Ukraine holds only about 8 percent of Donetsk and that Russia has gained some 8,100 square kilometres; independent analysts cited by Al Jazeera put proven gains far lower. Casualty figures from both sides come from regional officials.",
+   "watchNext": "The G20 summit in Miami on December 14 and 15, to which President Trump has invited Russian representatives but not Ukraine.",
+   "keyFacts": [
+    "Putin’s year-end news conference on December 10 lasted about four hours",
+    "He said seizing the whole Donbas was inevitable and aimed to take Donetsk by spring",
+    "Russian strikes overnight into December 11 killed six people in Ukraine",
+    "Zelenskyy said Russia fired 16 ballistic missiles at Kyiv and Dnipro within an hour",
+    "Ukrainian attacks killed two people in Russia’s Belgorod region"
+   ],
+   "report": [
+    {
+     "heading": "Putin’s message",
+     "paragraphs": [
+      "Putin used his annual news conference in Moscow on Thursday, December 10, to say that the full seizure of Donetsk and Luhansk was a matter of when, not whether. ABC News reports he said the war would end once Russia controls them, and that it could be over within months if Western countries stopped supporting Kyiv. Moscow still demands that Ukraine withdraw from four regions. He said Russia never planned to attack Europe, promised to strengthen forces in Kaliningrad and warned of a response to Ukrainian attacks on Russian shipping."
+     ]
+    },
+    {
+     "heading": "The overnight attack",
+     "paragraphs": [
+      "Regional governors said two people were killed near Kyiv, two in Dnipro and two women in Sumy when a drone hit their car. Russia targeted bridges across the Dnipro River in Kyiv and power substations, and Naftogaz said its thermal power plant in Kherson caught fire in one of the largest attacks on a plant so far. President Zelenskyy accused Russia of trying to make cities unlivable before winter. In Russia, officials reported two dead in Belgorod and five injured when a drone hit an apartment block in Bryansk."
+     ]
+    },
+    {
+     "heading": "Strains with Washington",
+     "paragraphs": [
+      "The exchanges come amid friction between Kyiv and the Trump administration. Zelenskyy told Politico that Washington does not want Ukraine to win, and Defence Secretary Pete Hegseth said the Pentagon would stop sharing real-time data on Russian missile launches if Congress lets the government shut down on Friday, Al Jazeera reports."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Strikes on Ukraine and Russia",
+    "bounds": [
+     26,
+     44,
+     42,
+     53.5
+    ],
+    "countries": [
+     "804",
+     "643"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 32.5,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine and western Russia highlighted, with markers at Kyiv, Dnipro, Sumy and Kherson, where Russian strikes killed people or hit power sites overnight, and at Belgorod in Russia, where Ukrainian attacks killed two. Highlighting shows countries for context, not front lines.",
+    "caption": "Ukraine and Russia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Dnipro",
+     "lon": 35.05,
+     "lat": 48.46
+    },
+    {
+     "label": "Sumy",
+     "lon": 34.8,
+     "lat": 50.91
+    },
+    {
+     "label": "Kherson",
+     "lon": 32.62,
+     "lat": 46.64
+    },
+    {
+     "label": "Belgorod",
+     "lon": 36.59,
+     "lat": 50.6
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Putin’s year-end news conference: What are the key takeaways?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+     "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russian strikes kill six, target key infrastructure across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "What’s behind growing US-Ukraine tensions?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/whats-behind-growing-us-ukraine-tensions",
+     "publishedAt": "2026-12-10",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia's war in Ukraine, efforts to end it, and the wider security consequences for Europe."
+  },
+  {
+   "id": "iran-hormuz-ban-israel-port-ships",
+   "section": "world",
+   "title": "Iran says ships that call at Israeli ports will be barred from the Strait of Hormuz for two years, as tankers wait offshore",
+   "category": "Shipping",
+   "region": "Middle East · Iran and the Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-10",
+   "body": "An Iranian body that claims authority over the Strait of Hormuz said late on Thursday that any vessel calling at an Israeli port from January 1, 2027 would be banned from the strait for 24 months, according to Iran International. The rule widens existing curbs on Israel-linked ships. At least six tankers bound for loading hubs at Fujairah and Sohar were idling offshore this week after Iranian strikes near Fujairah, while US officials met shipping companies in London to encourage them to keep sailing.",
+   "whatChanged": "Iran announced a new, longer-lasting penalty aimed at ships that trade with Israel, on top of the attacks that have already made shipowners hesitate.",
+   "whyMatters": "Most Gulf oil and gas still has to pass Hormuz, so any widening of Iran’s restrictions affects shipping costs and energy prices worldwide, and the US is struggling to persuade companies that its escorts make the route safe.",
+   "uncertainty": "It is not clear how Iran would identify or enforce the ban on ships that visited Israel, and Bloomberg says it is unclear whether the idle tankers are waiting because of the attacks or diverting elsewhere.",
+   "watchNext": "Whether shipping companies change routes before the January 1 start date, and further attacks near Fujairah.",
+   "keyFacts": [
+    "The ban would apply to ships calling at Israeli ports from January 1, 2027, for 24 months",
+    "It was announced by Iran’s Persian Gulf Strait Authority on December 10",
+    "The UN maritime agency counts 150 confirmed attacks on ships since the war began",
+    "US Central Command says about 4,500 vessels have crossed Hormuz under US protection",
+    "About 120 tankers remained at the Fujairah anchorage after more than 40 left between December 3 and 6"
+   ],
+   "report": [
+    {
+     "heading": "The announcement",
+     "paragraphs": [
+      "Iran International reports that the Persian Gulf Strait Authority, an Iranian body, posted a statement late on Thursday, December 10, saying vessels that call at Israeli ports from the start of 2027 would not be allowed through the Strait of Hormuz for two years. Existing restrictions on ships whose origin, destination, owners or charterers are linked to Israel remain. Tankers have continued to carry oil out of the Gulf along a US-protected lane off Oman despite Iranian attacks."
+     ]
+    },
+    {
+     "heading": "Ships hold back",
+     "paragraphs": [
+      "Ship-tracking data reported by Bloomberg showed at least six vessels heading to ship-to-ship transfer hubs at Fujairah in the United Arab Emirates and Sohar in Oman waiting in the Gulf of Oman and Arabian Sea, some behind schedule, and another bound for Oman’s Mina Al-Fahal terminal waiting in open water. Iran struck several vessels around Fujairah in the past week, and two Japanese supertankers bound for the Emirates turned back. The number of ships at the Fujairah anchorage fell by more than 40 between December 3 and 6."
+     ]
+    },
+    {
+     "heading": "The US effort",
+     "paragraphs": [
+      "US defence and energy officials held a two-day closed session in London with traders, owners and brokers, The National reports, with the aim of getting companies to resume transits as insurance costs soar. Central Command says about 4,500 vessels have crossed with US naval protection since hostilities began; the UN’s maritime agency counts 150 confirmed attacks on ships in the same period."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz and Fujairah",
+    "bounds": [
+     50.3,
+     22.5,
+     60.5,
+     28.7
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 52.6,
+      "lat": 26.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.4,
+      "lat": 24.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Iran, Oman and the United Arab Emirates highlighted around the Strait of Hormuz, with markers at the Fujairah and Sohar loading hubs, where tankers bound for them have been waiting offshore.",
+    "caption": "The Strait of Hormuz · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Fujairah",
+     "lon": 56.33,
+     "lat": 25.12
+    },
+    {
+     "label": "Sohar",
+     "lon": 56.75,
+     "lat": 24.35
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran announces two-year Hormuz ban for ships visiting Israeli ports",
+     "url": "https://www.iranintl.com/en/202612107460",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting (citing an Iranian authority’s statement)"
+    },
+    {
+     "publisher": "gCaptain (Bloomberg)",
+     "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+     "url": "https://gcaptain.com/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz/",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National",
+     "title": "US officials brief shipping industry on security in Strait of Hormuz",
+     "url": "https://www.thenationalnews.com/news/uk/2026/12/10/us-officials-brief-shipping-industry-on-security-in-strait-of-hormuz/",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war with Iran that began in February 2026 and its effects on Gulf security, shipping and energy."
+  },
+  {
+   "id": "south-korea-chief-justice-impeached",
+   "section": "world",
+   "title": "South Korea’s parliament impeaches Chief Justice Jo Hee-de, the first time a head of the Supreme Court has been impeached",
+   "category": "Politics",
+   "region": "Asia · South Korea",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-09 / 2026-12-10",
+   "body": "South Korea’s National Assembly voted on Thursday to impeach Chief Justice Jo Hee-de, by 169 votes to 4 in a secret ballot, after the governing Democratic Party and four smaller liberal parties brought the motion. The main opposition People Power Party refused to vote and tried to block it with a sit-in at the speaker’s office, leading to scuffles. Jo is suspended from his duties while the Constitutional Court decides whether to remove him. It is the first impeachment of a chief justice in the country’s history.",
+   "whatChanged": "The motion filed on Wednesday passed within a day, suspending the head of the judiciary and sending the case to the Constitutional Court.",
+   "whyMatters": "The vote pits the elected majority directly against the judiciary over the aftermath of the 2024 martial-law crisis, and critics say it threatens judicial independence.",
+   "uncertainty": "The Constitutional Court needs to rule on whether the charges justify removal, and Jo is due to retire in June, so the case could run close to the end of his term.",
+   "watchNext": "The start of the Constitutional Court’s hearings and how the courts and universities respond to the vote.",
+   "keyFacts": [
+    "The vote on December 10 was 169 in favour, 4 against, 3 abstentions and 4 invalid ballots",
+    "The People Power Party boycotted the vote",
+    "The motion lists six grounds, including Jo’s conduct during the December 3, 2024 martial-law declaration",
+    "Jo is suspended until the Constitutional Court rules",
+    "The People Power Party says nine of its lawmakers were injured in scuffles"
+   ],
+   "report": [
+    {
+     "heading": "The charges",
+     "paragraphs": [
+      "The governing Democratic Party and four allied parties filed the motion on Wednesday, December 9. According to Korea JoongAng Daily, it sets out six grounds: failing to protect the courts during President Yoon Suk Yeol’s 2024 martial-law declaration, the handling of an election-law case involving President Lee Jae Myung, a long failure to recommend new Supreme Court justices, procedural problems in the insurrection trials, refusing parliamentary requests, and improper bonus and expense payments."
+     ]
+    },
+    {
+     "heading": "A chaotic day",
+     "paragraphs": [
+      "Under parliamentary rules the motion had to be voted on within 72 hours, and People Power Party lawmakers staged a sit-in at the office of Speaker Cho Jeong-sik in an attempt to run out the clock. Assembly security broke through, and the party says nine of its members were hurt. Outside the building, a car caught fire in what JoongAng Daily describes as an apparent self-immolation attempt by an opponent of the impeachment. Voting began at about 5:30 p.m., and the motion passed with 169 votes; three members of the small Reform Party also cast ballots."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "Jo’s powers are suspended while the Constitutional Court hears the case. Opposition lawmakers insist the charges cannot be upheld, while the ruling bloc’s task force has accused some media outlets of interfering with the trial."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "South Korea and Seoul",
+    "bounds": [
+     124.5,
+     33,
+     130.5,
+     38.8
+    ],
+    "countries": [
+     "410"
+    ],
+    "labels": [
+     {
+      "label": "Yellow Sea",
+      "lon": 125.2,
+      "lat": 35.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of South Korea highlighted, with a marker at Seoul, where the National Assembly voted to impeach the chief justice.",
+    "caption": "South Korea · the National Assembly sits in Seoul"
+   },
+   "locations": [
+    {
+     "label": "Seoul",
+     "lon": 126.98,
+     "lat": 37.57
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Chief Justice Impeached as Ruling Bloc Pushes Motion Through",
+     "url": "https://en.sedaily.com/politics/2026/12/10/chief-justice-impeached-as-ruling-bloc-pushes-motion-through",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting (machine-translated from Korean)"
+    },
+    {
+     "publisher": "Korea JoongAng Daily",
+     "title": "Sit-ins, scuffles and shouts of ‘traitor’ as Assembly impeaches chief justice",
+     "url": "https://www.koreajoongangdaily.com/korea/sitins-scuffles-and-shouts-of-traitor-as-assembly-impeaches-chief-justice/13018069",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Korea JoongAng Daily",
+     "title": "Ruling party, allies file motion to impeach Chief Justice Jo Hee-de",
+     "url": "https://www.koreajoongangdaily.com/korea/ruling-party-allies-file-motion-to-impeach-chief-justice-jo-heede/13013897",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "South Korea’s governing party files motion to impeach chief justice",
+     "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "south-korea-courts-standoff",
+   "threadTitle": "South Korea’s fight over its courts",
+   "threadSummary": "The clash between South Korea’s governing parties and the judiciary over the courts’ handling of the 2024 martial-law crisis."
+  },
+  {
+   "id": "senate-stopgap-vote-friday",
+   "section": "more",
+   "title": "The Senate votes today on the House stopgap to keep the US government open to March 19, after a broader deal collapsed",
+   "category": "Congress",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-10 / 2026-12-11",
+   "whatChanged": "Senate Majority Leader John Thune dropped his plan for a larger year-end package and set up a Friday vote on the House-passed bill, which President Trump endorsed.",
+   "body": "The stopgap extends most funding at current levels and gives full-year budgets to veterans’ programmes, military construction and Congress itself. A procedural vote on Thune’s bigger package failed 45 to 50 after Democrats insisted on limits on offensive strikes against Iran. Several Democrats must back the stopgap for it to pass before funding runs out at the end of Friday; Senator Tim Kaine said the White House accepted the narrower bill without his Iran language.",
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
+     "url": "https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NPR via KPBS",
+     "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+     "url": "https://www.kpbs.org/news/politics/2026/12/11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "USA Today via Yahoo News",
+     "title": "Senate closer to averting shutdown as frustrated Thune accepts House plan",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-closer-averting-shutdown-frustrated-193451509.html",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Fights between President Trump and Congress over government funding, war powers and spending."
+  },
+  {
+   "id": "thailand-anutin-survives-no-confidence",
+   "section": "more",
+   "title": "Thailand’s prime minister, Anutin Charnvirakul, survives a no-confidence vote over corruption allegations",
+   "category": "Politics",
+   "region": "Asia · Thailand",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11",
+   "whatChanged": "Anutin won 346 votes in the 499-member House of Representatives on Friday, ending the debate that opened this week.",
+   "body": "The opposition accused his government of corruption, patronage, abuse of power and manipulating the 2024 Senate election, charges Anutin dismissed. The result reflects his coalition’s large majority. Separate votes on 17 of his ministers were still under way when Reuters reported the result.",
+   "sources": [
+    {
+     "publisher": "South China Morning Post (Reuters)",
+     "title": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377678/thai-pm-anutin-wins-no-confidence-vote-parliament-over-corruption",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "thailand-politics",
+   "threadTitle": "Thailand’s politics",
+   "threadSummary": "Thailand's governing coalition under Prime Minister Anutin Charnvirakul and the challenges to it."
+  },
+  {
+   "id": "kogi-school-attack-students-abducted",
+   "section": "more",
+   "title": "Gunmen attack a school in Nigeria’s Kogi state, killing a teacher and abducting students",
+   "category": "Security",
+   "region": "Africa · Nigeria",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-08 / 2026-12-09",
+   "whatChanged": "Another mass abduction from a Nigerian school, this time at Ogga-Ogbom Grammar School in Kogi’s Yagba West area, during lessons on Tuesday.",
+   "body": "A teacher was killed, other staff were wounded and a student was reportedly shot, according to community leaders and the local federal lawmaker, Leke Abejide, who called the attack tragic and unacceptable. Police had not confirmed how many students were taken. The local council says it is working with security agencies to rescue them.",
+   "sources": [
+    {
+     "publisher": "Premium Times",
+     "title": "Bandits kill teacher, abduct students in Kogi school attack",
+     "url": "https://www.premiumtimesng.com/news/top-news/931273-bandits-kill-teacher-abduct-students-in-kogi-school-attack.html",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TimesLIVE (Reuters)",
+     "title": "‘Tragic and unacceptable’: Nigeria gunmen abduct more students and kill teacher",
+     "url": "https://www.timeslive.co.za/news/africa/2026-12-09-tragic-and-unacceptable-nigeria-gunmen-abduct-more-students-and-kill-teacher/",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "nigeria-insecurity",
+   "threadTitle": "Violence in Nigeria",
+   "threadSummary": "Kidnappings and attacks by armed groups across Nigeria, and the government's response."
+  },
+  {
+   "id": "venezuela-fifth-round-talks",
+   "section": "more",
+   "title": "A fifth round of US-backed talks begins in Venezuela, with no date for elections in sight",
+   "category": "Politics",
+   "region": "Latin America · Venezuela",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-10",
+   "whatChanged": "Government and opposition negotiators met again on Thursday, after Secretary of State Marco Rubio declined to back elections in 2027.",
+   "body": "National Assembly president Jorge Rodríguez leads the government side, and members of the opposition-led 2015 assembly, headed by Dinorah Figuera, the other; María Corina Machado and Edmundo González are not taking part. Rubio said he hopes for a new supreme court and electoral council by early 2027. The rights group Foro Penal counts 319 political prisoners, and annual inflation is about 300 percent.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Fifth round of US-backed talks begin in Venezuela, but no elections in sight",
+     "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "venezuela-transition",
+   "threadTitle": "Venezuela after Maduro",
+   "threadSummary": "Venezuela's political transition after Nicolás Maduro, and the US role in shaping it."
+  },
+  {
+   "id": "navi-pillay-nobel-peace-prize",
+   "section": "more",
+   "title": "South African jurist Navi Pillay receives the 2026 Nobel Peace Prize in Oslo",
+   "category": "Human rights",
+   "region": "Europe · Norway",
+   "regions": [
+    "europe",
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-10",
+   "whatChanged": "Pillay, 85, accepted the prize at Oslo City Hall on Thursday from the chair of the Norwegian Nobel Committee, Jørgen Watne Frydnes.",
+   "body": "The committee honoured her efforts to promote peace and international law. Pillay is a former UN High Commissioner for Human Rights and chaired a UN inquiry that concluded Israel had committed genocide in Gaza, a finding Israel rejects. Hundreds marched by torchlight in Oslo in her honour.",
+   "sources": [
+    {
+     "publisher": "Africanews",
+     "title": "South Africa’s Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+     "url": "https://www.africanews.com/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo/",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "nobel-prizes-2026",
+   "threadTitle": "The 2026 Nobel Prizes",
+   "threadSummary": "The 2026 Nobel Prizes and the people and work they honour."
+  },
+  {
+   "id": "google-gemini-agent-rival-models",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google’s AI agent for businesses goes global and can now hand tasks to Anthropic and OpenAI models",
+   "category": "AI agents",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-09",
+   "body": "Google is expanding its Gemini agent for businesses worldwide, and companies can now let it use Anthropic’s Claude models, with OpenAI’s models arriving in preview next week. The agent works across Gmail and other Workspace apps and connects to tools such as Slack, Salesforce and Microsoft 365, and it can choose a model automatically for each task. Google is also previewing ‘minis’, specialised helper agents that can be given their own work accounts. Businesses can pay as they go or pool usage allowances.",
+   "hook": "A notable shift in strategy: Google is betting that companies want one agent platform more than one company’s model, though its performance claims are its own.",
+   "whatChanged": "The agent, launched in October with Gemini and Claude models, is now available globally and will add OpenAI’s models; Google says that makes it the only big cloud provider offering all three leading closed model families in one platform.",
+   "whyMatters": "If businesses pick an agent platform first and models second, the competition among AI companies shifts toward who controls the workplace software where agents act.",
+   "uncertainty": "Many features are still in preview, and the accuracy and cost gains Google cites for its data tools are its own figures, not independent tests. Google has not named the countries or prices.",
+   "watchNext": "The OpenAI preview next week and the team features Google says will roll out in the coming weeks.",
+   "keyFacts": [
+    "Google announced the global expansion on December 9, 2026",
+    "Administrators can opt in to Anthropic’s Claude Opus 5.5 and Sonnet 5.5",
+    "OpenAI models arrive in preview the following week",
+    "Personal ‘minis’ entered preview the same day; team minis follow in the coming weeks"
+   ],
+   "report": [
+    {
+     "heading": "What Google announced",
+     "paragraphs": [
+      "In a post on December 9, Google chief executive Sundar Pichai said the Gemini agent, introduced for businesses in October, is now available globally on the web and mobile and is being built into Workspace, including the AI Inbox in Gmail. It can connect to outside services including Jira, Microsoft 365, Salesforce, ServiceNow and Slack, and query data warehouses in plain language. Pichai said enterprise customers came first because of their demands on security and governance, and that a personal agent for consumers is coming soon."
+     ]
+    },
+    {
+     "heading": "Rival models inside",
+     "paragraphs": [
+      "Administrators can opt in to Anthropic’s Claude Opus 5.5 and Sonnet 5.5 now, and OpenAI models will appear in preview next week. Google Cloud’s Aparna Ramani told Axios that the agent will pick the model it judges best for each task, which may not be one of Google’s. Pricing is either pay-as-you-go or subscriptions with a pooled amount of usage that companies can cap per person or team."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "Google says one preview data tool gives answers nearly four times more accurate while using up to 75 percent fewer tokens, but these are company figures. Axios raises open questions about how much autonomy businesses will grant AI coworkers and whether they create extra work for the people around them; Unite.AI describes the move as separating the agent from the model that runs each task."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-11/google-gemini-agent-rival-models.svg",
+    "alt": "A task card on a track reaches a switch that can send it to one of three differently shaped engines, showing one business agent routing work to models from different companies.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Google",
+     "title": "Bringing the Gemini agent to businesses everywhere",
+     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+     "publishedAt": "2026-12-09",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "Axios",
+     "title": "Exclusive: Google’s business AI agent can tap OpenAI, Anthropic models",
+     "url": "https://axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Unite.AI",
+     "title": "Google expands Gemini agent globally ahead of OpenAI model preview",
+     "url": "https://www.unite.ai/google-expands-gemini-agent-globally-ahead-of-openai-model-preview/",
+     "publishedAt": "2026-12-09",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-agents-at-work",
+   "threadTitle": "AI agents at work",
+   "threadSummary": "AI systems that carry out multi-step tasks for workers and businesses, and how companies deploy them."
+  },
+  {
+   "id": "teclistamab-earlier-myeloma-approval",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "The FDA approves the myeloma drug teclistamab for patients after just one earlier line of treatment",
+   "category": "Cancer treatment",
+   "region": "North America · United States",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-10",
+   "body": "The US Food and Drug Administration has approved Johnson & Johnson’s teclistamab, sold as Tecvayli, for adults with multiple myeloma that has returned or stopped responding after one earlier line of treatment, a month ahead of schedule. The drug, which directs the immune system’s T cells against cancer cells, was first approved in 2022 for patients further along in treatment. In a trial of 593 people, those on teclistamab had a 71 percent lower risk of their disease progressing than those on standard combinations.",
+   "hook": "A meaningful step for a common blood cancer: a proven late-stage drug moves earlier in treatment, though it carries serious side-effect risks.",
+   "whatChanged": "The approval, based on the randomised MajesTEC-9 trial, moves teclistamab from a last-resort option to one available after a single previous treatment.",
+   "whyMatters": "Multiple myeloma usually returns after treatment; a drug that sharply delays progression at first relapse could change how many patients are treated, and the trial also showed a survival benefit.",
+   "uncertainty": "Median survival has not yet been reached in either group, so the size of the long-term benefit is unknown. The drug carries a boxed warning for cytokine release syndrome and neurological toxicity and is available only through a restricted programme.",
+   "watchNext": "Longer follow-up from MajesTEC-9 and how quickly treatment guidelines adopt the earlier use.",
+   "keyFacts": [
+    "Approved on December 10, 2026, one month ahead of the FDA’s goal date",
+    "The MajesTEC-9 trial enrolled 593 patients",
+    "Median progression-free survival was not reached with teclistamab versus 8.2 months with standard treatment",
+    "The hazard ratio for progression was 0.29, and 0.60 for death",
+    "The label carries a boxed warning for cytokine release syndrome and neurotoxicity"
+   ],
+   "report": [
+    {
+     "heading": "The approval",
+     "paragraphs": [
+      "The FDA said on December 10 that teclistamab can now be used alone in adults whose multiple myeloma has relapsed or stopped responding after one prior line of therapy that included an immunomodulatory drug and an anti-CD38 antibody, or after two or more prior lines. The drug, made by Johnson & Johnson’s Janssen unit and first approved in 2022, is a bispecific antibody that binds both a protein on myeloma cells, BCMA, and the CD3 receptor on T cells, drawing the immune cells to the cancer."
+     ]
+    },
+    {
+     "heading": "The evidence",
+     "paragraphs": [
+      "The decision rests on MajesTEC-9, a randomised, open-label trial in 593 patients who had had one to three earlier lines of therapy. Half received teclistamab and half one of two standard regimens chosen by their doctors. Independent review found the median time before the disease progressed was 8.2 months on standard treatment and had not yet been reached on teclistamab, a hazard ratio of 0.29. The risk of death was also lower, with a hazard ratio of 0.60, though median survival has not been reached in either group."
+     ]
+    },
+    {
+     "heading": "The limits",
+     "paragraphs": [
+      "Teclistamab’s label carries a boxed warning for cytokine release syndrome, an inflammatory reaction that can be dangerous, and for neurological toxicity, and it can only be given through a risk-management programme. The FDA also lists warnings for liver damage, infections and low white blood cell counts. Because the trial was open-label and survival data are immature, longer follow-up will show how durable the advantage is."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-11/teclistamab-earlier-myeloma-approval.svg",
+    "alt": "A medicine vial standing beside a syringe, representing an injectable myeloma drug newly approved for use earlier in treatment.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "US Food and Drug Administration",
+     "title": "FDA approves teclistamab for relapsed or refractory multiple myeloma",
+     "url": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma",
+     "publishedAt": "2026-12-10",
+     "kind": "Primary (regulatory announcement)"
+    }
+   ],
+   "threadId": "blood-cancer-treatment",
+   "threadTitle": "Treating blood cancers",
+   "threadSummary": "New treatments for leukaemia, lymphoma and myeloma, from trials to approvals."
+  },
+  {
+   "id": "who-ebola-six-month-truce",
+   "section": "still",
+   "title": "The WHO asks the UN Security Council to demand a six-month truce in Congo so Ebola can be contained",
+   "category": "Health",
+   "region": "Africa · Democratic Republic of the Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-09",
+   "body": "WHO chief Tedros Adhanom Ghebreyesus told the UN Security Council on Wednesday that fighting in eastern Congo is making the Ebola outbreak impossible to control, and asked members to demand a truce of at least six months across all provinces. Congo has recorded more than 12,700 confirmed cases and over 6,300 deaths in eight provinces. The outbreak is caused by the Bundibugyo virus, for which there is no approved vaccine or treatment, and the WHO has verified 119 attacks on health workers and facilities since May.",
+   "whatChanged": "The WHO moved from warning about the violence to formally asking the Security Council for a long ceasefire, saying a 90-day pause would be nowhere near enough.",
+   "whyMatters": "This is one of the largest Ebola outbreaks recorded, and without access to the areas where it is spreading, responders cannot trace contacts, isolate patients or bury the dead safely.",
+   "uncertainty": "The UN envoy for Congo said diplomacy has not yet produced a halt in hostilities, and it is unclear whether the Council’s 15 members would agree to such a demand or whether armed groups would respect it.",
+   "watchNext": "The renewal of the UN peacekeeping mission’s mandate, which expires on December 20 and could include a truce demand.",
+   "keyFacts": [
+    "Tedros addressed the Security Council on December 9, 2026",
+    "He asked for a truce of at least six months in all provinces",
+    "More than 12,700 confirmed cases and over 6,300 deaths in eight provinces",
+    "119 attacks on health workers and facilities verified since May",
+    "The UN peacekeeping mission’s mandate ends on December 20"
+   ],
+   "report": [
+    {
+     "heading": "The request",
+     "paragraphs": [
+      "Speaking by video from Geneva on Wednesday, December 9, Tedros asked the Security Council for a resolution like its 2020 call for a 90-day humanitarian pause during the pandemic, but longer: at least six months, covering every party in every affected province. He said a 90-day pause would be nowhere near enough to stop this outbreak."
+     ]
+    },
+    {
+     "heading": "The outbreak",
+     "paragraphs": [
+      "According to the WHO figures cited by the Associated Press, Congo has confirmed more than 12,700 cases and over 6,300 deaths across eight provinces, and about 3,600 people have recovered. The Bundibugyo strain has no approved vaccine or drug, so control depends on finding and isolating cases, which fighting in the east repeatedly interrupts. The WHO has verified 119 attacks on health staff and facilities since it declared an international emergency in May."
+     ]
+    },
+    {
+     "heading": "The diplomacy",
+     "paragraphs": [
+      "James Swan, the UN envoy for Congo, told the Council that diplomatic efforts have not yet led to a cessation of hostilities. The mandate of MONUSCO, the UN mission, ends on December 20, and its renewal is the most likely vehicle for a truce demand if all 15 Council members can agree. Even then, a demand from New York would only help if the armed groups and the army fighting in the east actually let health teams move freely among the communities where the virus is spreading."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via The Atlanta Journal-Constitution",
+     "title": "UN health chief urges UN to demand a truce to tackle Ebola epidemic in Congo",
+     "url": "https://www.ajc.com/news/2026/12/un-health-chief-urges-un-to-demand-a-truce-to-tackle-ebola-epidemic-in-congo/",
+     "publishedAt": "2026-12-09",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak in Congo and neighbouring countries, and the international response."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Friday, December 11",
+   "text": "The Senate votes on the House stopgap before US government funding expires at the end of Friday; it needs the support of several Democrats."
+  },
+  {
+   "title": "G20 in Miami",
+   "text": "Leaders meet in Miami on December 14 and 15, with Russian representatives invited by President Trump and Ukraine left out."
+  },
+  {
+   "title": "Congo peacekeeping mandate",
+   "text": "The UN mission in Congo’s mandate expires on December 20, and its renewal could include the truce the WHO has asked for to fight Ebola."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Wall Street’s main indexes fell about 3 percent on rate and AI-financing worries, and the Senate votes today on a stopgap to avoid a shutdown at midnight.",
+   "briefs": [
+    {
+     "title": "House advances a farm bill",
+     "text": "The House voted on Thursday to move forward a bipartisan farm bill that delays new restrictions on food stamps for two years, with a final vote expected on Friday. It is unclear whether or when the Senate will take it up. Republican hardliners separately blocked a procedural vote on a college sports bill, stalling defence and surveillance legislation that was tied to it.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "NPR via KPBS",
+       "title": "With a potential shutdown looming, Senate will vote on government funding bill",
+       "url": "https://www.kpbs.org/news/politics/2026/12/11/with-a-potential-shutdown-looming-senate-will-vote-on-government-funding-bill",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "A fifth round of US-backed talks began in Venezuela without an election date, and Brazil’s electoral court certified Lula’s re-election.",
+   "briefs": [
+    {
+     "title": "Earthquake shakes Caracas",
+     "text": "A moderate earthquake on Thursday evening sent residents of Caracas and La Guaira into the streets. Venezuela’s seismology agency put it at magnitude 4.3 near Naiguatá, while the US Geological Survey measured 4.6. Acting President Delcy Rodríguez said there were no immediate reports of casualties or major damage.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "Africanews (Euronews)",
+       "title": "Fresh earthquake sends residents into the streets of Venezuela’s capital",
+       "url": "https://www.africanews.com/2026/12/11/fresh-earthquake-sends-residents-into-the-streets-of-venezuelas-capital/",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Lula’s re-election certified",
+     "text": "Brazil’s Superior Electoral Court formally certified the re-election of President Luiz Inácio Lula da Silva and Vice-President Geraldo Alckmin on Thursday, clearing the way for their inauguration in January. Lula won the October 25 runoff with 51.79 percent against 48.21 percent for Flávio Bolsonaro.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "Africanews",
+       "title": "Brazil: Lula’s re-election formally certified ahead of January inauguration",
+       "url": "https://www.africanews.com/2026/12/11/brazil-lulas-re-election-formally-certified-ahead-of-january-inauguration/",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Putin said Russia would take all of the Donbas as strikes killed six in Ukraine, and Navi Pillay received the Nobel Peace Prize in Oslo.",
+   "briefs": [
+    {
+     "title": "AfD governor joins Germany’s state leaders",
+     "text": "Ulrich Siegmund, the newly elected far-right AfD premier of Saxony-Anhalt, attended a meeting of Germany’s state governors on Wednesday. It was the first time the party has been represented at such a meeting.",
+     "eventDate": "2026-12-09",
+     "sources": [
+      {
+       "publisher": "Morning Star",
+       "title": "World in brief: December 10, 2026",
+       "url": "https://morningstaronline.co.uk/article/world-brief-77",
+       "publishedAt": "2026-12-10",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "The WHO asked for a six-month truce in Congo to fight Ebola, and gunmen killed a teacher and abducted students at a school in Nigeria’s Kogi state.",
+   "briefs": [
+    {
+     "title": "Angola’s ruling party picks its candidate",
+     "text": "Angola’s governing MPLA chose Interior Minister Manuel Homem, 47, as its candidate for the presidential election due in August 2027. President João Lourenço, who cannot seek a third term, was re-elected party leader at a congress this week. The MPLA won 51 percent in 2022, its weakest result, against 44 percent for UNITA.",
+     "eventDate": "2026-12-10 / 2026-12-11",
+     "sources": [
+      {
+       "publisher": "Africanews",
+       "title": "Angola’s ruling MPLA picks Manuel Homem for 2027 presidential race",
+       "url": "https://www.africanews.com/2026/12/11/angolas-ruling-mpla-picks-manuel-homem-for-2027-presidential-race/",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Displacement in northern Mozambique",
+     "text": "A UN humanitarian agency says militant attacks in northern Mozambique have forced more than 54,000 people from their homes since late November, more than half of them children.",
+     "eventDate": "2026-12-09",
+     "sources": [
+      {
+       "publisher": "Morning Star",
+       "title": "World in brief: December 10, 2026",
+       "url": "https://morningstaronline.co.uk/article/world-brief-77",
+       "publishedAt": "2026-12-10",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Gadi Eisenkot was sworn in as Israel’s prime minister, and Iran announced a two-year Hormuz ban on ships that call at Israeli ports.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "South Korea’s parliament impeached the chief justice, and Thailand’s prime minister survived a no-confidence vote.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "A New Zealand court found the government’s emissions plan unlawful.",
+   "briefs": [
+    {
+     "title": "New Zealand’s emissions plan ruled unlawful",
+     "text": "New Zealand’s High Court has ruled the government’s emissions reduction plan unlawful, RNZ reported, finding a substantial chance it will not keep net emissions within the budget of 305 million tonnes to 2030. The judge also found an earlier plan had been changed without proper consultation.",
+     "eventDate": "2026-12-09",
+     "sources": [
+      {
+       "publisher": "The Democracy Project",
+       "title": "News Briefing: 10 December 2026",
+       "url": "https://www.democracyproject.org.nz/p/news-briefing-10-december-2026",
+       "publishedAt": "2026-12-09",
+       "kind": "News roundup (summarising RNZ reporting)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

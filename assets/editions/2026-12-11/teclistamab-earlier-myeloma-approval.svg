@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A medicine vial standing beside a syringe, representing an injectable myeloma drug approved for use earlier in treatment">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="90" cy="70" r="2"/><circle cx="710" cy="60" r="2"/><circle cx="650" cy="420" r="1.5"/><circle cx="150" cy="420" r="1.5"/></g>
+<rect x="250" y="120" width="70" height="34" rx="6" fill="#b87333"/>
+<rect x="262" y="150" width="46" height="26" fill="#5d7387"/>
+<rect x="220" y="174" width="130" height="236" rx="22" fill="#122230" stroke="#a9c7de" stroke-width="5"/>
+<rect x="232" y="290" width="106" height="108" rx="14" fill="#a9c7de" opacity="0.55"/>
+<rect x="238" y="214" width="94" height="44" rx="6" fill="#1b2a36" stroke="#5d7387" stroke-width="3"/>
+<g transform="rotate(-30 540 280)">
+<rect x="430" y="255" width="210" height="50" rx="8" fill="#122230" stroke="#e8eef4" stroke-width="5"/>
+<rect x="440" y="263" width="120" height="34" rx="4" fill="#a9c7de" opacity="0.55"/>
+<g stroke="#5d7387" stroke-width="3"><path d="M470 255 V272 M500 255 V272 M530 255 V272 M560 255 V272 M590 255 V272"/></g>
+<rect x="640" y="268" width="60" height="24" fill="#5d7387"/>
+<rect x="700" y="250" width="16" height="60" rx="4" fill="#b87333"/>
+<path d="M430 280 H360" stroke="#e8eef4" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>

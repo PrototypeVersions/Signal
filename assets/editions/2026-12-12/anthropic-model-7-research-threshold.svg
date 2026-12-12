@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A semicircular gauge whose needle has just moved past a copper threshold mark, representing an internal AI model crossing a research automation threshold">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="80" cy="60" r="2"/><circle cx="720" cy="80" r="2"/><circle cx="690" cy="440" r="1.5"/><circle cx="120" cy="430" r="1.5"/></g>
+<path d="M170 360 A230 230 0 0 1 630 360" fill="none" stroke="#1b2a36" stroke-width="44" stroke-linecap="round"/>
+<path d="M170 360 A230 230 0 0 1 400 130" fill="none" stroke="#5d7387" stroke-width="44" stroke-linecap="round" opacity="0.8"/>
+<path d="M400 130 A230 230 0 0 1 515 161" fill="none" stroke="#a9c7de" stroke-width="44" opacity="0.55"/>
+<g stroke="#5d7387" stroke-width="4" stroke-linecap="round">
+<path d="M196 248 L222 262"/><path d="M262 166 L280 188"/><path d="M400 102 L400 128"/><path d="M604 248 L578 262"/>
+</g>
+<path d="M530 136 L506 182" stroke="#b87333" stroke-width="10" stroke-linecap="round"/>
+<circle cx="533" cy="128" r="9" fill="#b87333"/>
+<path d="M400 360 L540 205" stroke="#e8eef4" stroke-width="9" stroke-linecap="round"/>
+<circle cx="400" cy="360" r="26" fill="#122230" stroke="#e8eef4" stroke-width="6"/>
+<circle cx="400" cy="360" r="8" fill="#b87333"/>
+<rect x="290" y="400" width="220" height="14" rx="7" fill="#1b2a36"/>
+</svg>

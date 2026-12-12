@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A single round tablet beside a blister pack, representing a once-daily pill approved for type 2 diabetes">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="100" cy="70" r="2"/><circle cx="710" cy="90" r="2"/><circle cx="680" cy="430" r="1.5"/><circle cx="110" cy="420" r="1.5"/></g>
+<g transform="rotate(-8 330 250)">
+<rect x="170" y="110" width="320" height="280" rx="22" fill="#122230" stroke="#a9c7de" stroke-width="5"/>
+<g fill="#1b2a36" stroke="#5d7387" stroke-width="4">
+<circle cx="250" cy="185" r="38"/><circle cx="410" cy="185" r="38"/>
+<circle cx="250" cy="315" r="38"/>
+</g>
+<circle cx="410" cy="315" r="38" fill="none" stroke="#5d7387" stroke-width="4" stroke-dasharray="10 8"/>
+<g fill="#a9c7de" opacity="0.6"><circle cx="250" cy="185" r="24"/><circle cx="410" cy="185" r="24"/><circle cx="250" cy="315" r="24"/></g>
+</g>
+<circle cx="600" cy="330" r="56" fill="#e8eef4"/>
+<circle cx="600" cy="330" r="56" fill="none" stroke="#b87333" stroke-width="6"/>
+<path d="M556 330 H644" stroke="#b87333" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="600" cy="400" rx="60" ry="8" fill="#1b2a36"/>
+</svg>

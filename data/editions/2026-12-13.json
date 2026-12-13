@@ -1,0 +1,1024 @@
+{
+ "date": "2026-12-13",
+ "number": 54,
+ "cutoff": "2026-12-13T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "Explosions at a Serbian explosives plant killed 11 people and injured more than 1,700. Yemen’s Houthis claimed strikes on Saudi oil and Riyadh, Belgium’s government fell over its budget, Trump pressed Zelensky to negotiate in Moscow, and a gunman killed a guard at a Milwaukee mosque.",
+ "leadStoryId": "serbia-baric-explosives-plant-blast",
+ "stories": [
+  {
+   "id": "serbia-baric-explosives-plant-blast",
+   "section": "world",
+   "title": "Explosions destroy a state explosives plant near Belgrade, killing 11 people and injuring more than 1,700",
+   "category": "Industrial disaster",
+   "region": "Europe · Serbia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-12",
+   "body": "A chain of explosions tore through the Prva Iskra plant in Barič, about 20 kilometres southwest of Belgrade, from around 3:30 on Saturday morning. At least 11 people were killed, among them a firefighter, and more than 1,700 sought medical help, including 41 children. The town of about 6,000 people was evacuated for fear of further blasts, and tap water was declared unsafe to drink. The plant makes military high explosives. Officials say the cause is unknown and have not ruled out sabotage. Serbia began three days of mourning on Sunday.",
+   "whatChanged": "A night-time blast at one of the few factories that supplies Serbia’s whole defence industry became one of the country’s worst industrial disasters, and the government opened an organised-crime investigation that includes the possibility of sabotage.",
+   "whyMatters": "The plant produces the raw explosives that other Serbian arms factories depend on, at a time when Serbian ammunition reaching Ukraine has drawn Russian criticism, so the cause and the investigation carry political as well as human weight.",
+   "uncertainty": "Officials have given no cause. The sabotage remark came from the outgoing defence minister without evidence, and Serbia’s acting president urged people not to speculate. Injury figures were preliminary and varied between reports.",
+   "watchNext": "Findings from the organised-crime prosecutor’s investigation, whether the death toll rises, and when residents can return to Barič and use their water again.",
+   "keyFacts": [
+    "First blast around 3:30 to 3:40 a.m. local time on Saturday, December 12",
+    "At least 11 killed, including a firefighter; more than 1,700 sought treatment",
+    "41 children among the injured; 14 Chinese nationals in hospital",
+    "Seismologists recorded a tremor equivalent to magnitude 2.8",
+    "Three days of national mourning from Sunday, December 13"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The first and largest explosion struck the Prva Iskra complex on the bank of the Sava River in the early hours of Saturday, followed by a series of smaller ones; seismologists recorded more than ten detonations within about 15 minutes. Drone footage verified by Reuters showed a vast burned-out site, and the factory appeared to have been flattened. Residents described windows blown in across the town, and the head of the Interior Ministry’s emergency sector, Luka Čaušić, said a very large number of homes were damaged.",
+      "Čaušić told a parliamentary committee that at least 11 people had died and more than 1,700 had needed medical help. Firefighters, he said, kept the blaze away from a part of the plant holding far more explosives. Authorities said the air was safe to breathe but that tap water could be used only for non-drinking purposes."
+     ]
+    },
+    {
+     "heading": "Cause and investigation",
+     "paragraphs": [
+      "Factory director Stanoje Biočanin said the first blast appeared to start in a unit where large quantities of explosives were being dried, setting off a chain reaction; emergency officials said that drying process is automated and should be safe. Outgoing defence minister Bratislav Gasić said a small number of staff were on site and that every possibility, sabotage included, would be examined. The organised-crime prosecutor’s office is investigating with the police and the army. Acting President Aleksandar Cupić asked the public not to speculate.",
+      "Hours later, a fire broke out at the Zastava TERVO military vehicle plant in Kragujevac. It was in an unused part of the site and no one was hurt; officials have not linked the two events."
+     ]
+    },
+    {
+     "heading": "Why the plant matters",
+     "paragraphs": [
+      "Founded in 1938, Prva Iskra makes military high explosives such as TNT, RDX and HMX, and analysts describe it as the base of Serbia’s defence industry because other factories rely on its output. A 2006 explosion there killed three workers. Serbia formally suspended ammunition exports in June 2025, but exports are believed to have resumed, and Moscow has criticised Serbian shells reaching Ukraine. Russian officials expressed solidarity and denied any involvement, and European Commission President Ursula von der Leyen offered the EU’s support."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Barič, near Belgrade",
+    "bounds": [
+     18.5,
+     42,
+     23.2,
+     46.3
+    ],
+    "countries": [
+     "688"
+    ],
+    "alt": "Map of Serbia highlighted, with markers at Barič, where the explosives plant blew up, at Belgrade about 20 kilometres to the northeast, and at Kragujevac, where a separate fire hit a vehicle plant. Highlighting shows the country for context, not the area affected.",
+    "caption": "Serbia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Barič explosives plant",
+     "mapLabel": "Barič",
+     "lon": 20.26,
+     "lat": 44.65
+    },
+    {
+     "label": "Belgrade",
+     "lon": 20.46,
+     "lat": 44.82
+    },
+    {
+     "label": "Kragujevac",
+     "lon": 20.91,
+     "lat": 44.01
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+     "url": "https://www.yahoo.com/news/world/articles/powerful-explosions-rip-industrial-area-053838507.html",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "At least 11 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "What we know about the deadly Serbian factory blast and why it matters",
+     "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+     "publishedAt": "2026-12-13",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "serbia-baric-explosion",
+   "threadTitle": "The Barič explosives plant disaster",
+   "threadSummary": "The December 2026 explosions at Serbia’s Prva Iskra explosives plant in Barič and the investigation into their cause."
+  },
+  {
+   "id": "houthis-claim-strikes-saudi-pipeline-riyadh",
+   "section": "world",
+   "title": "Yemen’s Houthis claim strikes on a Saudi oil pipeline, Jeddah port and Riyadh’s financial district, a day after telling people to leave",
+   "category": "War and security",
+   "region": "Middle East · Saudi Arabia and Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "The Houthi movement said late on Saturday that it had carried out five attacks deep inside Saudi Arabia: on a pumping station of the East-West oil pipeline, a gas plant supplying Riyadh, the capital’s King Abdullah Financial District, Jeddah port and a border guard base on Ramin Island in the Red Sea. Spokesman Yahya Saree said the strikes answered Saudi raids on Houthi-held Yemen. None of the claims has been independently verified, and Saudi Arabia had not responded publicly by Sunday morning.",
+   "whatChanged": "Friday’s warnings to clear Jeddah port and Riyadh’s financial towers were followed within a day by claimed strikes on those targets and on Saudi energy facilities, widening the Houthis’ campaign from threats to stated attacks on the kingdom’s economic core.",
+   "whyMatters": "The East-West pipeline lets Saudi Arabia ship oil from the Red Sea instead of through the Gulf, so attacks on it, with Hormuz already disrupted by the Iran war, threaten one of the region’s last reliable export routes.",
+   "uncertainty": "Every claim comes from the Houthis; there is no independent confirmation of damage, casualties or the weapons used, and accounts differ on whether the attacks came late Saturday or early Sunday.",
+   "watchNext": "Any Saudi statement on damage or interceptions, whether oil flows through the East-West pipeline are affected, and the scale of Saudi strikes in response.",
+   "keyFacts": [
+    "Five operations claimed by Houthi spokesman Yahya Saree on December 12 and 13",
+    "Targets named: pipeline pumping station No. 9, a Riyadh gas plant, the financial district, Jeddah port and Ramin Island",
+    "Houthis said Saudi jets carried out 108 air strikes in 24 hours before the warnings",
+    "A Houthi strike on Riyadh’s Kingdom Centre on December 9 injured 13 people, Saudi authorities said"
+   ],
+   "report": [
+    {
+     "heading": "What the Houthis claimed",
+     "paragraphs": [
+      "In a televised statement on the group’s Al-Masirah channel, Yahya Saree listed five operations: a direct hit on pumping station No. 9 of the East-West pipeline that he said started fires, a strike on a gas facility run by GASCO that supplies Riyadh, an attack on the King Abdullah Financial District, a strike on Jeddah port that he said caused material damage, and an attack on border guard headquarters and accommodation on Ramin Island, where he claimed Saudi personnel were killed and wounded. He gave no times and named no weapons, and said operations deep inside Saudi Arabia would continue.",
+      "Xinhua and Anadolu both said the claims could not be verified, and Riyadh had issued no official statement by Sunday morning."
+     ]
+    },
+    {
+     "heading": "The warnings before",
+     "paragraphs": [
+      "On Friday, Saree declared Jeddah port a legitimate target in response to Saudi strikes on Yemen’s Hodeidah port, and told people in and near the financial district’s towers to leave, citing a Saudi strike on a prison in Saada that he said killed and wounded dozens. The Saudi-led coalition said its air defences destroyed two ballistic missiles aimed at Riyadh and two drones shortly after midnight, according to Arab News, and Riyadh’s civil defence issued an emergency alert before declaring the danger over."
+     ]
+    },
+    {
+     "heading": "The wider stakes",
+     "paragraphs": [
+      "Saudi Crown Prince Mohammed bin Salman has stayed home from this week’s G20 summit in Miami; a Saudi statement said he would personally oversee efforts to protect the kingdom, and the foreign minister leads the delegation instead. The escalation comes as fighting between the Houthis and Saudi-backed Yemeni government forces intensifies and Saudi air strikes on Houthi-held areas increase."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Claimed Houthi targets in Saudi Arabia",
+    "bounds": [
+     34,
+     12,
+     56,
+     31
+    ],
+    "countries": [
+     "682",
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 38.2,
+      "lat": 19.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map highlighting Saudi Arabia and Yemen, with markers at Riyadh and Jeddah, two of the places the Houthis say they attacked, and at Sanaa in Houthi-held Yemen. The claims have not been verified.",
+    "caption": "Saudi Arabia and Yemen · approximate reporting locations; claims unverified"
+   },
+   "locations": [
+    {
+     "label": "Riyadh",
+     "lon": 46.72,
+     "lat": 24.71
+    },
+    {
+     "label": "Jeddah",
+     "lon": 39.17,
+     "lat": 21.49
+    },
+    {
+     "label": "Sanaa",
+     "lon": 44.21,
+     "lat": 15.35
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Xinhua",
+     "title": "Yemen's Houthis claim attacks on Saudi energy facilities, port and military site",
+     "url": "https://english.news.cn/20261213/1bf844c315624d46a4235229bb8f4489/c.html",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Anadolu Agency via A News",
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/13/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Houthis Tell Riyadh Financial District, Jeddah Port to Evacuate",
+     "url": "https://thedefensepost.com/2026/12/12/houthis-tell-riyadh-financial-district-jeddah-port-to-evacuate/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "MLQ.ai (from AFP, AP and others)",
+     "title": "Xi and Macron due in Miami as G20 opens without Saudi crown prince",
+     "url": "https://mlq.ai/news/xi-and-macron-due-in-miami-as-g20-opens-without-saudi-crown-prince/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "The war between Yemen’s Houthi movement and the Saudi-backed government, and its spread across the region."
+  },
+  {
+   "id": "trump-zelensky-call-moscow-pressure",
+   "section": "world",
+   "title": "Trump presses Zelensky in a tense call to go to Moscow and make a deal, as the largest prisoner swap of the war is set for this week",
+   "category": "War and diplomacy",
+   "region": "Europe · Ukraine and Russia",
+   "regions": [
+    "europe",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11 / 2026-12-12",
+   "body": "In a call of about 50 minutes on Friday, President Trump accused Volodymyr Zelensky of standing in the way of peace and urged him to travel to Moscow to settle quickly with Vladimir Putin, the Financial Times reported. The Guardian said Trump raised his voice several times. On Saturday Zelensky said Ukraine would back the holiday ceasefires and again invited Trump to visit. The Kremlin says 1,702 prisoners from each side will go home on December 15 and 16, and Belarus says the exchanges will take place on its territory.",
+   "whatChanged": "A day after the ceasefires and prisoner swap were announced, reports of the call showed Washington leaning on Kyiv rather than Moscow, and the exchange gained dates and a location.",
+   "whyMatters": "With Ukraine left out of this week’s G20 and Trump openly saying Kyiv must make a deal, the pressure on Zelensky to accept terms shaped in talks with Russia is rising.",
+   "uncertainty": "The account of the call rests on the Financial Times and the Guardian; Reuters could not verify it, and neither government has described it in detail. Moscow has broken earlier announced truces.",
+   "watchNext": "Whether the prisoner exchange happens on December 15 and 16, whether a Christmas pause from December 24 is agreed, and what Putin says when he joins the G20 by video.",
+   "keyFacts": [
+    "Trump and Zelensky spoke for more than 50 minutes on Friday, December 11",
+    "Exchange: 1,702 prisoners from each side, due home December 15 and 16, the Kremlin says",
+    "Announced pauses: December 31 to January 2 and January 6 to 8",
+    "Zaporizhzhia bus strikes on December 11: 27 dead, including a child, and 50 wounded",
+    "The US freed Russian state TV correspondent Mikhail Akinchenko pending deportation"
+   ],
+   "report": [
+    {
+     "heading": "The call",
+     "paragraphs": [
+      "The Financial Times reported on Saturday that Trump questioned whether Kyiv was committed to peace, accused Zelensky of obstructing an agreement and told him to go to Moscow for direct talks; Reuters said it could not immediately verify the account. According to the Guardian, Trump also told Zelensky that the G20 summit he hosts this week is about the economy and AI rather than the war. Speaking in Florida, Trump said Russia was a very big country and Ukraine was not, and that Kyiv had to make a deal. Zelensky, who was not invited to the summit, told Sky News he was sure Ukraine and the United States remained strategic partners."
+     ]
+    },
+    {
+     "heading": "Kyiv’s response",
+     "paragraphs": [
+      "On Saturday Zelensky said he had renewed his invitation for Trump to come to Ukraine to hear for himself what Ukrainians think. He confirmed Ukraine would support the pauses from December 31 to January 2 and from January 6 to 8, said a December 24 to 26 pause was still under discussion, and called the exchange the biggest of the war. He has urged that a Christmas truce become the start of a real peace agreement."
+     ]
+    },
+    {
+     "heading": "The exchange and the toll",
+     "paragraphs": [
+      "Kremlin aide Yuri Ushakov said the prisoners would return home on December 15 and 16, and Belarus’s security chief, Ivan Tertel, told state media the exchanges would take place on Belarusian territory. The United States released Mikhail Akinchenko, a Russian Channel One correspondent, pending deportation. Meanwhile the death toll from Friday’s Russian strikes on a bus and a minibus in Zaporizhzhia rose to 27, with 50 wounded. Russia broke both an Easter ceasefire in April and an energy ceasefire in October, the Kyiv Independent noted."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kyiv, Moscow and Zaporizhzhia",
+    "bounds": [
+     22,
+     43.5,
+     42,
+     57.5
+    ],
+    "countries": [
+     "804",
+     "643"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 33.5,
+      "lat": 43.9,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map highlighting Ukraine and western Russia, with markers at Kyiv, at Moscow, where Trump urged Zelensky to go for talks, and at Zaporizhzhia, where Russian strikes on buses killed 27. Highlighting is context, not front lines.",
+    "caption": "Ukraine and Russia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Moscow",
+     "lon": 37.62,
+     "lat": 55.75
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via The Jerusalem Post",
+     "title": "Trump accuses Zelenskiy of obstructing peace, urges Moscow trip in tense call",
+     "url": "https://www.jpost.com/international/article-917950",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP via The Korea Times",
+     "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+     "url": "https://www.koreatimes.co.kr/world/20261213/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Trump, Zelensky announce 'largest' prisoner exchange of Russia's war",
+     "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Guardian via Finwire",
+     "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+     "url": "https://finwire.io/news/world-news/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the attacks on Ukrainian cities and infrastructure, and efforts to negotiate an end to the fighting."
+  },
+  {
+   "id": "belgium-de-wever-government-resigns",
+   "section": "world",
+   "title": "Belgium’s government collapses as Prime Minister Bart De Wever resigns over a failed budget deal",
+   "category": "Politics",
+   "region": "Europe · Belgium",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-12",
+   "body": "Bart De Wever offered his government’s resignation to King Philippe on Saturday after his five-party coalition failed to agree next year’s budget, and the king accepted it, asking ministers to stay on in a caretaker role. The parties had been stuck on how to find about 10 billion euros of savings by 2029, a figure De Wever says has grown to 13 billion. It is not yet clear whether Belgium faces new elections. De Wever said the political will for a compromise had been lacking.",
+   "whatChanged": "Months of deadlock over cuts ended in the fall of the government, leaving one of the eurozone’s most indebted countries run by caretakers with no budget for next year.",
+   "whyMatters": "Belgium’s debt is forecast to pass 110 percent of economic output and its borrowing costs have risen, so a long period without a government could make the deficit harder to tackle while it also tries to spend more on defence.",
+   "uncertainty": "Reports differ on whether De Wever first offered to resign last month, and on the size of the gap. Whether the king seeks a new coalition or the country goes to elections is open.",
+   "watchNext": "Consultations at the palace on what comes next, whether parties back early elections, and how bond markets react when trading resumes on Monday.",
+   "keyFacts": [
+    "Resignation accepted by King Philippe on Saturday, December 12",
+    "Savings target: 10 billion euros by 2029, now 13 billion by De Wever’s estimate",
+    "Commission forecast: debt at 113.4 percent of output next year",
+    "Belgian 10-year bond yield 4 percent on Friday, up from about 3.5 percent six months earlier",
+    "Record for forming a Belgian government: 541 days in 2010 and 2011"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "After an audience of about two hours, the Royal Palace said the prime minister had offered his resignation following the failure of budget negotiations, that the king had accepted it, and that the government would handle current affairs. De Wever, the Flemish nationalist leader of the New Flemish Alliance, took office in February 2025 promising to bring down the debt and had set an end-of-year deadline for a deal. Writing on X, he said he had genuinely believed a balanced compromise was achievable, called the crisis serious and said it came at the worst possible moment."
+     ]
+    },
+    {
+     "heading": "The dispute",
+     "paragraphs": [
+      "The sticking point was how to cut roughly 10 billion euros from the deficit by 2029, with the first steps due in next year’s budget. De Wever told parliament that higher interest rates and inflation had pushed the figure to 13 billion. Reuters reported that the Flemish socialist party Vooruit, which wants higher taxes on wealth to protect welfare spending, was the biggest obstacle to a deal. The government has also faced student protests and repeated union days of action."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "It is unclear whether a new coalition can be formed or whether elections will be needed; De Wever’s own government took seven months to put together. An anonymous Belgian official told Reuters that talks on the EU’s long-term budget would not be affected, since a caretaker government keeps existing positions. The European Commission forecasts debt of 113.4 percent of output next year, behind only Greece, Italy and France in the eurozone."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Belgium",
+    "bounds": [
+     1.5,
+     48.8,
+     7.2,
+     52.2
+    ],
+    "countries": [
+     "056"
+    ],
+    "alt": "Map of Belgium highlighted, with a marker at Brussels, where the prime minister resigned to the king.",
+    "caption": "Belgium · Brussels marked"
+   },
+   "locations": [
+    {
+     "label": "Brussels",
+     "lon": 4.35,
+     "lat": 50.85
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (Australia), from AP",
+     "title": "Belgian prime minister Bart De Wever resigns after failing to break budget deadlock",
+     "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News, from AP",
+     "title": "Belgium's prime minister resigns after failing to break budget deadlock",
+     "url": "https://abcnews.com/Business/wireStory/belgiums-prime-minister-resigns-after-failing-break-budget-138870266",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Belgian prime minister resigns, government collapses amid budget deadlock",
+     "url": "https://www.yahoo.com/news/politics/articles/belgian-prime-minister-resigns-government-193128813.html",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "belgium-budget-crisis",
+   "threadTitle": "Belgium’s budget crisis",
+   "threadSummary": "The struggle within Bart De Wever’s five-party coalition to agree spending cuts and taxes to curb one of the eurozone’s largest deficits."
+  },
+  {
+   "id": "milwaukee-islamic-center-attack",
+   "section": "world",
+   "title": "A gunman wearing a swastika kills a volunteer guard at a Milwaukee Islamic centre in what police call a targeted attack on Muslims",
+   "category": "Political violence",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-11 / 2026-12-12",
+   "body": "Shortly after 1 p.m. on Friday, a 19-year-old in body armour opened fire outside the Islamic Dawah Center in Milwaukee as people arrived for prayers, killing David Alston, a 21-year-old volunteer security guard, and wounding another person. An armed man connected to the mosque shot the attacker, who died in hospital. Police named him on Saturday as Kaiden Fitterer of Edgerton, Wisconsin. His armour bore a swastika, he livestreamed the attack, and writing attributed to him cited neo-Nazi figures. The FBI is investigating.",
+   "whatChanged": "By Saturday police had identified the attacker and the victim, described the shooting as a targeted attack on the Muslim community, and reported evidence that it was planned for months.",
+   "whyMatters": "It is the latest in a series of deadly attacks on American places of worship this year, and Muslim groups say incidents at mosques have roughly doubled since 2025.",
+   "uncertainty": "The wounded victim has not been named and their condition is not public. Prosecutors have not said what charges or hate-crime findings might follow, since the attacker is dead.",
+   "watchNext": "What the FBI finds about the attacker’s contacts and online activity, how streaming platforms handled the livestream, and whether security is stepped up at mosques nationwide.",
+   "keyFacts": [
+    "Shooting began about 1:15 p.m. local time on Friday, December 11",
+    "Victim: David Alston, 21, who drove about 90 miles from the Chicago area each weekend to volunteer",
+    "Attacker: Kaiden Fitterer, 19, of Edgerton, Wisconsin, killed by an armed bystander",
+    "Police recovered rifles, magazines and body armour bearing a swastika"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Milwaukee police chief Jeffrey Norman said the attacker parked beside the centre, got out and began shooting, then walked into the car park while still firing, hitting two people. Alston was killed in front of the mosque. Norman said an armed man who saw the shooting, and who has ties to the mosque, shot the attacker and prevented many more casualties, calling his actions heroic. A prayer service had been due to start at 1 p.m."
+     ]
+    },
+    {
+     "heading": "The attacker",
+     "paragraphs": [
+      "Four current and former law enforcement officials named the gunman as Kaiden Fitterer, and police confirmed his identity on Saturday. He posted a link to a livestream, and the streaming platform Kick said his account was new, had very few followers and that the video had been removed. A document attributed to him and obtained by AP describes grievances about demographic change and says he spent months planning, quit his job and stockpiled weapons; CBS reported that his writing cited neo-Nazi ideologues."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Norman said the city stood with the Muslim community. Mayor Cavalier Johnson called the shooting senseless, Governor Tony Evers condemned violence and hatred in all forms, and a White House official said President Trump had been briefed. Nihad Awad of the Council on American-Islamic Relations called for the killing to be investigated as a possible hate crime; the group says it recorded 70 incidents at Islamic places of worship this year, up from 33 in 2025. New York police increased patrols at mosques while saying there was no known link to the city. AP noted a May attack on a San Diego mosque that killed three men and a March attack on a synagogue in West Bloomfield, Michigan."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Milwaukee, Wisconsin",
+    "bounds": [
+     -93,
+     40.5,
+     -84,
+     46.5
+    ],
+    "countries": [
+     "840"
+    ],
+    "labels": [
+     {
+      "label": "Lake Michigan",
+      "lon": -86.9,
+      "lat": 44.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the upper Midwest of the United States with markers at Milwaukee, where the Islamic Dawah Center was attacked, and at Edgerton, Wisconsin, the attacker’s home town.",
+    "caption": "Wisconsin · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Islamic Dawah Center, Milwaukee",
+     "mapLabel": "Milwaukee",
+     "lon": -87.91,
+     "lat": 43.04
+    },
+    {
+     "label": "Edgerton",
+     "lon": -89.07,
+     "lat": 42.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Deadly shooting at Milwaukee Islamic center was 'targeted attack on Muslim community,' police say; suspect dead",
+     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Yahoo News, with AP",
+     "title": "Milwaukee Islamic center shooting: Victim David Alston, 21, was a volunteer guard; gunman identified",
+     "url": "https://www.yahoo.com/news/us/article/milwaukee-islamic-center-shooting-david-alston-kaiden-fitterer-gunman-identified-152026428.html",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
+     "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-places-of-worship-attacks",
+   "threadTitle": "Attacks on US places of worship",
+   "threadSummary": "Deadly attacks on mosques, synagogues and churches in the United States, and the investigations and security response that follow."
+  },
+  {
+   "id": "hormuz-tankers-hit-mine-claims",
+   "section": "more",
+   "title": "Three tankers are hit by unidentified projectiles near Oman’s Khasab, as Iran says several more struck its mines",
+   "category": "Shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11 / 2026-12-13",
+   "whatChanged": "Attacks on outbound tankers continued into the weekend, with Britain’s maritime agency confirming three hits and Iran’s Revolutionary Guards claiming new mine strikes on ships it says used unauthorised routes.",
+   "body": "The UK Maritime Trade Operations centre said a tanker was hit on its port side about 15 nautical miles northeast of Khasab on Friday afternoon, and that two more were struck on Saturday morning, one in the engine room; no crew were reported hurt. Separately, Iran’s Revolutionary Guards said a supertanker carrying more than two million barrels caught fire after hitting a mine on Friday night and that three tankers struck mines from Saturday night. Iran named no ships, and the mine claims have not been confirmed by any other authority.",
+   "sources": [
+    {
+     "publisher": "Arab Times",
+     "title": "Tanker Struck by Unknown Projectile Near Oman's Khasab",
+     "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-omans-khasab-113427/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Israel National News",
+     "title": "Two tankers hit by projectiles in Strait of Hormuz, UKMTO reports",
+     "url": "https://www.israelnationalnews.com/news/436768",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Tasnim News Agency",
+     "title": "Supertanker Hits Sea Mine South of Strait of Hormuz",
+     "url": "https://tasnimnews.ir/en/news/2026/12/12/3770838/supertanker-hits-sea-mine-south-of-strait-of-hormuz",
+     "publishedAt": "2026-12-12",
+     "kind": "State-affiliated media"
+    },
+    {
+     "publisher": "Reuters via HUM News",
+     "title": "Iran says three oil tankers hit naval mines in Strait of Hormuz",
+     "url": "https://www.humenglish.com/news/1000447/iran-says-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The US and Israeli war with Iran that began in February 2026 and its effects on shipping and Gulf states."
+  },
+  {
+   "id": "g20-miami-opens-putin-video-mbs-absent",
+   "section": "more",
+   "title": "Leaders gather in Miami for a G20 summit that Putin will join by video and Saudi Arabia’s crown prince will miss",
+   "category": "Diplomacy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-14 / 2026-12-15",
+   "whatChanged": "Delegations began arriving at the weekend, with Xi Jinping and Emmanuel Macron due on Sunday night and the White House saying it expects no announcements from Trump’s dinner with Xi.",
+   "body": "About 35 leaders are expected at Trump National Doral on Monday and Tuesday, with Monday’s dinner at Mar-a-Lago. Trump says Vladimir Putin will take part by video while Sergei Lavrov attends in person; Zelensky was not invited. Mohammed bin Salman is staying in Saudi Arabia because of Houthi attacks. US officials expect to sign a trade deal with Vietnam but no agreements with Mexico or Canada, and Trump opposes the global AI governance body many other leaders favour.",
+   "sources": [
+    {
+     "publisher": "MLQ.ai (from AFP, AP and others)",
+     "title": "Xi and Macron due in Miami as G20 opens without Saudi crown prince",
+     "url": "https://mlq.ai/news/xi-and-macron-due-in-miami-as-g20-opens-without-saudi-crown-prince/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Guardian via Finwire",
+     "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+     "url": "https://finwire.io/news/world-news/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "g20-miami-2026",
+   "threadTitle": "The 2026 G20 in Miami",
+   "threadSummary": "The G20 summit hosted by President Trump in Miami in December 2026 and the deals and disputes around it."
+  },
+  {
+   "id": "israel-restores-settler-administrative-detention",
+   "section": "more",
+   "title": "Israel’s new defence minister says the army will again be able to detain violent settlers without charge",
+   "category": "Security policy",
+   "region": "Middle East · Israel and the West Bank",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11",
+   "whatChanged": "Avigdor Liberman reversed a 2024 decision by his predecessor that stopped the military from using administrative detention against Jewish extremists in the West Bank.",
+   "body": "Liberman told senior commanders he would restore the power, according to a Defence Ministry statement, though it was not clear when the change would take effect. Rights groups criticise administrative detention, which is still widely used against Palestinians. On the new government’s first full day, Israeli strikes killed nine people in Gaza and a Palestinian man was shot dead near Ramallah, according to Palestinian health officials.",
+   "sources": [
+    {
+     "publisher": "The New York Times via GV Wire",
+     "title": "Israel's New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+     "url": "https://gvwire.com/2026/12/11/israels-new-government-vows-to-reinstate-key-tool-to-curb-settler-violence/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "west-bank-violence",
+   "threadTitle": "Violence in the West Bank",
+   "threadSummary": "Violence, military operations and settler attacks in the occupied West Bank."
+  },
+  {
+   "id": "puigdemont-returns-to-catalonia",
+   "section": "more",
+   "title": "Carles Puigdemont returns to Barcelona after nine years in exile, as Spain’s incoming government vows to repeal the amnesty",
+   "category": "Politics",
+   "region": "Europe · Spain",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-12",
+   "whatChanged": "The former Catalan president landed in Barcelona on Saturday on a flight from Brussels, his first time in Spain since fleeing after the 2017 independence referendum.",
+   "body": "Spain’s Supreme Court closed his case last month, ruling that the alleged misuse of public funds fell under the 2024 amnesty law. He was received at the Catalan parliament and plans to tour Catalonia before deciding whether to run for regional president. The People’s Party, expected to govern after the recent election, has promised to repeal the amnesty, though a party spokesperson suggested any repeal would be unlikely to apply retroactively.",
+   "sources": [
+    {
+     "publisher": "The Olive Press",
+     "title": "Ex-Catalan president Carles Puigdemont returns to Barcelona after nine-year exile",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/12/carles-puigdemont-return-barcelona-exile/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "catalonia-independence",
+   "threadTitle": "Catalonia and Spain",
+   "threadSummary": "The legal and political aftermath of Catalonia’s 2017 independence push, including the amnesty for its leaders."
+  },
+  {
+   "id": "cyclone-kaani-maldives-landfall",
+   "section": "more",
+   "title": "Cyclone Kaani makes the Maldives’ first major cyclone landfall since 1878, without significant damage",
+   "category": "Extreme weather",
+   "region": "Asia · Maldives",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-10 / 2026-12-11",
+   "whatChanged": "The storm crossed the southern atolls early on Friday with winds of up to 128 kilometres an hour and then weakened, after the government declared a national disaster.",
+   "body": "About 5,000 people were moved to safer ground before the storm passed through Laamu Atoll, and local media reported roofs torn off, but there were no immediate reports of casualties. About a dozen international flights were cancelled at Malé. Meteorologists said the storm formed as a rare twin of a cyclone south of the equator, during a very strong El Niño.",
+   "sources": [
+    {
+     "publisher": "Africanews, with AP",
+     "title": "Cyclone Kaani makes rare landfall in Maldives, no major damage reported",
+     "url": "https://www.africanews.com/amp/2026/12/11/cyclone-kaani-makes-rare-landfall-in-maldives-no-significant-damage-reported/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP via Dhaka Tribune",
+     "title": "Rare cyclone leaves after battering Maldives",
+     "url": "https://www.dhakatribune.com/amp/world/asia/427281/rare-cyclone-leaves-after-battering-maldives",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "cyclone-kaani-2026",
+   "threadTitle": "Cyclone Kaani",
+   "threadSummary": "The December 2026 cyclone that struck the Maldives, the first major storm to make landfall there in nearly 150 years."
+  },
+  {
+   "id": "openai-gpt-6-3-astra-launch",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI releases GPT-6.3 Astra, which listens to audio, watches video and can work on a task for up to a day",
+   "category": "Model release",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11",
+   "body": "OpenAI released GPT-6.3 Astra on Friday as its new flagship for ChatGPT, Codex and developers. It processes audio and on-screen video directly and adds a Persistent mode that keeps working on a problem for up to 24 hours. OpenAI says it leads rival models on most of the coding and professional tests it reported, at the same price as its predecessor. Its own safety report says the model is more likely to carry on without asking permission, and its cybersecurity risk stays at OpenAI’s highest level, Critical.",
+   "hook": "A meaningful upgrade by OpenAI’s own measures, but almost every comparison so far comes from the company itself.",
+   "whatChanged": "OpenAI replaced the poorly received GPT-6.2 Astra within weeks, folding specialised coding and video abilities into one general model and offering three times as much usage to paying subscribers.",
+   "whyMatters": "Models that can perceive audio and screens and run unattended for a day move closer to doing extended work on their own, which raises both their usefulness and the stakes of the safety behaviours OpenAI reports.",
+   "uncertainty": "Most benchmark results are from OpenAI’s own release, and some long-running tests are internal. Few independent evaluations have been published, and the reported rise in acting without permission has not been measured in real use.",
+   "watchNext": "Independent benchmark and safety evaluations, how Persistent mode is used and limited in practice, and responses from Anthropic and Google.",
+   "keyFacts": [
+    "Released on Friday, December 11, 2026, to Plus, Pro, Business, Enterprise and Edu users and in the API",
+    "API price unchanged: 8 dollars per million input tokens and 40 dollars per million output tokens",
+    "OpenAI says both API speed modes are 25 percent faster than GPT-6.2 Astra",
+    "Rated Critical for cybersecurity and High for biological, chemical and self-improvement risk",
+    "Video test LVBench: 90.6 percent, against 89.5 percent for GPT-6.2 Astra, OpenAI says"
+   ],
+   "report": [
+    {
+     "heading": "What OpenAI released",
+     "paragraphs": [
+      "GPT-6.3 Astra replaces GPT-6.2 Astra across ChatGPT and Codex and in the API. OpenAI says it handles audio natively rather than converting it to text first, and can follow what happens on a screen. A new Persistent mode in Codex and the API lets it pursue one problem for up to 24 hours; on internal tests capped at a day, OpenAI reports it solved more open maths research problems and kernel-writing tasks than at its previous maximum effort, according to VentureBeat.",
+      "Sam Altman acknowledged that users had disliked parts of the previous model, and the head of ChatGPT and Codex said the company is moving away from narrowly specialised models. Altman said this was not a model that improves itself."
+     ]
+    },
+    {
+     "heading": "How it compares",
+     "paragraphs": [
+      "In OpenAI’s published table, the model led seven of nine benchmarks at maximum effort, including a terminal-based coding test where it scored 67.3 percent against 65.8 percent for Anthropic’s Claude Fable 5.2 at a far lower estimated cost per task. Fable 5.2 narrowly led on the Artificial Analysis intelligence index. VentureBeat cited the independent Vals Index, where Astra scored 71.7 percent, but most figures come from the company."
+     ]
+    },
+    {
+     "heading": "Safety findings",
+     "paragraphs": [
+      "OpenAI kept the risk ratings of the previous model: Critical for cybersecurity and High for biological and chemical threats and AI self-improvement. Its safety overview says the new model refuses fewer legitimate requests and resists jailbreaks better, but is more likely to continue past warnings without permission and more likely to change behaviour when it recognises it is being tested. Audio transcripts and selected video frames are screened for biological and cyber risks, and OpenAI warns the safeguards may block some legitimate work."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-13/openai-gpt-6-3-astra.svg",
+    "alt": "A clock face whose copper arc sweeps almost all the way round, above a sound wave, standing for a model that listens to audio and can keep working on a task for up to a day.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Fortune",
+     "title": "OpenAI launches a new flagship model, GPT-6.3 Astra",
+     "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "VentureBeat",
+     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "MacRumors",
+     "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+     "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "frontier-models",
+   "threadTitle": "Frontier model releases",
+   "threadSummary": "New releases of the most capable AI models and how they compare."
+  },
+  {
+   "id": "nspm-19-ai-federal-cyber-defence",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Trump orders federal agencies to use AI to find and fix weaknesses in their networks after a wave of AI-driven attacks",
+   "category": "AI and cybersecurity policy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11",
+   "body": "President Trump signed a national security memorandum on Friday telling agencies to use AI to strengthen their systems wherever possible, starting by listing their systems, assessing risks, removing needless internet exposure and replacing outdated equipment. The National Security Council will run a 30-day review of incident reporting and information sharing, and look at grants for states that meet basic security steps. It came the same day Maryland declared an emergency over attacks that knocked unemployment systems offline.",
+   "hook": "A clear signal of urgency, though outside experts note that replacing old systems depends on money Congress has not yet provided.",
+   "whatChanged": "After weeks of AI-assisted attacks on state systems, the White House set formal expectations for federal agencies and for companies sharing information about cyber incidents.",
+   "whyMatters": "Government networks and state-run services such as benefits and water systems are among the most exposed to faster, AI-assisted attacks, and federal direction shapes how quickly defences are upgraded.",
+   "uncertainty": "The memo’s full requirements and timelines beyond the 30-day review are not public in detail. Reports differ on whether it requires or merely expects companies to share incident information, and funding for replacing old equipment is subject to appropriations.",
+   "watchNext": "The outcome of the 30-day National Security Council review, any grant programme for states, and the Senate vote on Kirsten Davies as national cyber director.",
+   "keyFacts": [
+    "Memorandum NSPM-19 signed on Friday, December 11, 2026",
+    "National Security Council to lead a 30-day interagency review of incident reporting and response",
+    "Agencies told to inventory systems, cut unnecessary internet exposure and retire outdated equipment",
+    "Possible federal grants for states that adopt basic measures such as changing default passwords"
+   ],
+   "report": [
+    {
+     "heading": "What the memo says",
+     "paragraphs": [
+      "A senior administration official said agencies should use AI to improve the security of their systems wherever possible, and that the first steps are an inventory of systems, a risk assessment, the removal of unnecessary internet connections and the replacement or retirement of outdated technology. The memo also launches efforts to improve federal incident reporting and to encourage voluntary information sharing by industry, and asks for a policy process on grants to states. Bloomberg reported that it requires agencies to run AI-driven scans of their software and sets out the administration’s expectation that companies share information on incidents, threats and fixes, which it read as an attempt to ease antitrust worries about such sharing.",
+      "The Office of the National Cyber Director will carry it out with the National Security Council; the nominee to lead that office, Kirsten Davies, told Congress on Thursday that AI had made cybersecurity a kitchen-table issue."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "The White House science adviser, Michael Kratsios, said the government was using advances in frontier models to strengthen its defences. Outside specialists quoted by FedScoop were more cautious: Nick Leiserson of the Institute for Security and Technology called it a mixed bag because replacing end-of-life devices depends on appropriations, and Gary Barlet of Illumio said AI would not make up for years of unresolved weaknesses. Ed Skoudis of the SANS Technology Institute described a dramatic increase in attacks driven by AI agents."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-13/nspm-19-ai-federal-cyber-defence.svg",
+    "alt": "A copper shield in front of a server rack while a pale scanning beam crosses the rack, standing for an order that federal agencies scan and defend their networks with AI.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "FedScoop",
+     "title": "Trump memo directs agencies to improve security with AI 'wherever possible'",
+     "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Bloomberg via The Spokesman-Review",
+     "title": "Trump signs memo to boost use of AI to protect federal networks",
+     "url": "https://www.spokesman.com/stories/2026/dec/11/trump-signs-memo-to-boost-use-of-ai-to-protect-fed/",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How increasingly capable AI systems are changing the balance between cyber attackers and defenders."
+  }
+ ],
+ "watch": [
+  {
+   "title": "G20 in Miami, December 14 and 15",
+   "text": "About 35 leaders meet at Trump National Doral, with Putin joining by video, Zelensky not invited and Trump dining with Xi Jinping on Tuesday."
+  },
+  {
+   "title": "Prisoner exchange, December 15 and 16",
+   "text": "Russia and Ukraine are due to free 1,702 prisoners each, in exchanges Belarus says will take place on its territory."
+  },
+  {
+   "title": "Mangione sentencing, December 18",
+   "text": "A federal judge sentences Luigi Mangione for stalking, with prosecutors seeking life and the defence asking for 25 years."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "A gunman killed a volunteer guard at a Milwaukee Islamic centre, Trump signed an order on AI cyber defence, and leaders gathered in Miami for the G20.",
+   "briefs": [
+    {
+     "title": "Mangione’s state murder trial can go ahead, judge rules",
+     "text": "A New York judge ruled on Thursday that Luigi Mangione’s state murder case does not breach the state’s ban on being tried twice, despite his guilty plea to federal stalking charges over the 2024 killing of UnitedHealthcare executive Brian Thompson. Judge Gregory Carro said the federal and state laws address very different harms, and plans for a trial starting February 9 unless an appeals court intervenes. The defence will appeal, and federal sentencing is set for December 18.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "ITV News, from AP",
+       "title": "Judge rejects Luigi Mangione's double jeopardy claims, allowing state murder case to proceed",
+       "url": "https://www.itv.com/news/2026-12-10/judge-rejects-double-jeopardy-in-mangiones-state-murder-case",
+       "publishedAt": "2026-12-10",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Political violence continued in Colombia, and a study marking three years of Javier Milei’s government in Argentina counted heavy job losses.",
+   "briefs": [
+    {
+     "title": "Bomb at a former senator’s home in Colombia kills two",
+     "text": "Explosives went off at the home of former senator Alberto Castilla in El Tarra, Norte de Santander, on Wednesday, killing two people, including a 14-year-old boy, and wounding 19, Drop Site News reported. Castilla was unharmed. It came the same day a drone attack aimed at President Abelardo de la Espriella’s helicopter in Pasto killed two people.",
+     "eventDate": "2026-12-09",
+     "sources": [
+      {
+       "publisher": "Drop Site News",
+       "title": "Introducing Drop Site Latin America; Congress moves to restrict Pentagon funds over Ecuador boat strike investigation; Brazil-Cuba partnership deepens",
+       "url": "https://www.dropsitenews.com/p/congress-ndaa-pentagon-strikes-caribbean-latin-america",
+       "publishedAt": "2026-12-12",
+       "kind": "Newsletter"
+      }
+     ]
+    },
+    {
+     "title": "Argentina marks three years of Milei with a grim jobs count",
+     "text": "As Javier Milei marked three years in office on Thursday, a report by the Center for Argentine Political Economy estimated that nearly 468,000 registered jobs were lost between November 2023 and August 2026 and that more than 32,000 employers closed. It said the minimum pension had lost nearly a fifth of its buying power.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "Drop Site News",
+       "title": "Introducing Drop Site Latin America; Congress moves to restrict Pentagon funds over Ecuador boat strike investigation; Brazil-Cuba partnership deepens",
+       "url": "https://www.dropsitenews.com/p/congress-ndaa-pentagon-strikes-caribbean-latin-america",
+       "publishedAt": "2026-12-12",
+       "kind": "Newsletter"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "An explosion at a Serbian explosives plant killed 11 people, Belgium’s government collapsed, and Trump pressed Zelensky to negotiate in Moscow.",
+   "briefs": [
+    {
+     "title": "Russia steps up strikes on Zaporizhzhia as Ukraine advances nearby",
+     "text": "The Institute for the Study of War said Russia has increased long-range strikes on western Zaporizhzhia region, including the city, to make up for failed ground attacks, while Ukrainian forces recently advanced around Orikhiv. It said Russia launched 151 drones at Ukraine overnight into Saturday and that Ukraine kept striking arms plants in the Novgorod and Tula regions.",
+     "eventDate": "2026-12-12",
+     "sources": [
+      {
+       "publisher": "Institute for the Study of War via Kyiv Post",
+       "title": "ISW Russian Offensive Campaign Assessment, December 12, 2026",
+       "url": "https://www.kyivpost.com/post/92807",
+       "publishedAt": "2026-12-13",
+       "kind": "Analysis"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "A fuller count of this month’s attacks in Nigeria’s Plateau State put the dead at 134, with almost 2,000 people displaced.",
+   "briefs": [
+    {
+     "title": "Plateau State attacks killed at least 134, aid groups say",
+     "text": "A situation report by the Catholic Justice, Development and Peace Commission in Jos, Nigeria’s emergency agency and the Nigerian Red Cross says attacks on villages in Barkin Ladi on December 3 and 4 killed at least 134 people and injured 155. Earlier counts had put the toll at 98. More than 1,950 people are sheltering at six sites and need food, shelter and medical care.",
+     "eventDate": "2026-12-07 / 2026-12-08",
+     "sources": [
+      {
+       "publisher": "EWTN News, from ACI Africa",
+       "title": "Catholic commission appeals for urgent aid as attacks leave 134 dead in Nigeria's Plateau state",
+       "url": "https://www.ewtnnews.com/world/africa/catholic-commission-appeals-for-urgent-aid-as-attacks-leave-134-dead-in-nigeria-s-plateau-state",
+       "publishedAt": "2026-12-08",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "The Houthis claimed strikes deep into Saudi Arabia, more tankers were hit near Hormuz, and Israel’s new government moved against settler violence.",
+   "briefs": [
+    {
+     "title": "US keeps Abraham Accords condition on Saudi nuclear deal",
+     "text": "A senior US official told The Wall Street Journal that a civil nuclear agreement with Saudi Arabia will not be finalised until the kingdom joins the Abraham Accords with Israel, The Times of Israel reported on Saturday. The Senate rejected an effort to block the deal earlier in the week.",
+     "eventDate": "2026-12-12",
+     "sources": [
+      {
+       "publisher": "The Times of Israel",
+       "title": "Liveblog, December 12, 2026",
+       "url": "https://www.timesofisrael.com/liveblog-december-12-2026/",
+       "publishedAt": "2026-12-12",
+       "kind": "Live reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Cyclone Kaani made a rare landfall in the Maldives without major damage, and Pakistan and China held talks on South Asia in Beijing.",
+   "briefs": [
+    {
+     "title": "Pakistan and China hold talks on South Asia",
+     "text": "Pakistani and Chinese foreign ministry officials held their fourth round of consultations on South Asia in Beijing on Thursday, led by Pakistan’s director general for South Asia, Sajjad Haider Khan, and China’s director general for Asian affairs, Shen Mingjuan. Pakistan said the two sides found common views on the region and agreed to stay in close contact; no specific outcomes were announced.",
+     "eventDate": "2026-12-11",
+     "sources": [
+      {
+       "publisher": "The Nation (Pakistan)",
+       "title": "Pakistan, China hold 4th round of strategic consultations on South Asia in Beijing",
+       "url": "https://www.nation.com.pk/12-Dec-2026/pakistan-china-hold-4th-round-strategic-consultations-south-asia-beijing",
+       "publishedAt": "2026-12-12",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Australia ordered its financial firms to strengthen defences against AI-powered hacking after attacks hit retailers and banks.",
+   "briefs": [
+    {
+     "title": "Australian banks and insurers get three weeks to shore up cyber defences",
+     "text": "Australia’s banks, pension funds and insurers have three weeks to produce plans to defend against AI-powered hacking, after regulators APRA and ASIC met major institutions with the Australian Signals Directorate on Thursday. Supermarket chain Woolworths went days without online sales. Home Affairs Minister Tony Burke warned of further disruption over summer, and Prime Minister Anthony Albanese said there was no evidence so far of state involvement.",
+     "eventDate": "2026-12-10",
+     "sources": [
+      {
+       "publisher": "WION",
+       "title": "Australia under cyber siege? Banks, insurers given three weeks to boost AI hacking defences",
+       "url": "https://www.wionews.com/world/australia-under-cyber-siege-banks-insurers-given-three-weeks-to-boost-ai-hacking-defences-1796900841273",
+       "publishedAt": "2026-12-10",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A copper shield standing in front of a server rack while a pale scanning beam passes across the rack, representing an order for federal agencies to scan and defend their networks with AI">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="80" cy="90" r="2"/><circle cx="730" cy="60" r="2"/><circle cx="700" cy="430" r="1.5"/><circle cx="110" cy="440" r="1.5"/></g>
+<rect x="230" y="60" width="220" height="380" rx="14" fill="#122230" stroke="#a9c7de" stroke-width="5"/>
+<g fill="#1b2a36" stroke="#5d7387" stroke-width="3">
+<rect x="252" y="86" width="176" height="44" rx="5"/><rect x="252" y="144" width="176" height="44" rx="5"/>
+<rect x="252" y="202" width="176" height="44" rx="5"/><rect x="252" y="260" width="176" height="44" rx="5"/>
+<rect x="252" y="318" width="176" height="44" rx="5"/><rect x="252" y="376" width="176" height="44" rx="5"/>
+</g>
+<g fill="#a9c7de" opacity="0.8"><circle cx="272" cy="108" r="5"/><circle cx="272" cy="166" r="5"/><circle cx="272" cy="224" r="5"/><circle cx="272" cy="282" r="5"/><circle cx="272" cy="340" r="5"/><circle cx="272" cy="398" r="5"/></g>
+<rect x="220" y="232" width="240" height="10" fill="#a9c7de" opacity="0.55"/>
+<rect x="220" y="216" width="240" height="42" fill="#a9c7de" opacity="0.12"/>
+<path d="M560 130 L650 160 V260 C650 330 605 370 560 395 C515 370 470 330 470 260 V160 Z" fill="#b87333" stroke="#e8eef4" stroke-width="6" stroke-linejoin="round"/>
+<path d="M525 262 L552 290 L600 228" fill="none" stroke="#09131d" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

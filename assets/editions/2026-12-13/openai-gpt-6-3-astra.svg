@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="A clock face whose copper arc sweeps almost all the way around, above a sound wave, representing a model that listens to audio and can keep working for up to a day">
+<rect width="800" height="500" fill="#09131d"/>
+<g fill="#a9c7de" opacity="0.4"><circle cx="90" cy="70" r="2"/><circle cx="720" cy="90" r="2"/><circle cx="680" cy="440" r="1.5"/><circle cx="120" cy="420" r="1.5"/></g>
+<circle cx="400" cy="200" r="130" fill="#122230" stroke="#a9c7de" stroke-width="6"/>
+<g stroke="#5d7387" stroke-width="4" stroke-linecap="round">
+<path d="M400 84 V100 M400 300 V316 M284 200 H300 M500 200 H516 M318 118 L329 129 M482 118 L471 129 M318 282 L329 271 M482 282 L471 271"/>
+</g>
+<path d="M400 95 A105 105 0 1 1 330 121" fill="none" stroke="#b87333" stroke-width="10" stroke-linecap="round"/>
+<path d="M400 200 V138 M400 200 L446 228" stroke="#e8eef4" stroke-width="8" stroke-linecap="round"/>
+<circle cx="400" cy="200" r="10" fill="#b87333"/>
+<path d="M190 410 L230 410 L245 380 L262 440 L280 360 L298 455 L316 375 L334 430 L352 395 L370 420 L388 385 L406 440 L424 365 L442 450 L460 380 L478 425 L496 398 L514 418 L532 400 L550 410 L610 410" fill="none" stroke="#a9c7de" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

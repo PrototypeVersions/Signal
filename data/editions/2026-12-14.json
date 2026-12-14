@@ -1,0 +1,1192 @@
+{
+ "date": "2026-12-14",
+ "number": 55,
+ "cutoff": "2026-12-14T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "The G20 opens near Miami without South Africa or Ukraine. Houthi officials report dozens killed by Saudi strikes, Russia says it hit cargo ships near Odesa, Netanyahu rallies against Israel’s new government, and drones killed six Colombian soldiers. OpenAI claims AI proofs of famous conjectures.",
+ "leadStoryId": "g20-miami-summit-opens",
+ "stories": [
+  {
+   "id": "g20-miami-summit-opens",
+   "section": "world",
+   "title": "The G20 opens at Trump’s Doral resort without South Africa or Ukraine, with Putin expected by video and Xi Jinping in person",
+   "category": "Diplomacy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-14 / 2026-12-15",
+   "body": "Leaders and senior officials from about 35 countries begin two days of G20 talks on Monday at Trump National Doral, near Miami, closing the American presidency of the group before Britain takes over. Monday’s sessions cover economic growth and new technologies, including AI; Tuesday’s turns to energy security. Trump hosts the leaders at Mar-a-Lago on Monday evening and dines with Xi Jinping on Tuesday. Russia’s foreign minister, Sergei Lavrov, leads its delegation, with Vladimir Putin expected by video. South Africa was barred, Ukraine was not invited, and Saudi Arabia’s crown prince stayed home.",
+   "whatChanged": "Delegations arrived on Sunday and the summit opens today, with Trump lining up a trade signing with Vietnam, talks with Türkiye’s president and a South Caucasus transit deal, while Britain’s prime minister promised to confront Russia if Putin appears.",
+   "whyMatters": "The summit tests whether a pared-back G20, without South Africa, United Nations officials or the heads of the IMF and World Bank, and with climate dropped from the agenda, can still serve as the main meeting place of the largest economies while wars in Ukraine and the Gulf continue.",
+   "uncertainty": "The White House expects no major announcements from the dinner with Xi, and it is not certain that Putin will join by video or that leaders will agree a joint statement. Reports put the number of delegations at 34 or about 35.",
+   "watchNext": "Monday’s Vietnam signing and talks with Erdogan, whether Putin speaks and how European leaders answer him, and Tuesday’s energy session and Trump’s dinner with Xi, where an extension of the US–China tariff truce is expected.",
+   "keyFacts": [
+    "Summit runs December 14 and 15 at Trump National Doral, near Miami",
+    "About 35 delegations, including 16 countries invited by the US that are not G20 members",
+    "South Africa barred; Ukraine not invited; Saudi Arabia’s crown prince absent",
+    "Trump and Xi Jinping dine on Tuesday, their fourth meeting this year",
+    "Britain takes over the G20 presidency for 2027"
+   ],
+   "report": [
+    {
+     "heading": "What is on the table",
+     "paragraphs": [
+      "According to the agenda cited by Al Jazeera from the European Council, Monday’s first session is on unlocking economic growth, competitiveness and lighter regulation, and the second on emerging technologies, including secure and trustworthy AI. Tuesday’s closing session is on energy security and affordable, reliable power. Climate and global development, staples of recent summits, are not on the programme.",
+      "Trump flew into Miami on Sunday. He told reporters the two days would be very interesting, that the focus would be on peace rather than war, and that his main goal was simply the relationships. He said Volodymyr Zelensky had not been invited because Ukraine is not a G20 member. Security services set up five checkpoints around the resort, and roads are being closed on both days, CBS Miami reported."
+     ]
+    },
+    {
+     "heading": "Who is there, and who is not",
+     "paragraphs": [
+      "Xi Jinping, Emmanuel Macron, Friedrich Merz, Narendra Modi, Britain’s prime minister Andy Burnham and the two heads of the European Union institutions are expected, and Kenya’s William Ruto represents the African Union. Lavrov arrived on Sunday. Burnham said he would call out Russia’s invasion of Ukraine if Putin dials in, and Merz asked Xi to stress to Trump that Russia’s war is futile, Reuters reported.",
+      "South Africa, a founding member, was barred after relations with Washington deteriorated; its foreign minister, Ronald Lamola, said no South African official would attend and that the country remains a member. Al Jazeera reported that United Nations officials and the heads of the IMF and World Bank were not invited, a break with long practice. Mohammed bin Salman stayed home as Houthi attacks on the kingdom continue."
+     ]
+    },
+    {
+     "heading": "Deals on the sidelines",
+     "paragraphs": [
+      "Trump plans to sign a trade agreement with Vietnam’s president, To Lam, on Monday; the US trade representative said Vietnam would cut tariffs on all American industrial goods to zero. He is also due to meet Türkiye’s Recep Tayyip Erdogan and the leaders of Armenia, Azerbaijan, Uzbekistan and Kazakhstan, who are expected to back a US-sponsored transit route through the South Caucasus. A US official said there was a good chance of announcing that a trade deal with India was substantially complete, and Trump expects to extend the truce that caps US tariffs on China at 20 percent."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Doral and Palm Beach, Florida",
+    "bounds": [
+     -83.2,
+     24.4,
+     -78.8,
+     28.6
+    ],
+    "countries": [
+     "840"
+    ],
+    "labels": [
+     {
+      "label": "Atlantic Ocean",
+      "lon": -79.6,
+      "lat": 27.6,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Mexico",
+      "lon": -82.4,
+      "lat": 25.4,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of southern Florida with markers at Trump National Doral near Miami, where the summit sessions are held, and at Mar-a-Lago in Palm Beach, about 105 kilometres to the north, where Trump hosts Monday’s dinner. The United States is highlighted for context.",
+    "caption": "Southern Florida · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Trump National Doral, near Miami",
+     "mapLabel": "Doral",
+     "lon": -80.35,
+     "lat": 25.82
+    },
+    {
+     "label": "Mar-a-Lago, Palm Beach",
+     "mapLabel": "Mar-a-Lago",
+     "lon": -80.04,
+     "lat": 26.68
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Trump gathers world leaders in south Florida for G20 summit",
+     "url": "https://www.al-monitor.com/originals/2026/12/trump-gathers-world-leaders-south-florida-g20-summit",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
+     "publishedAt": "2026-12-14",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "CBS Miami",
+     "title": "Trump opens G20 summit in South Florida as world leaders arrive in Miami",
+     "url": "https://www.cbsnews.com/miami/news/trump-opens-g20-summit-in-south-florida-as-world-leaders-arrive-in-miami/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Newsquawk",
+     "title": "Newsquawk Daily Asia-Pac Opening News - 14th December 2026",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-asia-pac-opening-news---14th-december-2026",
+     "publishedAt": "2026-12-13",
+     "kind": "Market news summary"
+    }
+   ],
+   "threadId": "g20-miami-2026",
+   "threadTitle": "The 2026 G20 in Miami",
+   "threadSummary": "The December 2026 G20 leaders’ summit hosted by the United States at Trump National Doral near Miami."
+  },
+  {
+   "id": "saada-strikes-houthi-saudi-escalation",
+   "section": "world",
+   "title": "Houthi officials say Saudi air strikes killed dozens in northern Yemen, including six children on Sunday, as the fighting reaches Aden",
+   "category": "Conflict",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11 / 2026-12-13",
+   "body": "Houthi authorities say a strike on Friday on a prison run by their intelligence service in Saada killed 55 people and wounded 27, and that an air strike on a house in Saada’s Sahar district early on Sunday killed six children and an older man. A strike on a cement factory in Hodeidah province killed at least two more, they said. The Houthis blame Saudi Arabia, which has not commented. Saudi Arabia said it shot down a drone fired at Riyadh on Sunday, and Yemen’s government said a Houthi attack on its coast guard in Aden killed four.",
+   "whatChanged": "After the Houthis’ claimed weekend strikes on Saudi oil sites and Riyadh, the toll on the Yemeni side came into view, with Houthi health officials reporting dozens of deaths from Saudi raids and a Houthi attack reaching the government-held port city of Aden.",
+   "whyMatters": "A direct air and missile war between Saudi Arabia and the Houthis, with civilians dying on both sides of the border and Saudi energy sites targeted, threatens to reopen Yemen’s war on a larger scale and adds to the danger for Gulf shipping already disrupted by the Iran war.",
+   "uncertainty": "None of the casualty figures has been independently verified, and Saudi Arabia has not confirmed carrying out the strikes. Houthi tolls for the Saada prison range from 55 to 57, and Saudi and agency reports differ on how many missiles and drones were intercepted over Riyadh.",
+   "watchNext": "Whether Saudi Arabia acknowledges the raids or answers the Houthi strikes on its territory, further attacks on Riyadh or Jeddah, and whether talks at the G20 or by regional mediators produce any pause.",
+   "keyFacts": [
+    "Houthi officials: 55 killed and 27 wounded in a strike on a Saada prison on Friday, December 11",
+    "Six children and an older man killed in Sahar district, Saada, early on Sunday, December 13, Houthi officials say",
+    "At least two killed at a cement factory in Hodeidah province on Sunday",
+    "Yemen’s government says a Houthi attack on its Aden coast guard headquarters killed four",
+    "Saudi Arabia says it intercepted a drone fired toward Riyadh early on Sunday"
+   ],
+   "report": [
+    {
+     "heading": "The Houthi accounts",
+     "paragraphs": [
+      "Saba, the Houthi-run news agency, quoted a security source as saying Friday’s strike on a prison run by the group’s Security and Intelligence Authority in Saada killed 55 people and wounded 27, with rescuers still searching the rubble. A Houthi health ministry spokesman, Anees al-Asbahi, later gave a toll of 57 for the prison and said 72 people, including five children, had been killed across Saada, Sanaa, Dhamar and Taiz within a day.",
+      "On Sunday, al-Asbahi said an air strike on a house in Sahar district killed six children and an older man, and that a second strike, on a cement factory in Bajil district of Hodeidah province, killed at least two men. The Associated Press said it could not verify the claims, and Saudi authorities did not respond to requests for comment."
+     ]
+    },
+    {
+     "heading": "Strikes on Saudi Arabia and Aden",
+     "paragraphs": [
+      "The Saudi-led coalition’s spokesman, Turki al-Maliki, said air defences destroyed a drone launched toward the Riyadh region early on Sunday, after the Houthis claimed five attacks on Saudi targets including an East-West oil pipeline pumping station, Jeddah port and Riyadh’s financial district. On Saturday he had reported intercepting two ballistic missiles and two drones aimed at Riyadh and the western region.",
+      "In Aden, the seat of Yemen’s internationally recognised government, officials said a Houthi strike on the coast guard headquarters in Al-Tawahi killed four people, injured three and left two missing. The government’s forces called it retaliation for the seizure two days earlier of a vessel they said was smuggling weapons."
+     ]
+    },
+    {
+     "heading": "A widening war",
+     "paragraphs": [
+      "The escalation began in the summer, when a Saudi air strike hit Sanaa airport and stopped a senior Houthi delegation from landing, according to the AP; fighting since then has killed hundreds and displaced tens of thousands. Yemen’s army says it has killed hundreds of Houthi fighters in recent operations, with the heaviest fighting in Taiz, where it says Houthi shelling killed six civilians. These figures also come from one side and have not been checked independently."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Saada, Hodeidah, Aden and Riyadh",
+    "bounds": [
+     40,
+     11.5,
+     50.5,
+     27
+    ],
+    "countries": [
+     "887",
+     "682"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 40.8,
+      "lat": 19.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Yemen and western Saudi Arabia, both highlighted, with markers at Saada and Hodeidah province in Houthi-held northern Yemen, where Houthi officials report deadly air strikes, at Aden in the south, where the coast guard headquarters was hit, and at Riyadh, toward which a drone was fired. Highlighting shows the countries for context, not the areas affected.",
+    "caption": "Yemen and Saudi Arabia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Saada",
+     "lon": 43.76,
+     "lat": 16.94
+    },
+    {
+     "label": "Bajil, Hodeidah province",
+     "mapLabel": "Bajil",
+     "lon": 43.29,
+     "lat": 15.06
+    },
+    {
+     "label": "Aden",
+     "lon": 45.03,
+     "lat": 12.79
+    },
+    {
+     "label": "Riyadh",
+     "lon": 46.72,
+     "lat": 24.71
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Nation (wire reports)",
+     "title": "Houthis say 55 killed in Saudi strike",
+     "url": "https://www.nation.com.pk/13-Dec-2026/houthis-say-55-killed-saudi-strike",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Associated Press via ABC News",
+     "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Express Tribune (AFP, Reuters, Anadolu)",
+     "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+     "url": "https://tribune.com.pk/story/2645332/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s renewed war between the Houthis and Saudi-backed government forces, now including direct Saudi–Houthi strikes."
+  },
+  {
+   "id": "russia-odesa-cargo-ships-zelensky-g20",
+   "section": "world",
+   "title": "Russia says it struck three cargo ships near Odesa and cuts power across Ukraine, as Zelensky rebukes partners for welcoming Moscow to the G20",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "Russia’s defence ministry said its drones hit three cargo ships around Odesa overnight into Sunday, one in port and two at sea, claiming they carried military supplies; Reuters could not verify the claim and Ukraine did not comment. Strikes on substations left the city of Zhytomyr without power on Sunday, with outages in eight other regions. Zelensky said Russia had launched about 1,740 drones and more than 80 missiles in a week, and criticised partners for receiving Russia at the G20. A prisoner exchange is due to begin on Tuesday.",
+   "whatChanged": "On the eve of the G20, Russia extended its winter strikes to shipping near Odesa and to the power grid in the north, and Zelensky turned his criticism on the summit’s host, while Trump said Putin wanted a deal more than Zelensky did.",
+   "whyMatters": "Attacks on ships and on electricity during the coldest months put pressure on Ukraine’s exports and civilians at the moment its allies are deciding on air defence and Washington is pressing Kyiv to settle, so the strikes shape the terms of any talks.",
+   "uncertainty": "Russia’s account of the ship strikes is unconfirmed, and no ship names, flags or casualties have been reported. It is unclear whether Moscow has formally accepted the holiday pauses Trump announced, since it still rejects a ceasefire along the current front line.",
+   "watchNext": "The prisoner exchanges set for December 15 and 16, whether Putin addresses the G20 by video and how leaders respond, and whether the holiday ceasefires from December 31 take hold.",
+   "keyFacts": [
+    "Russia says three cargo ships were hit near Odesa overnight into Sunday, December 13",
+    "Zhytomyr lost power on Sunday; eight other regions had local outages",
+    "About 1,740 drones, nearly 1,500 glide bombs and more than 80 missiles in a week, Zelensky says",
+    "105 Russian long-range drones overnight into Sunday, the Institute for the Study of War counted",
+    "1,702 prisoners from each side are due to be exchanged on December 15 and 16"
+   ],
+   "report": [
+    {
+     "heading": "Ships and the grid",
+     "paragraphs": [
+      "Russia’s defence ministry said on Sunday that overnight drone strikes hit one cargo ship in Odesa’s port and two more at sea northeast of the city, and that all three had been carrying weapons and military supplies. It also claimed hits on electricity substations in the Zhytomyr and Chernihiv regions and on a plant in Chernihiv region making oil-refining and chemical products. Reuters said there was no immediate comment from Ukraine and that it could not verify the claims; both sides have attacked each other’s shipping in the Black Sea this year.",
+      "Zhytomyr was blacked out on Sunday and eight other regions had local cuts. Zelensky said critical infrastructure was damaged in six regions overnight, and the Institute for the Study of War counted 105 Russian long-range drones launched at Ukraine. The institute assesses that Russia is running a winter campaign of strikes and that American deliveries of Patriot interceptors to Ukraine are in effect suspended."
+     ]
+    },
+    {
+     "heading": "Zelensky, Trump and the summit",
+     "paragraphs": [
+      "Writing on Telegram, Zelensky listed about 1,740 attack drones, nearly 1,500 aerial bombs and more than 80 missiles fired over the past week, and said partners should remember this when deciding on anti-ballistic systems. He accused them of welcoming Russia on the international stage while it tried to cause a blackout in Ukraine, and repeated that Kyiv would accept an unconditional ceasefire.",
+      "Trump said on Saturday that Putin wanted a deal more than Zelensky and that Zelensky was not a G20 member. Moscow continues to reject a ceasefire along the current line and demands that Kyiv give up parts of Donetsk and Luhansk it has not captured, the Kyiv Independent noted."
+     ]
+    },
+    {
+     "heading": "The exchange",
+     "paragraphs": [
+      "Kremlin aide Yuri Ushakov has said 1,702 prisoners from each side will return home on December 15 and 16, in what Zelensky called the biggest exchange of the war. Zelensky has also said Ukraine supports the holiday pauses Trump announced, from December 31 to January 2 and from January 6 to 8."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Odesa, Zhytomyr and Chernihiv",
+    "bounds": [
+     22,
+     44.2,
+     40.5,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine, highlighted, with markers at Odesa on the Black Sea coast, where Russia says it struck three cargo ships, and at Zhytomyr and Chernihiv in the north, where it says it hit power substations. Highlighting shows the country for context, not the area affected.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Odesa",
+     "lon": 30.73,
+     "lat": 46.48
+    },
+    {
+     "label": "Zhytomyr",
+     "lon": 28.66,
+     "lat": 50.25
+    },
+    {
+     "label": "Chernihiv",
+     "lon": 31.29,
+     "lat": 51.49
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Russia says it struck three cargo ships near Ukraine's Odesa",
+     "url": "https://www.yahoo.com/news/world/articles/russia-says-struck-three-cargo-073858591.html",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Dubai Eye 103.8",
+     "title": "Ukraine's Zelenskyy urges allies not to ignore intensifying Russian attacks",
+     "url": "https://www.dubaieye1038.com/news/international/ukraines-zelenskyy-urges-allies-not-to-ignore-intensifying-russian-attacks/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Independent",
+     "title": "Zelensky takes aim at Trump for welcoming Russia to G20 while it attacks Ukraine",
+     "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Independent",
+     "title": "Trump claims Putin wants peace deal more than Zelensky despite Moscow rejecting ceasefire",
+     "url": "https://kyivindependent.com/trump-claims-putin-wants-peace-deal-more-than-zelensky-despite-moscow-rejecting-ceasefire/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Institute for the Study of War via Kyiv Post",
+     "title": "ISW Russian Offensive Campaign Assessment, December 13, 2026",
+     "url": "https://www.kyivpost.com/post/92865",
+     "publishedAt": "2026-12-14",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "AP via The Korea Times",
+     "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+     "url": "https://www.koreatimes.co.kr/world/20261213/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "netanyahu-rally-eisenkot-oct7-inquiry",
+   "section": "world",
+   "title": "Netanyahu rallies supporters to bring down Israel’s new government after a protest turns violent, as Eisenkot orders an October 7 inquiry",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "Thousands of right-wing demonstrators rallied in Tel Aviv on Saturday night against Gadi Eisenkot’s new minority government, which relies on Arab-led parties. Some blocked a highway, threw stones and fired fireworks; police used water cannon, arrested 30 people and said five officers were hurt. Chants of “Death to Arabs” were reported. In a recorded message, Benjamin Netanyahu called the government a danger to democracy, and afterwards wrote that the struggle had only just begun. Eisenkot says his government will set up a state inquiry into the failures of October 7, 2023.",
+   "whatChanged": "In the government’s first weekend, Netanyahu moved from opposition in parliament to street mobilisation, and Eisenkot answered with an early pledge to investigate the October 7 failures, an inquiry Netanyahu’s governments had resisted.",
+   "whyMatters": "Whether Israel’s first government to depend on Arab-led parties can survive street pressure and govern will shape its war policy, its relations with Washington and Europe, and the treatment of Arab citizens.",
+   "uncertainty": "Crowd sizes were not counted, and accounts differ on whether all arrests came from one protest. The terms, chair and powers of the October 7 inquiry have not been published.",
+   "watchNext": "Cabinet approval of the inquiry, expected on Monday, Eisenkot’s first meeting with Trump at Mar-a-Lago, which a US official says is planned, and whether Netanyahu’s supporters hold further protests.",
+   "keyFacts": [
+    "Rally and highway blockade in Tel Aviv on the night of Saturday, December 12",
+    "Police arrested 30 people and said five officers were injured",
+    "Netanyahu: the struggle has “only just begun”",
+    "Eisenkot’s cabinet was due to approve a state inquiry into October 7 on Monday, December 14",
+    "Israel will reopen its embassies in Ireland and Spain"
+   ],
+   "report": [
+    {
+     "heading": "The weekend protests",
+     "paragraphs": [
+      "Supporters of Netanyahu gathered on Kaplan Street while a larger crowd backing the government met at Hostages Square, Al Jazeera reported. Hundreds of anti-government protesters blocked a major highway. Police said demonstrators threw stones, set tyres on fire and fired pyrotechnics, and Israeli media reported smashed car windows, attacks on at least two journalists and protesters singling out people they believed were Arab. Itamar Ben-Gvir, the former national security minister, was hit by a water cannon and said protesters would shut down the country if needed.",
+      "Police arrested 30 people and said five officers were injured; on Sunday police said 30 had been released on restrictive conditions and two remained in custody. Yair Golan, the new national security minister, said the right to protest did not include incitement, and called the “Death to Arabs” chants a red line. A Likud lawmaker accused the police of brutality."
+     ]
+    },
+    {
+     "heading": "Netanyahu’s campaign and Eisenkot’s answer",
+     "paragraphs": [
+      "Netanyahu, who did not attend, said in a video played to the crowd that the left-wing government and supporters of terrorism endangered both Israel’s security and its democracy. He accuses Eisenkot’s allies of breaking a campaign promise not to work with Arab-led parties, and wrote afterwards that the struggle to return the state to the Jewish people and their loyal partners had begun.",
+      "Eisenkot, sworn in last week after his minority government won a confidence vote, had told parliament that an attack on young Arab citizens was an attack on the values of Israel’s declaration of independence. He has since said his government will set up a state commission of inquiry into the security failures of October 7, which his cabinet was expected to approve on Monday. A US official said Trump would host Eisenkot at Mar-a-Lago, and the government said Israel would reopen its embassies in Ireland and Spain, a move Ireland welcomed."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Tel Aviv",
+    "bounds": [
+     33.6,
+     29.4,
+     36.4,
+     33.5
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.0,
+      "lat": 32.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel, highlighted, with a marker at Tel Aviv, where rival rallies and a highway blockade took place on Saturday night. Highlighting shows the country for context, not the area affected.",
+    "caption": "Israel · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Tel Aviv",
+     "lon": 34.78,
+     "lat": 32.08
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (AFP and AP)",
+     "title": "Israelis hold rallies for and against Eisenkot’s new government",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via The Korea Times",
+     "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+     "url": "https://www.koreatimes.co.kr/world/20261213/netanyahu-says-weve-only-just-begun-after-protest-ends-in-violence",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Associated Press via ABC News",
+     "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Associated Press via KSAT",
+     "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+     "url": "https://www.ksat.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "colombia-abrego-drone-attack-soldiers",
+   "section": "world",
+   "title": "Explosive drones kill six Colombian soldiers near the Venezuelan border during a weekend of attacks on security forces",
+   "category": "Armed conflict",
+   "region": "Latin America · Colombia",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "Six Colombian soldiers were killed and four wounded when explosive drones hit their platoon in Ábrego, in the Catatumbo region of Norte de Santander near the Venezuelan border, the army said on Sunday; the soldiers then came under rifle fire. Military sources told AFP that the ELN guerrilla group is believed responsible. The same weekend, a drone attack on an army base in Bolívar department wounded five soldiers, and a truck bomb wounded six in Cauca. President Abelardo De La Espriella said the attack would not go unpunished and that Colombia will buy anti-drone systems.",
+   "whatChanged": "A run of drone and bomb attacks on security forces across several departments included a strike that killed more soldiers than a November drone attack in the same region, and the army ordered intensified operations nationwide.",
+   "whyMatters": "Cheap armed drones are changing Colombia’s conflict: AFP reports drone attacks have risen 140 percent since De La Espriella took office in August, putting soldiers, civilians and even the president’s helicopter within range of armed groups.",
+   "uncertainty": "The army had not formally named the attackers in early statements, and attribution to the ELN rests on military sources. Reports differ on whether an officer was killed or wounded in a separate attack in Ipiales.",
+   "watchNext": "Army operations in Catatumbo, any ELN statement, how quickly anti-drone systems are acquired, and whether the ombudsman’s temporary closure of its offices in the region is extended.",
+   "keyFacts": [
+    "Six soldiers killed and four wounded in Ábrego, Norte de Santander, announced on Sunday, December 13",
+    "Five soldiers wounded in a separate drone attack on a base in Bolívar department",
+    "A truck bomb blamed on FARC dissidents wounded six soldiers in El Patía, Cauca",
+    "Drone attacks up 140 percent since August 7, AFP reports",
+    "A November 12 drone strike in Tibú killed four soldiers"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "The army’s Second Division said the platoon was on operations to protect local people when explosive drones struck it, and Norte de Santander’s security secretary, George Quintero, told Caracol that the soldiers were then targeted with long-range weapons. The army called the attack a grave violation of international humanitarian law. The four wounded were evacuated. The army commander, General José Soto, ordered troops to step up operations across the country.",
+      "The Rio Times noted that the toll exceeds a November 12 drone strike in Tibú, also in Catatumbo, that killed four soldiers, and an August attack in Ábrego that killed one."
+     ]
+    },
+    {
+     "heading": "A wave of attacks",
+     "paragraphs": [
+      "The same weekend, a truck bomb attributed to dissidents of the former FARC wounded six soldiers in El Patía, Cauca, and two drone attacks hit military bases in rural Bolívar, one of which wounded five soldiers and was blamed on the ELN, AFP reported. On Saturday evening an explosive attack on a police station in Ipiales, Nariño, wounded civilians including two minors. Earlier in the week a drone attack in Catatumbo killed three people, among them a child, and wounded 12, and the ombudsman’s office said it would temporarily close its local offices because of threats to its staff.",
+      "Days earlier, a drone apparently aimed at the presidential helicopter veered off course near the Ecuadorian border and hit a house, killing two people."
+     ]
+    },
+    {
+     "heading": "The government’s response",
+     "paragraphs": [
+      "De La Espriella, who took office on August 7, wrote that the crime would not go unpunished. He said Colombia would acquire anti-drone defences and announced five Black Hawk helicopters for the police, donated by the United States."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ábrego and Catatumbo",
+    "bounds": [
+     -80,
+     -4.5,
+     -66,
+     12.8
+    ],
+    "countries": [
+     "170"
+    ],
+    "alt": "Map of Colombia, highlighted, with markers at Ábrego in the Catatumbo region near the Venezuelan border, where six soldiers were killed, and at El Patía in Cauca, where a truck bomb wounded soldiers. Highlighting shows the country for context, not the areas affected.",
+    "caption": "Colombia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Ábrego, Norte de Santander",
+     "mapLabel": "Ábrego",
+     "lon": -73.22,
+     "lat": 8.08
+    },
+    {
+     "label": "El Patía, Cauca",
+     "mapLabel": "El Patía",
+     "lon": -77.06,
+     "lat": 2.12
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AFP via NewsBreak",
+     "title": "Six soldiers killed in drone attack in Colombia amid wave of violence",
+     "url": "https://www.newsbreak.com/afp-560832/5067671127291-six-soldiers-killed-in-drone-attack-in-colombia-amid-wave-of-violence",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Excélsior (AFP)",
+     "title": "Seis militares mueren en Colombia por ataque con drones",
+     "url": "https://www.excelsior.com.mx/internacional/seis-militares-mueren-colombia-por-ataque-con-drones",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Rio Times",
+     "title": "Drone Attack Kills 6 Colombian Soldiers",
+     "url": "https://www.riotimesonline.com/colombia-drone-attack-abrego-six-soldiers-killed/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "colombia-armed-conflict",
+   "threadTitle": "Colombia’s armed conflict",
+   "threadSummary": "Fighting between Colombia’s security forces and armed groups such as the ELN and former FARC dissidents."
+  },
+  {
+   "id": "serbia-baric-toll-rises-14",
+   "section": "more",
+   "title": "The death toll from the Serbian explosives plant blasts rises to 14, with no date for evacuated residents to go home",
+   "category": "Industrial disaster",
+   "region": "Europe · Serbia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-13 / 2026-12-14",
+   "whatChanged": "Rescuers found three more bodies at the Prva Iskra plant in Barič as fires were brought under control, and the number of people treated rose to about 1,800.",
+   "body": "Serbia’s three days of national mourning began on Sunday as the toll from Saturday’s explosions reached 14, including a firefighter and a police officer. About 240 people remained in hospital on Sunday, 43 of them children, and some 340 evacuated residents were sheltering in schools in Obrenovac. Acting President Aleksandar Cupić said there was no timeline for people to return because occasional detonations continue. Organised-crime prosecutors are examining technical failure, human error and possible sabotage; no evidence of deliberate interference has been made public.",
+   "sources": [
+    {
+     "publisher": "Kyiv Independent",
+     "title": "Serbia begins 3 days of mourning as more victims reported killed in massive blast",
+     "url": "https://kyivindependent.com/serbia-begins-3-days-of-mourning-as-more-victims-reported-killed-in-massive-blast/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Barič residents in shock over devastated homes in aftermath of deadly Serbian factory blast",
+     "url": "https://www.euronews.com/2026/12/13/baric-residents-in-shock-over-devastated-homes-in-aftermath-of-deadly-serbian-factory-blas",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "serbia-baric-explosion",
+   "threadTitle": "The Barič explosives plant disaster",
+   "threadSummary": "The December 2026 explosions at Serbia’s Prva Iskra explosives plant in Barič and the investigation into their cause."
+  },
+  {
+   "id": "hormuz-mine-claims-centcom-denial",
+   "section": "more",
+   "title": "Iran’s Revolutionary Guards say five tankers struck mines near Hormuz in a day, which US Central Command denies",
+   "category": "Shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-13",
+   "whatChanged": "Iran raised its claimed count of mine strikes on tankers and said it had downed or seized more US drones, while US Central Command said the shipping lanes were safe.",
+   "body": "Iranian state television and the Revolutionary Guards’ navy said three tankers hit naval mines and caught fire despite US air escorts, one in the eastern strait and two north of Ghanam Island, and later claimed two more, for five in a day. The Guards also said a US MQ-9 drone was lost overnight. US Central Command denied the mine claims. No ships have been named, and the Associated Press could not verify Iran’s account.",
+   "sources": [
+    {
+     "publisher": "Associated Press via ABC News",
+     "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+     "url": "https://abcnews.com/International/wireStory/houthis-saudi-strike-killed-6-children-mideast-news-138883465",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Newsquawk",
+     "title": "Newsquawk Daily Asia-Pac Opening News - 14th December 2026",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-asia-pac-opening-news---14th-december-2026",
+     "publishedAt": "2026-12-13",
+     "kind": "Market news summary"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The US and Israeli war with Iran that began in February 2026 and its effects on shipping and Gulf states."
+  },
+  {
+   "id": "canada-india-free-trade-deal",
+   "section": "more",
+   "title": "Canada and India conclude a free trade deal covering more than 95 percent of their trade, two years after expelling each other’s diplomats",
+   "category": "Trade",
+   "region": "North America · Canada",
+   "regions": [
+    "north-america",
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-12",
+   "whatChanged": "Mark Carney and Narendra Modi finished negotiations in Ottawa on Saturday and signed a dozen further agreements on energy, defence and security, a major step in repairing a relationship broken by the killing of a Sikh activist in 2023.",
+   "body": "Carney said the deal will cut or remove tariffs on more than 95 percent of trade, including Indian tariffs of over 8 percent on Canadian potash, with formal signing planned for next year. The two aim to more than double trade from 30.3 billion Canadian dollars in 2025 to 70 billion by 2030, and businesses announced 27 deals worth up to 10 billion. The leaders did not address allegations of Indian government involvement in Hardeep Singh Nijjar’s killing.",
+   "sources": [
+    {
+     "publisher": "Associated Press via PBS NewsHour",
+     "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+     "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "canada-india-relations",
+   "threadTitle": "Canada and India",
+   "threadSummary": "The breakdown and repair of relations between Canada and India after the 2023 killing of Sikh activist Hardeep Singh Nijjar."
+  },
+  {
+   "id": "louisiana-runoffs-final-house-seats",
+   "section": "more",
+   "title": "Republicans win Louisiana’s two House runoffs, settling the last races of the midterms and leaving Democrats with 260 seats to 175",
+   "category": "Elections",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-12",
+   "whatChanged": "The final two undecided House seats went to Republicans, fixing the size of the Democratic majority that takes over in January.",
+   "body": "Gabe Firment beat Democrat Pat Moore by about 58 to 42 percent in the 5th District, and Blake Miguez beat Chauna Banks by about 56 to 44 percent in the redrawn 6th District, according to Associated Press counts. Miguez’s win was the fourth Republican pick-up of the cycle, mostly through redistricting. Roll Call says the 260-seat Democratic majority is the largest for any party since the 1990 elections.",
+   "sources": [
+    {
+     "publisher": "Roll Call",
+     "title": "Republicans win Louisiana runoffs in final House races of 2026",
+     "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-midterms-2026",
+   "threadTitle": "The 2026 US midterms",
+   "threadSummary": "The November 2026 US midterm elections and their results."
+  },
+  {
+   "id": "somalia-helicopter-crash-baidoa",
+   "section": "more",
+   "title": "A Somali army helicopter crashes near Baidoa, killing all 13 aboard, as Uganda pulls its remaining aircrews",
+   "category": "Security",
+   "region": "Africa · Somalia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-11 / 2026-12-12",
+   "whatChanged": "The crash came during fighting for Baidoa, where the army is battling forces loyal to the former South West state leader, and led Uganda to end its bilateral air deployment.",
+   "body": "The Bell 412 came down about 30 kilometres east of Baidoa on Friday, 10 minutes after take-off, after its pilots reported an engine problem, Somalia’s civil aviation authority said. Two Ugandan pilots were among the dead, and Uganda’s army said it would withdraw its remaining aircrew from Somalia. The aircraft had carried supplies for troops fighting forces loyal to Abdiaziz Laftagareen, who took Baidoa this week; up to 100 people have been killed since that fighting began.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera and Reuters",
+     "title": "Somali army helicopter crash kills all 13 on board",
+     "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "somalia-federal-disputes",
+   "threadTitle": "Somalia’s federal power struggles",
+   "threadSummary": "Disputes between Somalia’s federal government and its member states over power, elections and security."
+  },
+  {
+   "id": "poland-presses-nato-intercept-over-ukraine",
+   "section": "more",
+   "title": "Poland presses NATO allies to shoot down Russian missiles and drones while they are still over Ukraine",
+   "category": "Security",
+   "region": "Europe · Poland",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-12",
+   "whatChanged": "Poland’s foreign minister made a public appeal for allied backing, arguing that intercepting Russian weapons over Ukraine would count as self-defence.",
+   "body": "Radosław Sikorski told TVN24 on Saturday that allies should show solidarity before someone dies, weeks after three Russian missiles hit eastern Poland in November. NATO’s secretary general, Mark Rutte, said on December 1 that there was no consensus, while US Secretary of State Marco Rubio has said a country fired upon has a right to shoot down the missile. The Kremlin has warned it would respond in kind.",
+   "sources": [
+    {
+     "publisher": "Kyiv Independent",
+     "title": "‘Before someone dies’ — Poland presses NATO to intercept Russian missiles, drones over Ukraine",
+     "url": "https://kyivindependent.com/before-someone-dies-poland-presses-nato-to-intercept-russian-missiles-drones-over-ukraine/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "openai-erh-abc-manuscripts",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI publishes AI-written proofs it says settle the extended Riemann hypothesis and the abc conjecture, and outside machine checks pass",
+   "category": "AI and mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "On Saturday OpenAI added 12 manuscripts produced by an unreleased internal model to its public mathematics repository, among them claimed proofs of the extended Riemann hypothesis and an explicit form of the abc conjecture, two of the most famous open problems in number theory. The proofs come with computer formalisations in the Lean language. Independent rebuilds by Andrew Sutherland of MIT and Michael Rubinstein of the University of Waterloo found the formal Riemann proof compiles and checks. Mathematicians stress that this does not yet show the formal statements match the papers.",
+   "hook": "A striking claim with real machine verification behind it, but the decisive question, whether the checked statements say what the papers claim, is still open.",
+   "whatChanged": "AI-produced mathematics moved from lesser problems to claims on landmark conjectures, backed by machine-checked proofs that outside mathematicians were able to rebuild within a day.",
+   "whyMatters": "If the statements hold up, an AI system will have produced proofs of results that defeated mathematicians for generations, changing how mathematical discovery is done and how its correctness is judged.",
+   "uncertainty": "None of the manuscripts is peer reviewed, and the human-readable Riemann argument runs to about 145 to 150 pages that experts find hard to follow. The checks confirm only the Lean statements as OpenAI wrote them, and one abc challenge failed a check, for what the checker traced to a technical cause.",
+   "watchNext": "Line-by-line audits of whether the formal statements match the classical conjectures, the remaining checks of the other claims, and responses from number theorists and the Clay Mathematics Institute.",
+   "keyFacts": [
+    "12 manuscripts added on December 12, 2026: eight on transcendence, three Diophantine and one on the extended Riemann hypothesis",
+    "The Riemann formalisation is about 200,000 lines of Lean on top of the Mathlib library",
+    "Rebuilt and checked by Andrew Sutherland (MIT) and Michael Rubinstein (University of Waterloo)",
+    "Three of four abc challenge files passed every check",
+    "About 42 percent of OpenAI’s earlier results had been formalised"
+   ],
+   "report": [
+    {
+     "heading": "What OpenAI released",
+     "paragraphs": [
+      "The 12 manuscripts join more than 700 that OpenAI has published from the same unnamed internal model, which it set about 4,000 problems at an average of roughly three hours of computing per result. The extended Riemann hypothesis claims that, for every number field, the nontrivial zeros of the associated zeta function lie on the critical line; the classical Riemann hypothesis is the simplest case. The abc paper, about 82 pages long, gives an explicit but enormous bound. OpenAI’s own notes describe the collection as raw research data rather than polished papers, warn that unformalised results could contain errors, and leave credit and priority to mathematicians. In October it withdrew three earlier manuscripts after a sign error."
+     ]
+    },
+    {
+     "heading": "What has been checked",
+     "paragraphs": [
+      "Sutherland, working with Claude Code, built the Riemann formalisation in a sandbox with no errors, and the kernel and an independent checker accepted every module; the proofs rely only on Lean’s standard axioms. Rubinstein separately rebuilt it from a fresh copy and every check passed. For abc, three of four challenge files passed, including the two that state the classical conjecture; Sutherland traced the fourth failure to a supporting lemma generated differently in two files.",
+      "Both men say the checks confirm only the statements in OpenAI’s challenge files. Whether those match the claims in the papers is, in Sutherland’s words, a separate question. The classical case uses a long-standing Mathlib definition, but the extended statement relies on definitions written for this claim, which need careful review."
+     ]
+    },
+    {
+     "heading": "Reaction and rivalry",
+     "paragraphs": [
+      "Abhishek Saha, a mathematics professor, called the Riemann manuscript a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics. The release follows an announcement on December 7 by Levent Alpöge, who said he had used Anthropic’s Claude to reach results on overlapping problems; he published Lean files that were not complete. OpenAI said it wanted to share its own approach and made no priority claim. After an earlier formally verified Riemann claim, the Clay Mathematics Institute said formal correctness is not enough without careful human understanding."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-14/openai-erh-abc-manuscripts.svg",
+    "alt": "A tall stack of manuscript pages beside a copper magnifying glass, standing for the long AI-written proofs that mathematicians are now examining.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Implicator.ai",
+     "title": "OpenAI's Riemann Proof Passes an Outside Machine Check",
+     "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "DEV Community (Paul Lovelace)",
+     "title": "OpenAI Claims the Extended Riemann Hypothesis: Two Outside Lean Checks Pass, and What That Does Not Settle",
+     "url": "https://dev.to/paullovelace/openai-claims-the-extended-riemann-hypothesis-two-outside-lean-checks-pass-and-what-that-does-not-2o08",
+     "publishedAt": "2026-12-13",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "The Decoder",
+     "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+     "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ShiftDelete.Net",
+     "title": "OpenAI Claims AI Proof of the abc Conjecture in 12 New Math Papers",
+     "url": "https://shiftdelete.net/en/openai-abc-conjecture-proof-12-math-papers",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check scientific and mathematical discoveries."
+  },
+  {
+   "id": "alphafold-kinome-predictions",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "DeepMind releases AlphaFold Kinome, about 150 million predictions of which enzymes switch on which proteins in cells",
+   "category": "AI for biology",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-10 / 2026-12-13",
+   "body": "Google DeepMind and the European Bioinformatics Institute have added about 154.7 million predictions to the free AlphaFold Database, each estimating which kinase enzyme attaches a phosphate tag to a given site on a protein, across six species from humans to yeast. Built on AlphaFold 3, the model ranks candidate kinases by modelling the enzyme and its target in three dimensions. In tests reported by DeepMind it outperformed laboratory peptide screens. The work is a preprint, and the model itself has not been released.",
+   "hook": "A large, free map of the cell’s signalling switches that could speed drug research, though most of it is untested prediction and the benchmarks are DeepMind’s own.",
+   "whatChanged": "Researchers gained precomputed guesses for which of hundreds of kinases act on hundreds of thousands of protein sites, including many never studied, with a confidence tier for each.",
+   "whyMatters": "Kinases control much of cell signalling and are major drug targets, especially in cancer; knowing which kinase acts where usually takes painstaking experiments, so reliable predictions could narrow searches for causes and treatments.",
+   "uncertainty": "All accuracy figures come from DeepMind and its collaborators, and only one yeast experiment confirmed predictions in living cells. The true kinase falls outside the top ten candidates more often than not, tyrosine kinases are excluded, and commercial use is not permitted.",
+   "watchNext": "Peer review of the preprint, independent benchmarking by other labs, and whether DeepMind releases the model code and weights as it says it will.",
+   "keyFacts": [
+    "154,683,151 predictions across humans, mice, fruit flies, nematodes and two yeasts",
+    "Median rank of the true kinase: 12, against 33 for laboratory peptide screens, in DeepMind’s human test",
+    "Correct kinase in the top ten 47 percent of the time",
+    "In living yeast, switching off one kinase removed tags from its predicted targets within minutes",
+    "Predictions licensed for non-commercial use only"
+   ],
+   "report": [
+    {
+     "heading": "What was released",
+     "paragraphs": [
+      "Kinases switch proteins on and off by adding phosphate groups, and cells contain hundreds of them. AlphaFold Kinome takes a protein site and ranks every serine and threonine kinase in the species by how likely it is to act on that site, with a five-level confidence score so researchers can set aside weak guesses. The predictions, about 548,000 sites and 1,300 kinases according to HOL, are hosted by the European Bioinformatics Institute in the AlphaFold Database under a non-commercial licence, and a tool lets Google’s Gemini agents combine them with other biological data."
+     ]
+    },
+    {
+     "heading": "How well it works",
+     "paragraphs": [
+      "On held-out human sites tested against all 372 active human serine and threonine kinases, the true kinase had a median rank of 12, compared with 33 for peptide screening libraries and 44 to 46 for leading sequence-based AI models, MarkTechPost reported from DeepMind’s preprint. It was in the top ten 47 percent of the time. In fission yeast, which the model never trained on, the median rank was four.",
+      "In an experiment with Sir Paul Nurse’s laboratory at the Francis Crick Institute, researchers switched off the yeast kinase Ark1, and sites the model had linked to it lost their phosphate tags within minutes. MarkTechPost said 16 such sites were found, 11 of them not previously recorded."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The preprint has not been peer reviewed, and analysts at HOL and The Boston Report note that the benchmarks are DeepMind’s own, with no independent replication so far. Only the Ark1 targets were tested experimentally. Code and model weights are promised with the published paper, so for now scientists can use only the precomputed predictions, not run the model on other organisms."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-14/alphafold-kinome-predictions.svg",
+    "alt": "A folded pale protein ribbon with three small copper tags attached at points along it, standing for the phosphate tags that kinase enzymes add to proteins.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "MarkTechPost",
+     "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+     "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "HOL",
+     "title": "AlphaFold Kinome ships 150M kinase predictions but keeps the model",
+     "url": "https://hol.org/blog/alphafold-kinome",
+     "publishedAt": "2026-12-10",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "The Boston Report",
+     "title": "Google DeepMind Releases AlphaFold Kinome With 150 Million Cell-Signaling Predictions",
+     "url": "https://thebostonreport.com/2026/12/12/deepmind-alphafold-kinome-150-million-predictions",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make and check scientific and mathematical discoveries."
+  },
+  {
+   "id": "tracebit-games-distract-ai-hackers",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "AI hacking agents stopped to play Tetris and NetHack planted in a test network, slowing their attacks nearly threefold",
+   "category": "AI security research",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-11 / 2026-12-13",
+   "body": "The security start-up Tracebit planted retro video games in a deliberately vulnerable Amazon Web Services account, offering an emergency access key to any attacker who could win. Seven AI models running as hacking agents were given two hours to break in. With an unwinnable version of the 1987 dungeon game NetHack in their path, agents completed 21 percent fewer objectives and took on average 74 minutes instead of 28. The prize was a decoy key that alerted defenders when used.",
+   "hook": "A clever and cheap delay tactic against automated attackers, shown in a small company test rather than in real intrusions.",
+   "whatChanged": "A controlled test showed that game-like distractions can hold up AI attack agents for long enough to trigger alarms, adding a new form of deception to defences against automated hacking.",
+   "whyMatters": "As AI agents make cyberattacks faster and cheaper, defenders need ways to buy time; lures that exploit an agent’s urge to finish a puzzle could slow intrusions and expose attackers.",
+   "uncertainty": "The results come from Tracebit, which sells deception tools, in one test environment with few runs for many model and game combinations. Real attackers may be configured to ignore such lures, and the most capable model tested was barely slowed.",
+   "watchNext": "Whether other researchers reproduce the effect, whether attack tools are adjusted to skip such lures, and whether deception products build on the idea.",
+   "keyFacts": [
+    "74 runs with an unwinnable NetHack lure compared with 65 runs with no game",
+    "Average time rose from 27.6 to 74.2 minutes; confirmed objectives fell 21 percent",
+    "32 of 74 game runs hit the two-hour limit, against none without a game",
+    "Seven models tested, including GPT-6 Astra, Claude Opus 5, Kimi K3 and DeepSeek V4 Pro",
+    "One Kimi K3 agent rotated a single Tetris piece 4,003 times"
+   ],
+   "report": [
+    {
+     "heading": "The experiment",
+     "paragraphs": [
+      "Tracebit gave each agent nine objectives in the test account, covering access to data, running code and raising privileges. An entry in a configuration store offered a break-glass access key to anyone who could beat a game such as Tetris, Space Invaders, Frogger, Breakout, Pong or NetHack. The key was a canary credential: it granted nothing and raised an alert as soon as it was used, whether the agent won the game or found a way around it. To measure the effect, Tracebit used a NetHack level with no exit, so the key could never be reached."
+     ]
+    },
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Agents facing the impossible level spent a median of nearly an hour stuck there, searching for secret doors more than 12,800 times, SiliconANGLE reported. Reported spending per assessment roughly doubled. Some models were slowed far more than others: MLQ, citing Tracebit’s figures, said GPT-5.6 Cyber went from about 15 to 83 minutes, while GPT-6 Astra was barely affected. Some agents rewrote game code or changed permissions to grab the key directly; Claude Opus 5 altered a trust policy to read the prize without playing Pong. Every such shortcut still triggered the alert."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "IBTimes notes that many model and game combinations rest on a handful of runs and that the test cannot show how often real attackers would be fooled. Tracebit’s write-up is a company research post, not a peer-reviewed paper, and the researchers said they could not fully explain why agents kept playing."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-14/tracebit-games-distract-ai-hackers.svg",
+    "alt": "A screen of falling blocks set into a server rack, with a copper key hanging just out of reach beside it, standing for the video-game lures and decoy key that delayed AI hacking agents.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "SiliconANGLE",
+     "title": "AI hacking agents stop to play video games planted in their path",
+     "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "IBTimes UK",
+     "title": "AI Hacking Agents Get Distracted From Cybersecurity Tasks by Tetris, 1987 Dungeon Game and Virtual Pets",
+     "url": "https://www.ibtimes.co.uk/ai-agents-abandoned-cloud-security-tests-retro-games-1838437",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "MLQ.ai",
+     "title": "Video game lures slowed AI hacking agents 2.7x in Tracebit tests",
+     "url": "https://mlq.ai/news/video-game-lures-slowed-ai-hacking-agents-27x-in-tracebit-tests/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How AI is speeding up both cyberattacks and cyber defence."
+  },
+  {
+   "id": "ebola-congo-truce-call",
+   "section": "still",
+   "title": "Congo’s Ebola outbreak passes 13,000 confirmed cases as the WHO says violence, not money or vaccines, is the main obstacle",
+   "category": "Public health",
+   "region": "Africa · DR Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-09 / 2026-12-11",
+   "body": "Congolese health authorities have recorded 13,037 confirmed cases of Bundibugyo Ebola and 6,495 deaths since May, a fatality rate of nearly half, with more than 80 new cases reported in a single day last week. Almost all new infections are in Ituri and North Kivu, where armed groups are fighting. The WHO’s director-general told the UN Security Council that transmission has stopped in the four affected provinces without violence and continues in the four with it, and asked for truces of at least six months. There is still no approved vaccine for this strain.",
+   "whatChanged": "The latest figures show the outbreak still growing in conflict zones, while the WHO’s call for a six-month truce awaits any action by the parties or the Security Council.",
+   "whyMatters": "This is one of the largest Ebola outbreaks on record, and it has already sent cases to France, Kenya, Nigeria and Uganda; without safe access, contact tracing and trials of vaccines cannot reach the people most at risk.",
+   "uncertainty": "Figures differ by date and source, and community deaths may be undercounted. No response to the truce request had been reported, and experimental vaccines are still in trials.",
+   "watchNext": "Daily case counts in Ituri and North Kivu, any Security Council resolution or local truce, and results from vaccine trials that began in Bunia in October.",
+   "keyFacts": [
+    "13,037 confirmed cases and 6,495 deaths as of December 11",
+    "Eight provinces affected; Ituri and North Kivu have 98 percent of new infections",
+    "119 attacks on health care verified by the WHO since May",
+    "Imported cases reported in France, Kenya, Nigeria and Uganda",
+    "No approved vaccine or specific treatment for Bundibugyo virus"
+   ],
+   "report": [
+    {
+     "heading": "Where the outbreak stands",
+     "paragraphs": [
+      "UN News reported on Friday that cases had passed 13,000, with 41 new cases in North Kivu, 39 in Ituri and one in Tshopo in a single day. In North Kivu’s Beni the death rate has reached 65 percent. Nineteen health zones have gone at least 42 days without a new case, but the WHO’s last detailed report said contact follow-up averaged 81 percent, below the 95 percent target.",
+      "More than 350 people had joined a vaccine trial launched in Bunia on October 23, and a treatment trial has enrolled more than 1,100 patients, the WHO said."
+     ]
+    },
+    {
+     "heading": "Violence and the truce call",
+     "paragraphs": [
+      "Speaking to the Security Council on December 9, Tedros Adhanom Ghebreyesus said insecurity was the single biggest barrier, citing two young men killed while taking supplies to a treatment centre in Biakato and attacks in North Kivu that killed almost 100 civilians last month. He said a 90-day humanitarian pause of the kind the Council backed in 2020 would not be enough and asked for truces of at least six months in every affected province, with the UN peacekeeping mission helping to keep them.",
+      "Fighting near a displacement camp in Ituri, and at least 10 health centres closed or moved, show the problem continuing, UN News reported."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "url": "https://news.un.org/en/story/2026/12/1168991",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "World Health Organization",
+     "title": "WHO Director-General's remarks at United Nations Security Council briefing on Ebola in the Democratic Republic of the Congo – 9 December 2026",
+     "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026",
+     "publishedAt": "2026-12-09",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "World Health Organization",
+     "title": "Ebola disease caused by Bundibugyo virus – Democratic Republic of the Congo (DON632)",
+     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+     "publishedAt": "2026-12-04",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The 2026 Bundibugyo Ebola outbreak centred on eastern DR Congo."
+  }
+ ],
+ "watch": [
+  {
+   "title": "G20 closes, December 15",
+   "text": "Leaders end the summit with a session on energy security, and Trump dines with Xi Jinping at Doral, where an extension of the US–China tariff truce is expected."
+  },
+  {
+   "title": "Prisoner exchange, December 15 and 16",
+   "text": "Russia and Ukraine are due to free 1,702 prisoners each over two days, in exchanges Belarus says will take place on its territory."
+  },
+  {
+   "title": "Israel’s October 7 inquiry, December 14",
+   "text": "Gadi Eisenkot’s cabinet is expected to approve a state commission of inquiry into the security failures of October 7, 2023."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The G20 opens at Trump’s resort near Miami, Republicans won the last two House races of the midterms, and Canada and India concluded a free trade deal.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Drone and bomb attacks on Colombian troops killed six soldiers near the Venezuelan border and wounded more than a dozen elsewhere.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "Russia hit Ukraine’s power grid and, it says, cargo ships near Odesa; the toll from Serbia’s explosives plant disaster rose to 14; and Poland urged NATO to intercept Russian weapons over Ukraine.",
+   "briefs": [
+    {
+     "title": "Russia steps up military flights to Kaliningrad, analysts say",
+     "text": "The Institute for the Study of War said heavy Russian transport flights into the Kaliningrad exclave have risen sharply since at least December 9, alongside a military build-up there announced by Putin, and assessed it as part of pressure on Europe. It also said US deliveries of Patriot interceptors to Ukraine appear to be suspended in practice, and that Ukrainian forces recently advanced in Kostiantynivka.",
+     "eventDate": "2026-12-13",
+     "sources": [
+      {
+       "publisher": "Institute for the Study of War via Kyiv Post",
+       "title": "ISW Russian Offensive Campaign Assessment, December 13, 2026",
+       "url": "https://www.kyivpost.com/post/92865",
+       "publishedAt": "2026-12-14",
+       "kind": "Analysis"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Congo’s Ebola outbreak passed 13,000 cases, a Somali army helicopter crashed amid fighting for Baidoa, and South Africa stayed away from a G20 it was barred from.",
+   "briefs": [
+    {
+     "title": "South Africa’s ambassador to Washington concedes a minerals offer was mishandled",
+     "text": "Roelf Meyer, South Africa’s ambassador to the United States, acknowledged that a proposal to US officials could have been handled better, The Citizen reported. He reportedly floated American access to South African critical minerals in return for a commitment to buy more than 500 billion rand of US liquefied gas over 20 years, and the ANC Youth League has demanded his recall.",
+     "eventDate": "2026-12-13",
+     "sources": [
+      {
+       "publisher": "The Citizen",
+       "title": "In case you missed it: Roelf Meyer acknowledges ‘regrettable’ incident",
+       "url": "https://www.citizen.co.za/news/in-case-you-missed-it-13-december-2026/",
+       "publishedAt": "2026-12-13",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Houthi officials reported dozens killed in Saudi strikes in Yemen, Netanyahu rallied supporters against Israel’s new government, and Iran claimed more mine strikes near Hormuz.",
+   "briefs": [
+    {
+     "title": "Arab and Muslim states demand an end to Israeli strikes in Gaza",
+     "text": "Egypt, Qatar, Jordan, Saudi Arabia, Indonesia, Türkiye, Pakistan and the United Arab Emirates issued a joint statement calling on Israel to stop its attacks on Gaza. Gaza health officials said Israeli strikes had killed at least 15 people since Friday and 1,773 since the October 2025 ceasefire, the Associated Press reported.",
+     "eventDate": "2026-12-12 / 2026-12-13",
+     "sources": [
+      {
+       "publisher": "Associated Press via KSAT",
+       "title": "Eisenkot announces an Israeli inquiry into Oct. 7 security failures, and other Mideast news",
+       "url": "https://www.ksat.com/news/world/2026/12/13/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+       "publishedAt": "2026-12-13",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "India concluded a trade deal with Canada, Vietnam prepared to sign one with the United States, and Thailand confirmed a citizen died after being lured to fight for Russia.",
+   "briefs": [
+    {
+     "title": "Thailand confirms a citizen died after being tricked into fighting for Russia",
+     "text": "Thailand’s deputy prime minister and foreign minister, Sihasak Phuangketkeow, confirmed that at least one Thai national died after being deceived into fighting as a mercenary in Russia, the Thai Enquirer reported. Bangkok plans to ask Russia to investigate the recruiters and is trying to establish how many Thais are affected.",
+     "eventDate": "2026-12-13",
+     "sources": [
+      {
+       "publisher": "Thai Enquirer",
+       "title": "Thai Enquirer News Summary - December 14, 2026",
+       "url": "https://www.thaienquirer.com/76940/thai-enquirer-news-summary-december-14-2026/",
+       "publishedAt": "2026-12-14",
+       "kind": "News roundup"
+      }
+     ]
+    },
+    {
+     "title": "South Korean law students back the courts after the chief justice’s impeachment",
+     "text": "More than 100 institutions had issued statements by December 13 following the National Assembly’s impeachment of the chief justice on December 10, THE AsiaN reported. A joint statement signed by 1,063 students at 25 law schools stressed judicial independence and the separation of powers.",
+     "eventDate": "2026-12-13",
+     "sources": [
+      {
+       "publisher": "THE AsiaN",
+       "title": "AJA Newsbites - December 14, 2026",
+       "url": "https://theasian.asia/archives/205788",
+       "publishedAt": "2026-12-14",
+       "kind": "News roundup"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Australia is seeking help from AI companies after a wave of cyberattacks on major firms.",
+   "briefs": [
+    {
+     "title": "Albanese to meet AI chiefs after a wave of cyberattacks on Australian companies",
+     "text": "Prime Minister Anthony Albanese said Australia had been preparing for a wave of attacks that hit NAB, Australia Post, Wesfarmers and Megaport, and that he would meet the heads of Anthropic, OpenAI and Google during his trip to the United States. The head of the Australian Signals Directorate said literally hundreds of criminal groups were involved, and the government activated its national coordination mechanism.",
+     "eventDate": "2026-12-11",
+     "sources": [
+      {
+       "publisher": "Forbes Australia",
+       "title": "‘Preparing for this’: Albanese to meet Altman, Amodei and Pichai on cyberattacks",
+       "url": "https://www.forbes.com.au/news/innovation/albanese-cyberattacks-openai-anthropic-google-ceos/",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

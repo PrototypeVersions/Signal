@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A tall stack of manuscript pages beside a magnifying glass">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="#0f1f2e" stroke="#5b6f82" stroke-width="2">
+<rect x="250" y="330" width="230" height="28" rx="3"/>
+<rect x="256" y="300" width="230" height="28" rx="3"/>
+<rect x="246" y="270" width="230" height="28" rx="3"/>
+<rect x="254" y="240" width="230" height="28" rx="3"/>
+<rect x="248" y="210" width="230" height="28" rx="3"/>
+<rect x="258" y="180" width="230" height="28" rx="3"/>
+<rect x="250" y="150" width="230" height="28" rx="3"/>
+</g>
+<g stroke="#cfe3f0" stroke-opacity="0.35" stroke-width="2">
+<line x1="250" y1="120" x2="480" y2="120"/>
+</g>
+<rect x="244" y="88" width="240" height="60" rx="3" fill="#13283a" stroke="#cfe3f0" stroke-width="2"/>
+<g stroke="#cfe3f0" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round">
+<line x1="264" y1="106" x2="440" y2="106"/>
+<line x1="264" y1="120" x2="410" y2="120"/>
+<line x1="264" y1="134" x2="452" y2="134"/>
+</g>
+<circle cx="560" cy="200" r="62" fill="#0f1f2e" fill-opacity="0.6" stroke="#c07a4a" stroke-width="8"/>
+<circle cx="560" cy="200" r="48" fill="none" stroke="#cfe3f0" stroke-opacity="0.25" stroke-width="2"/>
+<line x1="604" y1="244" x2="672" y2="318" stroke="#c07a4a" stroke-width="16" stroke-linecap="round"/>
+<g stroke="#cfe3f0" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round">
+<line x1="530" y1="188" x2="590" y2="188"/>
+<line x1="530" y1="204" x2="578" y2="204"/>
+<line x1="530" y1="220" x2="586" y2="220"/>
+</g>
+</svg>

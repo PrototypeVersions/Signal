@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A folded protein ribbon with small copper tags attached at several points">
+<rect width="800" height="450" fill="#09131d"/>
+<path d="M140 300 C200 140 280 140 320 240 S420 360 470 220 S560 80 620 180 S680 320 700 250" fill="none" stroke="#cfe3f0" stroke-width="22" stroke-linecap="round" stroke-opacity="0.85"/>
+<path d="M140 300 C200 140 280 140 320 240 S420 360 470 220 S560 80 620 180 S680 320 700 250" fill="none" stroke="#09131d" stroke-width="6" stroke-linecap="round" stroke-opacity="0.5"/>
+<g fill="#c07a4a">
+<circle cx="232" cy="168" r="15"/>
+<circle cx="402" cy="322" r="15"/>
+<circle cx="566" cy="122" r="15"/>
+</g>
+<g stroke="#c07a4a" stroke-width="4">
+<line x1="232" y1="183" x2="236" y2="196"/>
+<line x1="402" y1="307" x2="404" y2="296"/>
+<line x1="566" y1="137" x2="570" y2="150"/>
+</g>
+<path d="M520 360 q40 -50 90 -20 q-20 50 -90 20z" fill="#5b6f82" fill-opacity="0.7"/>
+<line x1="590" y1="345" x2="420" y2="330" stroke="#5b6f82" stroke-width="3" stroke-dasharray="6 8"/>
+</svg>

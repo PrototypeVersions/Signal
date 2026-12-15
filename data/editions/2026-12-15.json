@@ -1,0 +1,957 @@
+{
+ "date": "2026-12-15",
+ "number": 56,
+ "cutoff": "2026-12-15T12:05:00Z",
+ "cutoffLabel": "6:05 AM CT",
+ "opening": "Russia and Ukraine begin their largest prisoner exchange of the war. Putin told the G20 by video that Russia had not invaded Ukraine, drawing rebukes. Israel ordered an October 7 inquiry, an earthquake killed at least 62 in China, and Iran claimed a strike in Kuwait.",
+ "leadStoryId": "ukraine-russia-largest-prisoner-swap",
+ "stories": [
+  {
+   "id": "ukraine-russia-largest-prisoner-swap",
+   "section": "world",
+   "title": "Russia and Ukraine begin the largest prisoner exchange of the war in Belarus, a day after confirming three holiday ceasefires",
+   "category": "War and diplomacy",
+   "region": "Europe · Ukraine, Russia and Belarus",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-14 / 2026-12-16",
+   "body": "Russia and Ukraine are due to free 1,702 prisoners each on Tuesday and Wednesday, the largest exchange since Russia’s full-scale invasion nearly five years ago. The handover is taking place in Belarus’s Gomel region, which borders both countries, and Belarusian state media said three planes carrying Ukrainian prisoners landed at Gomel airport on Tuesday morning. The swap was agreed at US-mediated talks in Abu Dhabi in November, and the Kremlin says Putin proposed holding it before Christmas. On Monday both sides also confirmed ceasefires for three holiday periods.",
+   "whatChanged": "The exchange moved from announcement to action, with a Russian delegation arriving in Belarus and the first planes landing, and both governments confirmed the holiday ceasefires that Trump had announced.",
+   "whyMatters": "Thousands of soldiers and civilians are going home, and the swap and the holiday truces are the most concrete results yet of the US-brokered talks, even though the two sides remain far apart on the terms of any settlement.",
+   "uncertainty": "Ukrainian officials usually say little until an exchange is complete, so the final numbers are not yet confirmed. Reports differ on whether the handover runs through Gomel airport or a nearby border crossing, and the exact dates of the ceasefires have not been fully published.",
+   "watchNext": "Kyiv’s confirmation of how many people came home over the two days, publication of the ceasefire dates, and formal adoption of the European Union’s new sanctions package, expected later this week.",
+   "keyFacts": [
+    "1,702 prisoners from each side, 3,404 in all, over December 15 and 16",
+    "Handover in Belarus’s Gomel region, which borders Ukraine and Russia",
+    "Agreed at US-mediated talks in Abu Dhabi in November",
+    "Russia’s delegation is led by its human rights ombudsman, Yana Lantratova",
+    "Ceasefires confirmed for Western Christmas, New Year and Orthodox Christmas"
+   ],
+   "report": [
+    {
+     "heading": "What is happening",
+     "paragraphs": [
+      "Belarus’s state news agency, Belta, said the exchange would take place on December 15 and 16. Euronews reported that Gomel airport in southeastern Belarus was the venue, while Ukraine’s NV, citing Belta, named the Novaya Huta crossing, opposite Ukraine’s Chernihiv region. The Associated Press, also citing Belta, said three planes with Ukrainian prisoners had landed at the airport on Tuesday morning.",
+      "Trump gave the figure of 1,702 from each country in a post on his social network. Russia’s delegation arrived in Belarus led by Yana Lantratova, its human rights commissioner, and Ukrainska Pravda, citing Zelensky’s office, said Ukraine’s would be led by Iryna Vereshchuk, deputy head of the presidential office. Zelensky said on December 12 that Ukraine had handed over its list."
+     ]
+    },
+    {
+     "heading": "How it was agreed",
+     "paragraphs": [
+      "The deal was reached at the trilateral talks between Ukraine, Russia and the United States in Abu Dhabi in November, and its details were announced on December 12 after a call between Trump and Putin. The Kremlin said Putin had proposed an exchange before Christmas. Steve Witkoff, Trump’s envoy, said it would be the largest of the war. The talks have produced several smaller exchanges and the return of bodies over the past two years.",
+      "On Monday Ukraine and Russia confirmed that their forces would observe ceasefires during three periods over Christmas, celebrated on different dates by Catholic and Orthodox churches, and the New Year."
+     ]
+    },
+    {
+     "heading": "The wider picture",
+     "paragraphs": [
+      "At the G20 near Miami on Monday, Putin, speaking by video, thanked Trump for mediating, while Zelensky said afterwards that Russia was the only cause of the war and urged more pressure on Moscow. The AP noted that Trump’s efforts have not produced a breakthrough. Separately, NATO’s procurement agency awarded a 2.67 billion dollar contract for Patriot interceptors to be made in Germany, a weapon Ukraine has repeatedly asked for."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Gomel region, Belarus, and Kyiv",
+    "bounds": [
+     22,
+     44.2,
+     40.5,
+     56
+    ],
+    "countries": [
+     "804",
+     "112"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine and Belarus, both highlighted, with a marker at Gomel in southeastern Belarus, near the borders of Ukraine and Russia, where the prisoner exchange is taking place, and at Kyiv for reference.",
+    "caption": "Ukraine and Belarus · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gomel, Belarus",
+     "mapLabel": "Gomel",
+     "lon": 30.98,
+     "lat": 52.43
+    },
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via WDIV ClickOnDetroit",
+     "title": "Russian delegation arrives in Belarus for POW exchange with Ukraine",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says",
+     "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NV (The New Voice of Ukraine)",
+     "title": "Russia and Ukraine set to hold largest prisoner exchange of the war on December 15-16 — NV sources",
+     "url": "https://english.nv.ua/nation/ukraine-and-russia-prepare-for-largest-prisoner-swap-on-december-15-16-50668174.html",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "g20-putin-rebuked-trade-deals",
+   "section": "world",
+   "title": "Putin tells the G20 by video that Russia did not invade Ukraine and is rebuked by European leaders, as Trump signs trade deals with India and Vietnam",
+   "category": "Diplomacy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14 / 2026-12-15",
+   "body": "On the first day of the G20 at Trump National Doral, near Miami, Vladimir Putin spoke by video from his Valdai residence, saying Russia was ready to work with the United States and Europe on ending the war while disputing that it had invaded Ukraine. Italy’s Giorgia Meloni answered that it was an invasion, and Britain’s Andy Burnham said Putin alone could stop the killing. Trump signed trade deals with India and Vietnam, and Xi Jinping argued for open trade. The summit closes on Tuesday with an energy session and Trump’s dinner with Xi.",
+   "whatChanged": "The confrontation over Ukraine that European leaders had promised took place in the room, with no walkout reported, and two of the trade deals Trump had lined up were signed.",
+   "whyMatters": "The summit gave Putin a voice at the top table without narrowing the split over the war, and with no joint statement reported, much of its business has been done in bilateral deals with the host.",
+   "uncertainty": "The terms of the India deal have not been published, and PBS is so far the main account of what Putin said. The White House expects no announcements from Tuesday’s dinner with Xi, although Trump has said the US–China tariff truce, which expires in early January, will be extended.",
+   "watchNext": "Tuesday’s energy session, a signing with Armenia, Azerbaijan, Kazakhstan and Uzbekistan on a US-backed transit route, Trump’s afternoon press conference and his evening dinner with Xi.",
+   "keyFacts": [
+    "Summit held December 14 and 15 at Trump National Doral, near Miami",
+    "Putin spoke by video from Valdai; Sergei Lavrov led Russia’s delegation in person",
+    "Trade deals signed with India and Vietnam; India’s terms not yet published",
+    "Trump and Xi meet on Tuesday evening, their fourth meeting this year",
+    "Britain holds the G20 presidency next, with the 2027 summit in Manchester"
+   ],
+   "report": [
+    {
+     "heading": "Putin and his critics",
+     "paragraphs": [
+      "The Kremlin had said Putin’s speech would focus on the economy. According to PBS NewsHour, he said Russia was ready to work with Washington and Europe on settling the war but rejected the description of an invasion, which PBS called false; Euronews reported that he spoke of the right of people to self-determination, thanked Trump for mediating and criticised Western sanctions.",
+      "Meloni replied that it was an invasion Italy continues to condemn, and Burnham, who had said he would stay in the room rather than walk out, said only Putin could end the killing. Euronews reported that Friedrich Merz confronted Lavrov over Russia’s battlefield losses, that Canada’s Mark Carney also pressed Putin, and that Emmanuel Macron suggested the holiday ceasefires could become a lasting armistice, with sanctions lifted if the war ended."
+     ]
+    },
+    {
+     "heading": "Trade on the sidelines",
+     "paragraphs": [
+      "PBS reported that Trump signed trade agreements with India and Vietnam on Monday. The Vietnam deal would remove tariffs on almost all American exports, and it comes alongside a planned Trump-branded tower in Hanoi of 86 storeys costing nearly a billion dollars. An Associated Press headline said details of the India deal were scarce.",
+      "Xi told leaders that unrestricted trade was vital to a healthy world economy and that imbalances should be tackled by expanding cooperation rather than restricting flows; Trump defended his tariffs. On Monday evening Trump hosted delegations at Mar-a-Lago, where PBS said guests included Elon Musk, Sam Altman, Sundar Pichai and Tim Cook."
+     ]
+    },
+    {
+     "heading": "The final day",
+     "paragraphs": [
+      "Tuesday opens with a session on energy security, followed by a signing with the leaders of Armenia, Azerbaijan, Kazakhstan and Uzbekistan on what Reuters said is being called the Trump Route for International Peace and Prosperity. Trump then gives a press conference before a small dinner with Xi, which a US official described as fairly unscripted. CBS reported that the truce capping US–China tariffs expires in early January."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Doral and Palm Beach, Florida",
+    "bounds": [
+     -83.2,
+     24.4,
+     -78.8,
+     28.6
+    ],
+    "countries": [
+     "840"
+    ],
+    "labels": [
+     {
+      "label": "Atlantic Ocean",
+      "lon": -79.6,
+      "lat": 27.6,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Mexico",
+      "lon": -82.4,
+      "lat": 25.4,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of southern Florida with markers at Trump National Doral near Miami, where the summit sessions are held, and at Mar-a-Lago in Palm Beach, where Trump hosted Monday’s dinner. The United States is highlighted for context.",
+    "caption": "Southern Florida · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Trump National Doral, near Miami",
+     "mapLabel": "Doral",
+     "lon": -80.35,
+     "lat": 25.82
+    },
+    {
+     "label": "Mar-a-Lago, Palm Beach",
+     "mapLabel": "Mar-a-Lago",
+     "lon": -80.04,
+     "lat": 26.68
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "PBS NewsHour",
+     "title": "G20 summit opens at Trump’s golf resort with AI, energy and trade on agenda",
+     "url": "https://www.pbs.org/newshour/show/g20-summit-opens-at-trumps-golf-resort-with-ai-energy-and-trade-on-agenda",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says",
+     "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "What to know as G20 summit kicks off at Trump’s Doral, Florida, resort",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Trump gathers world leaders in south Florida for G20 summit",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-gathers-world-leaders-south-063403553.html",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "HNGN",
+     "title": "Trump Opens G20 at Doral as Putin Joins by Video",
+     "url": "https://www.hngn.com/articles/274125/20261214/trump-opens-g20-doral-putin-joins-video.htm",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "g20-miami-2026",
+   "threadTitle": "The 2026 G20 in Miami",
+   "threadSummary": "The December 2026 G20 leaders’ summit hosted by the United States at Trump National Doral near Miami."
+  },
+  {
+   "id": "israel-oct7-state-inquiry-approved",
+   "section": "world",
+   "title": "Israel’s new government unanimously orders a state commission of inquiry into October 7, which Netanyahu had long refused",
+   "category": "Politics and accountability",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-14",
+   "body": "Gadi Eisenkot’s cabinet voted unanimously on Monday, at its second meeting, to set up a state commission of inquiry into the failures that led to Hamas’s attack of October 7, 2023. The five members will be chosen by the Supreme Court president, Isaac Amit, and the panel will examine the decisions of political leaders as well as the military and security services, from 2014 until the last hostage’s body was returned in January 2026. It must deliver interim findings within a year and a final report within two. Netanyahu’s Likud called it biased.",
+   "whatChanged": "The independent inquiry that Netanyahu’s government resisted throughout the war is now formally established, with the power to summon witnesses and make personal recommendations.",
+   "whyMatters": "A state commission is Israel’s strongest form of investigation, and its findings on political as well as military decisions could end careers, including that of Netanyahu, who now leads the opposition.",
+   "uncertainty": "The panel’s members have not been named; the Times of Israel reports that Amit plans to ask the former Supreme Court president Esther Hayut to chair it. Bezalel Smotrich has vowed to abolish the commission by law if the right returns to power.",
+   "watchNext": "The appointment of the chair and members, whether right-wing protests against the new government continue, and Eisenkot’s expected meeting with Trump at Mar-a-Lago this week.",
+   "keyFacts": [
+    "Approved unanimously on December 14, 2026, at the new cabinet’s second meeting",
+    "Five members, appointed by Supreme Court President Isaac Amit",
+    "Period covered: August 2014 to January 26, 2026",
+    "Interim findings due within one year, final findings within two",
+    "Polls have shown more than 70 percent support for a state inquiry"
+   ],
+   "report": [
+    {
+     "heading": "What the commission will examine",
+     "paragraphs": [
+      "According to the decision quoted by the Times of Israel, the commission will investigate the facts and causes of the disaster, including the policies and conduct of the political echelon, the military and security services and government ministries. It will look at Israel’s security doctrine, how forces were built and readied, how institutions functioned during the attack and the war, the evacuation and rebuilding of border communities, and decisions on war aims and the return of hostages.",
+      "Its period runs from the end of the 2014 Gaza war to January 26, 2026, when the body of the last hostage, Ran Gvili, was returned, which includes Eisenkot’s own years as military chief of staff. Al Jazeera reported it is expected to examine claims that Netanyahu ignored warnings and allowed money into Gaza that strengthened Hamas."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Likud called it a political commission whose conclusions were known in advance. Itamar Ben-Gvir dismissed it as the work of a coalition of draft dodgers, and Smotrich promised to repeal it. Netanyahu had argued that a state commission would be biased against him and pushed for a panel led by politicians. Foreign Minister Yair Lapid said the inquiry came too late but was finally happening, and President Isaac Herzog’s office welcomed it.",
+      "Families of victims and hostages had campaigned for an inquiry for years. Eisenkot, whose son was killed in the Gaza war, met bereaved families and survivors after the vote and said he felt no joy, only a deep sense of commitment."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Eisenkot’s government, Israel’s 38th, was sworn in on December 10 after he defeated Netanyahu, and it relies on support or abstention from Arab parties. Right-wing demonstrators have blocked roads in Tel Aviv since December 12. Under Israeli law, the government sets a state commission’s mandate, but the Supreme Court president picks its members and it works independently."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and Jerusalem",
+    "bounds": [
+     33.6,
+     29.3,
+     36.6,
+     33.5
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel highlighted, with a marker at Jerusalem, where the cabinet met on Monday and voted to set up the commission of inquiry.",
+    "caption": "Israel · the cabinet met in Jerusalem"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "Eisenkot’s cabinet approves state inquiry into October 7 massacre; Netanyahu had refused to do so",
+     "url": "https://www.timesofisrael.com/eisenkots-cabinet-unanimously-approves-state-inquiry-into-october-7-massacre/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Jewish Telegraphic Agency",
+     "title": "Eisenkot government unanimously approves Oct. 7 State Commission of Inquiry",
+     "url": "https://www.jta.org/2026/12/14/israel/eisenkot-government-unanimously-approves-oct-7-state-commission-of-inquiry",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "gansu-huining-earthquake",
+   "section": "world",
+   "title": "A shallow earthquake in China’s Gansu province kills at least 62 people as rescuers search collapsed homes in freezing cold",
+   "category": "Natural disaster",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-14",
+   "body": "An earthquake struck Huining County in northwest China’s Gansu province at 5:13 on Monday morning, local time, killing at least 62 people and injuring at least 121, according to state media. China’s earthquake agency measured it at magnitude 5.8 and the US Geological Survey at 5.4, at a shallow depth of about 10 kilometres. Sixty of the dead were in Gansu and two in neighbouring Ningxia. Whole buildings and many single-storey homes collapsed, and rescuers searched more than 1,000 houses in temperatures around minus 3 degrees Celsius.",
+   "whatChanged": "This is a new disaster: the death toll rose through Monday from 39 to at least 62 as rescuers reached collapsed villages, and officials said the search was largely complete by the evening.",
+   "whyMatters": "A moderate but shallow quake proved deadly because it struck before dawn, when people were asleep in homes that gave way, and survivors now face freezing nights in temporary shelter.",
+   "uncertainty": "All casualty figures come from state media, and local authorities have banned filming, livestreaming and unauthorised drone flights in the area. It was unclear whether 41 people reported trapped were among those rescued, and no confirmed count of damaged homes has been published.",
+   "watchNext": "Final casualty figures, the number of homes destroyed, and how quickly tents, stoves and winter coats reach families who lost their houses.",
+   "keyFacts": [
+    "Struck at 5:13 a.m. local time on Monday, December 14, 2026",
+    "Magnitude 5.8 by China’s measure, 5.4 by the USGS, about 10 kilometres deep",
+    "At least 62 dead and 121 injured: 60 dead in Gansu, 2 in Ningxia",
+    "73 people rescued and 455 evacuated, Gansu fire and rescue officials said",
+    "More than 900 rescuers, 202 vehicles and 26 dogs deployed, Xinhua said"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The quake hit before dawn in Huining County, which the USGS placed about 70 kilometres east-northeast of the city of Dingxi. The first state media count was 39 dead and 88 injured; by Monday afternoon it had risen to at least 62 dead and 121 injured, 60 of the dead in Gansu and two across the provincial border in Ningxia.",
+      "Footage from the state broadcaster CCTV, described by the Associated Press, showed entire buildings brought down and clusters of single-storey homes with collapsed roofs and walls. Snow lay on the ground and the midday temperature was around minus 3 degrees Celsius."
+     ]
+    },
+    {
+     "heading": "The rescue",
+     "paragraphs": [
+      "Chen Junkuan of the Gansu fire and rescue service said 73 people had been rescued and 455 evacuated, and that teams had completed two rounds of searches. Officials said the rescue was largely complete by Monday evening. Xinhua reported a force of more than 900 rescuers with 202 vehicles and 26 search dogs. The Weather Channel reported that 41 people were said to be trapped, though it was not clear whether they had already been counted among those freed."
+     ]
+    },
+    {
+     "heading": "Relief and restrictions",
+     "paragraphs": [
+      "Xi Jinping, who is in Florida for the G20, ordered a thorough rescue, efforts to limit casualties and measures to keep survivors warm, according to CCTV. Xinhua said winter tents, stoves and heavy coats were being sent to Gansu and Ningxia while temporary shelter was arranged. CCTV also reported that local authorities had restricted access to the area and banned filming, livestreaming and unauthorised drone flights, which limits independent reporting from the scene."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Huining County, Gansu, China",
+    "bounds": [
+     72,
+     17,
+     136,
+     54
+    ],
+    "countries": [
+     "156"
+    ],
+    "alt": "Map of China, highlighted, with a marker at Huining County in Gansu province, near the border with Ningxia, the approximate area of the earthquake. Highlighting shows the country for context, not the area affected.",
+    "caption": "China · approximate epicentre area"
+   },
+   "locations": [
+    {
+     "label": "Huining County, Gansu",
+     "mapLabel": "Huining",
+     "lon": 105.05,
+     "lat": 35.69
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via ABC News",
+     "title": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
+     "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Weather Channel",
+     "title": "China earthquake kills at least 62 in Gansu province",
+     "url": "https://weather.com/2026/12/14/news/china-deadly-earthquake-gansu-province-huining",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gansu-earthquake-2026",
+   "threadTitle": "The Gansu earthquake",
+   "threadSummary": "The earthquake that struck Huining County in China’s Gansu province on December 14, 2026, and the rescue and relief effort that followed."
+  },
+  {
+   "id": "iran-claims-kuwait-base-strike-hormuz-tankers",
+   "section": "world",
+   "title": "Iran claims a strike on a US drone centre at a Kuwaiti air base and says four tankers hit mines near Hormuz, as Trump talks of going on the offensive",
+   "category": "War",
+   "region": "Middle East · Kuwait and the Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-13 / 2026-12-14",
+   "body": "Iran’s Revolutionary Guards said on Monday they had attacked a communications centre used to guide American military drones at Ali Al Salem air base in Kuwait. Kuwait’s army said its air defences were countering hostile drones, and its foreign ministry condemned repeated Iranian attacks; no casualties were reported. Iran’s navy said four tankers caught fire after hitting mines in the eastern Strait of Hormuz and that the waterway remained mined. On Sunday Trump said the United States might go on the offensive to finish the war.",
+   "whatChanged": "Iran named a target in Kuwait for the first time since a deadly drone attack there in late November, while Trump openly floated escalation and threatened to veto a defence bill that would restrict the war.",
+   "whyMatters": "An attack on a base used by US forces in a Gulf state, alongside threats to shipping in Hormuz and Trump’s talk of finishing the war, raises the risk that months of lower-level exchanges give way to wider fighting.",
+   "uncertainty": "None of Iran’s claims has been independently confirmed. The four-tanker report comes from Iran’s navy via the Tasnim agency, while British maritime monitors reported separate incidents, including an attack on a dhow that injured three crew and left two missing. The US military has not confirmed Iran’s claim of a US strike on Hengam Island.",
+   "watchNext": "Any response from US Central Command to the Kuwait claim, further reports from the UK Maritime Trade Operations centre on the strait, and how Congress handles the defence bill Trump has threatened to veto.",
+   "keyFacts": [
+    "Guards’ claim: an attack on a drone communications centre at Ali Al Salem air base, December 14",
+    "Kuwait reported air defences in action and no casualties",
+    "Iran’s navy says four tankers caught fire after hitting mines in the eastern strait",
+    "Two Italian technicians were killed in a drone attack on Kuwait in late November",
+    "The war began on February 28, 2026, with US and Israeli strikes on Iran"
+   ],
+   "report": [
+    {
+     "heading": "What Iran claims",
+     "paragraphs": [
+      "According to Iran’s IRNA agency, the Revolutionary Guards said they struck a centre at Ali Al Salem that guides US military drones, describing it, in a statement quoted by Business Standard, as supporting oil smuggling, and said missiles and drones were used. The Guards also said the United States had carried out an unsuccessful air strike on a telecommunications tower on Iran’s Hengam Island late on Sunday, a claim the US military has not confirmed.",
+      "Iran’s navy, quoted by Tasnim, said four tankers were set ablaze by mines in the eastern part of the strait, one of them after switching off its tracking system, and that the strait remained mined and closed to ships it considers in breach of its rules."
+     ]
+    },
+    {
+     "heading": "Kuwait and Washington",
+     "paragraphs": [
+      "Kuwait’s army said in the early hours of Monday that its air defences were countering hostile drones and that explosions heard were interceptions. The foreign ministry condemned what it called repeated criminal Iranian attacks as a flagrant violation of sovereignty and said Kuwait reserved the right to defend itself. Al Jazeera said it was the first claimed strike on Kuwait since the November attack that killed two Italians, which Iran denied carrying out.",
+      "On Sunday, after meeting Saudi Arabia’s defence minister, Trump said the war was all but impossible to lose, that the United States might go on the offensive to finish it, and that he could veto the annual defence authorisation bill if it restricts action against Iran."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "The war began on February 28 with US and Israeli strikes that killed Iran’s supreme leader. ABC News reported that talks have stalled despite a memorandum signed in June, with both sides still exchanging strikes, though at lower intensity than early in the war, and the United States enforcing a naval blockade of Iranian ports."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kuwait and the Strait of Hormuz",
+    "bounds": [
+     45.5,
+     23.5,
+     60.5,
+     31.5
+    ],
+    "countries": [
+     "414",
+     "364"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.2,
+      "lat": 27.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.6,
+      "lat": 24.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Persian Gulf with Kuwait and Iran highlighted, a marker at Ali Al Salem air base in Kuwait, which Iran says it attacked, and a marker at the Strait of Hormuz, where Iran says tankers hit mines. Locations are approximate.",
+    "caption": "Kuwait, Iran and the Gulf · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Ali Al Salem air base, Kuwait",
+     "mapLabel": "Ali Al Salem",
+     "lon": 47.52,
+     "lat": 29.35
+    },
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Iran claims drone attack on Kuwaiti airbase",
+     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business Standard (agencies)",
+     "title": "Iran targets US drone centre in Kuwait as four tankers catch fire in Hormuz",
+     "url": "https://www.business-standard.com/world-news/iran-targets-us-drone-centre-in-kuwait-as-four-tankers-catch-fire-in-hormuz-126121401578_1.html",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Iran live updates: Kuwait’s army reports fresh drone attacks",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The US and Israeli war with Iran that began in February 2026 and its effects on shipping and Gulf states."
+  },
+  {
+   "id": "eu-22nd-sanctions-three-year-renewal",
+   "section": "more",
+   "title": "EU ministers agree a 22nd round of Russia sanctions and switch to renewing economic curbs every three years instead of every six months",
+   "category": "Sanctions",
+   "region": "Europe · European Union",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "Foreign ministers reached political agreement on Monday, with formal adoption expected later this week.",
+   "body": "The package targets more Russian banks, crypto platforms and shadow-fleet tankers, bars EU companies from repairing Russian energy sites damaged by Ukrainian strikes, and denies entry to Russians who fought in the invasion. Russian teams would be barred from competing under their flag at European events after Bulgaria dropped its objection. The EU’s foreign policy chief, Kaja Kallas, said the longer renewal period was the most important change; each six-month rollover had given any member state a chance to veto. A blanket ban on Russian tourist visas was left out.",
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "EU Agrees New Russia Sanctions, Extends Economic Curbs to Three Years",
+     "url": "https://thedefensepost.com/2026/12/15/eu-new-russia-sanctions/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Sofia Globe",
+     "title": "Kallas: EU foreign ministers reach political agreement on 22nd sanctions package on Russia",
+     "url": "https://sofiaglobe.com/2026/12/14/kallas-eu-foreign-ministers-reach-political-agreement-on-22nd-sanctions-package-on-russia/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "yemen-taiz-hospital-coalition-strikes",
+   "section": "more",
+   "title": "Shells hit a hospital rehabilitation centre in besieged Taiz as the Saudi-led coalition reports 54 air strikes on the city’s front lines",
+   "category": "War",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-13 / 2026-12-14",
+   "whatChanged": "Fighting intensified around Taiz, where local officials said Houthi shelling and sniper fire killed five people on Sunday and coalition aircraft struck Houthi positions on Monday.",
+   "body": "Hospital officials said two mortar shells fired from Houthi positions hit the prosthetic limbs and physiotherapy centre at al-Thawra hospital overnight, and a government military spokesman called it a war crime; the Houthis have not commented. The coalition said it carried out 54 strikes on the Sabr front and foiled a drone attack on a civilian site in Riyadh. The Houthis said they attacked five targets in Saudi Arabia on Sunday, including a pipeline pumping station and Jeddah’s port. None of these figures has been independently verified.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+     "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Hospital struck in Taiz as fighting intensifies across Yemen",
+     "url": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s renewed war between the Houthis and Saudi-backed government forces, now including direct Saudi–Houthi strikes."
+  },
+  {
+   "id": "venezuela-rodriguez-pardons-1000",
+   "section": "more",
+   "title": "Venezuela’s acting president pardons more than 1,000 people charged over the country’s political conflict",
+   "category": "Human rights",
+   "region": "Latin America · Venezuela",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "Delcy Rodríguez signed a decree on Monday that she called the largest pardon in Venezuela’s history, covering people charged with or convicted of political violence and destabilisation.",
+   "body": "Rodríguez said the pardons and related measures would reach about 1,200 people linked to two decades of political conflict, about 300 of them in custody, with others under court restrictions or serving sentences outside prison. The prisoners’ rights group Foro Penal counts about 321 people still held for political reasons and urged the government to publish the decree and a list of those freed; most detainees have no final conviction. Rodríguez has led the country since the United States captured Nicolás Maduro in January.",
+   "sources": [
+    {
+     "publisher": "Associated Press via Yahoo News",
+     "title": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people",
+     "url": "https://www.yahoo.com/news/world/articles/venezuelas-delcy-rodr-guez-announces-012515143.html",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "venezuela-transition",
+   "threadTitle": "Venezuela after Maduro",
+   "threadSummary": "Venezuela's political transition after Nicolás Maduro, and the US role in shaping it."
+  },
+  {
+   "id": "colombia-cuts-ties-cuba-nicaragua",
+   "section": "more",
+   "title": "Colombia breaks off diplomatic relations with Cuba and Nicaragua and gives their diplomats 24 hours to leave",
+   "category": "Diplomacy",
+   "region": "Latin America · Colombia",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "President Abelardo de la Espriella formally severed ties on Monday night, accusing both governments of authoritarian rule and human rights abuses.",
+   "body": "In a televised address, de la Espriella said Colombia would have no relations of any kind with authoritarian regimes, citing persecution of opponents, enforced disappearances and the stripping of nationality, and said the step targeted the countries’ leaders, not their people. Colombia had already closed its embassies in Havana and Managua. Cuba hosted the talks that led to Colombia’s 2016 peace deal with the FARC; de la Espriella, in office since August, rejects talks with armed groups. Neither government had responded by Tuesday morning.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+     "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "IntelliNews via Yahoo News",
+     "title": "Colombia breaks diplomatic ties with Cuba and Nicaragua",
+     "url": "https://www.yahoo.com/news/politics/articles/colombia-breaks-diplomatic-ties-cuba-105117875.html",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "colombia-politics",
+   "threadTitle": "Colombia’s politics",
+   "threadSummary": "President Abelardo de la Espriella’s government and the opposition to its economic programme."
+  },
+  {
+   "id": "raoni-metuktire-dies",
+   "section": "more",
+   "title": "Raoni Metuktire, the Kayapó chief who spent half a century defending the Amazon, dies at 94",
+   "category": "Indigenous rights",
+   "region": "Latin America · Brazil",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "Brazil declared three days of national mourning after Raoni died on Monday in Mato Grosso, a month after the government protected his people’s ancestral land.",
+   "body": "Raoni had been diagnosed with cancer in September and was taken to hospital on Saturday with a lung infection and kidney failure; he died at home in Peixoto de Azevedo. He rose to prominence in the 1970s opposing a highway through the forest under the military dictatorship, and later toured the world with Sting to campaign for Indigenous land rights. President Lula called him a giant and a warrior. He is to be buried under Kayapó rites in his family’s village of Piaracu, on the Xingu River.",
+   "sources": [
+    {
+     "publisher": "AFP via Khaleej Times",
+     "title": "Iconic Amazon forest activist Raoni passes away; Brazil declares 3 days of mourning",
+     "url": "https://www.khaleejtimes.com/world/americas/amazon-forest-activist-raoni-dies-brazil-3-days-mourning",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "RFI via Yahoo News UK",
+     "title": "World mourns Amazon defender Chief Raoni ahead of burial in his village",
+     "url": "https://uk.news.yahoo.com/world-mourns-amazon-defender-chief-101737269.html",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "brazil-indigenous-rights",
+   "threadTitle": "Indigenous rights in Brazil",
+   "threadSummary": "The struggle of Brazil’s Indigenous peoples to protect their lands and the Amazon forest."
+  },
+  {
+   "id": "baidu-b300-chips-github-clues",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Deleted code notes suggest Baidu trained an AI model on about 6,144 Nvidia chips that the US bars from sale to China",
+   "category": "AI chips and export controls",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-12 / 2026-12-13",
+   "body": "Edit histories in Baidu’s open-source PaddlePaddle code on GitHub briefly referred to a 768-node cluster of chips labelled B30Z being used to train one of its ERNIE models, before the references were removed. Observers matched the label to a software target that Nvidia documents for its Blackwell Ultra chips, the B300 family, implying about 6,144 processors, three times the 2,048 chips DeepSeek said it used for its V3 model. US rules bar Nvidia from selling these chips to China. Neither Baidu nor Nvidia has commented.",
+   "hook": "Specific but circumstantial evidence that a leading Chinese lab may be training on America’s most restricted chips; it shows use, not where the machines sit or who owns them.",
+   "whatChanged": "Public code records offered rare, concrete signs of a Chinese company using banned Blackwell-class hardware at scale, rather than the older or cut-down chips that export rules allow.",
+   "whyMatters": "If confirmed, it would show how hard it is to keep frontier chips out of Chinese AI training, whether through diversion or computing rented abroad, just as Washington tightens its rules on overseas cloud services.",
+   "uncertainty": "The records show software targets and node counts, not physical possession. Whether the cluster sits in China, as a hostname fragment led some observers to guess, or with a cloud provider abroad, which was permitted until recently, is unknown.",
+   "watchNext": "Any comment from Baidu, Nvidia or the US Commerce Department, and whether officials examine the cluster under last month’s tighter rules on overseas computing services.",
+   "keyFacts": [
+    "References to 768 nodes labelled B30Z, about 6,144 chips at eight per node",
+    "The label was paired with software target sm_103, which Nvidia documents as Blackwell Ultra",
+    "The posts tied the cluster to training ERNIE-5.5-Omni-Flash",
+    "DeepSeek said it used 2,048 H800 chips to train its V3 model",
+    "Baidu and Nvidia had not commented as of December 13"
+   ],
+   "report": [
+    {
+     "heading": "What the records show",
+     "paragraphs": [
+      "According to Wccftech, researchers comparing pull requests in Baidu’s PaddlePaddle repositories found references to a 768-node B30Z cluster used for ERNIE-5.5-Omni-Flash. In the same records, the name was linked to the CUDA target sm_103, which Nvidia associates with its Blackwell Ultra generation, the B300 and GB300. At eight chips per node, that implies 6,144 processors. Dawan Africa reported that the references were later deleted but that the edit history remained visible.",
+      "Some observers pointed to hostnames containing the letters tjdm as a sign the machines were in Tianjin, but both reports note that naming conventions cannot establish location."
+     ]
+    },
+    {
+     "heading": "The export rules",
+     "paragraphs": [
+      "US export controls prohibit Nvidia from selling Blackwell data-centre chips, including the B300, to China. Wccftech noted that Chinese firms could, until recently, lawfully rent such chips from cloud providers in Southeast Asia or the Middle East, and Dawan Africa reported that Washington tightened rules on overseas computing services used by Chinese companies last month. Nvidia has also moved to keep ownership of some systems deployed abroad so that they can be tracked."
+     ]
+    },
+    {
+     "heading": "What is not known",
+     "paragraphs": [
+      "Neither report establishes who owns the cluster, where it is, or whether any rule was broken; renting computing power abroad before the new rules took effect would not have been illegal. Baidu and Nvidia had not responded publicly, and no US agency had commented."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-15/baidu-b300-chips-github-clues.svg",
+    "alt": "A server rack filled with rows of chip boards beside a sheet of code with several lines struck through, standing for the deleted code notes that pointed to a large cluster of restricted chips.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Wccftech",
+     "title": "A routine Baidu bug report just exposed its hidden stash of 6,144 Nvidia B300 GPUs",
+     "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/",
+     "publishedAt": "2026-12-12",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Dawan Africa",
+     "title": "Code clues suggest Baidu used restricted Nvidia chips to train AI model",
+     "url": "https://www.dawan.africa/news/code-clues-suggest-baidu-used-restricted-nvidia-chips-to-train-ai-model",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules governing them."
+  },
+  {
+   "id": "anthropic-claude-user-survey",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic’s interviews with nearly half a million Claude users find safer AI is their most common request",
+   "category": "AI and the public",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-13",
+   "body": "Anthropic, the company that makes Claude, published results from 15-minute opt-in interviews with 490,074 users of Claude and Claude Code in 180 countries, which it calls the largest qualitative study ever conducted. Asked what they wanted from the company, 32 percent said safer AI development and 27 percent wider access. Respondents were mostly positive about AI in their own lives but described its effects on other people as negative more than 80 percent of the time. Manual and service workers reported far more benefit than software or creative workers.",
+   "hook": "A huge sample with a built-in tilt: these are Anthropic’s own users, so it says more about people who already rely on AI than about the public.",
+   "whatChanged": "The company released its largest survey yet of its own users, adding job-by-job detail on who feels AI is helping or harming them.",
+   "whyMatters": "It suggests that even heavy users of AI want developers to put safety first, and that unease is concentrated among creative and software workers whose jobs AI is already changing.",
+   "uncertainty": "Respondents chose to take part and are Anthropic’s customers, which the company acknowledges makes the sample unrepresentative. Comparisons with its earlier survey use different questions, and some regional figures as reported are hard to reconcile.",
+   "watchNext": "Whether Anthropic releases the underlying data and methods in full, and whether independent polling of the wider public finds the same priorities.",
+   "keyFacts": [
+    "490,074 Claude and Claude Code users in 180 countries",
+    "32 percent asked for safer AI development; 27 percent for better access",
+    "Self-employed workers in media, design and the arts: 39 percent net negative",
+    "Manual and service workers: 79 percent more benefit than harm",
+    "An earlier Anthropic study interviewed 80,508 people in 159 countries"
+   ],
+   "report": [
+    {
+     "heading": "What the survey found",
+     "paragraphs": [
+      "TechCrunch reported that participants agreed to a 15-minute interview and were asked, among other things, what they would want Anthropic to do. Safer development was the most common answer, at 32 percent, followed by better access to AI at 27 percent. Education, work and the economy were each named by 29 percent as areas people most wanted AI to change, and government and politics by 27 percent.",
+      "People were generally upbeat about what AI meant for them personally but, when describing its effect on others, were negative more than 80 percent of the time. Manual and service workers reported 79 percent more benefit than harm, software and IT professionals only 5 percent, and self-employed workers in media, design and the arts were 39 percent net negative."
+     ]
+    },
+    {
+     "heading": "Limits of the evidence",
+     "paragraphs": [
+      "Anthropic itself says the sample is not representative, because everyone interviewed already uses its products and chose to take part. It reports that positive sentiment rose from 67 percent in December 2025 to 70 percent in October 2026, but TechCrunch noted that the questions differed. Some regional figures on slowing or pausing AI, as reported, are difficult to reconcile.",
+      "The company’s earlier study, published in March, used a version of Claude to conduct adaptive interviews with 80,508 people in 159 countries and found majority-positive sentiment in every country, according to The Next Web. Readers should note that The Signal is written with Claude, Anthropic’s model."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-15/anthropic-claude-user-survey.svg",
+    "alt": "A grid of many small speech bubbles, one of them larger and holding a copper shield, standing for the hundreds of thousands of interviews in which safer AI was the most common request.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "TechCrunch",
+     "title": "Claude users’ biggest request is AI safety",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "publishedAt": "2026-12-13",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Next Web",
+     "title": "The largest AI survey ever reveals what humans actually want",
+     "url": "https://thenextweb.com/news/the-largest-ai-survey-ever-reveals-what-humans-actually-want",
+     "publishedAt": "2026-03-30",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "public-attitudes-to-ai",
+   "threadTitle": "What people want from AI",
+   "threadSummary": "Surveys and studies of how the public and AI users see the technology’s benefits and risks."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Prisoner exchange ends, December 16",
+   "text": "The second day of the swap in Belarus, after which Kyiv usually confirms how many Ukrainians have come home."
+  },
+  {
+   "title": "G20 closes, December 15",
+   "text": "An energy session, a signing on a South Caucasus transit route, Trump’s press conference and his dinner with Xi Jinping, where an extension of the tariff truce is expected."
+  },
+  {
+   "title": "EU sanctions adoption, this week",
+   "text": "Formal adoption of the 22nd Russia sanctions package and the switch to three-year renewals, agreed politically on Monday."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The G20 at Trump’s Doral resort heard Putin by video and saw trade deals signed with India and Vietnam; it closes on Tuesday with Trump’s dinner with Xi Jinping.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Venezuela pardoned more than 1,000 people over its political conflict, Colombia broke off relations with Cuba and Nicaragua, and Brazil mourned the Amazon defender Raoni Metuktire.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "Russia and Ukraine began their largest prisoner exchange of the war in Belarus, and EU ministers agreed new sanctions on Russia with a longer renewal period.",
+   "briefs": [
+    {
+     "title": "NATO agency orders Patriot interceptors to be built in Germany",
+     "text": "NATO’s procurement agency awarded a 2.67 billion dollar contract to a joint venture of Raytheon and MBDA Deutschland for Patriot GEM-T interceptors to be built in Germany. Germany, the Netherlands, Spain and Sweden placed the orders. Patriot interceptors are in short supply, and Ukraine has repeatedly asked allies for more.",
+     "eventDate": "2026-12-15",
+     "sources": [
+      {
+       "publisher": "Associated Press via WDIV ClickOnDetroit",
+       "title": "Russian delegation arrives in Belarus for POW exchange with Ukraine",
+       "url": "https://www.clickondetroit.com/news/world/2026/12/15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine/",
+       "publishedAt": "2026-12-15",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Congo’s Ebola outbreak remains above 13,000 confirmed cases, with fighting in Ituri and North Kivu hampering the response.",
+   "briefs": [
+    {
+     "title": "Ebola trials expand in Congo as violence slows the response",
+     "text": "Congolese authorities counted 13,037 confirmed Ebola cases and 6,495 deaths as of December 11, with Ituri and North Kivu accounting for almost all new infections, UN News reported. The WHO says no vaccine or treatment is approved for the Bundibugyo strain; a trial launched in Bunia in October had enrolled more than 350 people, and a second candidate vaccine joined it on November 30. The WHO chief has called for a six-month humanitarian truce, saying insecurity rather than money or vaccines is the main obstacle.",
+     "eventDate": "2026-12-11",
+     "sources": [
+      {
+       "publisher": "UN News",
+       "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+       "url": "https://news.un.org/en/story/2026/12/1168991",
+       "publishedAt": "2026-12-11",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "World Health Organization",
+       "title": "Disease Outbreak News: Ebola disease caused by Bundibugyo virus, Democratic Republic of the Congo",
+       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+       "publishedAt": "2026-12-04",
+       "kind": "Primary"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Israel’s cabinet ordered a state inquiry into October 7, Iran claimed a strike on a Kuwaiti air base, and fighting intensified around Taiz in Yemen.",
+   "briefs": [
+    {
+     "title": "Trump says he expects Saudi Arabia to join the Abraham Accords",
+     "text": "Speaking at the G20 on Monday, Trump said he believed Saudi Arabia would join the Abraham Accords, hopefully soon, and did not make a US–Saudi civil nuclear deal conditional on it, the Times of Israel reported. Riyadh has said normalisation with Israel requires a path to a Palestinian state, which Israel’s new government still opposes. Trump also said Eisenkot’s attitude to Iran was similar to Netanyahu’s.",
+     "eventDate": "2026-12-14",
+     "sources": [
+      {
+       "publisher": "The Times of Israel",
+       "title": "Dec. 14: US said working to build ties with Liberman; Israel, Jordan explore improving relations (live blog)",
+       "url": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+       "publishedAt": "2026-12-14",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "An earthquake in Gansu killed at least 62 people, and code records suggested Baidu trained an AI model on US-restricted Nvidia chips.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "Australia marked a year since the Bondi Hanukkah shooting, with a royal commission’s final report due on Friday.",
+   "briefs": [
+    {
+     "title": "Australia marks a year since the Bondi Hanukkah shooting",
+     "text": "On the first anniversary of the shooting at a Hanukkah gathering at Bondi, acting Prime Minister Richard Marles said antisemitism must be stamped out, the Times of Israel reported. The final report of the royal commission into the attack is due on Friday, December 18.",
+     "eventDate": "2026-12-14",
+     "sources": [
+      {
+       "publisher": "The Times of Israel",
+       "title": "Dec. 14: US said working to build ties with Liberman; Israel, Jordan explore improving relations (live blog)",
+       "url": "https://www.timesofisrael.com/liveblog-december-14-2026/",
+       "publishedAt": "2026-12-14",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

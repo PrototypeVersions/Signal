@@ -1,0 +1,996 @@
+{
+ "date": "2026-12-16",
+ "number": 57,
+ "cutoff": "2026-12-16T12:00:00Z",
+ "cutoffLabel": "6:00 AM CT",
+ "opening": "Russia and Ukraine freed 500 prisoners each in their largest exchange, as Russian strikes killed 11. The G20 ended with no trade truce extension, army drones killed at least 160 fighters in Darfur, the UN counted nearly 300 dead in Haiti, and four ships were attacked near Hormuz.",
+ "leadStoryId": "ukraine-russia-largest-prisoner-swap",
+ "stories": [
+  {
+   "id": "ukraine-russia-largest-prisoner-swap",
+   "section": "world",
+   "title": "Russia and Ukraine free 500 prisoners each in the first stage of their largest exchange, as US envoys fly in and Russian strikes kill 11",
+   "category": "War and diplomacy",
+   "region": "Europe · Ukraine, Russia and Belarus",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-15 / 2026-12-16",
+   "body": "Russia and Ukraine each released 500 prisoners of war in Belarus’s Gomel region on Tuesday, the first stage of an exchange that Trump says will total 1,702 people on each side. Zelensky said some of those coming home were seriously ill or badly wounded, and some had been held since 2022. On Wednesday Trump’s envoys Steve Witkoff and Jared Kushner landed at Gomel for the second day, which Kushner called a breakthrough. Overnight, Russian strikes killed 11 people across Ukraine, seven of them in Kyiv, Ukraine’s national police said.",
+   "whatChanged": "The swap moved from plans to people crossing, with 1,000 freed in all on Tuesday, and Trump’s two envoys arrived to oversee the second day as Russia bombarded Kyiv.",
+   "whyMatters": "The exchange is the most tangible product of the US-led talks, returning wounded and long-held soldiers home, but the deadly strikes on Kyiv the same night show how far the war remains from ending.",
+   "uncertainty": "Neither side had said by Wednesday morning how many people were freed on the second day or whether the full 1,702 each will be reached in this round. Reported death tolls for the Kyiv strike varied as the night went on, and the dates of the promised holiday ceasefires have not been fully published.",
+   "watchNext": "Kyiv’s count of everyone returned over the two days, whether Ukraine’s negotiators meet Witkoff and Kushner near the border, and whether the first holiday ceasefire holds over Western Christmas.",
+   "keyFacts": [
+    "500 prisoners of war freed by each side on December 15",
+    "Trump says the deal covers 1,702 per side, 3,404 in all",
+    "Witkoff and Kushner landed at Gomel airport just before midday on December 16",
+    "11 people killed in overnight Russian strikes, seven in Kyiv, police said",
+    "More than 18,000 people have returned from captivity since February 2022"
+   ],
+   "report": [
+    {
+     "heading": "The first day",
+     "paragraphs": [
+      "Both governments said 500 prisoners of war had come back on Tuesday. The Associated Press, citing Belarusian state media, reported that three planes carrying Ukrainians landed at Gomel airport that morning before buses headed for the border. Russia’s defence ministry announced the return of 500 servicemen on a state-backed messaging platform, and Ukraine’s coordination centre for prisoners called the agreed exchanges the largest ever.",
+      "Zelensky called it the first stage and said further stages should follow very soon. He thanked the United States for mediating and said some of those released were gravely ill or badly wounded. AFP reported that the Russian and Ukrainian human rights commissioners greeted each other in Belarus before the handover."
+     ]
+    },
+    {
+     "heading": "The envoys arrive",
+     "paragraphs": [
+      "Reuters, travelling with Kushner and Witkoff, reported that their plane touched down at Gomel just before noon local time on Wednesday. Kushner described the swap as an achievement of diplomacy and pointed to three ceasefires planned over the holidays. Asked about a television interview in which neither man would say Russia had illegally invaded Ukraine, Kushner said Trump had told them to deal respectfully with both sides. Zelensky told Reuters his negotiating team would travel to the border hoping to meet them; no such meeting had been reported by Wednesday morning."
+     ]
+    },
+    {
+     "heading": "Strikes and strained diplomacy",
+     "paragraphs": [
+      "Ukraine’s national police said 11 people were killed overnight, including seven in Kyiv. Al Jazeera reported at least 20 injured, among them four children, and said Russia’s defence ministry named a power substation in Kyiv as a target; Kyiv’s mayor said part of the city’s heating network was damaged. Zelensky said Moscow was trying to stop peace from moving closer.",
+      "The day before, Trump accused Zelensky of being unwilling to make peace, Reuters reported. The two sides remain far apart on territory, and The Moscow Times noted that more than 18,000 people have returned from captivity in earlier exchanges since 2022."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Gomel region, Belarus, and Kyiv",
+    "bounds": [
+     22,
+     44.2,
+     40.5,
+     56
+    ],
+    "countries": [
+     "804",
+     "112"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine and Belarus, both highlighted, with a marker at Gomel in southeastern Belarus, where the prisoner exchange is taking place, and a marker at Kyiv, where overnight Russian strikes killed seven people.",
+    "caption": "Ukraine and Belarus · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gomel, Belarus",
+     "mapLabel": "Gomel",
+     "lon": 30.98,
+     "lat": 52.43
+    },
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via ABC News (Australia)",
+     "title": "Russia and Ukraine begin biggest prisoner-of-war exchange since Putin’s 2022 invasion",
+     "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFP via Free Malaysia Today",
+     "title": "Russia, Ukraine swap 500 POWs in first part of ‘largest’ exchange",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/russia-ukraine-swap-500-pows-in-first-part-of-largest-exchange",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via ThePrint",
+     "title": "In Belarus, US envoys hail Ukraine-Russia prisoner swap as progress toward peace",
+     "url": "https://theprint.in/world/in-belarus-us-envoys-hail-ukraine-russia-prisoner-swap-as-progress-toward-peace/3128241/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via ThePrint",
+     "title": "US envoys arrive in Belarus for second day of major prisoner swap",
+     "url": "https://theprint.in/world/us-envoys-arrive-in-belarus-for-second-day-of-major-prisoner-swap/3128110/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Moscow Times",
+     "title": "White House Envoys Arrive in Belarus for Second Day of Major POW Exchange",
+     "url": "https://www.themoscowtimes.com/2026/12/16/white-house-envoys-arrive-in-belarus-for-second-day-of-major-pow-exchange-a812538",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "trump-xi-doral-dinner-g20-close",
+   "section": "world",
+   "title": "China says Trump offered Xi more chip exports at their G20 dinner, but no trade truce extension was announced and Brazil refused to sign the summit declaration",
+   "category": "Diplomacy and trade",
+   "region": "North America · United States and China",
+   "regions": [
+    "north-america",
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "body": "Trump and Xi Jinping dined privately for about two and a half hours at Trump National Doral on Tuesday as the G20 summit ended. According to China’s account, Trump said the United States was willing to export more chips to China and told Xi that US policy on Taiwan had not changed; the White House issued no statement. No extension was announced to the US-China trade truce that expires on January 10. Earlier, leaders adopted a Doral Declaration on growth, energy and technology that does not mention climate change, and Brazil declined to endorse it.",
+   "whatChanged": "The summit closed with a declaration endorsed by every invited member except Brazil, and Xi’s dinner with Trump produced a Chinese pledge of chip cooperation but no trade deal or truce extension.",
+   "whyMatters": "The two largest economies are weeks from a tariff deadline, and a US offer to sell more chips would cut against export controls that Washington has been tightening, while the G20 text marks a sharp break from the group’s climate commitments.",
+   "uncertainty": "Only China has described the dinner, and it did not say which chips or how many. The US trade representative says there is still time to extend the truce, but neither side has committed to doing so.",
+   "watchNext": "Any White House account of the dinner or a promised Trump news conference on China, and whether the truce is extended before January 10.",
+   "keyFacts": [
+    "Dinner lasted 2 hours 36 minutes, according to the White House press pool",
+    "The US-China trade truce expires on January 10, 2027",
+    "Declaration endorsed by 19 G20 members and 17 guest countries; Brazil did not sign",
+    "Next hosts: Britain in 2027, South Korea in 2028, Mexico in 2029, Saudi Arabia in 2030"
+   ],
+   "report": [
+    {
+     "heading": "The dinner",
+     "paragraphs": [
+      "There were no reporters in the room, no opening remarks and no questions afterwards, ABC News in Australia reported, and Trump flew to Palm Beach soon after. China’s foreign ministry and the state news agency Xinhua said Trump had expressed willingness to export more chips and that the two sides would pursue mutually beneficial cooperation on semiconductors. Beijing also said Trump told Xi Washington did not support the ideas and actions of Taiwan’s leadership. Xi called 2026 a landmark year for relations.",
+      "Seoul Economic Daily noted that the readout contained no easing of Chinese controls on rare earths and no agreement on AI safeguards, and that no deal was reached to extend the truce agreed in September. Trade Representative Jamieson Greer told Reuters there was time to extend it before the deadline. A scholar at the Center for Strategic and International Studies, Scott Kennedy, described the year’s meetings as modest in what they achieved."
+     ]
+    },
+    {
+     "heading": "The declaration",
+     "paragraphs": [
+      "The Doral Declaration published by the White House focuses on cutting regulation, each country’s right to choose its energy mix, critical minerals and debt relief. It uses the term super intelligence, with a footnote saying this was out of respect for the US presidency, and says each member will set its own technology policy. It welcomes more than 2.5 billion dollars pledged against Congo’s Ebola outbreak. It does not name Ukraine.",
+      "The text lists 19 members and 17 guest countries as endorsing it. E3G, a climate think tank, said Brazil refused over the trade and energy language and the absence of any reference to climate change, and that South Africa had not been invited. Brazil, Canada and Mexico separately announced a framework on trade, critical minerals and climate. Britain hosts the next summit, which E3G said will be in Manchester in November 2027."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Doral, Florida",
+    "bounds": [
+     -88,
+     24,
+     -79,
+     31.5
+    ],
+    "countries": [
+     "840"
+    ],
+    "labels": [
+     {
+      "label": "Gulf of Mexico",
+      "lon": -85.5,
+      "lat": 26.2,
+      "kind": "water"
+     },
+     {
+      "label": "Atlantic Ocean",
+      "lon": -79.8,
+      "lat": 29.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Florida with the United States highlighted and a marker at Doral, near Miami, where the G20 summit and the Trump–Xi dinner took place.",
+    "caption": "Florida · summit location"
+   },
+   "locations": [
+    {
+     "label": "Trump National Doral, near Miami",
+     "mapLabel": "Doral",
+     "lon": -80.34,
+     "lat": 25.81
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit",
+     "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Chip ‘Win-Win’ Uncertain as U.S. Tightens Export Rules",
+     "url": "https://en.sedaily.com/world/2026/12/16/chip-win-win-uncertain-as-us-tightens-export-rules",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The White House",
+     "title": "Doral Declaration",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+     "publishedAt": "2026-12-15",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "E3G",
+     "title": "G20 Summit concludes in Miami",
+     "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/",
+     "publishedAt": "2026-12-16",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "g20-miami-2026",
+   "threadTitle": "The 2026 G20 in Miami",
+   "threadSummary": "The December 2026 G20 leaders’ summit hosted by the United States at Trump National Doral near Miami."
+  },
+  {
+   "id": "sudan-nyala-rsf-camp-drone-strikes",
+   "section": "world",
+   "title": "Sudanese army drone strikes on a paramilitary training camp near Nyala kill at least 160 fighters, officials say",
+   "category": "War",
+   "region": "Africa · Sudan",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-13 / 2026-12-14",
+   "body": "Drone strikes by Sudan’s army on a training camp of the paramilitary Rapid Support Forces outside Nyala, in South Darfur, killed at least 160 fighters and wounded about 200, a military commander and an official allied with the paramilitaries told the Associated Press on Tuesday. The RSF-allied official said some civilians living near the camp were among the dead and that the wounded were taken to hospital in Nyala, the group’s main stronghold in Darfur. Neither side has commented publicly. It is one of the deadliest single attacks reported in the war this year.",
+   "whatChanged": "The army carried out one of its heaviest strikes yet on the paramilitaries’ Darfur heartland, days after hitting Nyala’s airport.",
+   "whyMatters": "The strikes show the army taking the war deep into territory the RSF controls, raising the risk to civilians in Nyala and making any ceasefire harder to reach in a conflict that has displaced about 13 million people.",
+   "uncertainty": "The figures come from anonymous officials and have not been independently verified; another report put the toll at 150. Accounts differ on whether the strikes came over the weekend or late on Monday, and the number of civilians killed is unknown.",
+   "watchNext": "Any statement from the RSF or retaliation against army-held areas, and whether United Nations monitors can confirm the casualty figures.",
+   "keyFacts": [
+    "At least 160 fighters killed and about 200 wounded, officials told the AP",
+    "Target: a Rapid Support Forces training camp outside Nyala, South Darfur",
+    "The army struck Nyala airport earlier in December, destroying a cargo plane",
+    "The war, which began in April 2023, has displaced about 13 million people"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "The Associated Press quoted a Sudanese military commander and a government official allied with the Rapid Support Forces, both speaking anonymously, as saying the drones hit a camp where paramilitary recruits were being trained on the outskirts of Nyala. The RSF-aligned official said some people living nearby were killed and that the wounded were taken to a hospital in the city.",
+      "Foreign Exchanges, citing the AP, reported that the strikes came late on Monday during a roll call, while the AP described them as weekend strikes. The Morning Star put the toll at 150 RSF fighters. Neither the army nor the RSF had issued an on-the-record statement by Wednesday morning."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Nyala, the capital of South Darfur, is the paramilitaries’ stronghold, and the army has been striking it from the air. Earlier this month a strike on the city’s airport destroyed a cargo plane that the AP said was carrying equipment to the RSF.",
+      "The war between the army and the RSF began in April 2023. The AP says it has killed nearly 60,000 people, though aid groups believe the real toll is far higher, and about 13 million people have been driven from their homes amid spreading famine. Most atrocities have been blamed on the RSF, including massacres in el-Fasher last year that UN-backed experts said bore the hallmarks of genocide, while the army has also been accused of war crimes."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Nyala, South Darfur",
+    "bounds": [
+     21.5,
+     8.5,
+     38.8,
+     22.5
+    ],
+    "countries": [
+     "729"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 38.2,
+      "lat": 20.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Sudan, highlighted, with a marker at Nyala in South Darfur, near where the drone strikes hit a paramilitary training camp, and a marker at el-Fasher for reference. Locations are approximate.",
+    "caption": "Sudan · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Nyala, South Darfur",
+     "mapLabel": "Nyala",
+     "lon": 24.88,
+     "lat": 12.05
+    },
+    {
+     "label": "El-Fasher, North Darfur",
+     "mapLabel": "El-Fasher",
+     "lon": 25.35,
+     "lat": 13.63
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Associated Press via WDIV ClickOnDetroit",
+     "title": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say",
+     "url": "https://www.clickondetroit.com/news/world/2026/12/15/sudanese-military-drone-strikes-on-a-paramilitary-camp-in-darfur-kills-at-least-160-officials-say/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Foreign Exchanges",
+     "title": "World roundup: December 15 2026",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026",
+     "publishedAt": "2026-12-16",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Morning Star",
+     "title": "World in brief: December 15, 2026",
+     "url": "https://morningstaronline.co.uk/article/world-brief-78",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the Rapid Support Forces since April 2023 and the humanitarian catastrophe it has caused."
+  },
+  {
+   "id": "haiti-carrefour-anti-gang-deaths",
+   "section": "world",
+   "title": "The UN says nearly 300 people were killed in nine days of anti-gang operations in Haiti’s Carrefour, as three Salvadoran soldiers die",
+   "category": "Security and human rights",
+   "region": "Latin America · Haiti",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-02 / 2026-12-15",
+   "body": "The UN human rights chief, Volker Türk, said on Tuesday that at least 297 people were killed and 150 wounded between December 2 and 10 in operations against gangs in Carrefour, a suburb of Port-au-Prince with about half a million residents. Haitian police were backed by Salvadoran troops and private contractors using helicopters and armed drones, and more than 16,000 people have fled. Türk said the toll raised questions about how the operations were carried out and called for an independent investigation. El Salvador said three of its soldiers were killed in clashes with gangs.",
+   "whatChanged": "The UN gave the first overall toll for the Carrefour offensive and questioned its legality, and El Salvador suffered its first reported combat deaths since sending troops in October.",
+   "whyMatters": "A foreign-backed offensive is retaking gang territory with heavy force in a densely populated area, and the UN’s warning puts the conduct of El Salvador’s troops and their partners under international scrutiny.",
+   "uncertainty": "The UN says the real casualty figure is probably higher, and it has not said how many of the dead were gang members or civilians. Police claims of dozens more gang deaths could not be independently confirmed.",
+   "watchNext": "Whether Haiti or the UN opens the investigation Türk requested, and whether El Salvador expands or scales back its deployment after its losses.",
+   "keyFacts": [
+    "At least 297 killed and 150 wounded in Carrefour from December 2 to 10, the UN says",
+    "More than 16,000 people displaced as of December 13",
+    "El Salvador sent about 2,500 troops to Haiti in October",
+    "Three Salvadoran soldiers killed in clashes with gangs on December 15"
+   ],
+   "report": [
+    {
+     "heading": "What the UN found",
+     "paragraphs": [
+      "Türk said the casualty figures, which UN staff compiled despite difficult access, were likely an undercount. Al Jazeera reported that the operations used helicopter gunfire and armed drones in a district of about 500,000 people that a gang led by a man known as Krisla had controlled since 2024. Türk said protecting human life must be the overriding consideration, warned that the operations may have breached international law and called for a swift, independent inquiry.",
+      "He also said other countries were failing to enforce the UN arms embargo on Haiti and that gang financing was continuing."
+     ]
+    },
+    {
+     "heading": "Who is fighting",
+     "paragraphs": [
+      "The offensive is led by Haitian police with Salvadoran soldiers and contractors from the private security firm Vectus Global, which arrived at a besieged naval base in early December. President Nayib Bukele sent about 2,500 troops in October after Salvadoran personnel attached to the UN-backed mission went missing in a gang ambush. Bukele wrote online that the gangs could not stand up to his forces.",
+      "El Salvador’s military said on Tuesday that three soldiers had been killed, without giving details. Haiti’s government said it was deeply outraged, and its UN ambassador praised Bukele at a Security Council meeting the same day. Observers quoted by Al Jazeera worry that Bukele is exporting tactics that rights groups have condemned at home, including arbitrary arrests."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Carrefour, Haiti",
+    "bounds": [
+     -75.2,
+     17.3,
+     -68,
+     20.6
+    ],
+    "countries": [
+     "332"
+    ],
+    "labels": [
+     {
+      "label": "Caribbean Sea",
+      "lon": -73.2,
+      "lat": 17.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the island of Hispaniola with Haiti highlighted and a marker at Carrefour, the Port-au-Prince suburb where the anti-gang operations took place.",
+    "caption": "Haiti · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Carrefour, Port-au-Prince",
+     "mapLabel": "Carrefour",
+     "lon": -72.4,
+     "lat": 18.54
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+     "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera via Yahoo News",
+     "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+     "url": "https://www.yahoo.com/news/world/articles/three-salvadoran-soldiers-killed-haiti-044901518.html",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Foreign Exchanges",
+     "title": "World roundup: December 15 2026",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026",
+     "publishedAt": "2026-12-16",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "haiti-gang-crisis",
+   "threadTitle": "Haiti’s gang crisis",
+   "threadSummary": "Armed gangs’ control of much of Haiti and the international efforts to restore security."
+  },
+  {
+   "id": "iran-hormuz-four-ship-attacks-lng-carrier",
+   "section": "world",
+   "title": "Shipping monitors confirm four attacks off Oman in one day, including a Qatari gas carrier, as Iran says its forces have orders to break the US blockade",
+   "category": "War and shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-13 / 2026-12-15",
+   "body": "Britain’s maritime security agency, UKMTO, confirmed four attacks on ships near the Strait of Hormuz on Monday, including a bulk carrier and a liquefied natural gas tanker off Oman that suffered an engine-room fire. Qatar’s shipping company Nakilat said its carrier Al Kharsaah was hit by an unidentified object; no crew were hurt. Iran’s navy claimed that several tankers struck mines, which the US military denies. Iran’s security chief, Mohsen Rezaei, said forces had received their first orders to break the American naval blockade of Iranian ports.",
+   "whatChanged": "Independent monitors confirmed a cluster of strikes on merchant ships, including a Qatari gas carrier, and Tehran openly threatened to attack US vessels enforcing the blockade.",
+   "whyMatters": "Attacks on gas and oil carriers in the world’s most important energy chokepoint raise the risk of a direct naval clash between Iran and the United States and threaten Gulf exports beyond Iran’s own.",
+   "uncertainty": "Iran’s claims that six or eight tankers hit mines are not confirmed by UKMTO, and the US says the shipping lanes are clear of mines. Who fired the projectiles has not been established for every incident.",
+   "watchNext": "Whether Iranian forces try to intercept ships enforcing the blockade, further UKMTO incident reports, and any reply from Tehran to US proposals to restart talks.",
+   "keyFacts": [
+    "UKMTO confirmed four attacks on ships on December 14",
+    "Qatar’s LNG carrier Al Kharsaah was hit; no crew injured, Nakilat said",
+    "A dhow attacked on December 13 had three injured and two missing",
+    "US forces have redirected 170 vessels since reimposing the blockade in July, CENTCOM says"
+   ],
+   "report": [
+    {
+     "heading": "The attacks",
+     "paragraphs": [
+      "ABC News in the United States reported that UKMTO issued three alerts covering Sunday and Monday, then two more for Monday, bringing that day’s confirmed total to four. One tanker was struck by an unknown projectile but carried on with its voyage; another, an LNG tanker off Oman, had a fire in its engine room, though its crew were safe. On Sunday a motor sailing vessel was attacked, leaving three crew injured and two missing; India said 11 of its nationals were on board.",
+      "Nakilat said Al Kharsaah was struck by an unidentified object while transiting the strait and that damage was being assessed, Anadolu reported. Iran’s navy claimed that tankers caught fire after hitting mines, giving figures of six and eight in different statements. US Central Command dismissed the mine claims."
+     ]
+    },
+    {
+     "heading": "Threats on both sides",
+     "paragraphs": [
+      "Rezaei, secretary of Iran’s Supreme National Security Council, told Iranian media on Monday that forces had their first orders to break the blockade and that Iran would strike American vessels. He said Iran’s seven conditions for ending the conflict must be accepted in writing; the full list has not been published. Opening the G20 the same day, Trump said ending the war was a priority but that sometimes war was needed to end a war, Iran International reported.",
+      "Central Command says more than 4,500 commercial vessels have crossed the strait under US protection in recent months and that 170 have been turned back since the blockade was reimposed in July after an interim agreement stalled."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz and the Gulf of Oman",
+    "bounds": [
+     50,
+     22,
+     61,
+     29.5
+    ],
+    "countries": [
+     "364",
+     "512",
+     "634"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 52.3,
+      "lat": 27.0,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.8,
+      "lat": 24.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Strait of Hormuz with Iran, Oman and Qatar highlighted and a marker at the strait, near where ships including a Qatari gas carrier were attacked. Locations are approximate.",
+    "caption": "Iran, Oman and Qatar · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (US)",
+     "title": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Iran’s army says US actions in Strait of Hormuz harm regional security",
+     "url": "https://www.iranintl.com/en/202612154162",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Morning Briefing: Dec. 15, 2026",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The US and Israeli war with Iran that began in February 2026 and its effects on shipping and Gulf states."
+  },
+  {
+   "id": "saudi-f35-letter-of-acceptance",
+   "section": "more",
+   "title": "Saudi Arabia signs the paperwork for up to 48 US F-35 fighter jets, opening contract talks with Lockheed Martin",
+   "category": "Arms sales",
+   "region": "Middle East · Saudi Arabia",
+   "regions": [
+    "middle-east",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "Bloomberg reported that Riyadh has signed a letter of offer and acceptance, the last step before contract negotiations.",
+   "body": "The deal covers up to 48 F-35A jets and 49 engines, with a ceiling of 24.3 billion dollars; prices and numbers can still change, and deliveries are years away. The State Department approved the sale in September, saying it would not alter the regional military balance. Several Israeli security officials have warned that it could erode Israel’s military edge, and US intelligence has raised concerns about China gaining access to the technology.",
+   "sources": [
+    {
+     "publisher": "Türkiye Today",
+     "title": "Saudi Arabia signs key F-35 paperwork, clearing way for talks with Lockheed: report",
+     "url": "https://www.turkiyetoday.com/world/saudi-arabia-signs-key-f-35-paperwork-clearing-way-for-talks-with-lockheed-report-3234538",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "JFeed",
+     "title": "Saudi Arabia signs F-35 letter of offer and acceptance",
+     "url": "https://www.jfeed.com/middleeast/saudi-arabia-f35-loa-lockheed-martin",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gulf-arms-sales",
+   "threadTitle": "US arms sales to the Gulf",
+   "threadSummary": "American sales of advanced weapons to Gulf states and the debate over their effect on the regional balance."
+  },
+  {
+   "id": "kallas-israel-eu-reset",
+   "section": "more",
+   "title": "The EU’s foreign policy chief visits Israel to reset relations with its new government",
+   "category": "Diplomacy",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east",
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "whatChanged": "Kaja Kallas travelled to Jerusalem to meet the new foreign minister, Yair Lapid, after Israel’s previous government had cut off direct contact with her.",
+   "body": "Kallas said EU governments broadly agreed on a fresh start but that much would depend on what the new government does. Ministers listed humanitarian access to Gaza, progress on the Gaza peace plan, an end to illegal settlements and settler violence, and the release of Palestinian tax revenues as priorities. Prime Minister Gadi Eisenkot asked the European Commission to drop proposed sanctions, and Lapid plans to send Israel’s ambassador back to Madrid and reopen the embassy in Dublin.",
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Kallas heads to Israel as EU seeks reset with post-Netanyahu government",
+     "url": "https://www.euronews.com/2026/12/14/kallas-heads-to-israel-as-eu-seeks-reset-with-post-netanyahu-government",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Foreign Exchanges",
+     "title": "World roundup: December 15 2026",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026",
+     "publishedAt": "2026-12-16",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel’s 2026 election",
+   "threadSummary": "Israel’s 2026 general election and the formation and policies of the government that followed."
+  },
+  {
+   "id": "us-ndaa-stalls-again",
+   "section": "more",
+   "title": "The annual US defence bill fails again in the House, putting a 65-year record of passing it on time at risk",
+   "category": "Congress",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-10 / 2026-12-15",
+   "whatChanged": "The House failed for a second time on Tuesday to advance the defence authorisation bill, according to Foreign Exchanges, after a procedural vote collapsed 197 to 224 on December 10.",
+   "body": "The bill would authorise about 1.15 trillion dollars in military spending. Democrats object to its size and to the lack of limits on funding for offensive operations against Iran, and 14 Republicans joined them in the first failed vote. If no bill passes by year end, it would be the first miss since 1961, leaving the decision to the Democratic-controlled Congress that takes office in January.",
+   "sources": [
+    {
+     "publisher": "AFP via Gulf News",
+     "title": "US House blocks $1.15 trillion defence bill amid dispute over Trump’s Iran war",
+     "url": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense News",
+     "title": "Two Bills, No Law: US Defense Budget Stalls With Days Left on the Calendar",
+     "url": "https://www.thedefensenews.com/Two-Bills-No-Law-US-Defense-Budget-Stalls-With-Days-Left-on-the-Calendar/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Foreign Exchanges",
+     "title": "World roundup: December 15 2026",
+     "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026",
+     "publishedAt": "2026-12-16",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Battles between the Trump administration and Congress over spending, oversight and legislation."
+  },
+  {
+   "id": "scotus-ten-commandments-schools",
+   "section": "more",
+   "title": "The Supreme Court lets Texas and Louisiana keep laws requiring the Ten Commandments in classrooms",
+   "category": "Courts",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "The justices turned down the challengers’ appeals without explanation, leaving appeals court rulings that upheld the laws in place.",
+   "body": "The court also rejected a separate appeal from a Louisiana teacher, and no justice noted a dissent. The American Civil Liberties Union, which represented the Texas challengers, urged lawmakers to repeal the law, while Louisiana’s attorney general welcomed the outcome. Texas’s incoming attorney general has said he will not defend the state’s law, and a similar law in Arkansas remains blocked.",
+   "sources": [
+    {
+     "publisher": "Associated Press via ABC7 News",
+     "title": "SCOTUS rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
+     "url": "https://abc7news.com/post/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools/20161870/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-supreme-court",
+   "threadTitle": "The US Supreme Court",
+   "threadSummary": "Major cases and rulings at the US Supreme Court."
+  },
+  {
+   "id": "ghana-anti-lgbtq-bill-passed",
+   "section": "more",
+   "title": "Ghana’s parliament passes a revised bill that would jail people for identifying as LGBTQ, sending it to President Mahama",
+   "category": "Rights",
+   "region": "Africa · Ghana",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "whatChanged": "Lawmakers approved the bill on its third reading by voice vote, after rescinding an earlier version in November to fix drafting errors.",
+   "body": "Identifying as LGBTQ would carry two to three years in prison, a fine or both, and forming or running an LGBTQ group three to five years. The new text exempts lawyers, journalists and medical workers, and a proposal for harsher penalties was rejected. PinkNews reported that Mahama has said he will sign; an earlier version passed in 2024 lapsed without presidential assent.",
+   "sources": [
+    {
+     "publisher": "PinkNews",
+     "title": "Ghana passes anti-LGBTQ+ bill that would jail queer people for up to three years",
+     "url": "https://www.thepinknews.com/2026/12/14/ghana-anti-lgbtq-bill-2026-2/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Graphic Online",
+     "title": "Anti-LGBTQ+ Bill passed again, heads to President Mahama for assent",
+     "url": "https://www.graphic.com.gh/news/politics/anti-lgbtq-bill-passed-again-heads-to-president-mahama-for-assent.html",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ghana-lgbtq-bill",
+   "threadTitle": "Ghana’s anti-LGBTQ bill",
+   "threadSummary": "Ghana’s efforts to pass a law criminalising LGBTQ identity and advocacy."
+  },
+  {
+   "id": "openai-beal-conjecture-proof-claim",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI posts a model-generated proof of Beal’s conjecture, a number theory problem with a million-dollar prize",
+   "category": "AI and mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-14 / 2026-12-15",
+   "body": "OpenAI uploaded manuscripts to its public mathematics repository on December 15 claiming that an unreleased internal model has proved Beal’s conjecture, posed in 1993. The conjecture says that if two perfect powers with exponents of three or more add up to a third, the three bases must share a prime factor; Fermat’s Last Theorem is a special case. A separate formal proof in the Lean language machine-checks the central theorem using a different argument. No outside number theorists have yet confirmed the result, and it has not been peer reviewed.",
+   "hook": "Potentially a landmark for machine mathematics, but for now it is a company’s unreviewed claim, and the prize rules require years of scrutiny first.",
+   "whatChanged": "An AI lab has, for the first time, claimed a proof of a famous open conjecture with a cash prize attached, backed by a machine-checkable formal version.",
+   "whyMatters": "If it holds up, it would be one of the most significant results yet produced by an AI system, and the formal proof offers a way to check it that does not depend on trusting the model or the company.",
+   "uncertainty": "OpenAI itself describes the files as raw research at different stages of verification and warns that results without a formal proof could contain errors. Experts still need to confirm that the formal statement matches the conjecture, and some supporting calculations are not covered by its checks.",
+   "watchNext": "Independent review by number theorists, confirmation that the Lean statement captures the full conjecture, and whether the work is submitted to a refereed journal.",
+   "keyFacts": [
+    "Beal’s conjecture was proposed by Andrew Beal in 1993",
+    "The Beal Prize of 1 million dollars has been offered since 2013",
+    "The main paper, about 45 pages, is titled “Beal’s conjecture and primes of order three”",
+    "The finite search reported in the paper checked about 271 million pairs"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "Crypto Briefing reported that four manuscripts appeared in OpenAI’s public GitHub repository for mathematics on December 15 without a formal announcement, the main one stating plainly that it proves the conjecture. Unite.AI said the manuscript was dated December 14 and produced by an unnamed internal model, and that OpenAI calls the collection raw research data rather than polished papers.",
+      "According to Unite.AI, the argument first reduces any counterexample to one with no shared factors, then splits into cases by how many exponents equal three. Where at most one does, a bound on the size of solutions leaves a finite search, which examined about 271 million pairs and found no qualifying solution. Where two or more do, the paper factors a sum of two cubes in a number system called the Eisenstein integers and combines bounds with known results."
+     ]
+    },
+    {
+     "heading": "How it can be checked",
+     "paragraphs": [
+      "A formalisation in Lean, a programming language for mathematical proofs, is separate from the paper and reaches the result by a different route, Unite.AI reported; Crypto Briefing said it had been independently run without errors. A machine check confirms the logic of the formal proof but not that its statement says exactly what the conjecture says, which mathematicians will want to examine. OpenAI’s verification notes say some inputs, such as certain size bounds and earlier published computations, are not checked."
+     ]
+    },
+    {
+     "heading": "The prize",
+     "paragraphs": [
+      "The Beal Prize offers 1 million dollars for a proof or counterexample. Crypto Briefing reported that the rules require publication in a peer-reviewed venue followed by a two-year period of acceptance, so no award is possible yet. As of the upload, no independent mathematicians had confirmed the proof."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-16/openai-beal-conjecture-proof-claim.svg",
+    "alt": "A balance scale with two stacks of cubes of different heights on one pan and a single taller stack on the other, held level, standing for the sum of two powers equalling a third in Beal’s conjecture.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Unite.AI",
+     "title": "OpenAI Releases Model-Generated Proof of Beal’s Conjecture",
+     "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Crypto Briefing",
+     "title": "OpenAI says unreleased AI model proved Beal’s conjecture, a math problem open since 1993",
+     "url": "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make discoveries and do research in science and mathematics."
+  },
+  {
+   "id": "uk-cma-meta-whatsapp-ai-agents",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Britain’s competition regulator orders Meta to keep letting rival AI assistants run on WhatsApp",
+   "category": "AI competition",
+   "region": "Europe · United Kingdom",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-14",
+   "body": "The Competition and Markets Authority issued interim measures on Monday requiring Meta to let other companies’ AI agents operate on WhatsApp on the same terms as before it opened an investigation on December 9. The regulator says it wants to stop Meta stifling competition to its own assistant, Muse, which launched in Britain in November. The order came as Meta began removing personal AI assistants such as Instinct from WhatsApp in most countries. Meta says there is no reason for the regulator to intervene.",
+   "hook": "A modest procedural step with real stakes: it decides, for now, whether the biggest messaging apps can be reserved for their owners’ own AI.",
+   "whatChanged": "The regulator moved within five days of opening its case to freeze Meta’s restrictions while it investigates, matching an order the European Commission issued in June.",
+   "whyMatters": "Messaging apps used by billions of people are becoming a main way to reach AI assistants, and the order tests whether competition law can stop platform owners from favouring their own agents.",
+   "uncertainty": "The measures are temporary and do not decide whether Meta has broken the law. The regulator has not set a date for a final decision, and it is not yet clear how Meta will comply in Britain while withdrawing access elsewhere.",
+   "watchNext": "Meta’s compliance or any legal challenge, and the regulator’s separate look at Meta’s AI terms for publishers and advertisers.",
+   "keyFacts": [
+    "Investigation opened December 9; interim order issued December 14",
+    "Meta’s Muse assistant launched in Britain on November 23",
+    "The European Commission issued a similar interim order in June 2026",
+    "Instinct said it would leave WhatsApp everywhere except Europe, Brazil and Turkey"
+   ],
+   "report": [
+    {
+     "heading": "What was ordered",
+     "paragraphs": [
+      "The Next Web reported that the order requires Meta to restore and maintain access for rival agents on the terms that applied immediately before the investigation began. It does not prejudge the outcome. Crypto Briefing described the case as an inquiry into whether Meta is abusing a dominant position and called the measures a holding pattern rather than a verdict.",
+      "The trigger was Meta’s move to remove third-party assistants. The startup Instinct said it would withdraw from WhatsApp except in Europe, Brazil and Turkey, and another service, Twin, was told to pull its agent."
+     ]
+    },
+    {
+     "heading": "Meta’s position",
+     "paragraphs": [
+      "Meta rejects the case and argues it concerns only the WhatsApp Business interface, which it says is not a key channel for distributing chatbots. Muse launched in Britain on November 23 and has since been added to Messenger and Facebook. The regulator, whose chief executive Sarah Cardell set out her concerns when the case opened, has given no date for a final decision."
+     ]
+    },
+    {
+     "heading": "The wider picture",
+     "paragraphs": [
+      "European regulators have already acted: the European Commission ordered Meta in June to stop blocking rival assistants on WhatsApp. Britain’s regulator is also examining the terms Meta sets for publishers and advertisers on its AI products. Together the cases are an early test of how competition rules apply as AI agents move into the apps people already use every day."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-16/uk-cma-meta-whatsapp-ai-agents.svg",
+    "alt": "A large chat bubble with a gate in its side held open by a copper bar, and several small, differently shaped figures passing through, standing for the order to keep WhatsApp open to rival AI assistants.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "The Next Web",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Crypto Briefing",
+     "title": "UK competition watchdog orders Meta to restore rival AI agents’ access to WhatsApp",
+     "url": "https://cryptobriefing.com/cma-orders-meta-whatsapp-rival-ai-agents",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-competition-rules",
+   "threadTitle": "Competition rules for AI",
+   "threadSummary": "How competition regulators are handling the power of big platforms over AI products and assistants."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "still",
+   "title": "Congo’s Ebola outbreak has passed 13,000 cases with no approved vaccine, as G20 leaders note 2.5 billion dollars in pledges",
+   "category": "Public health",
+   "region": "Africa · Democratic Republic of the Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-08 / 2026-12-15",
+   "body": "The outbreak of Bundibugyo Ebola in eastern Congo, the deadliest of the country’s 17, has reached 13,037 confirmed cases and 6,495 deaths, according to health ministry figures released on December 11. Cases have been recorded in eight provinces, with Ituri the epicentre and North Kivu now accounting for more than half of new infections. There is no approved vaccine or treatment for this species, though several trials are under way. Attacks on health workers continue to hamper the response, and Tuesday’s G20 declaration welcomed more than 2.5 billion dollars in pledges.",
+   "whatChanged": "The G20 formally recognised pledges of more than 2.5 billion dollars for the response, while the latest data show infections still rising in North Kivu and Ituri.",
+   "whyMatters": "It is one of the largest Ebola outbreaks ever recorded, it has already spread to Uganda and Kenya, and fighting in the east keeps cutting responders off from the people they need to reach.",
+   "uncertainty": "Europe’s disease agency says the outbreak is probably larger than reported. It is not clear how much of the pledged money is new or has been delivered, and there are signs of control in some areas but not others.",
+   "watchNext": "The European Centre for Disease Prevention and Control’s next weekly update on Thursday, December 17, and progress in the vaccine and treatment trials.",
+   "keyFacts": [
+    "13,037 confirmed cases and 6,495 deaths, per figures released December 11",
+    "Ituri alone had 8,491 cases and 4,032 deaths as of December 8",
+    "Cases also in Uganda (20) and Kenya (9, with 2 deaths)",
+    "G20 leaders welcomed more than 2.5 billion dollars in pledges"
+   ],
+   "report": [
+    {
+     "heading": "Where the outbreak stands",
+     "paragraphs": [
+      "The European Centre for Disease Prevention and Control reported 12,956 confirmed cases and 6,445 deaths in Congo in data up to December 8, an increase of 472 cases and 283 deaths in a week. Of those, 8,491 cases were in Ituri. Outside Congo it counted 20 cases in Uganda and nine in Kenya, two of them fatal, while Nigeria, which had one imported case, was declared free of the disease on December 7. The agency said community transmission is continuing and that the outbreak is likely bigger than the numbers show. It also noted that four health workers in Kenya have been infected.",
+      "Al Jazeera reported a day later that the health ministry’s count had passed 13,000. Four affected provinces have gone 42 days without a case, but infections are still climbing in North Kivu and Ituri."
+     ]
+    },
+    {
+     "heading": "Obstacles to the response",
+     "paragraphs": [
+      "There are no approved vaccines or treatments for the Bundibugyo species, and trials are continuing. Fighting cut off seven health zones for about two weeks, leaving roughly 1,000 contacts unmonitored, and the head of the World Health Organization has condemned targeted attacks on health workers.",
+      "The Doral Declaration adopted at the G20 near Miami on Tuesday welcomed more than 2.5 billion dollars pledged for the outbreak, without saying how much has been paid."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "European Centre for Disease Prevention and Control",
+     "title": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026 (update of 10 December)",
+     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
+     "publishedAt": "2026-12-10",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+     "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The White House",
+     "title": "Doral Declaration",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+     "publishedAt": "2026-12-15",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The 2026 Bundibugyo Ebola outbreak centred on eastern Congo and its spread to neighbouring countries."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Prisoner exchange and holiday truce, December 16 to 25",
+   "text": "Kyiv’s count of everyone returned in the swap, any meeting between Ukraine’s negotiators and the US envoys, and whether the first holiday ceasefire holds over Western Christmas."
+  },
+  {
+   "title": "US-China trade truce, January 10",
+   "text": "Whether Washington and Beijing extend the tariff truce before it expires, and whether the White House confirms the chip offer China described."
+  },
+  {
+   "title": "Ebola update, December 17",
+   "text": "Europe’s disease agency publishes its next weekly figures on Thursday, showing whether infections in North Kivu and Ituri are still rising."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Trump closed the G20 at his Doral resort with a declaration Brazil refused to sign and a dinner with Xi Jinping, while the annual defence bill stalled again and the Supreme Court left Ten Commandments laws in place.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "The UN said nearly 300 people were killed in nine days of anti-gang operations in Haiti’s Carrefour, and three Salvadoran soldiers died fighting gangs there.",
+   "briefs": [
+    {
+     "title": "Brazil, Canada and Mexico agree a framework on trade and minerals",
+     "text": "On the sidelines of the G20, Brazil, Canada and Mexico announced a three-way framework covering trade, critical minerals and climate, according to the think tank E3G. Brazil was the only invited member that did not endorse the summit declaration, objecting to its trade and energy language and its silence on climate.",
+     "eventDate": "2026-12-15",
+     "sources": [
+      {
+       "publisher": "E3G",
+       "title": "G20 Summit concludes in Miami",
+       "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/",
+       "publishedAt": "2026-12-16",
+       "kind": "Analysis"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia and Ukraine began their largest prisoner swap in Belarus as Russian strikes killed seven people in Kyiv, and Britain’s competition regulator ordered Meta to keep WhatsApp open to rival AI assistants.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "Army drone strikes killed at least 160 paramilitary fighters near Nyala in Darfur, Ghana’s parliament passed a revised anti-LGBTQ bill, and Congo’s Ebola outbreak passed 13,000 cases.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Four ships, including a Qatari gas carrier, were attacked near Hormuz as Iran threatened the US blockade; Saudi Arabia signed for F-35 jets, and the EU sought a reset with Israel’s new government.",
+   "briefs": [
+    {
+     "title": "Hezbollah supporters keep up protests in Beirut",
+     "text": "Several hundred Hezbollah supporters rallied in central Beirut on Saturday, the 12th straight day of protests against the government, AFP reported. The demonstrations were sparked by the referral of a seized half-tonne explosives shipment to a special court, and many have turned violent, wounding dozens of soldiers and police. Hezbollah says it will not disarm while Israeli forces remain on Lebanese soil.",
+     "eventDate": "2026-12-12",
+     "sources": [
+      {
+       "publisher": "AFP via Ahram Online",
+       "title": "Hezbollah supporters hold fresh anti-govt rally in central Beirut",
+       "url": "https://english.ahram.org.eg/News/585735.aspx",
+       "publishedAt": "2026-12-12",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Xi Jinping left the G20 with a Chinese account of Trump offering more chip exports and restating US policy on Taiwan, but no extension of the trade truce.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "Australia endorsed the G20’s Doral Declaration near Miami; no other major development in the region was verified for this edition.",
+   "briefs": []
+  }
+ }
+}

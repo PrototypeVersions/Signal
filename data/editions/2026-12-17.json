@@ -1,0 +1,1256 @@
+{
+ "date": "2026-12-17",
+ "number": 58,
+ "cutoff": "2026-12-17T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "The Philippine Senate removed Vice President Sara Duterte and barred her from office. Russia and Ukraine finished the second day of their largest prisoner swap, Iran told ships to seek its permission to cross Hormuz, Trump vetoed an Epstein files bill, and India and the EU signed their trade deal.",
+ "leadStoryId": "sara-duterte-convicted-removed",
+ "stories": [
+  {
+   "id": "sara-duterte-convicted-removed",
+   "section": "world",
+   "title": "The Philippine Senate convicts Vice President Sara Duterte of hiding wealth, removing her from office and barring her from the 2028 race",
+   "category": "Politics and accountability",
+   "region": "Asia · Philippines",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-17",
+   "body": "The Senate, sitting as an impeachment court, voted 15 to 4 with one abstention on Thursday to convict Vice President Sara Duterte on the single article it tried: that she held wealth beyond her lawful income, failed to declare assets and kept prohibited business interests. The penalty is removal from office and a lifetime ban from public posts, which ends the presidential bid she had announced for 2028. Local media call her the first Philippine vice president removed by impeachment. Her lawyer said she respected the decision.",
+   "whatChanged": "After a trial that began in July, the Senate reached a verdict: Duterte is out of office and disqualified for life, and President Marcos must now nominate a new vice president.",
+   "whyMatters": "The daughter of former president Rodrigo Duterte was the leading opposition figure for 2028, so her removal reshapes the next presidential race and deepens the feud between the Marcos and Duterte camps.",
+   "uncertainty": "It is not yet clear whether Duterte will challenge the verdict in the Supreme Court, particularly the September rule change that lowered the votes needed to convict. Who Marcos will nominate as vice president, and how quickly Congress will confirm them, is unknown.",
+   "watchNext": "Any Supreme Court petition from Duterte's lawyers, Marcos's nominee for vice president, reaction from Duterte supporters in Mindanao, and the separate criminal charge she faces over threats made in 2024.",
+   "keyFacts": [
+    "Vote: 15 to convict, 4 to acquit, 1 abstention, of 20 eligible senators",
+    "The House estimated her unexplained wealth at about 818 million pesos",
+    "Four of the 24 senators were excluded from voting, lowering the threshold to 14",
+    "The House impeached her on May 11, 2026; the trial opened on July 6",
+    "Penalty: removal and disqualification from any public office"
+   ],
+   "report": [
+    {
+     "heading": "The verdict",
+     "paragraphs": [
+      "The impeachment court announced its judgment on Thursday afternoon in Manila. Fifteen senators voted to convict, four voted to acquit, and Alan Peter Cayetano abstained after calling for a mistrial, according to the Manila Bulletin and Cebu Daily News. Those voting to acquit were Bong Go, Imee Marcos, Robin Padilla and Camille Villar. The clerk then read out the order removing Duterte and barring her from holding any office under the republic.",
+      "The case rested on Article II of the House charges, which accused her of amassing wealth beyond her lawful income, failing to declare assets linked to her and her husband, and keeping business interests she was barred from holding. The House put the unexplained sum at about 818 million pesos. Duterte disputed the calculation when she testified on December 4. CNN reported that she was not in the chamber, and that her lawyer Michael Poa told Reuters she respected the court's decision."
+     ]
+    },
+    {
+     "heading": "How the threshold changed",
+     "paragraphs": [
+      "The constitution requires two thirds of the Senate to convict. In July, Senate President Chiz Escudero set that at a fixed 16 votes. In September the court voted that the count should include only senators able to take part, the Inquirer reported, and Escudero accepted the ruling while voting against it. By Thursday four senators were excluded, two detained on plunder charges, one whose whereabouts are unknown and one absent abroad, so 14 votes were enough."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "Before the verdict, Marcos said he was glad the proceedings would close and that the government should return to governing, GMA News reported. CNN noted he must now nominate a replacement from the members of Congress. Duterte had announced she would run for president in 2028, which the ban rules out, and she still faces a separate criminal charge over threats she made in 2024."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Philippines",
+    "bounds": [
+     114,
+     4,
+     128,
+     21
+    ],
+    "countries": [
+     "608"
+    ],
+    "labels": [
+     {
+      "label": "South China Sea",
+      "lon": 116.5,
+      "lat": 15,
+      "kind": "water"
+     },
+     {
+      "label": "Philippine Sea",
+      "lon": 125.8,
+      "lat": 17.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Philippines, highlighted, with a marker at Manila, where the Senate impeachment court sits, and a marker at Davao City, the Duterte family's political base on Mindanao.",
+    "caption": "The Philippines · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Senate, Manila",
+     "mapLabel": "Manila",
+     "lon": 120.98,
+     "lat": 14.6
+    },
+    {
+     "label": "Davao City",
+     "mapLabel": "Davao",
+     "lon": 125.61,
+     "lat": 7.07
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Manila Bulletin",
+     "title": "Guilty! Sara Duterte's political future collapses in historic Senate impeachment court verdict",
+     "url": "https://mb.com.ph/2026/12/17/guilty-sara-dutertes-political-future-collapses-in-historic-senate-impeachment-court-verdict",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Cebu Daily News (Inquirer)",
+     "title": "Sara Duterte convicted: 15 senator-judges vote 'guilty' in impeachment trial",
+     "url": "https://cebudailynews.inquirer.net/795187/sara-duterte-convicted-15-senator-judges-vote-guilty-in-impeachment-trial",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CNN via Yahoo News",
+     "title": "Philippine Vice President Sara Duterte is impeached and barred from running for president",
+     "url": "https://www.yahoo.com/news/world/articles/philippine-vice-president-sara-duterte-100154225.html",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Philippine Daily Inquirer",
+     "title": "Sara Duterte trial: Impeachment court amends threshold ruling",
+     "url": "https://newsinfo.inquirer.net/2310048/senate-impeachment-court-reduces-conviction-threshold",
+     "publishedAt": "2026-09-23",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "GMA News",
+     "title": "Marcos: Gov't can continue unfinished work after outcome of Sara Duterte impeachment trial",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1012984/marcos-gov-t-can-continue-unfinished-work-after-outcome-of-sara-duterte-impeachment-trial/story/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "philippines-duterte-impeachment",
+   "threadTitle": "Sara Duterte’s impeachment",
+   "threadSummary": "The Philippine Congress’s impeachment of Vice President Sara Duterte amid her family’s feud with President Ferdinand Marcos Jr."
+  },
+  {
+   "id": "ukraine-russia-largest-prisoner-swap",
+   "section": "world",
+   "title": "Russia and Ukraine complete the second day of their largest prisoner swap and agree in principle on about 700 more releases by year’s end",
+   "category": "War and diplomacy",
+   "region": "Europe · Ukraine, Russia and Belarus",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15 / 2026-12-16",
+   "body": "Ukraine brought home 502 more prisoners of war on Wednesday, taking the total returned over two days to 1,002, and Russia said it received the same number. Trump's envoys Steve Witkoff and Jared Kushner watched at the border crossing, and Ukrainian, Russian and American delegations met on the Ukrainian side to discuss further humanitarian steps. Ukraine's lead negotiator David Arakhamia said the sides reached a preliminary deal on another exchange of about 700 people before the end of the year. The United Arab Emirates and the United States mediated.",
+   "whatChanged": "The second stage of the swap was completed, the first three-way meeting at the border took place, and both sides agreed in principle on a further exchange of about 700 people before 2027.",
+   "whyMatters": "The swaps are the only concrete result so far of the US-led talks, and a further round would bring hundreds more soldiers home, but none of this has yet produced a ceasefire.",
+   "uncertainty": "The 700-person exchange is a preliminary agreement with no date. Trump has said the full deal covers 1,702 people on each side, and officials have not explained how the stages so far and the new round fit that total.",
+   "watchNext": "A date for the next exchange, whether the planned holiday ceasefires take effect, and whether the border talks lead to a broader negotiating round.",
+   "keyFacts": [
+    "502 Ukrainians returned on December 16, after 500 on December 15",
+    "1,002 people brought home over the two days",
+    "Preliminary agreement on about 700 more exchanged by the end of 2026",
+    "Ukraine's delegation was led by Kyrylo Budanov, head of the presidential office"
+   ],
+   "report": [
+    {
+     "heading": "The second day",
+     "paragraphs": [
+      "Zelensky announced on Wednesday that 502 Ukrainians had come home, and Russia's defence ministry said 502 of its servicemen had returned, naming the UAE and the United States as mediators, the Kyiv Independent and Euromaidan Press reported. Euromaidan, citing Ukraine's coordination centre for prisoners, said the youngest freed was 21 and that those released came from nine branches of the security forces. Three military transport planes carried prisoners to Gomel airport in Belarus, it said, citing Belarusian state media.",
+      "Both outlets describe the two-day swap as the largest of the war. The Kyiv Independent noted that the previous biggest, in May, involved about 1,000 people on each side over several days."
+     ]
+    },
+    {
+     "heading": "Talks at the border",
+     "paragraphs": [
+      "Witkoff and Kushner were present at the Ukraine-Belarus border on the second day. According to Euromaidan, citing the Ukrainian broadcaster Suspilne, Kushner called the deal a breakthrough and said Trump wanted the war to end, while Witkoff thanked both presidents and both negotiating teams. Ukraine's delegation included Budanov, Arakhamia, ombudsman Dmytro Lubinets and Iryna Vereshchuk, and Moscow was represented by its ambassador to Belarus, Boris Gryzlov.",
+      "Arakhamia said the delegations discussed further humanitarian initiatives, and that they had a preliminary agreement on another large exchange of about 700 people by the end of 2026. Zelensky said there would be further phases."
+     ]
+    },
+    {
+     "heading": "No ceasefire yet",
+     "paragraphs": [
+      "The exchanges follow an agreement in principle reached at US-mediated talks in Abu Dhabi on November 10 and 11, the first direct Ukraine-Russia meeting since February. The Kyiv Independent noted that those talks have not produced a lasting ceasefire, and Russian strikes continued while the prisoners crossed."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Gomel and the Ukraine-Belarus border",
+    "bounds": [
+     22,
+     44.2,
+     40.5,
+     56
+    ],
+    "countries": [
+     "804",
+     "112"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine and Belarus, both highlighted, with a marker at Gomel in southeastern Belarus, where prisoners were flown before crossing the border, and a marker at Kyiv.",
+    "caption": "Ukraine and Belarus · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gomel, Belarus",
+     "mapLabel": "Gomel",
+     "lon": 30.98,
+     "lat": 52.43
+    },
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Ukraine brings home 502 POWs on 2nd day of largest prisoner exchange of Russia's war",
+     "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euromaidan Press",
+     "title": "The youngest is 21: Kyiv brings home 502 Ukrainians from nine services in the second POW exchange stage",
+     "url": "https://euromaidanpress.com/2026/12/16/prisoner-swap-502-returned-home-to-ukraine/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "iran-hormuz-permission-regime-mine-claims",
+   "section": "world",
+   "title": "Iran tells ships to seek its permission to cross the Strait of Hormuz and says tankers hit mines, while the US military says the shipping lanes are clear",
+   "category": "Conflict and shipping",
+   "region": "Middle East · Iran and the Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-14 / 2026-12-17",
+   "body": "Iran's Revolutionary Guards navy announced a new phase of control over traffic in the Strait of Hormuz on Wednesday, and on Thursday the army said shipowners must get permission from a body it called the Persian Gulf Strait Authority. The Guards said two tankers moving oil between ships with their trackers switched off hit naval mines and caught fire; Reuters could not verify the claim. The US military says the main shipping lanes are clear of mines. The moves follow orders from Iran's security chief to break the US naval blockade.",
+   "whatChanged": "Tehran moved from threats to announced steps, demanding that ships seek its permission and claiming mine strikes on tankers, while the Wall Street Journal reported a Hong Kong-flagged tanker hit with three crew missing.",
+   "whyMatters": "A permission system enforced by mines or strikes would put Iran in direct confrontation with the US Navy over one of the world's busiest oil routes, with risks for crews and for energy prices.",
+   "uncertainty": "None of the claimed mine strikes has been confirmed by an independent monitor, and the vessels have not been named. Iranian officials have given conflicting accounts, and it is unclear how a permission regime would be enforced.",
+   "watchNext": "Whether shipping monitors confirm the mine claims, any US response to Iran's permission demand, and whether Iran follows through on threats of pre-emptive action against American warships.",
+   "keyFacts": [
+    "December 14: Iran's security chief said forces had orders to strike US ships that come too close",
+    "December 16: the Revolutionary Guards navy announced a new phase of traffic control",
+    "December 17: Iran's army said ships must get permission to pass",
+    "At least 19 attacks on shipping reported so far in December, the Washington Institute counts"
+   ],
+   "report": [
+    {
+     "heading": "From orders to announcements",
+     "paragraphs": [
+      "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on Monday that forces had been ordered to strike US ships that came within a certain distance, and on Tuesday that concrete steps were under way and would proceed in stages on a set timetable, Reuters reported. On Wednesday, Ahmadreza Pourdastan, head of the army's strategic studies centre, said pre-emptive operations against American ships could begin soon and that no vessel should pass without approval, according to the Seoul Economic Daily, citing Iranian agencies.",
+      "The same day, the Revolutionary Guards navy said a new phase of managing and monitoring traffic in the strait had begun. On Thursday army spokesman Mohammad Akraminia said shipowners must coordinate with the armed forces and obtain permission, Reuters reported."
+     ]
+    },
+    {
+     "heading": "The mine claims",
+     "paragraphs": [
+      "On Thursday the Guards said two tankers exploded and caught fire in the eastern strait after striking mines, accusing them of transferring crude at sea with their tracking systems off and using unauthorised routes under US air cover. Iran's regular navy described one tanker hit. Reuters said it could not verify either report. The US Central Command said in a statement on Sunday that the main transit routes had been cleared of mines earlier this year and remain clear."
+     ]
+    },
+    {
+     "heading": "Attacks spread",
+     "paragraphs": [
+      "The Wall Street Journal, as published by the Arab Times, reported that a Hong Kong-flagged tanker carrying two million barrels of Iraqi crude was struck on Wednesday, starting an engine room fire, with three crew missing. It said attacks have spread to the Gulf of Oman and near Iraq, and cited Washington Institute counts of 37 attacks in October, 33 in November and at least 19 so far this month. Tehran says it will not reopen the strait until its demands, including an end to the blockade, are met."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz",
+    "bounds": [
+     50,
+     22,
+     62,
+     30.5
+    ],
+    "countries": [
+     "364",
+     "512"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.8,
+      "lat": 27.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 59.2,
+      "lat": 23.9,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Strait of Hormuz with Iran and Oman highlighted and a marker on the strait, where Iran says it now controls traffic and where it claims tankers struck mines.",
+    "caption": "Iran, Oman and the strait · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Strait of Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Business Recorder",
+     "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+     "url": "https://www.brecorder.com/news/40454091/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via MarineLink",
+     "title": "Iran Claims Two Tankers Hit Mines as It Tightens Hormuz Controls",
+     "url": "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Arab News",
+     "title": "Iran taking concrete steps to break US blockade, top security official Rezaei says",
+     "url": "https://arabnews.pk/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3010097",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "Iran Moves to Shut Hormuz Again, Warns of Strikes on U.S. Ships",
+     "url": "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Arab Times (The Wall Street Journal)",
+     "title": "Iran Expands Attacks on Gulf Shipping as Falling Oil Prices and US Blockade Bite",
+     "url": "https://www.arabtimesonline.com/news/iran-expands-attacks-on-gulf-shipping-as-falling-oil-prices-and-us-blockade-bite/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The conflict between Iran, the United States and Israel, and its effects on shipping and security in the Gulf."
+  },
+  {
+   "id": "trump-vetoes-epstein-files-bill",
+   "section": "world",
+   "title": "Trump vetoes a second Epstein files bill minutes before it would have become law, setting up an override vote",
+   "category": "US politics",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "President Trump vetoed the second Epstein Files Transparency Act minutes before a midnight deadline, after which it would have become law without his signature, Al Jazeera reported. The bill would let survivors, state attorneys general and members of Congress sue the Justice Department over withheld records, and require a written reason for every redaction. Trump called it unconstitutional and said it would punish witnesses who helped law enforcement. It passed the House by 419 votes to 4 and the Senate without objection, margins well above the two thirds needed to override.",
+   "whatChanged": "Trump chose a veto over letting the bill pass into law, and Democratic sponsors said the House would try to override it immediately.",
+   "whyMatters": "An override would be a rare rebuke from a Congress his party controls, and the fight keeps alive questions about how much of the Epstein record the Justice Department has withheld.",
+   "uncertainty": "The exact timing of override votes has not been set, and the Senate originally cleared the bill by unanimous consent without a recorded vote, so it is unclear how many Republicans will vote against the president.",
+   "watchNext": "A House override vote, expected as soon as Thursday, and whether the Senate follows before the holiday recess.",
+   "keyFacts": [
+    "House vote on December 1: 419 to 4",
+    "The Senate cleared it by unanimous consent on December 2",
+    "An override needs two thirds of each chamber",
+    "The Justice Department says it has published nearly 3.5 million pages"
+   ],
+   "report": [
+    {
+     "heading": "The veto",
+     "paragraphs": [
+      "The bill reached Trump on December 4, giving him until the end of December 16 to act, Latin Times and NBC News reported. Al Jazeera said he vetoed it minutes before that deadline. In his statement he said millions of pages had already been released, that further disclosure would not adequately protect witnesses, and that he would not sign a law punishing people who had helped law enforcement. He also said he had been fully exonerated."
+     ]
+    },
+    {
+     "heading": "What the bill would do",
+     "paragraphs": [
+      "Sponsored by Thomas Massie, Ro Khanna and Teresa Leger Fernandez, the bill would let survivors obtain unredacted records about themselves, let survivors, state prosecutors and lawmakers sue over withheld material, bar common-law privileges as grounds for withholding, and set criminal penalties for officials who conceal records, Latin Times reported. The Justice Department called it badly flawed and says it met its duties under last year's law. Lawmakers question roughly 2.5 million pages that remain unreleased."
+     ]
+    },
+    {
+     "heading": "Reaction and override",
+     "paragraphs": [
+      "Al Jazeera reported that Massie called the veto the worst thing Trump could do for his party, and that Republican senator Tom Cotton said Americans expect complete transparency. Leger Fernandez said the House would vote on its first override in the morning. Before the veto, Massie had told NBC News he expected the bill to become law without a signature."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "House vote on the second Epstein files bill",
+    "measure": "Votes cast, December 1, 2026",
+    "unit": "votes",
+    "values": [
+     {
+      "label": "In favour",
+      "value": 419
+     },
+     {
+      "label": "Against",
+      "value": 4
+     }
+    ],
+    "alt": "Bar chart of the House vote: 419 in favour and 4 against, far above the two thirds needed to override a veto.",
+    "caption": "House of Representatives roll call, December 1, 2026",
+    "sourceUrl": "https://www.latintimes.com/trump-epstein-files-transparency-bill-deadline-602744"
+   },
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump vetoes Epstein files bill: What happens next?",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NBC News via NBC 5 Dallas-Fort Worth",
+     "title": "New Epstein files bill set to become law, despite Trump inaction",
+     "url": "https://www.nbcdfw.com/news/national-international/new-epstein-files-bill-to-become-law/4119084/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Latin Times",
+     "title": "Why Marjorie Taylor Greene Says Trump Is Sitting on the Epstein Bill, and What Happens If He Does Nothing",
+     "url": "https://www.latintimes.com/trump-epstein-files-transparency-bill-deadline-602744",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "epstein-files",
+   "threadTitle": "The Epstein files",
+   "threadSummary": "The fight in Washington over releasing government records on Jeffrey Epstein and his associates."
+  },
+  {
+   "id": "india-eu-free-trade-agreement-signed",
+   "section": "world",
+   "title": "India and the European Union sign their free trade agreement, cutting tariffs on cars, wine and most Indian exports",
+   "category": "Trade",
+   "region": "Asia and Europe · India and the EU",
+   "regions": [
+    "asia",
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-16",
+   "body": "Prime Minister Narendra Modi, European Council President António Costa and Commission President Ursula von der Leyen attended the signing of the India-EU free trade agreement in Brussels on Wednesday, nearly 11 months after negotiators concluded it. Business Standard reports the EU will remove duties on about 93 percent of Indian exports, while India will cut tariffs on European cars from as much as 110 percent to 10 percent within an annual quota of 250,000 vehicles. The deal still needs the European Parliament's consent and Indian approvals, and is expected to take effect in 2027.",
+   "whatChanged": "The pact concluded in January was formally signed, after EU governments authorised it on December 9, moving it into ratification.",
+   "whyMatters": "It links two economies of about two billion people and gives both a large partner as US tariffs unsettle trade, with gains for Indian textiles and footwear and for European carmakers and winemakers.",
+   "uncertainty": "Published figures differ on coverage: Business Standard says 93 percent of Indian exports become duty-free, while Business Today's summary of the EU text gives 91.4 percent fully freed. The timing of the European Parliament's vote is not set.",
+   "watchNext": "The European Parliament's consent vote, India's domestic approvals, and whether parts of the deal are applied provisionally before full entry into force.",
+   "keyFacts": [
+    "Signed in Brussels on December 16, 2026; talks concluded on January 27",
+    "Indian tariffs on EU cars fall to 10 percent within a 250,000-vehicle annual quota",
+    "Indian duties on EU wine fall from 150 percent to between 20 and 30 percent",
+    "EU-India goods trade was 118 billion euros in 2025"
+   ],
+   "report": [
+    {
+     "heading": "The signing",
+     "paragraphs": [
+      "Modi called the signing a historic juncture and a new golden chapter in relations, Business Standard and India TV reported, while von der Leyen urged both sides to go the final mile and finish ratification quickly. The two sides also launched a climate support platform, for which the EU proposed 500 million euros over two years. Separate agreements on investment protection and geographical indications are still being negotiated, Business Today reported."
+     ]
+    },
+    {
+     "heading": "What changes",
+     "paragraphs": [
+      "According to Business Standard, India's duties on European cars fall to 10 percent for up to 250,000 vehicles a year, and wine duties drop from 150 percent to between 20 and 30 percent depending on category, with cuts also for spirits, machinery and medicines. Indian textiles, clothing, leather, footwear, chemicals and engineering goods gain duty-free access to the EU.",
+      "Business Today's summary of the EU text says India will fully liberalise 93 percent of the value of EU imports and partly liberalise another 3.6 percent, with tariff phase-outs over three, five or seven years, saving European exporters about 4 billion euros a year."
+     ]
+    },
+    {
+     "heading": "Next steps",
+     "paragraphs": [
+      "The agreement needs the European Parliament's consent, formal approval by EU governments and India's domestic procedures. EU governments have also authorised provisional application, which could let trade provisions start before full entry into force. Indian commerce minister Piyush Goyal said India had sealed three trade pacts in four days, with the United States, the EU and Canada, India TV reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "India’s tariff on European cars",
+    "measure": "Import duty on cars from the EU",
+    "unit": "percent",
+    "values": [
+     {
+      "label": "Current maximum",
+      "value": 110
+     },
+     {
+      "label": "Under the deal, within quota",
+      "value": 10
+     }
+    ],
+    "alt": "Bar chart comparing India's current maximum tariff of 110 percent on European cars with the 10 percent rate under the new agreement for up to 250,000 vehicles a year.",
+    "caption": "Within an annual quota of 250,000 vehicles · Business Standard, December 16, 2026",
+    "sourceUrl": "https://www.business-standard.com/amp/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html"
+   },
+   "sources": [
+    {
+     "publisher": "Business Standard",
+     "title": "India, EU sign 'mother of all deals'; 93% exports to get duty-free access",
+     "url": "https://www.business-standard.com/amp/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "India TV News",
+     "title": "India-EU trade agreement is a new blueprint for our shared prosperity: PM Modi after signing of FTA",
+     "url": "https://www.indiatvnews.com/news/world/india-eu-trade-agreement-is-a-new-blueprint-for-our-shared-prosperity-pm-modi-after-signing-of-fta-2026-12-16-1062068",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business Today",
+     "title": "EU-India trade pact: Brussels approves historic agreement, set to be signed on December 16",
+     "url": "https://www.businesstoday.in/world/story/brussels-greenlights-historic-eu-india-trade-pact-sets-december-16-signing-ceremony-572249-2026-12-10",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "india-eu-trade",
+   "threadTitle": "India and the EU’s trade deal",
+   "threadSummary": "The free trade agreement between India and the European Union, concluded in January 2026 after nearly two decades of talks."
+  },
+  {
+   "id": "pretti-border-patrol-agent-murder-charge",
+   "section": "more",
+   "title": "Minnesota prosecutors charge a Border Patrol agent with murder over the killing of nurse Alex Pretti",
+   "category": "Justice",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "whatChanged": "Hennepin County charged agent Jesus Ochoa with two counts of second-degree murder, and a judge issued a nationwide arrest warrant.",
+   "body": "Prosecutors say Ochoa fired eight of the ten shots that killed Pretti, an intensive care nurse, during the federal immigration operation in Minneapolis on January 24, while he was pinned to the ground. The Department of Homeland Security called the charges politically motivated and said only federal authorities can prosecute its officers, which Minnesota Public Radio reported is not true. Ochoa, who lives in Texas, has not been arrested, and a second officer who fired has not been charged.",
+   "sources": [
+    {
+     "publisher": "MPR News",
+     "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+     "url": "https://mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Minnesota Reformer",
+     "title": "Minnesota files charges against a federal agent in killing of Alex Pretti",
+     "url": "https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via The Daily Record",
+     "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+     "url": "https://thedailyrecord.com/2026/12/15/us-border-patrol-agent-charged-with-murder-in-alex-pretti-killing/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-immigration-enforcement",
+   "threadTitle": "America’s immigration crackdown",
+   "threadSummary": "The Trump administration’s large-scale immigration enforcement operations and the legal and political fights they have prompted."
+  },
+  {
+   "id": "brazil-canada-mexico-cooperation-framework",
+   "section": "more",
+   "title": "Brazil, Canada and Mexico launch a cooperation framework, and Canada opens trade talks with Brazil",
+   "category": "Trade and diplomacy",
+   "region": "Americas · Brazil, Canada and Mexico",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "whatChanged": "Lula, Carney and Sheinbaum issued a joint declaration on the sidelines of the G20 near Miami covering trade, critical minerals, food security and organised crime.",
+   "body": "The non-binding declaration commits ministers to draft a work plan, with leaders to meet again in 2027; no funding or enforcement mechanism was announced. Separately, Canada and Brazil said they would negotiate a free trade agreement on an accelerated timeline, with room for other Mercosur members to join later. Some reports framed the group as a counterweight to US influence, but the leaders did not mention Trump.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+     "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "IBTimes UK",
+     "title": "Brazil, Canada and Mexico Launch Cooperation Framework on Trade and Organised Crime",
+     "url": "https://www.ibtimes.co.uk/brazil-canada-mexico-trade-organised-crime-group-1838912",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Agência Gov (Government of Brazil)",
+     "title": "Em Miami, Lula e líderes de México e Canadá lançam novo marco de cooperação",
+     "url": "https://agenciagov.ebc.com.br/noticias/202612/declaracao-conjunta-dos-lideres-do-brasil-canada-e-mexico",
+     "publishedAt": "2026-12-15",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "g20-miami-2026",
+   "threadTitle": "The 2026 G20 in Miami",
+   "threadSummary": "The Group of 20 summit hosted by the United States at Trump’s Doral resort in December 2026, and the deals and disputes around it."
+  },
+  {
+   "id": "uganda-muntu-arrested-court-martial",
+   "section": "more",
+   "title": "Uganda’s army arrests opposition leader and former army chief Mugisha Muntu, saying he will face a court martial",
+   "category": "Politics and rights",
+   "region": "Africa · Uganda",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "whatChanged": "Soldiers detained Muntu on the orders of defence chief Muhoozi Kainerugaba, who had publicly demanded his arrest in social media posts.",
+   "body": "Muntu, who commanded the army from 1989 to 1998 and now leads the Alliance for National Transformation, is to be charged before the General Court Martial for unspecified subversive activities, an army spokesman said. Muhoozi, President Museveni's son, had posted that Muntu should be arrested wherever he was found, then briefly backed down before the arrest. Muntu's party called him one of the most law-abiding citizens in the country, and rights groups criticised the detention.",
+   "sources": [
+    {
+     "publisher": "Capital FM (Kenya)",
+     "title": "Gen Mugisha Muntu to face General Court Martial following arrest",
+     "url": "https://capitalfm.africa/gen-mugisha-muntu-to-face-general-court-martial-following-arrest/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Arab News",
+     "title": "Uganda arrests former military chief turned opposition leader for subversion",
+     "url": "https://www.arabnews.pk/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3010077",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "uganda-politics",
+   "threadTitle": "Uganda’s politics",
+   "threadSummary": "President Museveni’s long rule, the rise of his son Muhoozi Kainerugaba and the treatment of Uganda’s opposition."
+  },
+  {
+   "id": "unifil-exit-resolution-vote",
+   "section": "more",
+   "title": "The UN Security Council is due to vote on winding down its Lebanon peacekeeping force after France revised its draft for Washington",
+   "category": "Peacekeeping",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-11 / 2026-12-17",
+   "whatChanged": "France dropped a proposed de-escalation role for the force and added praise for US-led Israel-Lebanon talks, with a vote expected on Thursday.",
+   "body": "The mandate of the roughly 7,500-strong force ends on December 31, and the draft says its liquidation must begin by then, while allowing limited demining, engineering and maritime work that it says does not extend the mandate. The Council would decide by March 31, 2027 on future international support for Lebanon. Israel has called the mission a failure, and Lebanon had sought an extension.",
+   "sources": [
+    {
+     "publisher": "Associated Press via Arab News",
+     "title": "UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support",
+     "url": "https://www.arabnews.pk/middle-east/un-proposal-confirms-exit-of-lebanon-peacekeepers-puts-off-decision-on-future-support-3009645",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via The Jerusalem Post",
+     "title": "France pushes for UN vote this week on reduced Lebanon peacekeeper role",
+     "url": "https://jpost.com/international/article-918162",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Pressure on Lebanon to disarm Hezbollah, Israel’s continued strikes and the future of international forces in the south."
+  },
+  {
+   "id": "argentina-scraps-presidential-primaries",
+   "section": "more",
+   "title": "Argentina’s Congress scraps the 2027 presidential primaries, a win for President Milei",
+   "category": "Politics",
+   "region": "Latin America · Argentina",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "whatChanged": "The lower house gave final approval, by 139 votes to 113, to suspending the compulsory open primaries for next year's election.",
+   "body": "The reform, passed by the Senate in November, also cuts public funding for parties and drops the mandatory debate before the first round. The government says it saves money and simplifies the calendar. Critics say it spares Milei an early test of his popularity and makes it harder for the divided Peronist opposition to unite behind one candidate.",
+   "sources": [
+    {
+     "publisher": "Associated Press via ABC News",
+     "title": "Argentina scraps presidential primaries, boosting Milei's reelection bid",
+     "url": "https://abcnews.com/International/wireStory/argentina-scraps-presidential-primaries-boosting-mileis-reelection-bid-138986054",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Internazionale",
+     "title": "Argentina's Congress scraps presidential primaries in win for Milei",
+     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/16/argentina-s-congress-scraps-presidential-primaries-in-win-for-milei",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "argentina-politics",
+   "threadTitle": "Argentina’s politics",
+   "threadSummary": "President Javier Milei’s government, its reforms and the road to Argentina’s 2027 election."
+  },
+  {
+   "id": "la-sc-h-superconductivity-near-freezing",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "Three teams report a material that loses electrical resistance just below freezing, a record for superconductors, but only under crushing pressure",
+   "category": "Superconductivity",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-16",
+   "body": "Three groups, two at Jilin University in China and one led by the Max Planck Institute for Chemistry in Germany, published papers in Nature on Wednesday reporting that a lanthanum-scandium hydride begins to superconduct at about minus 3 to minus 15 degrees Celsius. That beats the previous hydride record of about minus 23 degrees, set by lanthanum hydride in 2019. The samples are microscopic and must be squeezed between diamonds to around two million atmospheres, so the material has no direct use in wires or devices.",
+   "hook": "A genuine record confirmed by independent labs, but it is a demonstration of what is physically possible, not a step toward practical room-temperature cables.",
+   "whatChanged": "Independent teams on two continents reported the same compound superconducting closer to 0 degrees Celsius than any material before, in peer-reviewed papers published together.",
+   "whyMatters": "Agreement among separate labs strengthens a field damaged by retracted claims, and pushes the known limit for superconductivity close to everyday temperatures, guiding the search for materials that work without extreme pressure.",
+   "uncertainty": "The groups disagree on the exact crystal structure, and the Max Planck samples contained several phases. The near-freezing figures are where resistance starts to fall; full zero resistance was seen at lower temperatures, and magnetic measurements that would further confirm superconductivity were not reported.",
+   "watchNext": "Magnetic and energy-gap measurements, identification of the active crystal phase, and efforts to stabilise similar hydrides at lower pressures.",
+   "keyFacts": [
+    "Material: a lanthanum-scandium hydride, studied in diamond anvil cells",
+    "Onset of superconductivity reported between about 258 and 270 kelvin",
+    "Pressures of roughly 190 to 270 gigapascals, about two million atmospheres or more",
+    "Previous hydride record: lanthanum hydride at about 250 kelvin"
+   ],
+   "report": [
+    {
+     "heading": "The results",
+     "paragraphs": [
+      "All three papers appeared in Nature on December 16. A team led by Yinggang Song at Jilin University reported resistance beginning to fall above 270 kelvin, about minus 3 degrees Celsius, across 14 samples. A second Jilin group, working with Ningbo University, reported a similar onset, and found that swapping hydrogen for heavier deuterium lowered the transition temperature, a sign of conventional superconductivity. The Max Planck team, with partners in Hamburg, reported onsets between 258 and 267 kelvin and zero resistance up to 243 kelvin, according to the institute's release.",
+      "The teams confirmed the effect by showing resistance vanishing and the transition shifting under a magnetic field. The Max Planck group said one sample kept its behaviour for about nine months and was measured in two separate laboratories."
+     ]
+    },
+    {
+     "heading": "How it was done",
+     "paragraphs": [
+      "The scientists compressed a lanthanum-scandium starting material with a hydrogen source between diamond tips and heated it with lasers. The Max Planck team used a focused ion beam to cut and position a precisely shaped microscopic sample, which its release says made results more repeatable than placing flakes by hand."
+     ]
+    },
+    {
+     "heading": "Limits and context",
+     "paragraphs": [
+      "MLQ and Martin Cid Magazine note that the pressures, around two million atmospheres or more, rule out any direct use in cables, magnets or chips. The Jilin group's earlier preprint had claimed onsets near room temperature; the published paper claims above 270 kelvin. Martin Cid quotes Paul Canfield of Ames National Laboratory calling the experiments important demonstrations of principle. The field has been cautious since a 2020 claim of room-temperature superconductivity in another hydride was retracted."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-17/la-sc-h-superconductivity-near-freezing.svg",
+    "alt": "Two diamond anvils pressing a tiny glowing sample between their tips, beside a thermometer marked just below the freezing point, standing for a superconductor that works near 0 degrees Celsius only under enormous pressure.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Max Planck Institute for Chemistry via EurekAlert",
+     "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+     "url": "https://www.eurekalert.org/news-releases/1156292",
+     "publishedAt": "2026-12-16",
+     "kind": "Press release"
+    },
+    {
+     "publisher": "Martin Cid Magazine",
+     "title": "A superconductor finally works near 0 °C, but only at two million atmospheres",
+     "url": "https://www.martincid.com/science/superconductor-near-zero-celsius-lanthanum-scandium-hydride-nature/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "MLQ.ai",
+     "title": "Three teams report superconductivity near 270 K, a new hydride record",
+     "url": "https://mlq.ai/news/three-teams-report-superconductivity-near-270-k-a-new-hydride-record/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Nanowerk",
+     "title": "Under extreme pressure, superconductivity begins just below water's freezing point",
+     "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70825.php",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "superconductivity-research",
+   "threadTitle": "The search for warmer superconductors",
+   "threadSummary": "Efforts to find materials that carry electricity without resistance at temperatures closer to everyday conditions."
+  },
+  {
+   "id": "esa-human-spaceflight-preparation",
+   "section": "frontiers",
+   "field": "Space",
+   "title": "Europe’s space agency commits its first money to preparing for European astronauts launched on European rockets",
+   "category": "Human spaceflight",
+   "region": "Europe",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "body": "Member states of the European Space Agency, meeting in Rome on Tuesday, unanimously approved moving 260 million euros into preparing an independent European human spaceflight capability. A hundred million euros goes to studies and technology for a crew vehicle launched on Ariane 6, a hundred million to robotic missions to the Moon, and sixty million to service modules for NASA's Orion. The decision does not approve the full programme, which the agency estimates at about 10 billion euros over a decade; governments will decide on that in 2028.",
+   "hook": "A real shift from talk to funded preparation, though a modest sum next to what flying European crews will cost, with the big decision still two years away.",
+   "whatChanged": "After years of debate, ESA governments voted to fund concrete work toward a European crew vehicle, using money freed when the United States dropped joint programmes.",
+   "whyMatters": "Europe has relied on American and Russian vehicles to fly its astronauts; a sovereign capability would give it a place alongside the United States and China as the space station era ends.",
+   "uncertainty": "Whether governments will commit the roughly 10 billion euros needed is unknown, and the choice between competing capsule designs has not been made. Reports differ on whether the space station retires in 2030 or 2031.",
+   "watchNext": "ESA's call to European industry for crew vehicle designs, and the November 2028 ministerial meeting in Matera, Italy, where funding for the full programme will be decided.",
+   "keyFacts": [
+    "260 million euros reallocated, approved unanimously on December 15, 2026",
+    "Full programme estimated at about 10 billion euros over a decade",
+    "First European crewed flight targeted by 2036",
+    "Next decision point: ESA ministerial conference in Matera, November 2028"
+   ],
+   "report": [
+    {
+     "heading": "What was decided",
+     "paragraphs": [
+      "Meeting in Rome under Italy's chairmanship, ESA's member states redirected 260 million euros from existing exploration budgets that had been meant for NASA-linked programmes the United States dropped, AFP reported. Reuters said the vote was unanimous. Of the total, 100 million euros will fund preparatory studies and critical technologies such as a launch abort system for a crew vehicle, with Ariane 6 as the reference rocket; 100 million will go to robotic lunar work including missions with Japan; and 60 million to European service modules for NASA's Orion capsule.",
+      "Director General Josef Aschbacher called it a historic moment, describing a move from political ambition to concrete preparation. Italian minister Adolfo Urso, who chaired the meeting, admitted Europe is behind the United States and increasingly China."
+     ]
+    },
+    {
+     "heading": "The road ahead",
+     "paragraphs": [
+      "Reuters stressed that the resolution is not approval of a full development programme. The results of the preparatory work will go to the next ministerial conference in Matera in November 2028, AFP reported, where governments will decide whether to launch and fund it. ESA has previously set a target of a first European crewed flight by 2036.",
+      "Candidates include the Franco-German start-up The Exploration Company's Nyx vehicle, which holds an ESA contract for a cargo flight to the space station in 2028, and the Vortex spaceplane from Dassault Aviation and OHB. Aviation Week has noted that a crewed Ariane 6 would likely need a new launch pad. The resolution also weighs options after the space station retires, including a European station or access to commercial ones."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-17/esa-human-spaceflight-preparation.svg",
+    "alt": "A crew capsule with an escape tower on top of a launcher, beneath a ring of twelve small stars, with the Moon in the distance, standing for Europe preparing to launch its own astronauts.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "AFP via DH Les Sports+",
+     "title": "L'Europe concrétise son ambition d'envoyer ses astronautes dans l'espace",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/on-est-en-retard-leurope-amorce-a-rome-son-programme-de-vol-habite-5SYUWSNTIBGC7HOXOBMNSJONVM/",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via The Edge Malaysia",
+     "title": "Europe backs plan to boost autonomy, develop crewed spacecraft",
+     "url": "https://theedgemalaysia.com/node/829893",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Aviation Week",
+     "title": "Europe Nears Final Countdown To Launch Sovereign Human Spaceflight",
+     "url": "https://aviationweek.com/space/budget-policy-regulation/europe-nears-final-countdown-launch-sovereign-human-spaceflight",
+     "publishedAt": "2026-10-22",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "europe-human-spaceflight",
+   "threadTitle": "Europe’s human spaceflight plans",
+   "threadSummary": "Europe’s effort to launch its own astronauts and reduce its reliance on American and Russian spacecraft."
+  },
+  {
+   "id": "ai-firms-disrupt-russian-recruitment",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic says a Moscow firm used its AI to run a scheme luring African and Latin American job seekers toward Russia’s army",
+   "category": "AI misuse",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-15",
+   "body": "Anthropic published a report on Tuesday saying a Moscow software company used its Claude model as the back office of a recruitment operation that advertised non-combat jobs, such as driver or plumber, to economically vulnerable people in countries including Zimbabwe, Eswatini, Congo, Botswana and Ecuador. Anthropic says recruits were meant to be enlisted as front-line soldiers. It banned at least 12 accounts, and says OpenAI and Meta also removed accounts linked to the network. The findings come from the company's own investigation and have not been independently confirmed.",
+   "hook": "A detailed look at AI doing the mundane work of a harmful operation, building apps, scripts and payroll, though the scale shown in its records is small.",
+   "whatChanged": "Three AI and social media companies disclosed and shut down accounts tied to the same network, with Anthropic publishing an unusually detailed account of how its model was used.",
+   "whyMatters": "It shows AI being used less for dramatic attacks than to run the logistics of exploitation at low cost, and how companies are coordinating to detect it.",
+   "uncertainty": "Anthropic's identification of the company behind the scheme is its own assessment. It says it could not verify whether promised payments were made, whether military letters were genuine, or how many recruits were enlisted.",
+   "watchNext": "Whether governments in the targeted countries act on the findings, and whether more AI companies publish similar disruption reports.",
+   "keyFacts": [
+    "At least 12 Claude accounts banned after about three and a half months of activity",
+    "The operation employed at least 52 people, about 30 of them in Moscow offices",
+    "About 190 people entered its pipeline in September 2026; at least 15 were recorded arriving in Russia",
+    "Advertised pay: a one-time 15,000 dollars and about 2,500 dollars a month"
+   ],
+   "report": [
+    {
+     "heading": "What Anthropic found",
+     "paragraphs": [
+      "Anthropic says it assesses with high confidence that the operation was run by Skala Technologies, a Moscow software services company it describes as a front for military recruitment. Its automated systems flagged an account in September. According to the report, Claude built and maintained the group's customer database, an Android app recruits had to install, and a digital wallet system, and drafted recruiting scripts in English, French and Spanish. It also helped find busy WhatsApp, Facebook and Telegram groups in which to advertise and plan multi-stage travel routes to Russia.",
+      "Anthropic says the app works as surveillance software, tracking location and reading messages and call logs. It says Claude refused some requests, such as falsifying a bank statement or creating fake guarantee letters."
+     ]
+    },
+    {
+     "heading": "The lure",
+     "paragraphs": [
+      "Adverts promised one-year contracts in non-combat roles with a 15,000 dollar signing payment and about 2,500 dollars a month. Anthropic says the full signing payment was never meant to be paid. Meta, in a statement quoted in the report, said some adverts were openly military while others promised civilian work and a path to citizenship."
+     ]
+    },
+    {
+     "heading": "Scale and limits",
+     "paragraphs": [
+      "The operation's records show about 190 people entering the pipeline in September, at least 61 processed for visas, at least 15 recorded arriving in Russia and one recorded as enlisted. Anthropic says it shared indicators with other platforms, investigative journalists and human rights groups, and lists several things it could not confirm, including payouts and the authenticity of military letters."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-17/ai-firms-disrupt-russian-recruitment.svg",
+    "alt": "A smartphone displaying a job offer card with a toolbox symbol, casting a long shadow shaped like a soldier's helmet, standing for civilian job adverts that led recruits toward military service.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "Disrupting a deceptive recruitment operation",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "publishedAt": "2026-12-15",
+     "kind": "Company report"
+    }
+   ],
+   "threadId": "ai-misuse-disruption",
+   "threadTitle": "Catching misuse of AI",
+   "threadSummary": "How AI tools are misused by criminal and state-linked groups, and how companies detect and shut down that activity."
+  },
+  {
+   "id": "sudan-tops-crisis-watchlist-still",
+   "section": "still",
+   "title": "Sudan tops an aid group’s list of crises likely to worsen for a record fourth year, with drones now its deadliest weapon against civilians",
+   "category": "Humanitarian crisis",
+   "region": "Africa · Sudan",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-15",
+   "body": "The International Rescue Committee's Emergency Watchlist for 2027 ranks Sudan first for the fourth year running, ahead of Yemen, Ethiopia, South Sudan and the occupied Palestinian territory. The group says drones caused 73 percent of recorded civilian conflict deaths in Sudan in the first ten months of 2026, and that the war, entering its fifth year with about 150 armed groups, has no realistic path to peace. The 20 countries on the list hold 80 percent of global humanitarian need while government aid has fallen sharply.",
+   "whatChanged": "A new annual assessment puts Sudan at the top again and quantifies how drones have come to dominate civilian deaths in the war.",
+   "whyMatters": "Sudan is the world's largest humanitarian crisis, and the warning comes as donors cut aid, with EU leaders weighing reductions to the bloc's external spending.",
+   "uncertainty": "The watchlist is an aid group's risk assessment, not a forecast, and casualty records in Sudan are incomplete. It does not give new figures for displacement or hunger in Sudan.",
+   "watchNext": "EU budget talks next month on the Global Europe instrument, and whether drone strikes such as this week's near Nyala bring any new push for a ceasefire.",
+   "keyFacts": [
+    "Sudan ranked first on the IRC watchlist for a record fourth year",
+    "Drones caused 73 percent of recorded civilian conflict deaths in Sudan, January to October 2026",
+    "Watchlist countries hold 189 million people in need, 80 percent of the global total",
+    "Government aid fell 23 percent in 2025 and is projected to fall about 7 percent more in 2026"
+   ],
+   "report": [
+    {
+     "heading": "The ranking",
+     "paragraphs": [
+      "The IRC released its Emergency Watchlist on December 15. Its top ten are Sudan, Yemen, Ethiopia, South Sudan, the occupied Palestinian territory, Congo, Haiti, Lebanon, Myanmar and Somalia. The group describes a world with 65 armed conflicts in 35 countries, more than double the number in 2010, and says outside powers in Sudan arm both sides while also acting as mediators. It notes that the UN Security Council passed no resolution calling for a ceasefire in Sudan in 2026."
+     ]
+    },
+    {
+     "heading": "Drones and civilians",
+     "paragraphs": [
+      "Across the top ten countries, drones and air strikes caused 44 percent of recorded civilian conflict deaths in 2026, the IRC says, and in Sudan the figure for drones alone was 73 percent. It calls for a binding treaty on autonomous weapons and UN-backed investigations of drone tolls. Its president, David Miliband, said the world had become better at sustaining wars than ending them."
+     ]
+    },
+    {
+     "heading": "Money",
+     "paragraphs": [
+      "Government aid fell by a historic 23 percent in 2025, the IRC says, and is projected to fall nearly 7 percent more in 2026, while global military spending reached 2.9 trillion dollars. It warns that EU leaders could cut nearly 20 percent from the Commission's proposed Global Europe budget, and asks them to keep the full 200 billion euros proposed and treat the 25 billion euros for humanitarian aid as a floor rather than a ceiling."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "International Rescue Committee",
+     "title": "Sudan tops IRC Emergency Watchlist for 4th year as EU leaders weigh 20% cut to global crisis, development and peace funding",
+     "url": "https://www.rescue.org/eu/press-release/sudan-tops-irc-emergency-watchlist-4th-year-eu-leaders-weigh-20-cut-global-crisis",
+     "publishedAt": "2026-12-15",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "APO Group via Zawya",
+     "title": "International Rescue Committee (IRC) Emergency Watchlist 2027: Sudan tops list for fourth year as dangerous new era of \"forever wars\" takes hold",
+     "url": "https://zawya.com/en/press-release/africa-press-releases/international-rescue-committee-irc-emergency-watchlist-2027-sudan-tops-list-for-fourth-year-as-dangerous-new-era-of-forever-wars-takes-hold-2945664",
+     "publishedAt": "2026-12-15",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the paramilitary Rapid Support Forces, and the humanitarian emergency it has caused."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Epstein bill override, from December 17",
+   "text": "Whether the House votes to override Trump's veto of the second Epstein Files Transparency Act as soon as Thursday, and whether the Senate follows before the holiday recess."
+  },
+  {
+   "title": "UN vote on Lebanon peacekeepers, December 17",
+   "text": "The Security Council's expected vote on France's revised resolution winding down the UN force in southern Lebanon before its mandate ends on December 31."
+  },
+  {
+   "title": "Next prisoner exchange, by December 31",
+   "text": "Whether Russia and Ukraine set a date for the further exchange of about 700 people that negotiators agreed in principle at the Belarus border."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "President Trump vetoed a bill to force wider release of the Epstein files, setting up an override vote, and Minnesota charged a Border Patrol agent with murder. In Canada, Porter Airlines pilots reached a deal that averted a holiday strike.",
+   "briefs": [
+    {
+     "title": "Porter pilots reach tentative deal, averting a holiday strike",
+     "text": "The Air Line Pilots Association, representing about 920 Porter Airlines pilots, reached a tentative first contract with the Canadian carrier on Wednesday evening, less than a day before a strike could legally have begun. The union had served 72-hour notice on Monday, allowing a walkout from Thursday evening at the start of peak holiday travel. Pay, scheduling and quality of life were the main issues, and terms stay private until pilots vote.",
+     "eventDate": "2026-12-14 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "Global News",
+       "title": "Porter Airlines pilots reach tentative agreement with company averting possible strike",
+       "url": "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Canadian Press via CTV News",
+       "title": "Porter pilots reach deal with airline, averting strike",
+       "url": "https://www.ctvnews.ca/business/article/porter-pilots-reach-deal-with-airline-averting-strike/",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "US builder confidence falls to its lowest since 2012",
+     "text": "The National Association of Home Builders' housing market index fell one point to 24 in December, its weakest reading since April 2012. Builders reported a sharp drop in buyer traffic, and the group's chief economist blamed high interest rates, high prices relative to incomes and rising construction costs. Forty-two percent of builders cut prices this month, with the average cut at 7 percent.",
+     "eventDate": "2026-12-16",
+     "sources": [
+      {
+       "publisher": "National Association of Home Builders",
+       "title": "Housing Market in Deep Freeze as 2027 Approaches",
+       "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches",
+       "publishedAt": "2026-12-16",
+       "kind": "Primary"
+      },
+      {
+       "publisher": "Advisor Perspectives",
+       "title": "NAHB Housing Market Index: Builder Sentiment at 15-Year Low",
+       "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/16/nahb-housing-market-index-builder-confidence-december-2026",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Brazil, Canada and Mexico launched a cooperation framework at the G20, and Argentina's Congress scrapped next year's presidential primaries.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "Russia and Ukraine completed the second day of their largest prisoner swap while Russian strikes killed civilians in Kyiv and Kharkiv. India and the EU signed their trade deal, and ESA funded its first steps toward European crewed flights.",
+   "briefs": [
+    {
+     "title": "Russian strikes kill civilians in Kyiv and Kharkiv",
+     "text": "Russian attacks killed at least 15 people and injured 58 across Ukraine over one day, Ukrainian officials said, including seven killed in Kyiv by a ballistic missile strike. Overnight into Wednesday Russia launched 140 drones and several ballistic missiles, hitting energy infrastructure in several regions. On Wednesday afternoon, missile and drone strikes on Kharkiv killed at least three people and injured more than 20, the regional governor said.",
+     "eventDate": "2026-12-15 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "The Kyiv Independent",
+       "title": "Russian attacks kill 15, injure 58 across Ukraine over past day as entire family killed in Kirovohrad Oblast strike",
+       "url": "https://kyivindependent.com/russian-attacks-kill-15-injure-58-across-ukraine-over-past-day-as-entire-family-killed-in-kirovohrad-oblast-strike/",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Kyiv Independent",
+       "title": "Russia launches daytime missile, drone attacks on Kharkiv, killing at least 3, injuring over 20",
+       "url": "https://kyivindependent.com/russia-launches-daytime-missile-drone-attacks-on-kharkiv-killing-at-least-2-injuring-over-20/",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Europe seized 92 tonnes of cocaine at sea in 2025 but missed far more",
+     "text": "The Lisbon-based Maritime Analysis and Operations Centre says operations it supported seized 92 tonnes of cocaine from 34 vessels in 2025. It estimates that another 192 suspect vessels carrying about 700 tonnes got through, and points to growing routes through the Mediterranean and the Gulf of Guinea and wider use of fast boats and semi-submersibles.",
+     "eventDate": "2026-12-15 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "ProtoThema English",
+       "title": "Europe is being \"flooded\" with Cocaine: Record seizures, but hundreds of tonnes are reaching the market",
+       "url": "https://en.protothema.gr/2026/12/16/europe-is-being-flooded-with-cocaine-record-seizures-but-hundreds-of-tonnes-are-reaching-the-market/",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "European spies see Russia seeking chaos, not war",
+     "text": "European intelligence officials say Moscow has stepped up arson, sabotage and cyberattacks that stay below the threshold for NATO's mutual defence clause, but see no sign it is preparing a conventional attack, Bloomberg reported. Separately, Serbian officials have not ruled out sabotage in the December 12 explosions at an explosives plant near Belgrade that killed 14 people; Serbia has not blamed Russia.",
+     "eventDate": "2026-12-12 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "Bloomberg via Insurance Journal",
+       "title": "Spies Across Europe See Russia Wanting Chaos Without Wider War",
+       "url": "https://www.insurancejournal.com/news/international/2026/12/16/896070.htm",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Radio Free Europe/Radio Liberty",
+       "title": "Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage",
+       "url": "https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Uganda's army detained opposition leader Mugisha Muntu, and an aid group ranked Sudan the world's crisis most likely to worsen for a fourth year. In Kenya, anthrax from hippo meat has killed five people.",
+   "briefs": [
+    {
+     "title": "Anthrax from hippo meat kills five in Kenya",
+     "text": "Five people have died and 23 are in hospital in Kenya's coastal Kilifi County after villagers killed a sick hippo found in the Sabaki River and shared its meat, and laboratory tests confirmed anthrax. More than 1,000 people are being monitored. Health workers have opened treatment centres and begun preventive antibiotics, and officials have urged people not to slaughter animals at home over the holidays.",
+     "eventDate": "2026-12-07 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "Associated Press via PBS NewsHour",
+       "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+       "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Iran demanded that ships seek its permission to cross the Strait of Hormuz and claimed tankers struck mines, and the Security Council is due to vote on winding down the UN force in Lebanon.",
+   "briefs": [
+    {
+     "title": "Rights group says Israeli fire keeps killing children near Gaza's ceasefire line",
+     "text": "Human Rights Watch said on Thursday that Israeli forces are killing and wounding Palestinian civilians, including children, near the line set by the October 2025 ceasefire, which it says Israel keeps moving deeper into Gaza. It urged other governments to suspend arms sales to Israel. Gaza health authorities say 1,788 people have been killed in Israeli attacks since the ceasefire began.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "Human Rights Watch",
+       "title": "Gaza: Israeli Forces Kill, Wound Children",
+       "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+       "publishedAt": "2026-12-17",
+       "kind": "Primary"
+      },
+      {
+       "publisher": "Demócrata",
+       "title": "Gaza counts 1,788 Palestinians killed by Israeli attacks since the ceasefire",
+       "url": "https://www.democrata.es/en/international/gaza-counts-1-788-palestinians-killed-by-israeli-attacks-since-the-ceasefire/",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Iraqi militia defies Baghdad's deadline to leave Jurf al-Sakhar",
+     "text": "The Iran-aligned militia Kataib Hezbollah has refused to leave or hand over Jurf al-Sakhar in Babil province despite a government deadline that expired on December 15, a source in the group told AFP. Government troops hold only the outer perimeter. Prime Minister Ali al-Zaidi has set June 30, 2027 as the deadline for armed factions to disarm.",
+     "eventDate": "2026-12-15",
+     "sources": [
+      {
+       "publisher": "Iraqi News (AFP)",
+       "title": "Kataib Hezbollah refuses to leave Jurf Al Sakhar as government deadline expires",
+       "url": "https://www.iraqinews.com/iraq/kataib-hezbollah-refuses-leave-jurf-al-sakhar-iraqi-government-deadline-expires-december-2026/",
+       "publishedAt": "2026-12-15",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "The Philippine Senate convicted and removed Vice President Sara Duterte, India and the EU signed their free trade deal, and the toll from India's worst coal mine disaster in two decades rose to at least 33.",
+   "briefs": [
+    {
+     "title": "Death toll in Indian coal mine blast rises to at least 33",
+     "text": "Rescuers recovered 15 more bodies on Thursday from the Chinakuri coal mine near Asansol in West Bengal, bringing the toll to at least 33, with more than 20 workers still feared trapped. A methane build-up caused the explosion on Sunday night, and toxic gas, heat and debris have slowed the rescue. Officials say it is India's worst coal mine disaster in two decades, and three people have been detained.",
+     "eventDate": "2026-12-13 / 2026-12-17",
+     "sources": [
+      {
+       "publisher": "AFP via Dhaka Tribune",
+       "title": "India rescuers find miners' bodies after blast, taking death toll to 33",
+       "url": "https://www.dhakatribune.com/world/south-asia/427821/india-rescuers-find-miners%E2%80%99-bodies-after-blast",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Al Jazeera",
+       "title": "India coal mine blast death toll rises to 18",
+       "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "A man has been arrested overseas on 29 manslaughter charges over New Zealand's Pike River mine disaster, and Woolworths' online shopping in Australia and New Zealand will stay offline until the new year after cyberattacks.",
+   "briefs": [
+    {
+     "title": "Man arrested abroad on 29 manslaughter charges over Pike River disaster",
+     "text": "New Zealand police say a man was arrested overseas on Tuesday and faces 29 counts of manslaughter over the 2010 Pike River coal mine explosions, which killed 29 men. The charges were filed in a Christchurch court in September but kept secret until the arrest. The man's name and the country are suppressed, and extradition is now up to that country's courts.",
+     "eventDate": "2026-12-15 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+       "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "1News",
+       "title": "Inside the secret Pike River mission to arrest a man overseas",
+       "url": "https://www.1news.co.nz/2026/12/17/inside-the-secret-pike-river-mission-to-arrest-a-man-overseas/",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Woolworths keeps online shopping shut until 2027 after cyberattacks",
+     "text": "Woolworths Group says online shopping for its supermarkets in Australia and New Zealand, BIG W and Milkrun will not return until the new year, after cyberattacks on December 4 and 8. The company says loyalty programme data was exposed but not card details, and the disruption has left gaps on shelves. It estimates about 180 million Australian dollars in lost sales in the first week.",
+     "eventDate": "2026-12-16",
+     "sources": [
+      {
+       "publisher": "ABC News (Australia)",
+       "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
+       "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Bloomberg via Claims Journal",
+       "title": "Woolworths to Be Offline Until 2027 After Crippling Hack",
+       "url": "https://www.claimsjournal.com/news/national/2026/12/17/341896.htm",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

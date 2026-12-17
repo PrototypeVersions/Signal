@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Two diamond anvils pressing a tiny glowing sample between them, with a thermometer near the freezing mark">
+<rect width="800" height="450" fill="#09131d"/>
+<g stroke="#cfe3f0" stroke-width="3" stroke-linejoin="round">
+<path d="M300 40 H460 L410 185 H350 Z" fill="#13283a"/>
+<path d="M350 265 H410 L460 410 H300 Z" fill="#13283a"/>
+</g>
+<g stroke="#5b6f82" stroke-width="2" fill="none">
+<line x1="300" y1="40" x2="380" y2="185"/><line x1="460" y1="40" x2="380" y2="185"/><line x1="380" y1="40" x2="380" y2="185"/>
+<line x1="300" y1="410" x2="380" y2="265"/><line x1="460" y1="410" x2="380" y2="265"/><line x1="380" y1="410" x2="380" y2="265"/>
+</g>
+<rect x="340" y="214" width="80" height="22" rx="3" fill="#0f1f2e" stroke="#5b6f82" stroke-width="2"/>
+<circle cx="380" cy="225" r="9" fill="#c07a4a"/>
+<circle cx="380" cy="225" r="20" fill="none" stroke="#c07a4a" stroke-opacity="0.45" stroke-width="2"/>
+<g fill="#5b6f82"><path d="M380 18 l-12 -14 h24 z" transform="translate(0,12)"/><path d="M380 432 l-12 14 h24 z" transform="translate(0,-12)"/></g>
+<rect x="590" y="90" width="26" height="250" rx="13" fill="#0f1f2e" stroke="#cfe3f0" stroke-width="3"/>
+<circle cx="603" cy="350" r="24" fill="#cfe3f0"/>
+<rect x="597" y="215" width="12" height="130" fill="#cfe3f0"/>
+<line x1="560" y1="215" x2="645" y2="215" stroke="#c07a4a" stroke-width="3"/>
+<g stroke="#5b6f82" stroke-width="2"><line x1="620" y1="130" x2="635" y2="130"/><line x1="620" y1="170" x2="635" y2="170"/><line x1="620" y1="255" x2="635" y2="255"/><line x1="620" y1="295" x2="635" y2="295"/></g>
+</svg>

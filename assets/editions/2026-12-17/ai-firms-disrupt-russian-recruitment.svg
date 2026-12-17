@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A smartphone showing a job offer card with a toolbox icon, casting a long shadow shaped like a soldier's helmet">
+<rect width="800" height="450" fill="#09131d"/>
+<path d="M455 330 Q520 250 640 250 Q745 250 760 330 L760 345 H455 Z" fill="#1a3349"/>
+<path d="M470 345 H770" stroke="#13283a" stroke-width="8"/>
+<path d="M300 380 L455 330 L455 345 L330 395 Z" fill="#0f1f2e" opacity="0.8"/>
+<rect x="210" y="60" width="180" height="330" rx="26" fill="#13283a" stroke="#cfe3f0" stroke-width="3"/>
+<rect x="226" y="92" width="148" height="262" rx="8" fill="#09131d"/>
+<rect x="276" y="72" width="48" height="8" rx="4" fill="#5b6f82"/>
+<rect x="240" y="130" width="120" height="150" rx="10" fill="#0f1f2e" stroke="#c07a4a" stroke-width="3"/>
+<rect x="272" y="182" width="56" height="40" rx="5" fill="none" stroke="#cfe3f0" stroke-width="3"/>
+<path d="M288 182 V172 H312 V182" fill="none" stroke="#cfe3f0" stroke-width="3"/>
+<line x1="272" y1="198" x2="328" y2="198" stroke="#cfe3f0" stroke-width="2"/>
+<rect x="258" y="242" width="84" height="8" rx="4" fill="#5b6f82"/>
+<rect x="270" y="258" width="60" height="8" rx="4" fill="#5b6f82"/>
+<rect x="262" y="300" width="76" height="28" rx="14" fill="#c07a4a"/>
+</svg>

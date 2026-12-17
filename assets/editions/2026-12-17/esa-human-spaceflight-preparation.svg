@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A crew capsule with a launch escape tower sitting on top of a launcher, under a ring of twelve small stars, with the Moon in the distance">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="#cfe3f0" fill-opacity="0.85">
+<circle cx="400" cy="38" r="4"/><circle cx="445" cy="50" r="4"/><circle cx="478" cy="83" r="4"/><circle cx="490" cy="128" r="4"/><circle cx="478" cy="173" r="4"/><circle cx="445" cy="206" r="4"/><circle cx="400" cy="218" r="4"/><circle cx="355" cy="206" r="4"/><circle cx="322" cy="173" r="4"/><circle cx="310" cy="128" r="4"/><circle cx="322" cy="83" r="4"/><circle cx="355" cy="50" r="4"/>
+</g>
+<circle cx="670" cy="90" r="38" fill="#13283a" stroke="#5b6f82" stroke-width="2"/>
+<circle cx="658" cy="80" r="7" fill="#0f1f2e"/><circle cx="682" cy="102" r="5" fill="#0f1f2e"/>
+<line x1="400" y1="70" x2="400" y2="112" stroke="#c07a4a" stroke-width="4"/>
+<path d="M392 70 L400 58 L408 70 Z" fill="#c07a4a"/>
+<path d="M372 112 H428 L450 168 H350 Z" fill="#13283a" stroke="#cfe3f0" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="400" cy="140" r="8" fill="#09131d" stroke="#5b6f82" stroke-width="2"/>
+<rect x="356" y="168" width="88" height="30" fill="#0f1f2e" stroke="#5b6f82" stroke-width="2"/>
+<rect x="366" y="198" width="68" height="190" fill="#13283a" stroke="#cfe3f0" stroke-width="3"/>
+<rect x="328" y="300" width="30" height="88" rx="12" fill="#0f1f2e" stroke="#5b6f82" stroke-width="2"/>
+<rect x="442" y="300" width="30" height="88" rx="12" fill="#0f1f2e" stroke="#5b6f82" stroke-width="2"/>
+<line x1="366" y1="250" x2="434" y2="250" stroke="#5b6f82" stroke-width="2"/>
+<rect x="250" y="388" width="300" height="10" fill="#5b6f82"/>
+</svg>

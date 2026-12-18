@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Light from a bright quasar passing through a faint gas cloud to a telescope dish">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="#cfe3f0" fill-opacity="0.5"><circle cx="300" cy="60" r="2"/><circle cx="520" cy="80" r="1.5"/><circle cx="660" cy="380" r="2"/><circle cx="200" cy="390" r="1.5"/><circle cx="440" cy="400" r="2"/><circle cx="720" cy="60" r="1.5"/></g>
+<circle cx="110" cy="190" r="34" fill="#cfe3f0"/>
+<circle cx="110" cy="190" r="56" fill="none" stroke="#cfe3f0" stroke-opacity="0.3" stroke-width="6"/>
+<path d="M140 180 L600 255 L600 275 L140 200 Z" fill="#cfe3f0" fill-opacity="0.18"/>
+<line x1="144" y1="190" x2="600" y2="265" stroke="#cfe3f0" stroke-width="3" stroke-opacity="0.8"/>
+<ellipse cx="370" cy="228" rx="70" ry="48" fill="#5b6f82" fill-opacity="0.28"/>
+<ellipse cx="370" cy="228" rx="42" ry="28" fill="#5b6f82" fill-opacity="0.3"/>
+<g transform="translate(640 270)">
+<path d="M-50 -60 A70 70 0 0 0 30 40" fill="none" stroke="#cfe3f0" stroke-width="6"/>
+<line x1="-10" y1="-10" x2="-42" y2="-4" stroke="#c07a4a" stroke-width="4"/>
+<line x1="0" y1="0" x2="30" y2="80" stroke="#5b6f82" stroke-width="8"/>
+<rect x="0" y="80" width="70" height="16" fill="#13283a" stroke="#5b6f82" stroke-width="3"/>
+</g>
+</svg>

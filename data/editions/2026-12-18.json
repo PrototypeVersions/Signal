@@ -1,0 +1,1159 @@
+{
+ "date": "2026-12-18",
+ "number": 59,
+ "cutoff": "2026-12-18T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "Congress overrode President Trump’s veto and made the second Epstein files bill law. At least eight tankers were hit across the Gulf region in a day, Israeli fire killed four UN peacekeepers in Syria, and the race for the next UN chief remains deadlocked.",
+ "leadStoryId": "congress-overrides-epstein-veto",
+ "stories": [
+  {
+   "id": "congress-overrides-epstein-veto",
+   "section": "world",
+   "title": "Congress overrides Trump’s veto of the second Epstein files bill, the first override of his second term",
+   "category": "US politics",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-17",
+   "body": "Less than a day after President Trump vetoed it, the House voted 415 to 5 and the Senate 98 to 1 on Thursday to override him, making the second Epstein Files Transparency Act law. The measure lets state attorneys general, Epstein’s survivors and members of Congress sue the Justice Department to force release of more files, and narrows the grounds for withholding them. Attorney General Todd Blanche said the department would challenge parts of the law in court and comply only with provisions it considers constitutional.",
+   "whatChanged": "The override vote Democratic sponsors promised on Wednesday happened within hours, with near-unanimous Republican support in both chambers, and the bill is now law.",
+   "whyMatters": "It is a rare, overwhelming rebuke of the president by his own party, and it moves the fight over the Epstein records from Congress to the courts.",
+   "uncertainty": "The Justice Department has not said which provisions it will contest, and the law sets no fixed date for new releases, so how many more documents come out depends on lawsuits that have not yet been filed.",
+   "watchNext": "The first lawsuits by survivors or state attorneys general, and the department’s legal challenge to the parts it calls unconstitutional.",
+   "keyFacts": [
+    "House override vote: 415 to 5; Senate: 98 to 1, both on December 17",
+    "First veto override of Trump’s second term, PBS and AP report",
+    "Sole Senate vote against: Tommy Tuberville of Alabama, according to ABC News",
+    "The five House votes against were all Republicans, CBS News reports"
+   ],
+   "report": [
+    {
+     "heading": "How it happened",
+     "paragraphs": [
+      "Trump vetoed the bill shortly before midnight on Wednesday, from Palm Beach, just before it would have become law without his signature. The House took up the override the next morning and passed it by 415 votes to 5, comfortably above the two-thirds needed. The Senate followed in the early afternoon by 98 to 1, PBS and ABC reported. ABC named the five House Republicans who voted to sustain the veto as Chuck Edwards, Clay Higgins, Tom McClintock, Andy Ogles and John Rutherford.",
+      "According to CBS, the bill had originally passed the House 419 to 4 on December 1 and cleared the Senate unanimously the following day. Congress last overrode a presidential veto in early 2021, during Trump’s first term, over a defence bill."
+     ]
+    },
+    {
+     "heading": "What the law does",
+     "paragraphs": [
+      "The new law builds on the 2025 Epstein files act, which required release of the government’s records but set no penalty for failing to comply. It gives state attorneys general, Epstein’s survivors and members of Congress the right to sue the Justice Department to compel compliance and limits the reasons the administration may give for withholding documents, PBS reported. ABC noted that it does not order any further release by a specific date."
+     ]
+    },
+    {
+     "heading": "The administration’s response",
+     "paragraphs": [
+      "In his veto message Trump said the department had already published every permissible document and argued that the bill failed to protect witnesses. A letter from Blanche and White House counsel, posted on Thursday, called the bill bad policy and said it would tie the department up in litigation, ABC reported. The department told CBS the measure would require it to defy court orders and unredact victims’ names.",
+      "Speaker Mike Johnson said Trump had raised valid concerns but voted to override. Blanche said the department would fight parts of the statute in court."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Votes on the Epstein bill override",
+    "measure": "Votes cast on December 17, 2026",
+    "unit": "votes",
+    "values": [
+     {
+      "label": "House, to override",
+      "value": 415
+     },
+     {
+      "label": "House, against",
+      "value": 5
+     },
+     {
+      "label": "Senate, to override",
+      "value": 98
+     },
+     {
+      "label": "Senate, against",
+      "value": 1
+     }
+    ],
+    "alt": "Bar chart of the override votes: 415 for and 5 against in the House, 98 for and 1 against in the Senate.",
+    "caption": "Override votes in each chamber · the House has 435 seats and the Senate 100; absent members are not shown",
+    "sourceUrl": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+   },
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto",
+     "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
+     "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "House overrides Trump's veto of bill to release more Epstein files",
+     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "epstein-files",
+   "threadTitle": "The Epstein files",
+   "threadSummary": "The fight in Washington over releasing government records on Jeffrey Epstein and his associates."
+  },
+  {
+   "id": "iran-tankers-eight-hit-one-day",
+   "section": "world",
+   "title": "At least eight tankers are hit across the Gulf region in a single day, the most since the Iran war began, and one sinks off Djibouti",
+   "category": "War and shipping",
+   "region": "Middle East · Persian Gulf, Gulf of Oman and Gulf of Aden",
+   "regions": [
+    "middle-east",
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "Maritime security sources told Reuters that at least eight oil tankers were struck in 24 hours, from Iraq’s Basra port to waters off Fujairah in the United Arab Emirates, the highest daily count since the war began in February. The Revolutionary Guards declared a new phase in controlling Hormuz traffic and claimed four tankers exploded or hit mines. Separately, the small tanker Lilac sank off Djibouti after being hit by a projectile, with several people missing. No group has claimed that attack.",
+   "whatChanged": "Attacks spread well beyond the strait itself to Iraqi ports, ship-to-ship transfer areas off the Emirates and the Gulf of Aden, and the daily toll of damaged tankers reached a new high.",
+   "whyMatters": "The strikes target the workarounds Gulf producers have used to keep oil moving around the blockade, raising the risk to crews and to supplies the world relies on.",
+   "uncertainty": "Iran’s claims and the Reuters count do not fully match, most ships have not been named, and responsibility for the Djibouti and Basra attacks is unconfirmed. The US military earlier said the main shipping lanes were clear of mines.",
+   "watchNext": "Whether the US military responds, whether the missing crew from the Lilac are found, and whether Gulf exporters keep using the transfer routes off the Emirates.",
+   "keyFacts": [
+    "At least eight tankers hit in 24 hours, six of them carrying crude, according to Reuters’ sources",
+    "The Revolutionary Guards claimed two tankers exploded during ship-to-ship transfers and two struck mines",
+    "The Lilac sank about 33 nautical miles northeast of Djibouti on December 16",
+    "Djibouti says 19 of the 26 people aboard the Lilac were rescued and seven are missing"
+   ],
+   "report": [
+    {
+     "heading": "A widening campaign",
+     "paragraphs": [
+      "Reuters, citing maritime security sources, reported that the eight tankers were hit across the region within a day, the largest single-day number since the US and Israeli war with Iran began. Two were struck by drones near Basra, one of which caught fire, and both crews were evacuated, security and port officials said. At least two more were damaged near ship-to-ship transfer points off Fujairah, and Britain’s maritime trade agency reported a tanker hit by an unknown projectile while crossing the strait early on Thursday.",
+      "The Revolutionary Guards navy said it had begun a new phase of managing the waterway. According to The Defense Post, citing Iranian media, it said two tankers exploded during transfers east of the strait and two hit mines in the west, and warned that ships breaking its rules could be pursued even after leaving. None of those claims has been independently verified."
+     ]
+    },
+    {
+     "heading": "The sinking off Djibouti",
+     "paragraphs": [
+      "The Dominica-flagged Lilac, a small products tanker owned by Saudi Arabia’s Bakri Group, sank after being struck near the Bab el-Mandeb strait, The Maritime Executive and gCaptain reported. It had unloaded cargo in Djibouti and was heading back to Fujairah. Early reports said four crew were missing; Djibouti’s government later said 19 people had been rescued and seven were unaccounted for. A risk consultancy said the Houthis were likely responsible, but this has not been confirmed."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "Gulf exporters have been moving cargo through channels on the Omani side and transferring it at sea in the Gulf of Oman, with US air support, Reuters reported, while Washington enforces a blockade on Iran’s oil exports. The Defense Post noted that the US military had earlier rejected an Iranian claim of mine strikes, saying the recognised traffic lanes remained clear."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Tanker attacks from Basra to Djibouti",
+    "bounds": [
+     38,
+     9,
+     62,
+     33
+    ],
+    "countries": [
+     "364",
+     "368",
+     "784",
+     "512",
+     "262"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.5,
+      "lat": 27.2,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Aden",
+      "lon": 50,
+      "lat": 13.2,
+      "kind": "water"
+     },
+     {
+      "label": "Arabian Sea",
+      "lon": 60,
+      "lat": 17,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf region highlighting Iran, Iraq, the United Arab Emirates, Oman and Djibouti, with markers near Basra, Fujairah, the Strait of Hormuz and off Djibouti where tankers were reported hit.",
+    "caption": "Countries named in reports · approximate locations of reported attacks"
+   },
+   "locations": [
+    {
+     "label": "Basra port, Iraq",
+     "mapLabel": "Basra",
+     "lon": 47.8,
+     "lat": 30.5
+    },
+    {
+     "label": "Off Fujairah, UAE",
+     "mapLabel": "Fujairah",
+     "lon": 56.4,
+     "lat": 25.1
+    },
+    {
+     "label": "Strait of Hormuz",
+     "mapLabel": "Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    },
+    {
+     "label": "Off Djibouti, where the Lilac sank",
+     "mapLabel": "Lilac",
+     "lon": 43.6,
+     "lat": 12.0
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via BOE Report",
+     "title": "Iran hits at least eight oil tankers in a day, sources say",
+     "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Iran's Guards Declare New Phase of Control Over Hormuz Shipping",
+     "url": "https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Maritime Executive",
+     "title": "Tanker Sinks With Four Seafarers Missing After Attack in the Gulf of Aden",
+     "url": "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "gCaptain",
+     "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The conflict between Iran, the United States and Israel, and its effects on shipping and security in the Gulf."
+  },
+  {
+   "id": "israeli-fire-kills-un-peacekeepers-syria",
+   "section": "world",
+   "title": "Israeli artillery kills four Nepalese UN peacekeepers at their post in southern Syria",
+   "category": "Conflict",
+   "region": "Middle East · Syria and Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-16",
+   "body": "An Israeli artillery shell struck a permanent position of the UN Disengagement Observer Force near Mount Hermon on Wednesday, killing four Nepalese peacekeepers and wounding about ten others. The Israeli military said the shell deviated from its target during an operation in southern Syria and called the hit inadvertent. Prime Minister Gadi Eisenkot expressed deep regret and ordered an investigation. Nepal called it a heinous attack, and Syria demanded that Israel withdraw to the line set in 1974.",
+   "whatChanged": "Four peacekeepers killed by an army at a well-known UN post has put a spotlight on Israel’s two-year military presence inside Syria and its new government’s handling of it.",
+   "whyMatters": "The deaths add pressure on Israel over its occupation of the UN buffer zone, which the UN says breaches the 1974 agreement, and test the new Eisenkot government’s Syria policy.",
+   "uncertainty": "Casualty figures varied through the day, from two dead to four, and from ten to twelve wounded. The findings of Israel’s investigation, and whether the UN will run its own, are not yet known.",
+   "watchNext": "The results of the Israeli inquiry, Nepal’s foreign minister’s contacts with Israel, and whether the incident changes Israel’s posture in southern Syria.",
+   "keyFacts": [
+    "Four Nepalese peacekeepers killed, two at the scene and two on the way to hospital",
+    "About ten wounded, many seriously, according to the Kathmandu Post",
+    "The UN force has recorded 59 deaths since it was set up in 1974, Reuters reports",
+    "Nepal is its largest contributor, with more than 240 personnel"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "UN Secretary-General António Guterres first said two Nepalese peacekeepers had been killed early on Wednesday when Israeli fire hit their position in the Golan. UN peacekeeping chief Jean-Pierre Lacroix later raised the toll to four, Al Jazeera and Reuters reported. The Kathmandu Post said two died at the scene and two more on the way to hospital. The wounded were taken to hospitals in northern Israel.",
+      "The Israeli military said a reserve artillery battery fired the shell during an operation in southern Syria, and that an initial inquiry found it had strayed from its intended target. A UN source described the site as a permanent position whose location was well known."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "Eisenkot’s office said he deeply regretted the incident and that Israel remained committed to the safety of UN staff. Foreign Minister Yair Lapid phoned his Nepali counterpart to offer condolences. Nepal’s foreign minister, Shisir Khanal, called the attack unacceptable and a grave violation of international law, and asked both Israel and the UN for a thorough investigation.",
+      "Syria’s foreign ministry condemned the strike as a flagrant violation of international law, and Foreign Minister Asaad Shaibani urged Israel to return to the 1974 disengagement line. Turkey also condemned it."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "After Bashar al-Assad fell in December 2024, Israeli forces moved into the UN-patrolled buffer zone and seized other positions in southern Syria. Al Jazeera reported that Israel now runs patrols, checkpoints and raids there and has 11 bases in its self-declared security zone. The UN says the presence breaches the 1974 agreement; Israel cites security concerns."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Mount Hermon and southern Syria",
+    "bounds": [
+     33.6,
+     31.2,
+     38.6,
+     35.2
+    ],
+    "countries": [
+     "760",
+     "376",
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean",
+      "lon": 34.0,
+      "lat": 32.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Syria, Israel and Lebanon, all highlighted, with a marker near Mount Hermon in southern Syria, the approximate location of the UN post that was hit.",
+    "caption": "Syria, Israel and Lebanon · approximate location of the UN post"
+   },
+   "locations": [
+    {
+     "label": "UN position near Mount Hermon",
+     "mapLabel": "Mount Hermon",
+     "lon": 35.86,
+     "lat": 33.42
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kathmandu Post",
+     "title": "Four Nepali peacekeepers killed in Israeli strike on UN position in Golan",
+     "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-strike-kills-least-four-nepalese-peacekeepers-un-facility-syria",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-southern-syria",
+   "threadTitle": "Israel’s forces in southern Syria",
+   "threadSummary": "Israel’s military presence inside Syria since the fall of Bashar al-Assad, and its effects on Syrians and the UN force there."
+  },
+  {
+   "id": "un-secretary-general-race-deadlock",
+   "section": "world",
+   "title": "The race for the next UN secretary-general stays deadlocked, and the UN may start 2027 with a caretaker",
+   "category": "Diplomacy",
+   "region": "Global · United Nations",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "In the Security Council’s eleventh informal poll on Wednesday, no candidate cleared the bar of nine supportive votes with no objection from a permanent member. Costa Rica’s Rebeca Grynspan led with ten encouraging votes but drew two permanent-member objections, while the Emirati diplomat Lana Nusseibeh had eight and one. António Guterres, whose term ends on December 31, said it was very likely a caretaker would be chosen. That would be the first interim leader in more than six decades.",
+   "whatChanged": "With two weeks left, the latest poll moved little, and both Guterres and diplomats are now openly discussing an interim arrangement.",
+   "whyMatters": "A caretaker UN would face wars and open criticism from Washington without a chief able to set direction, and the impasse shows how divided the Council’s permanent members are.",
+   "uncertainty": "The ballots do not reveal which permanent members object to whom. Al-Monitor reports, citing unnamed diplomats, that Britain is the only one still opposing Nusseibeh. The Charter gives no rules for a vacancy.",
+   "watchNext": "A Council meeting expected on Friday to discuss next steps, any further poll before December 31, and how an interim leader would be chosen.",
+   "keyFacts": [
+    "Grynspan: 10 encourage, 5 discourage, with two permanent members discouraging",
+    "Nusseibeh: 8 encourage, 5 discourage, 2 no opinion, with one permanent-member objection",
+    "Rafael Grossi of the IAEA: 8 encourage, 7 discourage, Al-Monitor reports",
+    "Guterres steps down on December 31 after ten years"
+   ],
+   "report": [
+    {
+     "heading": "The latest poll",
+     "paragraphs": [
+      "The informal straw polls let Council members encourage or discourage candidates, with ballots coloured to show whether a vote came from a permanent or elected member. Grynspan, who heads the UN trade and development agency, slipped slightly from the previous round. Nusseibeh, a former UAE ambassador to the UN, was unchanged, The National reported. Al-Monitor, citing results published by PassBlue, said the IAEA chief Rafael Grossi also drew eight encouraging votes but three permanent-member objections.",
+      "A candidate needs at least nine votes and no veto from the five permanent members before the General Assembly can appoint them. Panama’s ambassador told The National the problem appeared to lie within some permanent members."
+     ]
+    },
+    {
+     "heading": "Who objects",
+     "paragraphs": [
+      "Al-Monitor reported that diplomatic sources said Britain was the only permanent member still opposed to Nusseibeh, and that Emirati investment in the UK was part of Abu Dhabi’s leverage; both claims rest on unnamed sources. It also noted allegations, which the UAE denies, that the Emirates has supported Sudan’s Rapid Support Forces."
+     ]
+    },
+    {
+     "heading": "What happens on January 1",
+     "paragraphs": [
+      "Guterres said at his final news conference that a caretaker chosen by the Council and the General Assembly was very likely and should serve as briefly as possible. The National reported that diplomats have begun discussing interim names, but that Council divisions could complicate that choice too. Guterres also blamed the major powers for the world’s wars and suggested the selection process itself may need reform, Reuters reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Encouraging votes in the eleventh straw poll",
+    "measure": "Encourage votes from the 15 Security Council members, December 16, 2026",
+    "unit": "votes",
+    "values": [
+     {
+      "label": "Rebeca Grynspan",
+      "value": 10
+     },
+     {
+      "label": "Lana Nusseibeh",
+      "value": 8
+     },
+     {
+      "label": "Rafael Grossi",
+      "value": 8
+     }
+    ],
+    "alt": "Bar chart of encouraging votes: Grynspan 10, Nusseibeh 8 and Grossi 8, out of 15 Council members. Nine are needed, with no permanent-member objection.",
+    "caption": "Nine votes and no permanent-member objection are needed · discourage votes not shown",
+    "sourceUrl": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock"
+   },
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "UN risks entering 2027 with no leader as Grynspan and Nusseibeh remain deadlocked",
+     "url": "https://thenationalnews.com/news/2026/12/16/race-to-succeed-antonio-guterres-remains-deadlocked-amid-security-council-divisions",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al-Monitor",
+     "title": "UN leadership vacuum looms as Nusseibeh, Grynspan fail to break deadlock",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-leadership-vacuum-looms-nusseibeh-grynspan-fail-break-deadlock",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Arab News",
+     "title": "Departing UN chief Guterres blames big powers for war-ridden world",
+     "url": "https://www.arabnews.com/world/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world-3016753",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "un-secretary-general-selection",
+   "threadTitle": "Choosing the next UN chief",
+   "threadSummary": "The Security Council’s search for a successor to António Guterres, whose term as UN secretary-general ends on December 31, 2026."
+  },
+  {
+   "id": "freyja-anti-ballistic-coalition",
+   "section": "world",
+   "title": "Thirteen countries back Freyja, a European-Ukrainian missile shield meant to ease Ukraine’s dependence on US Patriots",
+   "category": "War and defence",
+   "region": "Europe · Ukraine and France",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "body": "Meeting in Paris on Wednesday, President Emmanuel Macron and Volodymyr Zelensky said the first test of Freyja, an interceptor built around a missile from the Ukrainian firm Fire Point, should come in early 2027, with the system operational by the end of that year. Belgium and Canada joined the coalition behind it, bringing it to 13 countries, and 12 European defence companies are involved. Macron also rejected President Trump’s claim that Ukraine was unwilling to negotiate as incorrect and inappropriate.",
+   "whatChanged": "The project unveiled in July now has a test date, a project office in Denmark, two more member countries and a named group of industrial partners.",
+   "whyMatters": "Ukraine says US interceptors have been scarce for months at a time after heavy use in the Iran war, while Macron says Russia can build about 200 missiles a month.",
+   "uncertainty": "Freyja has not yet flown, its cost and production rate have not been published, and accounts differ on whether the first test is weeks or months away.",
+   "watchNext": "The first test flight, funding commitments from coalition members, and whether US Patriot deliveries resume.",
+   "keyFacts": [
+    "13 coalition members after Belgium and Canada joined on December 16",
+    "12 companies, including Fire Point, Safran, Thales, MBDA and Saab",
+    "First test expected in early 2027, operational target the end of 2027",
+    "Macron: Russia can produce about 200 missiles a month, 110 of them ballistic"
+   ],
+   "report": [
+    {
+     "heading": "The meeting in Paris",
+     "paragraphs": [
+      "The anti-ballistic missile coalition, founded with Ukraine in July, met in Paris with Macron and Zelensky. Ukraine’s presidential office said Belgium and Canada joined on the day, after Poland earlier, and that a project office in Denmark and a steering committee are now in place. It listed 12 participating firms, among them Safran, Thales, Diehl Defence, MBDA, Hensoldt, Kongsberg, Leonardo, Saab and WB Group. Zelensky said next year must mark the real launch of the system.",
+      "Macron told reporters the first test would take place in early 2027, The Defense Post reported, while AP described a test expected within weeks or months."
+     ]
+    },
+    {
+     "heading": "Why Ukraine wants it",
+     "paragraphs": [
+      "Zelensky said it had become very hard to find Patriot interceptors now that the United States was halting supplies of anti-ballistic missiles, AP reported, and he has said Ukraine went two to three months at a time without them. AP noted that the war with Iran has sharply reduced US stocks. Macron said Russia can now make about 200 missiles a month, 110 of them ballistic."
+     ]
+    },
+    {
+     "heading": "A rebuke for Trump",
+     "paragraphs": [
+      "Macron pushed back against Trump’s suggestion, made after Zelensky was left out of the G20 summit near Miami, that Putin wanted a deal while Zelensky did not. If any country wants peace, it is Ukraine, Macron said, according to AP."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Freyja coalition in Europe",
+    "bounds": [
+     -11,
+     35,
+     42,
+     71
+    ],
+    "countries": [
+     "804",
+     "208",
+     "250",
+     "276",
+     "380",
+     "528",
+     "578",
+     "724",
+     "752",
+     "826",
+     "616",
+     "056"
+    ],
+    "labels": [
+     {
+      "label": "North Sea",
+      "lon": 3,
+      "lat": 56,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Europe highlighting Ukraine and the European coalition members: Denmark, France, Germany, Italy, the Netherlands, Norway, Spain, Sweden, the United Kingdom, Poland and Belgium. Canada, also a member, is outside the map. A marker shows Paris, where leaders met.",
+    "caption": "European members of the coalition highlighted · Canada also belongs"
+   },
+   "locations": [
+    {
+     "label": "Paris",
+     "lon": 2.35,
+     "lat": 48.86
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+     "url": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Ukrainian-European air defense initiative Freyja to launch in 2027, Zelensky says",
+     "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "Freyja Anti-Ballistic Interceptor for Ukraine to Fly First Test in Early 2027",
+     "url": "https://thedefensepost.com/2026/12/16/freyja-ballistic-interceptor/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Office of the President of Ukraine",
+     "title": "Next Year Must Indeed Mark the Real Launch of the FREYJA Anti-Ballistic System",
+     "url": "https://www.president.gov.ua/en/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845",
+     "publishedAt": "2026-12-16",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its effects on European security."
+  },
+  {
+   "id": "unifil-exit-resolution-vote",
+   "section": "more",
+   "title": "The UN vote on winding down the Lebanon peacekeeping force slips to Friday",
+   "category": "Diplomacy",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-17 / 2026-12-18",
+   "whatChanged": "The Security Council did not vote on Thursday as expected, and diplomats now expect the vote on France’s revised draft on Friday.",
+   "body": "Al Jazeera, citing diplomatic sources, reported that the Council would vote on Friday on the French-drafted resolution for the final withdrawal and transition of the UN force in southern Lebanon, Middle East Eye said. The draft provides for a gradual drawdown while letting troops continue some tasks during that period. The force’s mandate ends on December 31.",
+   "sources": [
+    {
+     "publisher": "Middle East Eye",
+     "title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Pressure on Lebanon to disarm Hezbollah, Israel’s continued strikes and the future of international forces in the south."
+  },
+  {
+   "id": "marcos-to-name-new-vice-president",
+   "section": "more",
+   "title": "Marcos says he will name a new Philippine vice president within days of Sara Duterte’s removal",
+   "category": "Politics",
+   "region": "Asia · Philippines",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-17",
+   "whatChanged": "President Ferdinand Marcos Jr said on Thursday night that he would pick a successor from among members of Congress in the coming days.",
+   "body": "The Senate convicted Duterte by 15 votes to 4, removing her and barring her from public office. Her replacement must be confirmed by a majority of all members of each chamber, voting separately, and will serve until her term ends in June 2028, The Philippine Star reported. The post has no occupant until then.",
+   "sources": [
+    {
+     "publisher": "The Philippine Star",
+     "title": "Marcos to name new VP 'in the coming days' after Duterte's removal",
+     "url": "https://www.philstar.com/headlines/2026/12/17/2577512/marcos-name-new-vp-in-coming-days-after-dutertes-removal",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Xinhua",
+     "title": "Philippine president says to nominate new vice president after Sara Duterte's conviction",
+     "url": "https://english.news.cn/asiapacific/20261217/8cbcb2ceb50744db830b7240fd8e3d25/c.html",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "philippines-duterte-impeachment",
+   "threadTitle": "Sara Duterte’s impeachment",
+   "threadSummary": "The Philippine Congress’s impeachment of Vice President Sara Duterte amid her family’s feud with President Ferdinand Marcos Jr."
+  },
+  {
+   "id": "us-china-trade-truce-extension",
+   "section": "more",
+   "title": "China confirms it is working with the United States to extend their trade truce before it expires on January 10",
+   "category": "Trade",
+   "region": "Asia · China",
+   "regions": [
+    "asia",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-17",
+   "whatChanged": "Beijing’s commerce ministry backed President Trump’s statement last week that the truce would be extended, the first Chinese confirmation.",
+   "body": "The truce caps US tariffs on Chinese goods at the agreed 20 percent rate and includes Chinese waivers on export controls for critical minerals, including some rare earths, Reuters reported. Neither side has said how long an extension would last. A separate deal to cut tariffs on 30 billion dollars of non-strategic goods each way has not yet been implemented.",
+   "sources": [
+    {
+     "publisher": "Reuters via The Star",
+     "title": "China and US will work to extend trade truce, Chinese ministry says",
+     "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump says US will extend trade truce with China",
+     "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+     "publishedAt": "2026-12-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-tariffs",
+   "threadTitle": "America’s tariffs",
+   "threadSummary": "The tariffs the United States imposes on its trading partners, the legal fights over them and the responses abroad."
+  },
+  {
+   "id": "israel-settlement-approvals-eisenkot",
+   "section": "more",
+   "title": "Israel advances more than 3,000 West Bank settlement homes, the first approvals under Prime Minister Eisenkot",
+   "category": "Conflict",
+   "region": "Middle East · West Bank",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "whatChanged": "A defence ministry planning panel gave final approval to 938 homes and advanced 2,090 more, a week after the new government took office.",
+   "body": "The plans include 512 homes in Efrat, 560 in Har Gilo and 1,073 in Talmon, including a new neighbourhood next to Ramallah, and advance three new settlements, The Times of Israel reported. Defence Minister Avigdor Liberman’s office announced the approvals. The monitoring group Peace Now said settlement planning would keep running on autopilot unless the government intervened.",
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "In a first under Eisenkot, Israel advances plans for over 3,000 settlement homes",
+     "url": "https://www.timesofisrael.com/israel-greenlights-new-settlement-construction-for-first-time-under-eisenkot-government/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "west-bank-violence",
+   "threadTitle": "Violence in the West Bank",
+   "threadSummary": "Violence, military operations and settler attacks in the occupied West Bank."
+  },
+  {
+   "id": "kataib-hezbollah-leaves-jurf-al-sakhr",
+   "section": "more",
+   "title": "Dozens of Kataib Hezbollah fighters begin leaving their Iraqi strongholds ahead of a government deadline",
+   "category": "Security",
+   "region": "Middle East · Iraq",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-17",
+   "whatChanged": "About 80 fighters left positions in Anbar and al-Qaim by Thursday morning, after the militia had earlier rejected Baghdad’s order.",
+   "body": "Prime Minister Ali al-Zaidi ordered three brigades linked to Kataib Hezbollah disbanded on Tuesday and gave them until Friday to hand over weapons and leave Jurf al-Sakhr, Al Jazeera reported, citing the Iraqi News Agency. The national security adviser said he expected a peaceful withdrawal.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
+     "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iraq-armed-factions",
+   "threadTitle": "Iraq’s armed factions",
+   "threadSummary": "The Iraqi government’s efforts to bring Iran-aligned armed groups under state control."
+  },
+  {
+   "id": "le-pen-court-challenge-rejected",
+   "section": "more",
+   "title": "France’s top appeals court rejects Marine Le Pen’s constitutional challenge, keeping her appeal on track for March",
+   "category": "Politics",
+   "region": "Europe · France",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "whatChanged": "The Court of Cassation refused to send her constitutional questions to the Constitutional Council, so her embezzlement appeal will be heard on March 4.",
+   "body": "A decision is expected about a month after the hearing, shortly before the first round of the presidential election on April 18, 2027, Al Jazeera reported. Le Pen’s conviction carries a five-year ban on running for office, which only a successful appeal would lift. She denies wrongdoing.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "France's top court rejects Marine Le Pen's graft case challenge",
+     "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "france-2027-election",
+   "threadTitle": "France’s 2027 presidential election",
+   "threadSummary": "The candidates, court cases and campaigns ahead of France’s presidential election in April 2027."
+  },
+  {
+   "id": "gemini-titanium-cyber-model",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google releases a cybersecurity AI model to vetted partners only, saying it found more than 100 unknown flaws in two days",
+   "category": "Cybersecurity models",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-16",
+   "body": "Google DeepMind introduced Gemini Titanium, a model built to find and fix software vulnerabilities and simulate attacks, and is making it available only to approved organisations through a new vetted tier. Google says Chrome’s security team used it to find 140 previously unknown vulnerabilities, and that five researchers given 48 hours reported more than 100 such flaws, now going through disclosure. Named testers include CrowdStrike, Palo Alto Networks and Zscaler. None of the figures has been independently checked.",
+   "hook": "A notable step in how labs release offensive-capable AI, with access gated by vetting, but the performance claims so far come only from Google and its partners.",
+   "whatChanged": "A major lab has shipped a frontier model specialised for cyber offence and defence, with restricted access as the release condition rather than an afterthought.",
+   "whyMatters": "Models that can find exploitable flaws quickly could help defenders patch faster, but the same skills could help attackers, which is why who gets access matters as much as capability.",
+   "uncertainty": "The benchmarks are mostly Google’s own or run by partners, the vetting criteria have not been published, and how well the controls prevent misuse is untested in public.",
+   "watchNext": "Independent evaluations, how quickly the disclosed flaws are patched, and whether broader access follows as Google says it will.",
+   "keyFacts": [
+    "Available through a vetted tier called Fairwind Beacon",
+    "Priced at 6 dollars per million input tokens and 30 dollars per million output tokens",
+    "Google says Chrome’s team found 140 previously unknown vulnerabilities with it",
+    "Wiz says it found a cloud attack route in 15 minutes after 370 agent-hours by earlier tools found none"
+   ],
+   "report": [
+    {
+     "heading": "What Google announced",
+     "paragraphs": [
+      "In a post on Wednesday, Google DeepMind described Gemini Titanium as a frontier model for cyber defence: reviewing code for vulnerabilities, writing fixes, reverse engineering software and testing networks the way an attacker would. It is offered only to organisations admitted to Fairwind Beacon, a tier with stricter vetting in which some misuse safeguards can be adjusted for authorised security testing. Google said the rollout would be gradual, with wider access through its business API later.",
+      "The Neuron, an AI newsletter, summarised the release and its partner results the following day."
+     ]
+    },
+    {
+     "heading": "The claims",
+     "paragraphs": [
+      "Google reported high scores on several security benchmarks, many of them internal. Partners supplied case studies: Wiz said the model found a path to unauthorised cloud access in 15 minutes where more than 370 hours of earlier automated testing had found no critical issues, and Mandiant said it rebuilt programs byte for byte in nearly all tests. Google also said five outside researchers found more than 100 previously unknown vulnerabilities in 48 hours, all being handled through responsible disclosure.",
+      "Google itself reports red-team attack success rates of 65 percent for prompt injection and 58 percent for cyber jailbreaks, figures that suggest the model can still be manipulated under testing."
+     ]
+    },
+    {
+     "heading": "What to make of it",
+     "paragraphs": [
+      "The figures are company and partner claims; no independent evaluator has published results. The significance lies as much in the release model as in the numbers: a lab treating a cyber-capable system as something to license to screened users, an approach whose effectiveness will depend on criteria Google has not disclosed."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-18/gemini-titanium-cyber-model.svg",
+    "alt": "A magnifying glass held over rows of code-like bars, with one bar inside the lens glowing copper as a found flaw, behind a padlock, standing for an AI model that hunts software vulnerabilities under restricted access.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Google",
+     "title": "Advancing frontier cyber defense with Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "publishedAt": "2026-12-16",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "The Neuron",
+     "title": "Everything That Happened in AI Today, Thursday, December 17",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+     "publishedAt": "2026-12-17",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How AI is speeding up both cyberattacks and cyber defence."
+  },
+  {
+   "id": "google-ftc-gemini-children-settlement",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google agrees to a record 1 billion dollar penalty over switching on Gemini for children without parental consent",
+   "category": "AI and children’s privacy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "body": "The Federal Trade Commission said Google will pay 1 billion dollars, the largest penalty ever under the US children’s online privacy law, to settle charges that it turned on its Gemini chatbot by default for users under 13 without proper parental notice or consent. Under the proposed order, schools and parents must be able to use Google Search without AI features, parents can switch Gemini off, and children’s data collected through it must be deleted unless parents consent. A federal court must still approve the deal.",
+   "hook": "A concrete limit on pushing AI to children: the penalty is large, but the more lasting change may be that schools can now turn the AI off in Search.",
+   "whatChanged": "Google, which said last month that AI could not be separated from Search, has agreed to offer an AI-free version for schools and children under a legal settlement.",
+   "whyMatters": "It is the largest penalty ever under the children’s privacy law and a direct challenge to how AI features reach children, and it sets a template for parental and school controls over AI features.",
+   "uncertainty": "The FTC’s allegations were not tested in court, Google did not admit them, and the order takes effect only once a judge signs it. The changes will roll out over months.",
+   "watchNext": "Court approval in northern California, the timing of the school and parent controls, and whether other AI companies face similar cases.",
+   "keyFacts": [
+    "1 billion dollar civil penalty, the largest under the children’s privacy law",
+    "The previous record was TikTok’s 400 million dollars, TechCrunch reports",
+    "The FTC voted 2 to 0 to file the complaint and stipulated order",
+    "Schools will be able to choose Search without AI Overviews, AI Mode or Lens"
+   ],
+   "report": [
+    {
+     "heading": "The charges",
+     "paragraphs": [
+      "The FTC alleged that Google made Gemini available by default to children under 13 without adequate notice to parents or their consent, and built a Gemini-powered feature into Search that parents and schools could not turn off. The complaint says Google ignored warnings from its own employees and that its privacy notice for children hid references to Gemini behind expandable links. The case was filed in federal court in northern California with a stipulated order."
+     ]
+    },
+    {
+     "heading": "What Google must do",
+     "paragraphs": [
+      "Besides the penalty, the order requires a version of Search for under-13 users without chatbot modes, a control letting parents and schools choose a plain web mode at no extra cost, parental on and off switches for Gemini, deletion of children’s data gathered through Gemini without parental consent, and a compliance programme. It also bars Google from misrepresenting how suitable these services are for children.",
+      "TechCrunch reported that school administrators will be able to pick a Search version showing only web, image, video, news and book results, and that Google plans similar controls for parents in the coming months. Google had said in November that AI was too deeply integrated into Search to disable."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The FTC noted that the order becomes legally binding only after the court approves it. The settlement does not include an admission of wrongdoing."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-18/google-ftc-gemini-children-settlement.svg",
+    "alt": "A search bar above a large toggle switch flipped to off, beside a small school building, standing for the new ability of schools and parents to turn off AI features in Google Search.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "US Federal Trade Commission",
+     "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+     "publishedAt": "2026-12-16",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "children-online-safety",
+   "threadTitle": "Children’s safety online",
+   "threadSummary": "Laws, lawsuits and company rules on how children and teenagers use social media and AI apps."
+  },
+  {
+   "id": "states-sue-ai-labs-safety-oversight",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Four US states sue leading AI companies, asking a court to pause high-risk model releases until independent checks show they are safe",
+   "category": "AI safety law",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-16",
+   "body": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed suit in federal court in Rhode Island against companies including OpenAI, Anthropic, Google, Meta and SpaceX, as well as several Chinese developers. They ask the court to halt training and release of new high-risk AI systems until the companies show, with independent verification, that they are reasonably safe, and to appoint company-funded monitors. They also filed for an expedited preliminary injunction against five US firms. No money damages are sought.",
+   "hook": "An unusual attempt to regulate frontier AI through the courts; the remedies sought are sweeping, and whether a judge will grant any of them is an open question.",
+   "whatChanged": "Four states are asking a federal judge to impose safety conditions on the industry’s biggest developers directly.",
+   "whyMatters": "If any part succeeds, it could impose outside safety checks on frontier AI without new federal legislation; if it fails quickly, it will show the limits of litigation as a substitute.",
+   "uncertainty": "The account comes from the attorneys general; the companies’ responses and the court’s view of its jurisdiction and the legal theories are not yet known.",
+   "watchNext": "A hearing on the injunction request, the companies’ first filings, and whether other states join.",
+   "keyFacts": [
+    "Filed in the US District Court for the District of Rhode Island by four bipartisan attorneys general",
+    "Defendants include OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai",
+    "Seeks at least 10 percent of computing power devoted to safety research",
+    "Claims include public nuisance, negligence and abnormally dangerous activity"
+   ],
+   "report": [
+    {
+     "heading": "The lawsuit",
+     "paragraphs": [
+      "Announcing the case on Wednesday, Rhode Island’s attorney general said the coalition was seeking independent safety oversight of advanced AI. The complaint argues that developing high-risk systems is an abnormally dangerous activity and a public nuisance, and also alleges negligence and violations of the children’s privacy law. A motion for an expedited preliminary injunction targets OpenAI, Anthropic, Google, SpaceX and Meta and is supported by declarations from AI experts and whistleblowers, according to the release."
+     ]
+    },
+    {
+     "heading": "What the states want",
+     "paragraphs": [
+      "The relief sought is broad: a halt to training and release of new high-risk models until they are independently verified as reasonably safe; court-approved monitors paid for by the companies; security to stop powerful systems from being copied or escaping control; disclosure of safety incidents to auditors and the public; at least a tenth of computing power for safety research; strict liability for harms; limits on AI replacing humans in building high-risk AI; and protections for whistleblowers.",
+      "The states say they are not seeking financial penalties."
+     ]
+    },
+    {
+     "heading": "Limits of what is known",
+     "paragraphs": [
+      "The only detailed account so far is the attorneys general’s own announcement, and no court has ruled. The release also contains an unexplained reference to an attorney general-elect, suggesting a change of office in Rhode Island is pending. How the companies respond, and whether a single federal court will accept such far-reaching claims, will decide whether the case matters beyond its symbolism."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-18/states-sue-ai-labs-safety-oversight.svg",
+    "alt": "A courthouse facade with columns, and a large pause symbol set into its pediment, standing for states asking a court to pause high-risk AI releases.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Rhode Island Attorney General",
+     "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development",
+     "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+     "publishedAt": "2026-12-16",
+     "kind": "Primary"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments are trying to set rules and oversight for the most capable AI systems."
+  },
+  {
+   "id": "pristine-galaxy-early-universe",
+   "section": "frontiers",
+   "field": "Space",
+   "title": "Astronomers find the most chemically pristine galaxy yet, seen about a billion years after the Big Bang",
+   "category": "Early universe",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "A team led by Sarah Bosman and Frederick Davies of the Max Planck Institute for Astronomy reports in Nature a galaxy whose gas holds less carbon and other heavy elements than any galaxy measured before, about 11,000 times less carbon than the Solar System. Too faint to see directly, it was detected with the Gemini South telescope in Chile through the light it absorbs from a distant quasar behind it. It is estimated to hold fewer than 10,000 stars.",
+   "hook": "A rare look at gas barely touched by earlier generations of stars, though it is one object found by chance along a single line of sight.",
+   "whatChanged": "The record for the least chemically enriched galaxy has been broken, with a measurement from a new spectrograph on Gemini South.",
+   "whyMatters": "Gas this pristine preserves conditions close to those left by the Big Bang, helping astronomers test how the first stars formed and enriched the universe.",
+   "uncertainty": "The star count is an estimate, the galaxy is known only from one sightline, and the authors’ inference about the masses of its earliest stars is indirect.",
+   "watchNext": "Higher-resolution surveys that could find more such galaxies, and the catalogue the team proposes to build.",
+   "keyFacts": [
+    "Galaxy designated UMP-DLA-1, observed as it was 1.1 billion years after the Big Bang",
+    "Carbon about 11,000 times less abundant than in the Solar System",
+    "Estimated fewer than 10,000 stars, against 100 to 400 billion in the Milky Way",
+    "Found with the GHOST spectrograph on Gemini South in Chile"
+   ],
+   "report": [
+    {
+     "heading": "The finding",
+     "paragraphs": [
+      "According to a release from NOIRLab, which runs the Gemini telescopes, the galaxy showed up as an absorption signature in the spectrum of a quasar far behind it, during a programme using the GHOST spectrograph on Gemini South. The researchers measured the lowest concentration of heavy elements ever recorded in a galaxy. Because it is too faint to observe directly, its small number of stars is estimated rather than counted.",
+      "The paper, in Nature, is titled Nearly pristine gas in a galaxy one billion years after the Big Bang."
+     ]
+    },
+    {
+     "heading": "Why it matters",
+     "paragraphs": [
+      "Heavy elements such as carbon are forged inside stars, so the chemistry of very early gas records how many stars had lived and died there. A galaxy this poor in heavy elements offers a sample close to primordial material. The team suggests the pattern of elements may point to an unusually large share of massive stars among the earliest generation, an interpretation that rests on modelling."
+     ]
+    },
+    {
+     "heading": "Limits and next steps",
+     "paragraphs": [
+      "The authors describe the discovery as fortunate: the quasar happened to lie behind the galaxy. A single object cannot show how common such galaxies are. Nor can one sightline reveal the galaxy’s full size or structure. The researchers propose a systematic search with higher-resolution instruments and a catalogue of similar systems for chemical study."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-18/pristine-galaxy-early-universe.svg",
+    "alt": "A beam of light from a bright distant quasar passing through a faint, pale cloud of gas on its way to a telescope dish, standing for a pristine galaxy detected only by the quasar light it absorbs.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "NOIRLab via ScienceDaily",
+     "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+     "publishedAt": "2026-12-17",
+     "kind": "Institutional press release"
+    }
+   ],
+   "threadId": "early-universe",
+   "threadTitle": "The early universe",
+   "threadSummary": "Observations of the first galaxies, stars and black holes after the Big Bang."
+  }
+ ],
+ "watch": [
+  {
+   "title": "UN vote on Lebanon peacekeepers, December 18",
+   "text": "Whether the Security Council adopts France’s resolution winding down the UN force in southern Lebanon before its mandate ends on December 31."
+  },
+  {
+   "title": "A caretaker UN chief, by December 31",
+   "text": "Whether the Council breaks its deadlock over Guterres’s successor, or agrees how to choose an interim leader before his term ends."
+  },
+  {
+   "title": "US-China trade truce, January 10",
+   "text": "Whether Washington and Beijing announce the length of an extension before the truce on tariffs and rare earth export controls expires."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Congress overrode President Trump’s veto of the second Epstein files bill, the first override of his second term, and four states sued leading AI companies over safety. The deputy US ambassador to the UN has left her post.",
+   "briefs": [
+    {
+     "title": "Deputy US envoy to the UN leaves, opening a leadership gap",
+     "text": "Tammy Bruce, the deputy US ambassador to the United Nations, said on Thursday that Wednesday had been her last day; an administration official confirmed to Reuters and AP that she was fired. She had been expected to serve as acting ambassador after Mike Waltz becomes White House press secretary on January 1. No successor to Waltz has been nominated, and any nominee would need Senate confirmation.",
+     "eventDate": "2026-12-16 / 2026-12-17",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+       "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "The United States and Colombia concluded talks on a reciprocal trade agreement, and Costa Rica’s Rebeca Grynspan still leads a deadlocked race to head the UN.",
+   "briefs": [
+    {
+     "title": "US and Colombia conclude reciprocal trade talks",
+     "text": "The United States and Colombia have finished negotiating a reciprocal trade agreement, the Inter-American Dialogue’s Latin America Advisor reported on Thursday. Details of the terms and a signing date were not given.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "Inter-American Dialogue",
+       "title": "Latin America Advisor, December 17, 2026",
+       "url": "https://thedialogue.org/advisors/latin-america-advisor-2026-12-17",
+       "publishedAt": "2026-12-17",
+       "kind": "Analysis"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Thirteen countries now back Freyja, a European-Ukrainian missile interceptor due for its first test in early 2027, and France’s top appeals court kept Marine Le Pen’s appeal on track for March.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "A tanker sank off Djibouti after an attack, with several people missing, and thousands marched in Tunis against President Saied on the anniversary of the 2010 uprising. In Sudan, an army drone struck a market on the Chad border.",
+   "briefs": [
+    {
+     "title": "Thousands march in Tunis against President Saied",
+     "text": "Thousands of people marched in central Tunis on Thursday, 16 years after the self-immolation of Mohamed Bouazizi began the 2010 uprising, to protest against President Kais Saied’s rule. The march was called by nine national organisations, including the UGTT trade union federation, and backed by at least 15 parties. Saied suspended parliament in 2021 and expanded his powers under a 2022 constitution.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "Al Jazeera",
+       "title": "'We want life': Tunisians rally against Saied on uprising anniversary",
+       "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Sudanese army drone hits market on the Chad border",
+     "text": "A Sudanese army drone fired about three missiles at a crowded market in Adikong, West Darfur, on Thursday, and witnesses reported civilian casualties, Sudan Tribune said. The Emergency Lawyers group said it was the fifth strike on the area this year. Separately, the UN said 4,000 aid trucks had crossed into Sudan through the Adré crossing, whose current authorisation expires on December 31.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "Sudan Tribune",
+       "title": "Sudanese army drone strike hits Chad border market",
+       "url": "https://sudantribune.com/article/322485",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "At least eight tankers were hit across the Gulf region in a day, Israeli artillery killed four UN peacekeepers in southern Syria, and Israel advanced more than 3,000 settlement homes. In Iraq, Kataib Hezbollah fighters began leaving their strongholds ahead of a Friday deadline.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "President Marcos said he would soon nominate a new Philippine vice president, China confirmed it is working to extend its trade truce with the United States, and Japan’s defence minister faces scrutiny over a soldier’s death.",
+   "briefs": [
+    {
+     "title": "Japan’s defence minister under pressure over an officer’s death after private training",
+     "text": "Defence Minister Shinjiro Koizumi ordered an independent investigation into the death of a young army officer who died in September after unofficial training in the mountains near Matsumoto, organised by a former soldier with serving officers as instructors. The case became public only after media reports in December; AP reported it had been passed to Koizumi in September, while he says he learned of it from the reports and denies a cover-up. Japanese media say senior officials may be held responsible.",
+     "eventDate": "2026-12-14 / 2026-12-16",
+     "sources": [
+      {
+       "publisher": "South China Morning Post",
+       "title": "Japan's defence minister denies 'cover-up' over officer's death after 'training'",
+       "url": "https://www.scmp.com/week-asia/people/article/3378172/japans-defence-minister-denies-cover-over-officers-death-after-training",
+       "publishedAt": "2026-12-15",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "AP via The Star",
+       "title": "Japan's defence chief opens probe into army officer's death after suspected hazing",
+       "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/japan039s-defence-chief-opens-probe-into-army-officer039s-death-after-suspected-hazing",
+       "publishedAt": "2026-12-15",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Xinhua via China Daily Hong Kong",
+       "title": "Report: Japan defense chief faces scrutiny over delayed report on GSDF officer's death",
+       "url": "https://www.chinadailyhk.com/article/644359",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Fifteen Pacific nations have declared emergencies over a record El Niño, and the Cook Islands declared a state of emergency for two northern atolls as Cyclone Yani passed.",
+   "briefs": [
+    {
+     "title": "El Niño pushes Pacific nations into emergencies",
+     "text": "Fifteen Pacific nations have declared El Niño emergencies and about a million people face drought risk, according to UN figures cited by Mongabay and carried by PACNEWS. Samoa declared a level two emergency on December 2 and is fighting wildfires on Savaiʻi, and Fiji’s drought disaster declaration was due to lapse on December 17 unless the cabinet extends it.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "PACNEWS via Islands Business",
+       "title": "PACNEWS ONE, 17 December 2026",
+       "url": "https://islandsbusiness.com/uncategorized/pacnews-one-17-december-2026/",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Cook Islands declares emergency for two atolls as Cyclone Yani passes",
+     "text": "The Cook Islands government declared a state of emergency for Pukapuka and Nassau, which were under gale warnings, as Cyclone Yani passed, RNZ Pacific reported via PACNEWS. The storm had been downgraded to category one.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "PACNEWS via Islands Business",
+       "title": "PACNEWS ONE, 17 December 2026",
+       "url": "https://islandsbusiness.com/uncategorized/pacnews-one-17-december-2026/",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A magnifying glass over rows of code-like bars, one glowing copper inside the lens, beside a padlock">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="#13283a" stroke="#5b6f82" stroke-width="1.5">
+<rect x="120" y="90" width="300" height="16" rx="4"/><rect x="150" y="124" width="220" height="16" rx="4"/>
+<rect x="150" y="158" width="260" height="16" rx="4"/><rect x="180" y="192" width="180" height="16" rx="4"/>
+<rect x="150" y="226" width="240" height="16" rx="4"/><rect x="120" y="260" width="200" height="16" rx="4"/>
+<rect x="150" y="294" width="280" height="16" rx="4"/><rect x="150" y="328" width="150" height="16" rx="4"/>
+</g>
+<circle cx="330" cy="200" r="88" fill="#0f1f2e" fill-opacity="0.55" stroke="#cfe3f0" stroke-width="6"/>
+<rect x="270" y="192" width="90" height="16" rx="4" fill="#c07a4a"/>
+<line x1="393" y1="263" x2="470" y2="340" stroke="#cfe3f0" stroke-width="16" stroke-linecap="round"/>
+<g transform="translate(560 150)">
+<path d="M30 70 V40 a40 40 0 0 1 80 0 V70" fill="none" stroke="#5b6f82" stroke-width="12"/>
+<rect x="0" y="70" width="140" height="120" rx="14" fill="#13283a" stroke="#cfe3f0" stroke-width="4"/>
+<circle cx="70" cy="118" r="14" fill="#c07a4a"/><rect x="64" y="124" width="12" height="34" rx="4" fill="#c07a4a"/>
+</g>
+</svg>

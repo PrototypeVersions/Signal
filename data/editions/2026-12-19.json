@@ -1,0 +1,1081 @@
+{
+ "date": "2026-12-19",
+ "number": 60,
+ "cutoff": "2026-12-19T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "President Trump told South Korea’s leader that US troops could leave unless Seoul settles a trade dispute. The UN approved a year-long exit for its Lebanon peacekeepers, drones hit three ships off Romania, Japan adopted a record defence plan and the EU fined TikTok over addictive design.",
+ "leadStoryId": "trump-threatens-south-korea-troop-withdrawal",
+ "stories": [
+  {
+   "id": "trump-threatens-south-korea-troop-withdrawal",
+   "section": "world",
+   "title": "Trump tells South Korea’s president that US troops could leave unless Seoul settles a trade and defence cost dispute",
+   "category": "Alliances and trade",
+   "region": "Asia · South Korea",
+   "regions": [
+    "asia",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-18",
+   "body": "Meeting President Lee Jae Myung at Mar-a-Lago in Florida on Friday, President Trump said the United States might withdraw its forces from South Korea if the two countries cannot fix a trade imbalance and share defence costs to his satisfaction. He said Korea had received military protection almost for free while America ran large deficits. Lee repeated his aim of raising defence spending to 3.5 percent of national output. The talks ended with no new agreement on trade or troop costs.",
+   "whatChanged": "Trump explicitly tied the presence of about 28,500 American troops in South Korea to a trade deal, in a face-to-face meeting with Seoul’s leader.",
+   "whyMatters": "The US garrison has underpinned deterrence against North Korea since the 1950s; making it conditional on trade terms puts one of America’s core Asian alliances on the negotiating table.",
+   "uncertainty": "No deadline or withdrawal order was given, Seoul officials said the remarks targeted the trade deficit rather than a change in security policy, and Trump overstated the number of troops in Korea.",
+   "watchNext": "Whether Washington imposes the proposed tariffs on Korean goods, and whether the two sides resume trade and cost talks early in 2027.",
+   "keyFacts": [
+    "About 28,500 US troops are based in South Korea; Trump put the figure at 45,000",
+    "Trump cited a 90 billion dollar US trade deficit with South Korea",
+    "Census data show an 81.7 billion dollar goods deficit in the first ten months of 2026",
+    "Seoul is due to pay about 1.52 trillion won, roughly 1.1 billion dollars, toward US forces in 2026"
+   ],
+   "report": [
+    {
+     "heading": "What was said",
+     "paragraphs": [
+      "The leaders met for almost two hours at Trump’s Florida resort, their fourth meeting since Lee took office in 2025, according to Euronews and Investing.com. Speaking to reporters, Trump argued that South Korea had for years enjoyed American protection at little cost while the United States ran big trade deficits, and said he could not keep doing business on those terms. He said he hoped a deal could be reached in which American forces stay, but that otherwise they would leave, The Korea Times reported.",
+      "Both outlets noted that Trump said about 45,000 troops were stationed in Korea; the actual number is about 28,500."
+     ]
+    },
+    {
+     "heading": "Seoul’s response",
+     "paragraphs": [
+      "Lee said every country should take responsibility for its own defence and repeated a long-term goal of lifting military spending to 3.5 percent of gross domestic product. National Security Adviser Wi Sung-lac said afterwards that the American side focused on the trade gap and the cost of stationing troops. A senior official cautioned against over-reading the comments, saying they appeared aimed at trade rather than at a change in regional security policy, Euronews reported.",
+      "Seoul offered to carry out existing investment pledges, expand Korean chip investment in the United States and buy more American oil and gas, but made no new investment commitments. Lee also asked for faster talks on nuclear-powered submarines and nuclear fuel."
+     ]
+    },
+    {
+     "heading": "The wider dispute",
+     "paragraphs": [
+      "Investing.com reported that Washington proposed last month duties of 15 percent on Korean goods, possibly rising to 25 percent, over what it called excess manufacturing capacity, and that Seoul is under pressure to deliver a 350 billion dollar US investment pledge. Euronews said much of the widening deficit reflects Korean semiconductor exports driven by demand for AI. In August, Trump ordered joint exercises scaled back, citing cost and Seoul’s refusal to back the US war with Iran."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Korean Peninsula",
+    "bounds": [
+     122,
+     32,
+     134,
+     42
+    ],
+    "countries": [
+     "410"
+    ],
+    "labels": [
+     {
+      "label": "Yellow Sea",
+      "lon": 124,
+      "lat": 36,
+      "kind": "water"
+     },
+     {
+      "label": "Sea of Japan (East Sea)",
+      "lon": 131.5,
+      "lat": 39.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Korean Peninsula with South Korea highlighted, where about 28,500 US troops are based.",
+    "caption": "South Korea, home to about 28,500 US troops · country shown for context"
+   },
+   "locations": [
+    {
+     "label": "Seoul, South Korea",
+     "mapLabel": "Seoul",
+     "lon": 126.98,
+     "lat": 37.57
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Korea Times",
+     "title": "Trump threatens to pull US troops from Korea if no trade deal is reached",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Trump threatens to withdraw US troops from South Korea over trade and defence costs",
+     "url": "https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Investing.com via Yahoo News",
+     "title": "Trump warns of troop withdrawal if South Korea fails to reach trade deal",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-warns-troop-withdrawal-south-033129169.html",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-south-korea-alliance",
+   "threadTitle": "America’s alliance with South Korea",
+   "threadSummary": "Disputes over trade, defence costs and the future of US forces in South Korea under President Trump and President Lee Jae Myung."
+  },
+  {
+   "id": "unifil-exit-resolution-vote",
+   "section": "world",
+   "title": "The UN Security Council approves a phased withdrawal of its peacekeepers from southern Lebanon during 2027",
+   "category": "Peacekeeping",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-18",
+   "body": "On Friday the Security Council adopted France’s resolution setting the terms for winding down UNIFIL, the force that has patrolled southern Lebanon since 1978. Its mandate still ends on December 31, but troops will leave gradually through 2027, helping the Lebanese army clear explosives and coordinating with Israeli and Lebanese forces as they go. The text was revised to meet American objections. Lebanon’s prime minister said it fell short of what Beirut wanted, and Hezbollah rejected it.",
+   "whatChanged": "After a day’s delay, the Council adopted the drawdown plan, so the roughly 7,500 peacekeepers now have a year-long exit path instead of an abrupt end on December 31.",
+   "whyMatters": "The force has been the main international presence between Israel and Hezbollah; its departure leaves security in the south to the Lebanese army and a US-brokered mechanism while Israeli troops remain in parts of Lebanon.",
+   "uncertainty": "The vote tally was not reported in the accounts we read, and it is unclear how bases inside Israeli-held areas, including the Naqoura headquarters, will be handed over.",
+   "watchNext": "The Council’s decision, due by the end of March, on what international support for Lebanon follows UNIFIL.",
+   "keyFacts": [
+    "UNIFIL was created in 1978 and has about 7,500 troops",
+    "Its mandate expires on December 31, 2026, with withdrawal spread over 2027",
+    "The Council intends to decide on future support for Lebanon by March 31",
+    "A clause asking peacekeepers to report on the ceasefire was dropped after US objections"
+   ],
+   "report": [
+    {
+     "heading": "The resolution",
+     "paragraphs": [
+      "Reuters, carried by Al-Monitor, reported that the 15-member Council backed terms proposed by France after negotiations with Washington. French Foreign Minister Jean-Noël Barrot said the text allows an orderly withdrawal throughout 2027. During that period peacekeepers will help the Lebanese army with demining south of the Litani River and keep liaising with the Israeli and Lebanese militaries.",
+      "Al Jazeera, writing before the vote, said France had narrowed its draft to win US support: peacekeepers will now only inform the Council of major developments rather than monitor the ceasefire, and the text no longer calls on Israel to withdraw from Lebanese territory. Russia, China and Somalia had objected to parts of it."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "Israel’s ambassador, Danny Danon, said the force had failed to stop Hezbollah building a stronghold and that disarming the group was now entirely Lebanon’s responsibility. Prime Minister Nawaf Salam welcomed the resolution but said it fell short of expectations, including a lasting ceasefire. Hezbollah rejected it for not demanding an Israeli withdrawal, and said it would regard any foreign force without Lebanese consent as an occupier, Al-Monitor reported."
+     ]
+    },
+    {
+     "heading": "How it got here",
+     "paragraphs": [
+      "Under US pressure the Council renewed the mandate in August 2025 for a final time. A new war between Israel and Hezbollah began in March 2026, and Israel, Lebanon and the United States signed a trilateral framework in June, which Washington wants to become the main channel once peacekeepers leave. An EU training mission set up in October has not yet deployed, Al Jazeera said."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Southern Lebanon",
+    "bounds": [
+     34.2,
+     32.3,
+     37.0,
+     34.8
+    ],
+    "countries": [
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.75,
+      "lat": 34.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Lebanon highlighted next to Israel and Syria, with a marker at Naqoura near the southern border, the UN force’s headquarters.",
+    "caption": "Lebanon · UNIFIL headquarters at Naqoura, approximate"
+   },
+   "locations": [
+    {
+     "label": "Naqoura, UNIFIL headquarters",
+     "mapLabel": "Naqoura",
+     "lon": 35.14,
+     "lat": 33.12
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Reuters via Al-Monitor",
+     "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+     "url": "https://www.al-monitor.com/originals/2026/12/un-security-council-backs-phased-unifil-exit-lebanon",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+     "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+     "publishedAt": "2026-12-18",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Pressure on Lebanon to disarm Hezbollah, Israel’s continued strikes and the future of international forces in the south."
+  },
+  {
+   "id": "black-sea-ships-hit-off-romania",
+   "section": "world",
+   "title": "Drones hit three merchant ships off Romania’s coast near the Danube, and a tanker captain is missing",
+   "category": "War and shipping",
+   "region": "Europe · Romania and the Black Sea",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-18",
+   "body": "Romanian officials said aerial drones struck three cargo vessels near the Sulina Canal, the Black Sea entrance to the Danube, on Friday, at least two of them inside Romanian territorial waters. A Panama-flagged tanker waiting to sail to Ukraine caught fire and its Turkish master was reported missing. Romania scrambled fighter jets and briefed NATO allies, but did not formally say who launched the drones. Russia says such ships carry military supplies to Ukraine.",
+   "whatChanged": "Attacks on Ukraine-bound shipping reached a NATO member’s own waters, with three vessels hit in one day near Romania, days before planned holiday ceasefires.",
+   "whyMatters": "The Danube route through Romania is a key outlet for Ukrainian trade, and strikes this close to allied territory raise the risk of a direct incident involving NATO.",
+   "uncertainty": "Accounts differ on the ships’ flags, types and crew numbers, and on whether the missing captain was later found injured aboard; no government has formally attributed the attack.",
+   "watchNext": "Whether the US-brokered holiday ceasefires starting on December 24 hold at sea, and what steps NATO and the EU take on Black Sea air defence.",
+   "keyFacts": [
+    "Three ships hit near Sulina: the tanker Oris Sofi, the cargo ship GMA Sultan and the Queen B II",
+    "Romania’s deputy interior minister, Raed Arafat, said all three were struck by drones",
+    "Marine Insight reports 14 crew on the Oris Sofi, eight of them Turkish",
+    "At least 15 vessels have been attacked near Romania and Bulgaria since October, by The Maritime Executive’s count"
+   ],
+   "report": [
+    {
+     "heading": "The strikes",
+     "paragraphs": [
+      "The Maritime Executive reported that the Oris Sofi, a small product tanker in ballast, was hit around midday while anchored about six miles offshore waiting to enter the Sulina Canal. Marine Insight said fire broke out in its accommodation, the Turkish master went missing and another crew member was hurt; The Maritime Executive cited later reports that the master had been found injured aboard. Late in the evening the Togo-flagged GMA Sultan and the Queen B II were struck in Romanian territorial waters. The second ship’s fire was later put out, and the third ship’s 13 crew were reported safe.",
+      "During the rescue, a drone fell into the sea and exploded near a Romanian rescue vessel, Marine Insight said."
+     ]
+    },
+    {
+     "heading": "Romania’s response",
+     "paragraphs": [
+      "Romania sent fighter jets to monitor drones over the sea and briefed NATO and EU partners. Its foreign ministry warned that the war in Ukraine directly affects Romanian security, but officials did not say where the drones came from. Romania and Bulgaria have asked the EU for help strengthening air defences. Russia’s defence ministry says the ships carry military supplies for Ukraine, and Moscow has denied targeting Ukraine’s neighbours."
+     ]
+    },
+    {
+     "heading": "Ceasefire context",
+     "paragraphs": [
+      "Reuters reported that Russia and Ukraine are due to observe three 48-hour ceasefires between December 24 and January 8, negotiated by the United States, and that Russia said on Thursday it would extend them to the Black Sea. The Maritime Executive said Russia appeared to be stepping up attacks on shipping before the truce."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Danube mouth and the Black Sea",
+    "bounds": [
+     26,
+     43,
+     33,
+     47.5
+    ],
+    "countries": [
+     "642",
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31,
+      "lat": 43.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Romania and Ukraine around the Danube delta, with a marker near Sulina where three ships were struck.",
+    "caption": "Romania and Ukraine · approximate location of the strikes near Sulina"
+   },
+   "locations": [
+    {
+     "label": "Off Sulina, Romania",
+     "mapLabel": "Sulina",
+     "lon": 29.75,
+     "lat": 45.12
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Maritime Executive",
+     "title": "Three Vessels Struck off Romania as Russia Accelerates Attacks Before Truce",
+     "url": "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Marine Insight",
+     "title": "3 Merchant Ships Hit By Drones In Black Sea Near Romania As Tanker Captain Goes Missing",
+     "url": "https://www.marineinsight.com/black-sea-drones-three-ships-romania-sulina/",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Reuters via Yahoo News",
+     "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+     "url": "https://www.yahoo.com/news/articles/ukraine-attacks-crimean-bridge-moscow-071034257.html",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "japan-record-defence-plan",
+   "section": "world",
+   "title": "Japan approves a record five-year defence plan of 66.3 trillion yen and will study nuclear-powered submarines",
+   "category": "Defence",
+   "region": "Asia · Japan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-18",
+   "body": "Prime Minister Sanae Takaichi’s cabinet adopted a revised national security strategy and a defence build-up plan worth 66.3 trillion yen, about 411 billion dollars, for the five years from April 2027. That is more than half as much again as the current plan. The strategy prepares Japan to withstand a long conflict, strengthens its arms industry and orders a study of nuclear-powered submarines. China accused Tokyo of a new form of militarism.",
+   "whatChanged": "Japan formally committed to its largest defence budget framework since the Second World War, a year earlier than originally planned.",
+   "whyMatters": "The plan would lift Japan’s security spending to about 3 percent of national output by 2031 and deepen its shift away from post-war military restraint, with direct consequences for relations with China.",
+   "uncertainty": "The total is a planning framework rather than money already appropriated, and sources differ on whether the submarine decision is due by the end of fiscal 2027 or in 2028.",
+   "watchNext": "How the plan is funded in the budget for the fiscal year starting April 2027, and Beijing’s further response.",
+   "keyFacts": [
+    "66.3 trillion yen for fiscal 2027 to 2031, against 43 trillion yen in the current plan",
+    "Broader security spending of about 90 trillion yen over five years",
+    "Security spending to reach about 3 percent of GDP in fiscal 2031",
+    "Japan keeps its three non-nuclear principles"
+   ],
+   "report": [
+    {
+     "heading": "What was approved",
+     "paragraphs": [
+      "The cabinet and National Security Council approved the package on Friday, The Defense Post and Latin Times reported. The 66.3 trillion yen defence plan compares with 43 trillion yen in the plan adopted in 2022. Counting related spending such as coast guard and infrastructure, security outlays would total about 90 trillion yen over five years, rising to about 20 trillion yen, or roughly 3 percent of GDP, in fiscal 2031.",
+      "The plan includes a new ground-launched air defence missile meant to counter hypersonic glide weapons and a ship-launched interceptor, according to The Defense Post. Latin Times said it is Japan’s first strategy to strengthen its defence industrial base, and that the revision aims to improve the country’s ability to endure a drawn-out conflict."
+     ]
+    },
+    {
+     "heading": "Submarines and nuclear policy",
+     "paragraphs": [
+      "The government will study whether future submarines should use nuclear propulsion, weighing Japan’s Atomic Energy Basic Law, cost and feasibility; The Defense Post put the conclusion in fiscal 2027, while Latin Times said a decision is due by March 2028. The strategy keeps the three non-nuclear principles without an emergency exception that had been considered, while pledging to examine how to make US extended deterrence, including nuclear, more effective."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "China’s defence ministry on Tuesday called the build-up a new form of militarism, and its foreign ministry said on Friday that Japan’s non-proliferation obligations remain binding, Latin Times reported. Business News Today stressed that the headline figure is a planning ceiling rather than an appropriation."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Japan’s five-year defence plans",
+    "measure": "Planned defence spending over five years",
+    "unit": "trillion yen",
+    "values": [
+     {
+      "label": "Plan for fiscal 2023 to 2027",
+      "value": 43
+     },
+     {
+      "label": "New plan for fiscal 2027 to 2031",
+      "value": 66.3
+     }
+    ],
+    "alt": "Bar chart comparing Japan’s current five-year defence plan of 43 trillion yen with the new plan of 66.3 trillion yen.",
+    "caption": "Planned totals, not appropriations · The Defense Post",
+    "sourceUrl": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/"
+   },
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Japan Adopts New Defense Strategy With $411B Five-Year Spending Plan",
+     "url": "https://thedefensepost.com/2026/12/18/japan-new-defense-strategy/",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Latin Times",
+     "title": "China Branded Tokyo “Neo-Militarist” While Japan Locks In $411 Billion Military Buildup",
+     "url": "https://www.latintimes.com/japan-defense-overhaul-nuclear-submarine-study-603029",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Business News Today",
+     "title": "Japan adopts ¥66.3 trillion defence plan in national security overhaul",
+     "url": "https://business-news-today.com/japan-adopts-%C2%A566-3-trillion-defence-plan-in-national-security-overhaul/",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "japan-defence-buildup",
+   "threadTitle": "Japan’s military build-up",
+   "threadSummary": "Japan’s expansion of its defence budget and capabilities, and the regional reaction."
+  },
+  {
+   "id": "eu-tiktok-addictive-design-fine",
+   "section": "world",
+   "title": "The EU fines TikTok a record 1.91 billion euros for addictive design and orders changes to its feed",
+   "category": "Tech regulation",
+   "region": "Europe · European Union",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-17",
+   "body": "The European Commission fined TikTok 1.91 billion euros under the Digital Services Act, finding that the app failed to properly assess and reduce the risks of its addictive design to children and vulnerable adults. It wants features such as infinite scrolling, autoplay and highly personalised feeds dismantled and night-time access blocked for children. It is the largest penalty under the law so far. TikTok says it strongly disagrees and will challenge the decision in EU courts.",
+   "whatChanged": "For the first time a regulator has fined a platform for being too addictive, and ordered changes to the core design of the app rather than to specific content.",
+   "whyMatters": "The ruling treats compulsive use as a systemic risk that platforms must manage, a precedent that could shape how other apps used by Europe’s children are designed.",
+   "uncertainty": "TikTok’s court challenge could take years, and it is not yet clear which specific changes the Commission will accept in TikTok’s compliance plan.",
+   "watchNext": "TikTok’s action plan, due by the end of May 2027, and the Commission’s pending decisions on TikTok’s recommendation feed and on Meta’s Instagram.",
+   "keyFacts": [
+    "317 million euros for failing to assess risks and 1.59 billion euros for failing to mitigate them",
+    "TikTok has 189 million users in the EU",
+    "Commission figures say 15 percent of children on TikTok spend more than four hours a day on it",
+    "Non-compliance could bring daily penalties of up to 5 percent of average daily global turnover"
+   ],
+   "report": [
+    {
+     "heading": "The decision",
+     "paragraphs": [
+      "Euronews reported that the Commission split the fine between two obligations for very large platforms: 317 million euros for breaching the duty to identify and assess systemic risks, and 1.59 billion euros for failing to take effective steps to reduce them. It found TikTok knew its design posed risks to children and vulnerable adults but neglected the harm.",
+      "TikTok must pay within three months and submit a plan by the end of May 2027 explaining how it will comply. A board of national regulators will review it before the Commission rules, and continued breaches could bring periodic penalties."
+     ]
+    },
+    {
+     "heading": "TikTok’s response",
+     "paragraphs": [
+      "The company said it engaged in good faith and accused the Commission of walking away from negotiations. It argued that the law does not define addictive design as a category of risk and that time spent on an app is not a direct measure of harm. It pointed to screen-time limits, a default 60-minute daily limit for under-18s and late-night notification curbs for teenagers."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The Commission’s preliminary findings came in February 2026, Euronews said, and a separate inquiry into the rabbit-hole effect of TikTok’s For You feed continues. A Dutch Green member of the European Parliament, Kim van Sparrentak, called it the first fine for a tech company for being too addictive and urged a quick decision on Instagram."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "How the TikTok fine breaks down",
+    "measure": "Fine under the Digital Services Act",
+    "unit": "million euros",
+    "values": [
+     {
+      "label": "Failing to assess risks",
+      "value": 317
+     },
+     {
+      "label": "Failing to reduce risks",
+      "value": 1590
+     }
+    ],
+    "alt": "Bar chart showing TikTok’s fine split into 317 million euros for failing to assess risks and 1.59 billion euros for failing to reduce them.",
+    "caption": "Total 1.91 billion euros · Euronews, citing the European Commission",
+    "sourceUrl": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features"
+   },
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+     "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "children-online-safety",
+   "threadTitle": "Children’s safety online",
+   "threadSummary": "Laws, lawsuits and company rules on how children and teenagers use social media and AI apps."
+  },
+  {
+   "id": "un-secretary-general-race-deadlock",
+   "section": "more",
+   "title": "The Security Council agrees on a caretaker UN chief after failing to choose Guterres’s successor",
+   "category": "Diplomacy",
+   "region": "Global · United Nations",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-18",
+   "whatChanged": "Diplomats say the Council agreed on Catherine Pollard, a senior UN official from Guyana, to serve as caretaker, the first time since 1961 it has failed to pick a leader in time.",
+   "body": "Two diplomats told the Associated Press that the Council settled on Pollard, the UN’s head of management strategy, to lead the organisation for about two months after António Guterres leaves on December 31; the choice still needs to be formalised and approved by the General Assembly. Eleven rounds of voting since July produced no candidate acceptable to all five permanent members. Costa Rica’s Rebeca Grynspan led most straw polls.",
+   "sources": [
+    {
+     "publisher": "AP via Yahoo News",
+     "title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader",
+     "url": "https://www.yahoo.com/news/politics/articles/un-security-council-agrees-senior-231054870.html",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "un-secretary-general-selection",
+   "threadTitle": "Choosing the next UN chief",
+   "threadSummary": "The Security Council’s search for a successor to António Guterres, whose term as UN secretary-general ends on December 31, 2026."
+  },
+  {
+   "id": "iran-says-hormuz-stays-shut",
+   "section": "more",
+   "title": "Iran says the Strait of Hormuz will not reopen soon and claims to have downed a US drone",
+   "category": "War and shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-17 / 2026-12-18",
+   "whatChanged": "An Iranian military official said reopening the strait is a decision for the supreme leader alone, as the foreign minister vowed attacks would continue until a “dignified agreement” ends the war.",
+   "body": "Iran’s army said electronic warfare systems brought down a US MQM-170 drone near Qeshm Island, and Iranian television showed sea mines for the first time, CGTN reported, citing Iranian officials. Foreign Minister Abbas Araghchi said attacks on shipping would go on until Washington agreed to end the war on acceptable terms, IBTimes reported. None of the claims has been independently confirmed, and no US response was reported.",
+   "sources": [
+    {
+     "publisher": "CGTN",
+     "title": "Iran says 4 oil tankers catch fire near Strait of Hormuz, US drone destroyed",
+     "url": "https://news.cgtn.com/news/2026-12-18/Iran-says-4-oil-tankers-catch-fire-near-Strait-of-Hormuz-1SY6iYGmz6g/p.html",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting (Chinese state media, citing Iranian officials)"
+    },
+    {
+     "publisher": "IBTimes Australia",
+     "title": "Strait of Hormuz Latest: Iran Hits Record Eight Ships in a Day as Mines, Fires and Oil Fears Shake Shipping",
+     "url": "https://www.ibtimes.com.au/iran-escalates-attacks-strait-hormuz-shipping-1881009",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war between the US, Israel and Iran, and its effects on Gulf shipping, energy and security."
+  },
+  {
+   "id": "france-2027-budget-adopted",
+   "section": "more",
+   "title": "France adopts its 2027 budget after Prime Minister Lecornu survives the last no-confidence votes",
+   "category": "Politics",
+   "region": "Europe · France",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-18",
+   "whatChanged": "The National Assembly rejected the final censure motions on Friday, so both the state and social security budgets for 2027 are now adopted.",
+   "body": "Motions from the hard-left France Unbowed and the Socialists won 120 and 142 votes, well short of the 288 needed, Xinhua reported. The government had pushed the budget through without a vote three times using Article 49.3 of the constitution. The Constitutional Council must now review the law before it can take effect by December 31.",
+   "sources": [
+    {
+     "publisher": "Xinhua",
+     "title": "France adopts 2027 state budget after gov't survives no-confidence votes",
+     "url": "https://english.news.cn/20261219/827bed6132ee4a75941a795bdf29f4c3/c.html",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "france-budget-2027",
+   "threadTitle": "France’s 2027 budget",
+   "threadSummary": "The minority government’s struggle to pass France’s 2027 budget through a divided parliament."
+  },
+  {
+   "id": "bundesrat-afd-ban-working-group",
+   "section": "more",
+   "title": "Germany’s state chamber votes to examine whether the far-right AfD could be banned",
+   "category": "Politics",
+   "region": "Europe · Germany",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "whatChanged": "Twelve of Germany’s 16 states backed a working group of federal and state officials to study legal options against the AfD, including a ban or cutting its state funding.",
+   "body": "Bavaria and AfD-led Saxony-Anhalt voted against, and Hesse and Saxony abstained, dpa reported. Saxony-Anhalt’s new premier, Ulrich Siegmund, the first far-right state leader since the Second World War, called the move an attack on democracy. Only the Constitutional Court can ban a party, and only two have been banned since 1949.",
+   "sources": [
+    {
+     "publisher": "dpa via Yahoo News",
+     "title": "German Bundesrat votes to explore legal avenues to curb far-right AfD",
+     "url": "https://www.yahoo.com/news/politics/articles/german-bundesrat-votes-explore-legal-121825276.html",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "germany-far-right",
+   "threadTitle": "Germany and the far-right AfD",
+   "threadSummary": "The rise of the Alternative for Germany party and the debate over how the state should respond to it."
+  },
+  {
+   "id": "us-net-migration-turns-negative",
+   "section": "more",
+   "title": "More people left the United States than arrived in the year to mid-2026, the first net outflow since 1954",
+   "category": "Population",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-17",
+   "whatChanged": "Census Bureau estimates put net international migration at minus 28,344, down from about 1.3 million a year earlier and 2.7 million in 2024.",
+   "body": "The population grew by just 0.15 percent, the slowest pace on record, to 342.3 million, with births outnumbering deaths accounting for all the growth, Latin Times reported. Seventeen states and Washington, DC lost population. Immigration Analytics noted the bureau counted deportations and removals in this year’s estimate, a methodology change that limits comparison with earlier years.",
+   "sources": [
+    {
+     "publisher": "Latin Times",
+     "title": "Census Estimates Show U.S. Records First Negative Net International Migration in Decades",
+     "url": "https://www.latintimes.com/us-first-negative-net-international-migration-census-602992",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Immigration Analytics",
+     "title": "Net International Migration Turns Negative, Census Bureau Estimates",
+     "url": "https://immigration-analytics.com/2026/12/17/net-international-migration-negative-census/",
+     "publishedAt": "2026-12-17",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "us-immigration-enforcement",
+   "threadTitle": "America’s immigration crackdown",
+   "threadSummary": "The Trump administration’s deportation drive and its effects on communities and the country."
+  },
+  {
+   "id": "peru-huancavelica-landslide",
+   "section": "more",
+   "title": "A landslide in Peru’s Andes kills at least 21 people and buries homes in Huancavelica",
+   "category": "Disaster",
+   "region": "Latin America · Peru",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-16 / 2026-12-18",
+   "whatChanged": "The death toll rose to 21 on Friday as rescuers searched for about a dozen missing people, and the government declared a 60-day emergency in Ascensión district.",
+   "body": "Mud and rock swept down Aparinacu Hill on Wednesday evening, burying 23 homes, with children among the dead, Andina reported. Officials said a ruptured water channel saturated the slope, and residents said the risk had been flagged in 2018, Latin Times reported. Authorities have not linked the disaster to El Niño.",
+   "sources": [
+    {
+     "publisher": "Andina",
+     "title": "Tragedy in Peru's Huancavelica: Landslide leaves 21 dead in Ascensión",
+     "url": "https://andina.pe/ingles/noticia-tragedy-in-perus-huancavelica-landslide-leaves-21-dead-in-ascension-1104253.aspx",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting (state news agency)"
+    },
+    {
+     "publisher": "Latin Times",
+     "title": "Peru Mudslide Death Toll Rises to 21 in Huancavelica; 11 Still Missing",
+     "url": "https://www.latintimes.com/peru-huancavelica-mudslide-death-toll-rescue-search-603010",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "peru-huancavelica-landslide",
+   "threadTitle": "The Huancavelica landslide",
+   "threadSummary": "A deadly landslide in Peru’s Andean region of Huancavelica in December 2026."
+  },
+  {
+   "id": "claude-conjectures-biology-catalog",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "Anthropic publishes hundreds of AI-generated biology hypotheses and offers up to 100 million dollars for labs to test them",
+   "category": "AI in research",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-17 / 2026-12-18",
+   "body": "Anthropic released Claude Conjectures, an open catalogue of candidate biological discoveries produced by teams of its AI agents trawling public genome and protein data for about two months. Each entry sets out a claim, the evidence and suggested experiments. Examples include a family of smell receptors in sharks and a genetic code read eight letters at a time. The company says early lab work supports four of them, and is offering grants to academic labs to test the rest.",
+   "hook": "A large, public bet that AI can generate testable science, but none of the claims is peer reviewed and the company itself expects some to be wrong.",
+   "whatChanged": "An AI lab has published its model’s unconfirmed biology leads in bulk and is paying outside scientists to check them, with null results required to be shared.",
+   "whyMatters": "If even a fraction hold up, it would show AI can widen the pool of questions biologists pursue; publishing them openly lets the field judge rather than relying on the company.",
+   "uncertainty": "Sources differ on the catalogue’s size, some conjectures may already be known, and the only expert comments so far were selected by Anthropic.",
+   "watchNext": "Grant reviews starting in the first week of January 2027, and whether independent labs confirm or refute the first conjectures.",
+   "keyFacts": [
+    "Grants give 120,000 dollars plus 100,000 dollars in Claude credits per project, up to 100 million dollars in total",
+    "Open to academic and nonprofit researchers; results must be shared within six months, including null results",
+    "Anthropic reports preliminary lab support for four conjectures, including a new DNA-cutting enzyme family",
+    "SiliconANGLE counted 270 entries at launch; Anthropic describes several hundred"
+   ],
+   "report": [
+    {
+     "heading": "What was released",
+     "paragraphs": [
+      "Anthropic said its molecular biology team ran groups of Claude agents over public genomics and protein-structure data, producing tens of thousands of candidate findings that were critiqued, checked for novelty and graded before scientists picked the entries for the public catalogue. It calls them conjectures: claims backed by evidence but not yet confirmed by experiment.",
+      "Alongside the catalogue it released tools, including a large protein database connector and an open-source protein alignment program, and a preprint describing early lab evidence for four candidates, among them a family of RNA-guided DNA-cutting enzymes."
+     ]
+    },
+    {
+     "heading": "The grants",
+     "paragraphs": [
+      "Each accepted project receives 120,000 dollars, including up to 20,000 dollars of indirect costs, plus 100,000 dollars of Claude credits, with one grant per conjecture. Applicants must work at academic or nonprofit institutions and have Claude Team or Enterprise access; for-profit companies cannot apply, SiliconANGLE reported. Anthropic says it has no say over what grantees publish."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "SiliconANGLE noted that none of the conjectures has been peer reviewed, and Anthropic acknowledges that some will prove false and others may already be known. The researchers quoted on its page, including Stanford’s Michael Fischbach, were chosen by the company; we found no independent assessment yet. Grant reviews begin in the first week of January 2027, with no fixed deadline, and grantees must publish their findings within six months."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-19/claude-conjectures-biology-catalog.svg",
+    "alt": "A DNA double helix beside an empty laboratory flask, standing for AI-generated genetic hypotheses awaiting lab tests.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "Introducing Claude Conjectures",
+     "url": "https://anthropic.com/conjectures",
+     "publishedAt": "2026-12-17",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "SiliconANGLE",
+     "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+     "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to generate and test scientific results, and how far those claims hold up."
+  },
+  {
+   "id": "ai-assisted-elliptic-curve-attack",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "A mathematician says OpenAI’s newest model designed a new attack on the cryptography behind Bitcoin, though it is too slow to use",
+   "category": "AI and cryptography",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "Kaiyi Zhang, a postdoctoral researcher at Tsinghua University, posted a preprint describing a new classical algorithm for the elliptic curve problem that protects Bitcoin signatures and much web encryption, crediting GPT-6.3 Astra with most of the design and proofs. By his own estimate it needs about 2 to the power 151 operations on standard 256-bit curves, millions of times more than the best existing method. Cryptographers call it a notable theoretical result but no practical threat.",
+   "hook": "A real theoretical advance that AI largely produced, but slower than existing attacks and not yet checked by humans, so a warning sign rather than a break.",
+   "whatChanged": "An AI model is credited with most of the work on a new asymptotic approach to a problem central to modern encryption, released before any human review.",
+   "whyMatters": "It suggests AI can now contribute original mathematics in security-critical areas, adding pressure to move to post-quantum cryptography sooner.",
+   "uncertainty": "The paper says no part has been both checked and understood by a human, and the speed estimates have not been independently verified.",
+   "watchNext": "Independent review of the proofs, further improvements like the one Eike Kiltz posted within a day, and Bitcoin developers’ draft migration plans due by the end of January 2027.",
+   "keyFacts": [
+    "About 2 to the power 151 operations against a 256-bit curve, versus about 2 to the power 128 for the best known method",
+    "The 37-page preprint is dated December 16, 2026",
+    "GPT-6.3 Astra was released on December 11, according to StockAnalysis",
+    "Zhang recommends moving to post-quantum cryptography as soon as possible"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "Zhang’s preprint describes a deterministic classical algorithm whose cost grows more slowly with key size than existing attacks, Crypto Briefing reported. On today’s 256-bit curves, such as the one Bitcoin uses, it is roughly eight million times slower than Pollard’s rho method, and would only win on longer keys. Zhang told reporters that OpenAI’s model, run through Codex, generated most of the algorithm, proofs and write-up, and that earlier versions had not produced substantial results."
+     ]
+    },
+    {
+     "heading": "Expert reaction",
+     "paragraphs": [
+      "Bitcoin Core developer Matt Corallo called it a substantial theoretical advance with no direct threat, WinBuzzer reported, and Blockstream’s Adam Back said existing keys are not at risk. Chris Peikert of the University of Michigan told the Financial Times, as cited by StockAnalysis, that it is not yet practical but strong in theory, and worried AI could eventually make such attacks practical. Another cryptographer, Tim Ruffing, said some early estimates may have left out part of the work."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "Software has checked that an algorithm of this type exists, but not the specific speed claim, StockAnalysis said. A follow-up by Eike Kiltz improved one constant within a day, though still not enough to threaten real keys. OpenAI and Anthropic said earlier this month that they plan to move to post-quantum systems in the first half of 2027."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-19/ai-assisted-elliptic-curve-attack.svg",
+    "alt": "An elliptic curve beside a closed padlock with a hairline crack, standing for a theoretical but impractical attack on elliptic curve encryption.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Crypto Briefing",
+     "title": "Kaiyi Zhang releases AI-assisted elliptic curve attack he says is slower than existing methods",
+     "url": "https://cryptobriefing.com/kaiyi-zhang-ai-elliptic-curve-algorithm/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "WinBuzzer",
+     "title": "Mathematician Claims GPT-6.3 Astra Helped Design Attack Strategy on Bitcoin Signatures",
+     "url": "https://winbuzzer.com/2026/12/17/researcher-says-ai-helped-devise-theoretical-attack-on-bitcoin-signatures-xcxwbn/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "StockAnalysis",
+     "title": "GPT-6.3 Astra helps Chinese researcher devise theoretical attack on cryptography behind bitcoin",
+     "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+     "publishedAt": "2026-12-16",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How rapidly improving AI is changing the balance between cyber attackers and defenders."
+  },
+  {
+   "id": "microsoft-amazon-join-ai-accord",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Microsoft and Amazon join the White House’s voluntary safety accord for advanced AI",
+   "category": "AI governance",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-16 / 2026-12-17",
+   "body": "President Trump said on Truth Social that Amazon and Microsoft could sign the accord on superintelligence agreed in September by Anthropic, Google, Meta, Nvidia, OpenAI and xAI, and make the same commitments. Microsoft’s president, Brad Smith, said the company had been added as a signatory, and Amazon said it supports the pact. The accord asks companies to set up internal safety teams, hire outside auditors and create board committees. It carries no penalties.",
+   "hook": "Wider industry coverage for a self-policing pact, though it still relies on companies setting and auditing their own standards.",
+   "whatChanged": "Two of the largest cloud and AI providers outside the original group have signed on, bringing the accord to eight companies.",
+   "whyMatters": "Microsoft and Amazon run much of the computing on which frontier models are trained and deployed, so their participation broadens a pact that is currently the main US framework for frontier AI safety.",
+   "uncertainty": "Trump gave no signing date or formal process, and it is unclear whether the two companies face the same December 31 and January 31 deadlines as the original signatories.",
+   "watchNext": "The original signatories’ implementation plans, due by December 31, and whether Congress acts on Microsoft’s call for safety legislation in the first half of 2027.",
+   "keyFacts": [
+    "The accord was signed on September 29, 2026",
+    "Original signatories agreed to publish implementation plans by December 31",
+    "Minimum internal control standards are due by January 31, with board committees reviewing compliance",
+    "The accord creates no regulator and sets no penalties"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Trump posted on Wednesday that the two companies could join, Reuters reported via IBTimes, without saying when or how they would formally sign. The American Bazaar quoted Smith saying Microsoft had been added as a signatory and would implement the accord, and Amazon saying it would work with other signatories through the Frontier Model Forum. Amazon’s David Zapolsky told CNBC the accord builds on how the company already works."
+     ]
+    },
+    {
+     "heading": "What the accord requires",
+     "paragraphs": [
+      "The September accord sets out layers of oversight: internal controls on model capabilities and alignment, dedicated safety teams, independent external audits and board-level committees, with companies meeting regularly on shared standards. It is voluntary; Trump has called it morally binding, while House Speaker Mike Johnson described the commitments as voluntary, IBTimes reported. It leaves open writing some commitments into law later."
+     ]
+    },
+    {
+     "heading": "Criticism",
+     "paragraphs": [
+      "When it was signed, experts quoted by Al Jazeera said it lacked independence because companies drafted the principles and hire their own auditors, and one called it a way to regulate without regulating. Smith urged Congress on December 8 to pass safety legislation, including federal power to delay release of dangerous models, The American Bazaar reported. The same outlet noted that some experts argue the pact lets companies decide for themselves what counts as adequate safety."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-19/microsoft-amazon-join-ai-accord.svg",
+    "alt": "A sheet with eight signature lines, six signed in pale ink and the last two newly signed in copper beside a pen, standing for two companies joining an existing accord.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "IBTimes UK",
+     "title": "Trump Opens White House AI Pact to Amazon and Microsoft in Bid To Expand Tech Alliance",
+     "url": "https://www.ibtimes.co.uk/trump-amazon-microsoft-white-house-ai-accord-1839257",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The American Bazaar",
+     "title": "Amazon, Microsoft back Trump's voluntary AI safety pact",
+     "url": "https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Trump, tech bosses sign voluntary pact pledging ‘robust’ AI safeguards",
+     "url": "https://www.aljazeera.com/news/2026/9/29/trump-top-tech-firms-sign-accord-to-self-police-ai-development",
+     "publishedAt": "2026-09-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "Efforts by governments, courts and companies to oversee the risks of the most capable AI systems."
+  },
+  {
+   "id": "gaza-winter-storms-still",
+   "section": "still",
+   "title": "Gaza’s winter storms flood displacement camps, and the UN reports a second baby dead from cold",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-17 / 2026-12-18",
+   "body": "More than a year into the ceasefire, nearly 1.4 million Gazans, about two thirds of the population, still live in tents and makeshift shelters. Heavy rain this week flooded streets, camps and parts of hospitals. The UN said an 11-day-old baby died of exposure on December 10, the second such child death this winter. Aid groups say Israeli limits on supplies hamper the response, and the winter shelter appeal is about half funded.",
+   "whatChanged": "Gaza received most of a season’s rain in December alone, and UN agencies reported fresh cold-related deaths and widespread damage to displacement sites.",
+   "whyMatters": "The ceasefire stopped most fighting but not the crisis: shelter, fuel and health care remain far below need as winter sets in.",
+   "uncertainty": "Weather-related death counts differ between the Gaza health ministry, the territory’s media office and the UN, partly because they cover different periods.",
+   "watchNext": "Whether shelter materials and cooking gas reach Gaza in larger amounts before January’s colder weeks.",
+   "keyFacts": [
+    "Nearly 1.4 million people, 65 percent of the population, live in tents and makeshift shelters",
+    "596 displacement sites reported weather damage between December 2 and 10",
+    "By December 15 Gaza had received 84 percent of its average seasonal rainfall",
+    "The winter shelter response faces a 143.7 million dollar shortfall"
+   ],
+   "report": [
+    {
+     "heading": "This week",
+     "paragraphs": [
+      "UN News reported on Friday that the UN humanitarian office recorded the death of an 11-day-old baby from extreme cold, and that the health ministry counted 13 weather-related deaths in the month to December 8, including seven older people and one child. Building and wall collapses in Gaza City killed at least four people on December 10. Vatican News, citing local reports, said rain on Thursday flooded several medical facilities, including Nasser Medical Complex, and Gaza’s media office said more than 160,000 tents had been flooded or damaged this winter."
+     ]
+    },
+    {
+     "heading": "The scale of need",
+     "paragraphs": [
+      "Aid partners assessed more than 45,400 flood-hit households between December 2 and 15, and about 10,800 received emergency help, according to the UN. OCHA’s latest situation report said only 8 percent of people could get cooking gas in November and most were burning waste to cook, though commercial truck entries rose from 1,849 in October to 3,441 in November. The shelter appeal of 283.2 million dollars faces a 143.7 million dollar gap."
+     ]
+    },
+    {
+     "heading": "Violence continues",
+     "paragraphs": [
+      "The health ministry says 1,783 people have been killed since the October 2025 ceasefire, OCHA reported. The UN also says restrictions by Israeli authorities on critical supplies and equipment hamper efforts to protect families from the weather. The World Health Organization separately warned that Gaza has only one fully qualified prosthetics professional for more than 2,700 people living with amputations."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+     "url": "https://news.un.org/en/story/2026/12/1169035",
+     "publishedAt": "2026-12-18",
+     "kind": "Primary (UN)"
+    },
+    {
+     "publisher": "UN OCHA",
+     "title": "Humanitarian Situation Report | 17 December 2026",
+     "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+     "publishedAt": "2026-12-18",
+     "kind": "Primary (UN)"
+    },
+    {
+     "publisher": "Vatican News",
+     "title": "Winter storms deepen suffering of displaced Palestinians in Gaza",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/winter-storms-gaza-humanitarian-emergency-palestinians.html",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Conditions for Gaza’s population, aid access and reconstruction after two years of war."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Eisenkot meets Trump, December 22",
+   "text": "Israel’s new prime minister is due in Florida on Tuesday, with Gaza’s police force, Lebanon and the Iran war likely on the agenda."
+  },
+  {
+   "title": "Holiday ceasefires, from December 24",
+   "text": "Whether Russia and Ukraine observe the first US-brokered 48-hour truce, including at sea, after this week’s strikes on ships and the Crimean Bridge."
+  },
+  {
+   "title": "A caretaker UN chief, December 21",
+   "text": "Whether the Security Council formalises Catherine Pollard as interim secretary-general when it meets on Monday, ahead of the General Assembly vote."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Census estimates show more people left the United States than arrived in the year to mid-2026. Microsoft and Amazon joined the White House’s voluntary AI safety accord, and President Trump pressed South Korea over trade.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "A landslide in Peru’s Huancavelica region killed at least 21 people, and Paraguay declared an emergency as rivers flooded.",
+   "briefs": [
+    {
+     "title": "Paraguay declares an emergency as rivers flood",
+     "text": "President Pedro Alliana said 32,830 families had been forced from their homes by flooding, and declared a 30-day emergency in Asunción and five departments, attributing it to El Niño. Nearly all 6,000 residents of Nanawa were evacuated after the Pilcomayo River overflowed, and the Paraguay River is more than five metres above its usual December level.",
+     "eventDate": "2026-12-17 / 2026-12-18",
+     "sources": [
+      {
+       "publisher": "Barlekha Today",
+       "title": "Landslide kills 21 in Peru as floods displace more than 32,000 families in Paraguay",
+       "url": "https://barlekhatoday.com/en/news/bn-20261218-23805",
+       "publishedAt": "2026-12-18",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Drones hit three ships off Romania, the EU fined TikTok a record sum, France adopted its 2027 budget and German states voted to study an AfD ban.",
+   "briefs": [
+    {
+     "title": "Ukraine strikes the Crimean Bridge before the holiday truce",
+     "text": "Crimea’s Russian-installed leader said Ukraine attacked the bridge linking the peninsula to Russia on Friday, briefly halting traffic, Reuters reported; rail services resumed early in the afternoon. Ukraine did not comment. The strike came less than a week before the first of three US-brokered 48-hour ceasefires due between December 24 and January 8.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {
+       "publisher": "Reuters via Yahoo News",
+       "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+       "url": "https://www.yahoo.com/news/articles/ukraine-attacks-crimean-bridge-moscow-071034257.html",
+       "publishedAt": "2026-12-18",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Nigeria’s national grid collapsed, cutting power across the country, while the Ebola outbreak in Congo continues.",
+   "briefs": [
+    {
+     "title": "Nigeria’s national grid collapses again",
+     "text": "Nigeria’s national grid collapsed on Wednesday afternoon after high-voltage lines from the Delta and Okpai power complexes tripped, removing about 838 megawatts from roughly 5,000 megawatts of generation, SaharaReporters reported, citing the national system operator. Restoration began immediately, and an investigation into the cause is under way.",
+     "eventDate": "2026-12-16",
+     "sources": [
+      {
+       "publisher": "SaharaReporters",
+       "title": "Nigeria's National Grid Collapses After Transmission Lines Trip, Losing 838.8MW",
+       "url": "https://saharareporters.com/2026/12/16/nigerias-national-grid-collapses-after-transmission-lines-trip-losing-8388mw",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "The UN approved a year-long exit for its Lebanon peacekeepers, Iran said Hormuz will stay shut, and winter storms worsened conditions in Gaza.",
+   "briefs": [
+    {
+     "title": "Egypt will train a new police force for Gaza",
+     "text": "The Board of Peace and the US-backed committee administering Gaza signed an agreement with Egypt to train a new civilian police force, with about 3,000 Palestinians expected to be trained, Reuters reported. No deployment date has been set. Israel’s prime minister, Gadi Eisenkot, is due to meet President Trump in Florida on Tuesday.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "Reuters via Al-Monitor",
+       "title": "Trump's Board of Peace signs Egypt deal to train new Gaza police force",
+       "url": "https://www.al-monitor.com/originals/2026/12/trumps-board-peace-signs-egypt-deal-train-new-gaza-police-force",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "President Trump told South Korea’s leader US troops could leave without a trade deal, and Japan approved its largest defence plan since the Second World War.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "Papua New Guinea’s second big gas export project won final approval, and Fiji set a general election and constitutional referendum for February.",
+   "briefs": [
+    {
+     "title": "Partners approve the 14 billion dollar Papua LNG project",
+     "text": "ExxonMobil, TotalEnergies, Santos and Papua New Guinea’s state companies took a final investment decision on Papua LNG, which will draw gas from the Elk and Antelope fields in Gulf Province and add about 6 million tonnes a year of capacity, World Oil reported. Start-up is targeted for the end of 2031.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "World Oil",
+       "title": "ExxonMobil, TotalEnergies take FID on $14-billion Papua LNG project",
+       "url": "https://www.worldoil.com/news/2026/12/17/totalenergies-partners-take-fid-on-14-billion-papua-lng-project/",
+       "publishedAt": "2026-12-17",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Fiji’s parliament passes a constitutional amendment, setting up a referendum",
+     "text": "Fiji’s parliament passed the Constitution Amendment Bill by 35 votes to 17, meeting the two-thirds threshold, sending it to a national referendum. Prime Minister Sitiveni Rabuka said the referendum and general election would be held together on February 3, 2027. Amnesty International and CIVICUS warned that referendum rules could restrict free expression.",
+     "eventDate": "2026-12-17 / 2026-12-18",
+     "sources": [
+      {
+       "publisher": "PACNEWS via Islands Business",
+       "title": "PACNEWS 1: 18 December 2026",
+       "url": "https://islandsbusiness.com/pacnews/pacnews-one-18-december-2026/",
+       "publishedAt": "2026-12-18",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "PACNEWS via Islands Business",
+       "title": "PACNEWS 2: 18 December 2026",
+       "url": "https://islandsbusiness.com/pacnews/pacnews-two-18-december-2026/",
+       "publishedAt": "2026-12-18",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A magnifying glass over a chain of linked rings whose far links fade into the dark">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="none" stroke-width="10">
+<ellipse cx="130" cy="240" rx="46" ry="28" stroke="#cfe3f0"/>
+<ellipse cx="205" cy="240" rx="46" ry="28" stroke="#cfe3f0"/>
+<ellipse cx="280" cy="240" rx="46" ry="28" stroke="#cfe3f0"/>
+<ellipse cx="355" cy="240" rx="46" ry="28" stroke="#cfe3f0" stroke-opacity="0.85"/>
+<ellipse cx="430" cy="240" rx="46" ry="28" stroke="#cfe3f0" stroke-opacity="0.6"/>
+<ellipse cx="505" cy="240" rx="46" ry="28" stroke="#5b6f82" stroke-opacity="0.6"/>
+<ellipse cx="580" cy="240" rx="46" ry="28" stroke="#5b6f82" stroke-opacity="0.35"/>
+<ellipse cx="655" cy="240" rx="46" ry="28" stroke="#5b6f82" stroke-opacity="0.15"/>
+</g>
+<circle cx="330" cy="215" r="95" fill="#13283a" fill-opacity="0.35" stroke="#c98a5a" stroke-width="12"/>
+<line x1="398" y1="283" x2="470" y2="360" stroke="#c98a5a" stroke-width="22" stroke-linecap="round"/>
+</svg>

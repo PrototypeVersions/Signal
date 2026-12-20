@@ -1,0 +1,727 @@
+{
+ "date": "2026-12-20",
+ "number": 61,
+ "cutoff": "2026-12-20T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "Romania’s president said the drones that hit three ships off its coast came from Russian-held Crimea. Japan warned of a possible larger quake after a strong one off Hokkaido, Washington pushed through billions in weapons for Israel over congressional objections, and a judge ended migrant detention at Guantanamo Bay.",
+ "leadStoryId": "black-sea-ships-hit-off-romania",
+ "stories": [
+  {
+   "id": "black-sea-ships-hit-off-romania",
+   "section": "world",
+   "title": "Romania’s president says the drones that hit three ships off its coast were Russian and launched from Crimea",
+   "category": "War and shipping",
+   "region": "Europe · Romania and the Black Sea",
+   "regions": ["europe"],
+   "status": "Major development",
+   "eventDate": "2026-12-18 / 2026-12-19",
+   "body": "President Nicușor Dan told a security briefing on Saturday that there was no doubt the drones that struck three merchant ships near the Sulina Canal on Friday evening were Russian and had been sent from occupied Crimea, citing their flight paths and debris. It is the first time Bucharest has formally named the attacker. Romanian F-16s later shot down a drone that entered the country’s airspace over the Black Sea. European leaders condemned the strikes, while Moscow has denied targeting Ukraine’s neighbours.",
+   "whatChanged": "A NATO member’s head of state has directly blamed Russia for an attack on shipping in or near its own waters, a day after officials declined to say who launched the drones.",
+   "whyMatters": "Formal attribution by an allied government raises the stakes of attacks on the Danube trade route, a key outlet for Ukraine, and brings the war at sea closer to direct friction with NATO.",
+   "uncertainty": "Romania has not published its evidence, accounts still differ on whether the tanker’s captain was found, and it is unclear whether any of the ships was just outside Romanian territorial waters.",
+   "watchNext": "Whether NATO or the EU announces new air or maritime defences for the western Black Sea, and whether the holiday ceasefire starting on December 24 holds at sea.",
+   "keyFacts": [
+    "Three ships were hit on December 18: the Oris Sofi, the Queen B II and the GMA Sultan",
+    "President Dan cited flight paths and examination of drone debris as evidence",
+    "Romanian F-16s shot down a drone over the Black Sea on Saturday afternoon",
+    "Wire reports count 18 ships hit off Romania and Bulgaria since October"
+   ],
+   "report": [
+    {
+     "heading": "Bucharest names Russia",
+     "paragraphs": [
+      "Speaking after a security briefing on Saturday, Dan said the drones that hit the commercial ships were Russian and had come from the Crimean Peninsula, pointing to their trajectories and to debris from earlier incidents, the Associated Press reported. In a social media post he described the strikes as part of Russia’s war of aggression against Ukraine, Fox News reported. Eastern Herald said Dan described the evidence as coming from scientific examination of drone fragments, but it has not been made public.",
+      "Romania’s defence ministry said F-16s had detected four aerial targets east of Snake Island on Friday, two of which crossed into Romanian airspace, and that on Saturday afternoon fighters shot down a drone that entered the country’s airspace over the sea. The ministry said the risk of sabotage was high and security had been tightened."
+     ]
+    },
+    {
+     "heading": "The ships and their crews",
+     "paragraphs": [
+      "The Panama-flagged tanker Oris Sofi caught fire after being hit a few miles south of Sulina while heading for the Ukrainian port of Izmail. AP and Fox News reported that all of its crew were later accounted for, while Eastern Herald, citing Romanian emergency official Raed Arafat, said the Turkish captain was still missing and one sailor was injured. The Cyprus-flagged Queen B II was hit about five nautical miles from Sulina and the Togo-flagged GMA Sultan, with 16 crew, caught fire about three nautical miles from the canal, AP said."
+     ]
+    },
+    {
+     "heading": "Reaction and the truce",
+     "paragraphs": [
+      "France’s President Emmanuel Macron said Russia continued to choose escalation, and German Foreign Minister Johann Wadephul called the escalation unacceptable, Eastern Herald reported. Russia had made no direct reply by Sunday. Kremlin spokesman Dmitry Peskov first said the planned holiday ceasefire would not cover the Black Sea, then said it would if Ukraine did not strike ships there."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Danube mouth and Crimea",
+    "bounds": [26, 43, 36, 47.5],
+    "countries": ["642", "804"],
+    "labels": [
+     {"label": "Black Sea", "lon": 31, "lat": 43.6, "kind": "water"}
+    ],
+    "alt": "Map of Romania and Ukraine with the Black Sea, marking Sulina at the Danube mouth, where three ships were hit, and the Crimean Peninsula to the east.",
+    "caption": "Romania and Ukraine · approximate location of the strikes near Sulina"
+   },
+   "locations": [
+    {"label": "Off Sulina, Romania", "mapLabel": "Sulina", "lon": 29.75, "lat": 45.12}
+   ],
+   "sources": [
+    {"publisher": "AP via Yahoo News", "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea", "url": "https://www.yahoo.com/news/articles/romanian-president-blames-russia-drone-140414233.html", "publishedAt": "2026-12-19", "kind": "Reporting"},
+    {"publisher": "Fox News", "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe", "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe", "publishedAt": "2026-12-19", "kind": "Reporting"},
+    {"publisher": "Eastern Herald", "title": "Romania Blames Russian Drones Launched From Crimea for Strikes on Three Merchant Ships", "url": "https://easternherald.com/2026/12/19/romania-russian-drones-three-merchant-ships-sulina/", "publishedAt": "2026-12-19", "kind": "Reporting"}
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "hokkaido-earthquake-megaquake-advisory",
+   "section": "world",
+   "title": "A strong earthquake off Hokkaido prompts Japan to warn that a larger quake is more likely than usual this week",
+   "category": "Disaster",
+   "region": "Asia · Japan",
+   "regions": ["asia"],
+   "status": "Major development",
+   "eventDate": "2026-12-18 / 2026-12-19",
+   "body": "An undersea earthquake struck off eastern Hokkaido at about 9:55 on Friday night, local time, on the northern end of the Kuril Trench. Japan’s weather agency first put it at magnitude 7.2 and later revised it to 7.4; the US Geological Survey measured 7.1. It caused strong shaking in Betsukai and Nemuro but no major damage or injuries, and no tsunami warning was needed. Early on Saturday the agency issued an advisory for 182 municipalities along the northeastern coast.",
+   "whatChanged": "Japan issued its special advisory for a possible magnitude 8 quake along the northern Pacific coast, the third such notice in about a year.",
+   "whyMatters": "The trench off Hokkaido and northern Honshu can produce very large earthquakes and tsunamis, and the advisory asks millions of people to check evacuation plans during the holiday season.",
+   "uncertainty": "The advisory is not a prediction: the chance of a magnitude 8 quake within a week is estimated at about 1 percent, and earlier advisories passed without one.",
+   "watchNext": "Whether the advisory is lifted on schedule after about a week, and any significant aftershocks before then.",
+   "keyFacts": [
+    "Magnitude 7.2 initially, revised to 7.4 by the Japan Meteorological Agency; 7.1 by the USGS",
+    "Depth about 40 kilometres by Japan’s estimate, about 80 kilometres by the USGS",
+    "The advisory covers Hokkaido and six other prefectures, 182 municipalities",
+    "The estimated chance of a magnitude 8 quake within a week rose from 0.1 percent to 1 percent"
+   ],
+   "report": [
+    {
+     "heading": "The earthquake",
+     "paragraphs": [
+      "The quake hit at around 9:55 p.m. on December 18, about 40 kilometres deep according to the Japan Meteorological Agency, The News International and the Associated Press reported. The US Geological Survey placed it near Shikotan, in the Russian-held Kuril Islands, at a depth of roughly 80 kilometres. The strongest shaking, upper 5 on Japan’s seven-point scale, was felt in Betsukai, with lower 5 in Nemuro and neighbouring towns.",
+      "Japan forecast only slight sea-level changes of under 20 centimetres, and the US tsunami warning centres said within about an hour that any threat had passed. The nuclear regulator found no abnormalities at plants in Hokkaido and Aomori, AP said."
+     ]
+    },
+    {
+     "heading": "The advisory",
+     "paragraphs": [
+      "At about 12:15 a.m. on Saturday the agency issued its advisory for the coast from Nemuro in eastern Hokkaido to Sanriku in northeastern Honshu, ECOticias reported, asking residents from Hokkaido to Chiba to review their preparations and people in tsunami zones to be ready to leave for about a week. AP said the chance of a magnitude 8 quake within a week had risen from 0.1 to 1 percent, and officials stressed it was neither a prediction nor an evacuation order. Disaster Management Minister Goshi Hosono said officials could not tell whether a larger quake would follow.",
+      "Prime Minister Sanae Takaichi set up a liaison office at the government’s crisis centre and urged people in the hardest-shaken areas to stay alert for further strong quakes, Times of Oman reported."
+     ]
+    },
+    {
+     "heading": "Why Japan issues these warnings",
+     "paragraphs": [
+      "The agency’s historical data show that about 1 percent of magnitude 7 quakes have been followed within a week by a far larger one. In March 2011 a magnitude 7.3 quake off Sanriku came two days before the magnitude 9.0 disaster that killed nearly 20,000 people. A similar advisory issued in April after a magnitude 7.7 quake off Iwate was lifted a week later without incident, AP reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Northern Japan and the Kuril Trench",
+    "bounds": [138, 36, 151, 46.5],
+    "countries": ["392"],
+    "labels": [
+     {"label": "Pacific Ocean", "lon": 146, "lat": 39, "kind": "water"},
+     {"label": "Sea of Okhotsk", "lon": 146, "lat": 45.8, "kind": "water"}
+    ],
+    "alt": "Map of northern Japan with Hokkaido and northern Honshu, marking the approximate epicentre of the December 18 earthquake in the Pacific east of Hokkaido.",
+    "caption": "Japan · approximate epicentre east of Hokkaido; the advisory covers the coast from Hokkaido to Chiba"
+   },
+   "locations": [
+    {"label": "Approximate epicentre, east of Hokkaido", "mapLabel": "Epicentre", "lon": 147.66, "lat": 44.06}
+   ],
+   "sources": [
+    {"publisher": "AP via WSB-TV", "title": "Japan warns of possible major earthquake after magnitude 7.4 quake off Hokkaido", "url": "https://www.wsbtv.com/news/world/quake-recording/NV6FAQA4HI3OXKH5MSYUXZU4RM/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "ECOticias", "title": "Japan Meteorological Agency says a magnitude 8-class quake is more likely than usual after a 7.1 east of Hokkaido", "url": "https://www.ecoticias.com/en/japan-earthquake-hokkaido-magnitude-7-1-follow-up-advisory/54914/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "The News International", "title": "Magnitude 7.2 earthquake strikes off Hokkaido, Japan; Tsunami threat lifted", "url": "https://www.thenews.com.pk/latest/1428198-magnitude-72-earthquake-strikes-off-hokkaido-japan-tsunami-threat-lifted", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Times of Oman", "title": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance", "url": "https://timesofoman.com/article/180537-magnitude-72-earthquake-hits-off-japans-hokkaido-coast-tsunami-advisory-issued-pm-takaichi-urges-vigilance", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "japan-earthquakes",
+   "threadTitle": "Earthquakes in Japan",
+   "threadSummary": "Major earthquakes affecting Japan and the country’s warnings and response."
+  },
+  {
+   "id": "us-israel-arms-sales-bypass-congress",
+   "section": "world",
+   "title": "The Trump administration approves about 6 billion dollars in weapons for Israel, overriding Democratic holds in Congress",
+   "category": "Arms sales",
+   "region": "North America · United States",
+   "regions": ["north-america", "middle-east"],
+   "status": "Major development",
+   "eventDate": "2026-12-18 / 2026-12-19",
+   "body": "The State Department formally notified Congress of 13 arms sales worth 7.775 billion dollars to Israel, the United Arab Emirates, El Salvador and Georgia, pushing past informal holds that Democrats had placed on some of them. The Israeli share, about 6 billion dollars according to Senator Jeanne Shaheen, includes large numbers of heavy bombs and about 1 billion dollars of interceptor missiles. The department said the sales were fully consulted with Congress. Leading Democrats said the administration had again bypassed congressional review.",
+   "whatChanged": "The administration overrode long-standing Democratic holds on bomb sales to Israel days before President Trump hosts Israel’s new prime minister.",
+   "whyMatters": "The package restocks Israel’s air force while fighting continues in Lebanon and Gaza, and it weakens an informal check that has given Congress leverage over arms exports.",
+   "uncertainty": "Figures differ: Shaheen put the Israeli portion at 6 billion dollars and some reports at nearly 7 billion, and the department has not published details of each sale.",
+   "watchNext": "President Trump’s meeting with Prime Minister Gadi Eisenkot in Florida on December 22, and the House Foreign Affairs Committee action Democrats promise in the new year.",
+   "keyFacts": [
+    "13 sales worth 7.775 billion dollars to four countries were notified to Congress",
+    "About 6 billion dollars of weapons are for Israel, according to Senator Shaheen",
+    "The Israel package includes about 1 billion dollars of interceptor missiles",
+    "Administrations traditionally honour informal congressional holds but are not legally bound to"
+   ],
+   "report": [
+    {
+     "heading": "What was approved",
+     "paragraphs": [
+      "A State Department spokesman told Reuters the administration had notified Congress of 13 arms sales cases totalling 7.775 billion dollars to four countries, and that the sales would deliver self-defence capabilities to key partners and benefit American industry, The Express Tribune reported. The New York Times first reported the notification. According to ABC News in Australia, the Israeli portion comprises tens of thousands of heavy bombs and related equipment used in air strikes, plus about 1 billion dollars in interceptors, which the department said would replenish stocks against Hamas, Hezbollah and other Iran-backed threats.",
+      "Republican Representative Thomas Massie said on social media that the package included 40,000 bombs of 2,000 pounds and 20,000 bunker-penetrating warheads; those figures are his and were not confirmed by the department."
+     ]
+    },
+    {
+     "heading": "Democratic objections",
+     "paragraphs": [
+      "Shaheen, the senior Democrat on the Senate Foreign Relations Committee, said sending 6 billion dollars of offensive weapons was premature, accused the administration of waiting until the end of the Congress to break through her holds, and urged it to reverse course, the South China Morning Post and ABC reported. Representative Gregory Meeks, the top Democrat on the House Foreign Affairs Committee, said he was outraged, warned the weapons could breach international law in Lebanon and Gaza, criticised the small-arms sales to the UAE over its alleged support for Sudan’s Rapid Support Forces, and said his committee would act in the new year."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "Agence France-Presse noted that at least 1,735 Palestinians have been killed since the October 2025 ceasefire in Gaza, along with seven Israeli soldiers. Congress reviews major arms sales informally before formal notification; administrations of both parties have usually respected holds, though they are not required to."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "The arms sales notified to Congress",
+    "measure": "Value of arms sales notified to Congress in December 2026",
+    "unit": "billion dollars",
+    "values": [
+     {"label": "Israel (per Senator Shaheen)", "value": 6},
+     {"label": "All 13 sales to four countries", "value": 7.775}
+    ],
+    "alt": "Bar chart comparing about 6 billion dollars in weapons for Israel with the 7.775 billion dollar total of all 13 sales notified to Congress.",
+    "caption": "Israel figure from Senator Shaheen; total from the State Department · The Express Tribune",
+    "sourceUrl": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress"
+   },
+   "sources": [
+    {"publisher": "ABC News (Australia), with Reuters", "title": "Top Democrats condemn US approval of nearly $US7 billion weapons sale to Israel", "url": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944", "publishedAt": "2026-12-20", "kind": "Reporting"},
+    {"publisher": "The Express Tribune, with AFP and Reuters", "title": "US approves $6b arms sale to Israel, bypasses Congress", "url": "https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress", "publishedAt": "2026-12-19", "kind": "Reporting"},
+    {"publisher": "South China Morning Post, via AFP", "title": "United States approves US$6 billion in arms sales to Israel", "url": "https://www.scmp.com/news/world/united-states-canada/article/3378699/united-states-approves-us6-billion-arms-sales-israel", "publishedAt": "2026-12-19", "kind": "Reporting"}
+   ],
+   "threadId": "us-israel-arms-sales",
+   "threadTitle": "American weapons for Israel",
+   "threadSummary": "US arms sales to Israel during and after the wars in Gaza, Lebanon and Iran, and the fight in Congress over them."
+  },
+  {
+   "id": "guantanamo-immigration-detention-ruling",
+   "section": "world",
+   "title": "A federal judge rules that the government cannot hold immigration detainees at Guantanamo Bay",
+   "category": "Courts and immigration",
+   "region": "North America · United States and Cuba",
+   "regions": ["north-america"],
+   "status": "Major development",
+   "eventDate": "2026-12-18",
+   "body": "US District Judge Sparkle Sooknanan ruled on Friday that immigration law does not allow the government to use the naval base at Guantanamo Bay in Cuba as a general detention site for people awaiting deportation. In an 80-page decision she struck down the Homeland Security policy behind the transfers, finding it unlawful and inadequately explained. The government sent 227 noncitizens there over eight months. The department’s top lawyer accused the judge of reckless activism; no appeal has yet been announced.",
+   "whatChanged": "A court has invalidated the policy of flying migrants to Guantanamo, one of the most visible symbols of the administration’s deportation drive.",
+   "whyMatters": "The ruling limits the government’s ability to hold people facing deportation outside the United States, beyond the normal reach of lawyers and courts.",
+   "uncertainty": "The administration is likely to seek an appeal, and it is not clear how many people, if any, are currently held at the base under the policy.",
+   "watchNext": "Whether the Justice Department appeals to the DC Circuit and asks for the ruling to be paused.",
+   "keyFacts": [
+    "The case is Luna Gutierrez v. Mullin, filed on June 4, 2025",
+    "227 noncitizens were sent to Guantanamo between June 4, 2025 and February 2, 2026",
+    "President Trump had directed in January 2025 that up to 30,000 people could be held there",
+    "The ruling found the policy both outside the immigration law and arbitrary"
+   ],
+   "report": [
+    {
+     "heading": "The ruling",
+     "paragraphs": [
+      "Sooknanan found that the Immigration and Nationality Act does not authorise detention of people facing removal outside the continental United States, Alaska, Hawaii and certain territories, CBS News reported. She also held that the department broke federal administrative law by failing to explain why it chose Guantanamo when it has a large domestic detention network, Reuters reported, noting the heavy cost to taxpayers. While the executive has wide discretion on immigration, she wrote, it is not unlimited.",
+      "The class action was brought by the American Civil Liberties Union, the Center for Constitutional Rights, the International Refugee Assistance Project and the ACLU of the District of Columbia."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "Lee Gelernt of the ACLU said the court had ended a policy whose only purpose was to frighten immigrants, CBS reported. The department’s general counsel, James Percival, wrote on social media that the judge had accused the government without evidence of abuses and questioned whether the ruling was careful judging or reckless activism. CBS said the department and immigration authorities had been asked for comment."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Detainees were typically held at the base for several weeks until flights to their destination countries were arranged, according to the ruling as reported by Reuters. The facilities fell far short of the 30,000 capacity the president had ordered and were mostly empty, a CBS investigation found earlier this year. The judge was appointed by former President Joe Biden."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Guantanamo Bay, Cuba",
+    "bounds": [-86, 17, -70, 25.5],
+    "countries": ["192"],
+    "labels": [
+     {"label": "Caribbean Sea", "lon": -79, "lat": 18, "kind": "water"}
+    ],
+    "alt": "Map of Cuba with a marker at the US naval base at Guantanamo Bay on the island’s southeastern tip.",
+    "caption": "Cuba · US naval base at Guantanamo Bay"
+   },
+   "locations": [
+    {"label": "US Naval Station Guantanamo Bay", "mapLabel": "Guantanamo Bay", "lon": -75.13, "lat": 19.93}
+   ],
+   "sources": [
+    {"publisher": "CBS News", "title": "Judge says Trump effort to hold ICE detainees at Guantanamo Bay is illegal", "url": "https://www.cbsnews.com/news/trump-ice-guantanamo-bay-judge-ruling/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Reuters via The Star", "title": "US judge strikes down Trump policy of holding migrants at Guantanamo Bay", "url": "https://www.thestar.com.my/news/world/2026/12/19/us-judge-strikes-down-trump-policy-of-holding-migrants-at-guantanamo-bay", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "ACLU", "title": "Federal Judge Rules Trump Administration Must Stop Detaining Immigrants at Guantánamo Bay", "url": "https://www.aclu.org/press-releases/federal-judge-rules-trump-administration-must-stop-detaining-immigrants-at-guantanamo-bay", "publishedAt": "2026-12-18", "kind": "Primary (plaintiffs’ counsel)"}
+   ],
+   "threadId": "us-immigration-enforcement",
+   "threadTitle": "America’s immigration crackdown",
+   "threadSummary": "The Trump administration’s deportation drive and its effects on communities and the country."
+  },
+  {
+   "id": "iran-threatens-ship-to-ship-transfers",
+   "section": "world",
+   "title": "Iran’s Revolutionary Guards threaten the ship-to-ship oil transfers that have kept Gulf crude moving",
+   "category": "War and shipping",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": ["middle-east"],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-18 / 2026-12-20",
+   "body": "The Islamic Revolutionary Guard Corps said on Friday that vessels taking part in ship-to-ship transfers of crude oil would be watched by its intelligence services with greater seriousness, a warning aimed at the main workaround traders have used to move Gulf oil despite attacks near the Strait of Hormuz. A maritime security expert said recent strikes on such tankers appeared to involve drones rather than the mines Iran has blamed. Separately, Iranian authorities called for shipping to pause overnight into Sunday because of storms.",
+   "whatChanged": "Iran extended its threats from ships passing through Hormuz to the offshore transfers between tankers that have partly replaced those passages.",
+   "whyMatters": "Ship-to-ship transfers have been one of the few ways to keep Gulf crude flowing during the war; threatening them puts more of the region’s oil trade at risk.",
+   "uncertainty": "Tehran’s account of recent tanker explosions is disputed, and Washington’s claim that Iranian oil exports have fallen to zero is hard to verify independently.",
+   "watchNext": "Whether attacks on transfer vessels increase, and whether Qatar’s mediation between Washington and Tehran produces talks.",
+   "keyFacts": [
+    "The IRGC warning on ship-to-ship transfers came on December 18",
+    "President Trump says the US blockade has cut Iranian seaborne crude exports from about 2 million barrels a day to zero",
+    "Oil has historically funded about a third of Iran’s budget",
+    "Hormozgan officials urged vessels to halt from the evening of December 19 to the morning of December 20 because of storms"
+   ],
+   "report": [
+    {
+     "heading": "The warning",
+     "paragraphs": [
+      "The National reported that the Guards’ statement singled out tankers involved in transferring crude at sea, a practice that has let cargoes avoid the most dangerous stretches near the strait. Ian Ralby, a maritime security specialist, told the newspaper that ships linked to these transfers appeared to be targeted with drones because of perceived ties to Israel, the United States and other adversaries, and that on one day last week several were hit and one sank. He called it a new wave of escalation rather than an entirely new phase.",
+      "Iran insists that vessels must coordinate passage through Hormuz with its armed forces, while Washington says freedom of navigation must be upheld."
+     ]
+    },
+    {
+     "heading": "The pressure on Iran",
+     "paragraphs": [
+      "President Trump said at the G20 summit that the American naval blockade had cut Iran’s seaborne crude exports to zero from about 2 million barrels a day. The tracking firm Vortexa has reported a halt in shipments, but the scale is difficult to confirm, The National said. Revenue from oil sold before the restrictions is expected to support the Iranian budget into early 2027."
+     ]
+    },
+    {
+     "heading": "Weather closure",
+     "paragraphs": [
+      "Mehrdad Hasanzadeh, the emergency management chief in Hormozgan province, said traffic in the strait should be suspended from Saturday evening to Sunday morning because of winds near 60 kilometres an hour and waves above 2.5 metres, TASS and APA reported, citing the state news agency IRNA. Large vessels, ferries and fishing boats were told to stay put, and a lower-level weather alert runs until midday on December 21."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz",
+    "bounds": [50, 23, 60, 30],
+    "countries": ["364", "512", "784"],
+    "labels": [
+     {"label": "Strait of Hormuz", "lon": 56.6, "lat": 26.3, "kind": "water"},
+     {"label": "Persian Gulf", "lon": 52, "lat": 27, "kind": "water"},
+     {"label": "Gulf of Oman", "lon": 58.5, "lat": 24.6, "kind": "water"}
+    ],
+    "alt": "Map of the Strait of Hormuz between Iran, Oman and the United Arab Emirates, with a marker at the Iranian port of Bandar Abbas.",
+    "caption": "Iran, Oman and the UAE · countries shown for context"
+   },
+   "locations": [
+    {"label": "Bandar Abbas, Iran", "mapLabel": "Bandar Abbas", "lon": 56.27, "lat": 27.18}
+   ],
+   "sources": [
+    {"publisher": "The National", "title": "Iran issues threat over ship-to-ship oil transfers, in Strait of Hormuz escalation", "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/", "publishedAt": "2026-12-20", "kind": "Reporting"},
+    {"publisher": "TASS", "title": "Iran seeks to suspend shipping in Strait of Hormuz until December 20 over bad weather", "url": "https://tass.com/world/2238365", "publishedAt": "2026-12-19", "kind": "Reporting (Russian state media, citing IRNA)"},
+    {"publisher": "APA", "title": "Iran calls for temporary suspension of shipping in Strait of Hormuz", "url": "https://en.apa.az/asia/iran-calls-for-temporary-suspension-of-shipping-in-strait-of-hormuz-543279", "publishedAt": "2026-12-19", "kind": "Reporting (citing IRNA)"}
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war between the US, Israel and Iran, and its effects on Gulf shipping, energy and security."
+  },
+  {
+   "id": "russia-strikes-before-holiday-truce",
+   "section": "more",
+   "title": "Russian attacks kill seven people and injure at least 88 across Ukraine days before the holiday ceasefire",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": ["europe"],
+   "status": "This week",
+   "eventDate": "2026-12-19 / 2026-12-20",
+   "whatChanged": "Zaporizhzhia region alone reported four dead and 65 wounded in a day, as Russia launched 311 long-range drones overnight into Sunday.",
+   "body": "Regional authorities reported deaths in Zaporizhzhia, Donetsk and Kherson and injuries in Kharkiv and elsewhere, including four children, the Kyiv Independent reported. Ukraine’s air force said it shot down 230 of the drones launched overnight, with 12 locations hit. The first of three US-brokered 48-hour truces is due to begin on December 24.",
+   "sources": [
+    {"publisher": "The Kyiv Independent", "title": "Russian attacks kill seven, injure at least 88 across Ukraine, with 65 wounded in Zaporizhzhia Oblast alone", "url": "https://kyivindependent.com/russian-attacks-kill-seven-injure-at-least-88-across-ukraine-with-65-wounded-in-zaporizhzhia-oblast-alone/", "publishedAt": "2026-12-20", "kind": "Reporting"}
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "us-farm-bill-passes",
+   "section": "more",
+   "title": "Congress passes the first new farm bill since 2018 and sends it to President Trump",
+   "category": "Legislation",
+   "region": "North America · United States",
+   "regions": ["north-america"],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "whatChanged": "The Senate approved the five-year bill by 88 votes to 9, a week after the House, and the president is expected to sign it.",
+   "body": "The programmes it covers are projected to cost nearly 1.4 trillion dollars over ten years, about 72 percent of it for food aid such as SNAP, CBS News reported. Democrats won a delay to 2029 of rules requiring states with high error rates to share SNAP costs, and the bill allows year-round sales of E15 fuel, Deseret News reported. Nine Republicans voted against it.",
+   "sources": [
+    {"publisher": "CBS News", "title": "Senate passes first new farm bill since 2018, sending it to Trump", "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Deseret News", "title": "Congress passes long-overdue Farm Bill for first time since 2018", "url": "https://www.deseret.com/politics/2026/12/18/farm-bill-passes-congress-first-time-since-2018/", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Legislative fights and deals between the Trump administration and Congress."
+  },
+  {
+   "id": "germany-buys-knds-stake",
+   "section": "more",
+   "title": "Germany buys half of the Leopard tank maker KNDS, matching France’s stake",
+   "category": "Defence industry",
+   "region": "Europe · Germany",
+   "regions": ["europe"],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "whatChanged": "The family owners finalised the sale of their 50 percent stake to the German government on Friday.",
+   "body": "People close to the deal told Reuters in November that Berlin would pay 6.6 billion euros, about 7.1 billion dollars; neither side has confirmed the price. Defence Minister Boris Pistorius called the company indispensable to the army’s readiness. The move gives Germany equal weight with France, which owns the other half, in decisions at the Franco-German group.",
+   "sources": [
+    {"publisher": "Reuters via Euronext", "title": "Owner families of tank maker KNDS finalise $7 billion stake sale to Germany", "url": "https://live.euronext.com/en/financial-news/owner-families-tank-maker-knds-finalise-7-billion-stake-sale-germany", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "europe-defence-industry",
+   "threadTitle": "Europe’s arms industry",
+   "threadSummary": "How European governments are expanding and taking control of weapons production as defence spending rises."
+  },
+  {
+   "id": "un-renews-drc-peacekeepers",
+   "section": "more",
+   "title": "The UN Security Council renews its peacekeeping mission in Congo for another year",
+   "category": "Peacekeeping",
+   "region": "Africa · DR Congo",
+   "regions": ["africa"],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "whatChanged": "The Council unanimously extended the mission until December 20, 2027, and called on M23 rebels to halt their offensive and Rwanda to withdraw its troops.",
+   "body": "Resolution 2845, drafted by France, authorises up to 11,500 soldiers, 600 military observers and 1,713 international police, and sets up a small base in South Kivu, Al Jazeera reported. The mission operates in eastern provinces also struggling with a large Ebola outbreak.",
+   "sources": [
+    {"publisher": "Al Jazeera", "title": "UN extends peacekeeping mission in DR Congo for a year", "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year", "publishedAt": "2026-12-19", "kind": "Reporting"}
+   ],
+   "threadId": "drc-conflict",
+   "threadTitle": "Congo’s eastern war",
+   "threadSummary": "The conflict in eastern Democratic Republic of Congo involving the M23 rebels, Rwanda and other armed groups."
+  },
+  {
+   "id": "mangione-federal-sentence",
+   "section": "more",
+   "title": "Luigi Mangione is sentenced to more than 35 years in federal prison for killing a health insurance executive",
+   "category": "Courts",
+   "region": "North America · United States",
+   "regions": ["north-america"],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "whatChanged": "Judge Margaret Garnett imposed 35 years and four months on federal stalking charges, above the 24 to 30 years recommended by guidelines but short of the life term prosecutors sought.",
+   "body": "Mangione, 28, pleaded guilty in August to tracking and shooting UnitedHealthcare’s Brian Thompson outside a Manhattan hotel in December 2024, and apologised in court, the Associated Press reported. He still faces a New York state murder trial scheduled for February 9, which could bring 25 years to life.",
+   "sources": [
+    {"publisher": "AP via OPB", "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson", "url": "https://www.opb.org/article/2026/12/18/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcare-s-brian-thompson/", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "unitedhealthcare-ceo-killing",
+   "threadTitle": "The killing of Brian Thompson",
+   "threadSummary": "The prosecution of Luigi Mangione for the 2024 killing of UnitedHealthcare’s chief executive in New York."
+  },
+  {
+   "id": "neel-nanda-leaves-deepmind",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google DeepMind’s interpretability lead quits, warning that reading AI models’ reasoning may soon stop working as a safety check",
+   "category": "AI safety",
+   "region": "Global",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-17 / 2026-12-18",
+   "body": "Neel Nanda, who led Google DeepMind’s mechanistic interpretability team for three years, has resigned and is joining METR, a nonprofit that evaluates AI systems, to work on alignment assessments. Announcing the move, he wrote that the field is not on track to make AI safe or understandable in time and that development must slow while safety speeds up. He estimated that monitoring a model’s written chain of thought may remain a reliable safeguard for only months. Google declined to comment.",
+   "hook": "One prominent researcher’s judgment rather than new evidence, but it comes from someone who built the tools used to look inside models.",
+   "whatChanged": "A senior safety researcher at a leading lab has left publicly, saying a key way of checking models’ intentions is close to expiring.",
+   "whyMatters": "Reading a model’s step-by-step reasoning is one of the main ways labs check for deception or sabotage; if it stops working, oversight will depend on tools that he says are not ready.",
+   "uncertainty": "His time estimates are personal forecasts and are reported differently, as three to twelve or six to twelve months; claims about a Gemini model’s monitorability have not been independently assessed.",
+   "watchNext": "Whether other labs publish evidence on how monitorable their newest models’ reasoning is, and progress on California’s proposed limits on compute for AI research.",
+   "keyFacts": [
+    "Nanda joined Google DeepMind in 2023 after working at Anthropic",
+    "He is moving to METR to do embedded alignment assessments",
+    "He backs California’s proposed Keeping Human Control of AI Act, introduced on December 7",
+    "Google declined to comment on his departure, according to IBTimes"
+   ],
+   "report": [
+    {
+     "heading": "What he said",
+     "paragraphs": [
+      "In posts on X and an opinion piece in The Guardian, Nanda argued that AI should be slowed and safety work accelerated, and said he was shifting his focus to buying time, OfficeChai and IBTimes reported. He warned of a possible AI Chernobyl, a disaster that could destroy public trust, and said superhuman AI would be either the best or worst thing humanity invents.",
+      "He said that reading models’ chain of thought, the reasoning text they produce before answering, would remain a reliable source of safety for only a limited period, as more capable models increasingly reason internally. OfficeChai quoted him putting it at three to twelve months; Unite.AI and Crypto Briefing reported six to twelve. He also said a recent Gemini model was less monitorable than earlier ones."
+     ]
+    },
+    {
+     "heading": "Where he is going",
+     "paragraphs": [
+      "Crypto Briefing reported that Nanda will join METR, which publishes measurements of how long a task AI systems can complete and is hiring evaluators who work inside labs. Nanda built TransformerLens, a widely used interpretability toolkit. He said he remains more optimistic about interpretability than he has been for a while, but that it is not on track to replace other safeguards."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "He supports a California bill introduced on December 7 that would require independently verified monthly reports on how computing power is allocated and cap compute used to build more capable systems; it has not passed, Unite.AI noted. IBTimes said Google declined to comment. The views quoted are his own, and the accounts rely largely on his posts and op-ed."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-20/neel-nanda-leaves-deepmind.svg",
+    "alt": "A magnifying glass over a chain of linked rings whose far links fade into darkness, standing for a model’s chain of reasoning becoming harder to read.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {"publisher": "OfficeChai", "title": "Google DeepMind's Interpretability Lead Neel Nanda Resigns, Says AI Is Moving Too Fast To Solve AI Safety In Time", "url": "https://officechai.com/ai/google-deepminds-interpretability-lead-neel-nanda-resigns-says-ai-is-moving-too-fast-to-solve-ai-safety-in-time/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "IBTimes", "title": "Top Google DeepMind Researcher Resigns With Warning of an ‘AI Chernobyl’", "url": "https://www.ibtimes.com/google-deepmind-researcher-warns-ai-chernobyl-3811094", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Crypto Briefing", "title": "Neel Nanda leaves Google to join METR for embedded alignment assessments", "url": "https://cryptobriefing.com/neel-nanda-leaves-google-joins-metr/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Unite.AI", "title": "Neel Nanda Resigns From Google DeepMind and Urges AI Slowdown", "url": "https://www.unite.ai/neel-nanda-resigns-from-google-deepmind-and-urges-ai-slowdown/", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "Efforts by governments, courts and companies to oversee the risks of the most capable AI systems."
+  },
+  {
+   "id": "gemini-helium-launch",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google releases Gemini Helium, a cheaper and faster workhorse model that it says beats its predecessor",
+   "category": "Model release",
+   "region": "Global",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-18",
+   "body": "Google launched Gemini Helium across its developer tools, business products and the Gemini app, priced at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens, with a context window of a million tokens. Google says it outperforms Gemini Hydrogen on reasoning, long-document and agent tests while using fewer tokens, and it becomes the default model for Google’s new Gemini agent. Early independent measurements put it near the top of its price class, but most published results are Google’s own.",
+   "hook": "A competitive mid-priced model rather than a new frontier, with most of the evidence so far coming from Google itself.",
+   "whatChanged": "Google replaced its main mid-tier model with one it says is faster and more capable at the same price.",
+   "whyMatters": "Mid-priced models do most of the everyday work in AI products and agents, so gains in speed and cost here shape what developers can afford to build.",
+   "uncertainty": "Independent testing is only days old, and several headline figures, including token savings and safety results, come from Google’s internal evaluations.",
+   "watchNext": "Third-party benchmark results over the coming weeks, and whether Google sets a retirement date for Gemini Hydrogen.",
+   "keyFacts": [
+    "Priced at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens",
+    "Scores 55 on the Artificial Analysis Intelligence Index at its highest setting, against 50 for Hydrogen",
+    "Generates about 251 tokens a second, against 188 for Hydrogen, by VentureBeat’s figures",
+    "Trails Claude Sonnet 5.5 on the Terminal-Bench coding test, 60.0 to 63.9 percent"
+   ],
+   "report": [
+    {
+     "heading": "The release",
+     "paragraphs": [
+      "Koray Kavukcuoglu of Google DeepMind announced Helium on December 18, rolling out in the Gemini API, AI Studio, the Antigravity coding tool, Gemini for business and the Gemini app, where free users reach it through automatic model selection. Google says it matches Hydrogen’s best score while producing over 40 percent fewer output tokens at its default setting, and that internal coding tests show 20 to 30 percent lower costs.",
+      "On Google’s comparisons, Helium improves on Hydrogen on long-context retrieval, agent tasks and resistance to indirect prompt injection, where attack success fell from 3.7 to 1.3 percent on a red-team benchmark."
+     ]
+    },
+    {
+     "heading": "Independent view",
+     "paragraphs": [
+      "VentureBeat, citing Artificial Analysis, said Helium’s top setting scores just above OpenAI’s GPT-6.2 Sol and above Claude Sonnet 5.5 on that index, though a task at the highest setting costs about 3.80 dollars and takes 11 minutes on average. It said the model is about a third faster than Hydrogen at generating text, but trails Sonnet on one coding benchmark. The weights are not released."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "VentureBeat noted that third-party testing had barely begun at launch and listed developer limitations, including ignored temperature settings and no explicit context caching. Many of the figures in Google’s announcement are labelled internal or estimated, so the model’s standing will be clearer once outside evaluators publish fuller results."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Output speed of Google’s workhorse models",
+    "measure": "Output speed",
+    "unit": "tokens per second",
+    "values": [
+     {"label": "Gemini Hydrogen, highest setting", "value": 188},
+     {"label": "Gemini Helium", "value": 251}
+    ],
+    "alt": "Bar chart showing Gemini Helium generating about 251 tokens per second against 188 for Gemini Hydrogen.",
+    "caption": "Figures at launch · VentureBeat",
+    "sourceUrl": "https://venturebeat.com/ai/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+   },
+   "sources": [
+    {"publisher": "Google", "title": "Introducing Gemini Helium", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/", "publishedAt": "2026-12-18", "kind": "Company announcement"},
+    {"publisher": "VentureBeat", "title": "Google launches new, faster, more capable low-end AI model Gemini Helium at $1.50/$7.50 and 251 tokens per second", "url": "https://venturebeat.com/ai/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "frontier-models",
+   "threadTitle": "Frontier model releases",
+   "threadSummary": "New releases of the most capable AI models and how their claims compare with independent evaluation."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "still",
+   "title": "The WHO chief returns to Congo to press for a truce as the Ebola outbreak passes 13,000 infections",
+   "category": "Health",
+   "region": "Africa · DR Congo",
+   "regions": ["africa"],
+   "status": "Still matters",
+   "eventDate": "2026-12-18 / 2026-12-19",
+   "body": "Seven months after it was declared, Congo’s Bundibugyo Ebola outbreak has infected more than 13,000 people, and about half have died, making it the country’s deadliest on record. Tedros Adhanom Ghebreyesus met officials in Kinshasa on Friday on his third visit and planned to travel to Bunia and Beni, two hotspots. He is calling for a pause in fighting in every affected area. There is still no approved vaccine or treatment, and attacks on health facilities continue.",
+   "whatChanged": "The WHO chief made a new visit to press for ceasefires, days after two arson attacks on an Ebola treatment centre in Beni.",
+   "whyMatters": "Violence in four of the eight affected provinces is stopping health workers from tracing contacts, and most new cases are among people nobody was monitoring.",
+   "uncertainty": "Totals differ between sources, and responders believe cases are under-reported where health workers have fled the fighting.",
+   "watchNext": "Whether the Security Council backs the truce of at least six months the WHO has asked for, and results from vaccine and treatment trials under way.",
+   "keyFacts": [
+    "More than 13,000 infections; about half of patients have died, according to Congolese government data",
+    "The International Rescue Committee counts more than 6,600 deaths",
+    "More than 130 attacks on health facilities since May, according to Tedros",
+    "Six in ten deaths have occurred outside treatment centres, the WHO says"
+   ],
+   "report": [
+    {
+     "heading": "The visit",
+     "paragraphs": [
+      "Tedros met the prime minister and foreign minister in Kinshasa on December 18, the Associated Press reported, before heading east over the weekend. He wrote that a pause in hostilities or a truce was needed in all affected areas to stop the virus and protect medical teams, and last week urged the Security Council to help secure truces lasting at least six months."
+     ]
+    },
+    {
+     "heading": "The scale",
+     "paragraphs": [
+      "AP described it as the fastest-growing Ebola outbreak on record, with a fatality rate of about 50 percent overall and 57 percent in North Kivu; in Beni, 65 percent of more than 1,400 patients have died. Al Jazeera, citing the International Rescue Committee, put infections above 13,300 and deaths above 6,600. An IRC survey in Beni found that nearly 45 percent of households had postponed or avoided care for fear of Ebola.",
+      "Trials of vaccines and treatments are running in the hardest-hit areas, but none is yet approved for the Bundibugyo strain."
+     ]
+    },
+    {
+     "heading": "Violence and the response",
+     "paragraphs": [
+      "Médecins Sans Frontières said its treatment centre in Beni, caring for 36 patients, was hit by two arson attacks and another centre it supports was also attacked; no one was hurt. At least 34,000 people were displaced in November by violence involving the ADF armed group, Al Jazeera reported. The WHO says most new cases were not among known contacts, a sign that transmission chains are being missed."
+     ]
+    }
+   ],
+   "sources": [
+    {"publisher": "AP via WSB-TV", "title": "WHO chief visits Congo to push for truce in the rebel conflict disrupting Ebola response", "url": "https://www.wsbtv.com/news/health/who-chief-arrives/QL63J3TXIM5W3GJUF6IJKCFQW4/", "publishedAt": "2026-12-18", "kind": "Reporting"},
+    {"publisher": "Al Jazeera", "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola", "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola", "publishedAt": "2026-12-18", "kind": "Reporting"}
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak in eastern Democratic Republic of Congo and the international response."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Eisenkot meets Trump, December 22",
+   "text": "Israel’s prime minister is due in Florida on Tuesday, days after Washington pushed through billions of dollars in bombs and interceptors for Israel."
+  },
+  {
+   "title": "Holiday ceasefires, from December 24",
+   "text": "Whether Russia and Ukraine observe the first US-brokered 48-hour truce, including in the Black Sea, after this week’s strikes on ships near Romania."
+  },
+  {
+   "title": "Japan’s quake advisory, about a week from December 19",
+   "text": "Whether the northern Pacific coast gets through the advisory period without a larger earthquake, so that officials can lift the special call for caution."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "A judge barred immigration detention at Guantanamo Bay, Congress passed a farm bill, and the administration overrode Democratic holds on arms sales to Israel. Luigi Mangione was sentenced on federal charges.",
+   "briefs": [
+    {
+     "title": "Washington moves to deport about 4,400 Somali refugees",
+     "text": "Secretary of State Marco Rubio signed an order under a national security immigration law allowing Homeland Security to begin deportation proceedings against about 4,400 Somali refugees who have not obtained permanent residency, Mwakilishi reported. The State Department said they had not completed the green card step refugees must take after a year in the country.",
+     "eventDate": "2026-12-19",
+     "sources": [
+      {"publisher": "Mwakilishi", "title": "Trump Administration Moves to Deport 4,400 Somali Refugees From the US", "url": "https://mwakilishi.com/news/2026-12-19/trump-administration-moves-to-deport-4400-somali-refugees-from-the-us", "publishedAt": "2026-12-19", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "A soldier is convicted over bets on the raid that captured Maduro",
+     "text": "A Manhattan federal jury convicted Master Sergeant Gannon Ken Van Dyke of wire fraud over bets on the prediction market Polymarket placed before the January 3 raid on Venezuela, while acquitting him on four other counts, Al Jazeera reported. His 13 bets totalling 32,000 dollars paid out more than 400,000 dollars. Sentencing is set for June 25.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others", "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others", "publishedAt": "2026-12-19", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Chile handed long sentences to the men convicted of starting the deadly 2024 Viña del Mar fires, and El Niño floods killed at least 11 people in western Ecuador.",
+   "briefs": [
+    {
+     "title": "Chile jails seven men for the deadly 2024 wildfires",
+     "text": "A Chilean court sentenced seven firefighters and forestry workers to between 21 and 38 years in prison for starting the February 2024 fires near Viña del Mar that killed 138 people, Al Jazeera reported. The court rejected prosecutors’ request for life terms, ordered compensation to the state and acquitted two other defendants.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Chile firefighters, forestry workers get long jail terms for fatal arson", "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson", "publishedAt": "2026-12-19", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Floods kill at least 11 in western Ecuador",
+     "text": "At least 11 people died and 12 were missing after flooding in San Vicente and Manta on Ecuador’s Pacific coast, and President Daniel Noboa declared a state of emergency, Al Jazeera reported. Ecuador has recorded 74 deaths linked to El Niño rains since late August.",
+     "eventDate": "2026-12-19",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Powerful floods leave 11 dead and more missing in Ecuador", "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador", "publishedAt": "2026-12-19", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Romania blamed Russia for drone strikes on three ships near its coast, Russian attacks killed seven people in Ukraine, and Germany bought half of the tank maker KNDS.",
+   "briefs": [
+    {
+     "title": "Explosions reported near the Crimean Bridge again",
+     "text": "Monitoring channels reported explosions and gunfire in Kerch overnight into Sunday and rail traffic on the bridge to Crimea was suspended, the Kyiv Independent reported, adding that it could not verify the reports or whether the bridge was damaged. Ukraine struck the bridge on December 18, and satellite images suggest Russia may turn part of its rail section into a road bypass after a November attack collapsed a road span.",
+     "eventDate": "2026-12-20",
+     "sources": [
+      {"publisher": "The Kyiv Independent", "title": "Explosions reported near Crimean Bridge amid suspected renewed attack", "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/", "publishedAt": "2026-12-20", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "The WHO chief returned to Congo to push for an Ebola truce, the UN renewed its Congo peacekeeping mission, and more Sudanese refugees reached Chad.",
+   "briefs": [
+    {
+     "title": "Aid runs short in Chad as Sudanese refugees keep arriving",
+     "text": "More than 90,000 refugees, mostly women and girls, have crossed from Sudan into Chad this year, and resources to help them are dangerously short, UNHCR’s Anton Leis Garcia said, Al Jazeera reported. Sudan’s war has killed more than 200,000 people and displaced 13 million.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN", "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un", "publishedAt": "2026-12-18", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Iran threatened ship-to-ship oil transfers near Hormuz, Washington approved large arms sales to Israel, and Nepal and Syria demanded accountability for Israeli fire that killed UN peacekeepers.",
+   "briefs": [
+    {
+     "title": "Nepal and Syria demand accountability for peacekeepers’ deaths",
+     "text": "Nepal’s foreign minister, Shisir Khanal, called in Damascus for full accountability over the Israeli artillery shell that killed four Nepali peacekeepers at a UN post in the Golan buffer zone, Al Jazeera reported. Israel calls the strike inadvertent, and the Security Council condemned it on Friday.",
+     "eventDate": "2026-12-19",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers", "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers", "publishedAt": "2026-12-19", "kind": "Reporting"}
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "A strong earthquake off Hokkaido led Japan to warn of a possible larger quake, the toll from an Indian coal mine explosion reached 42, and Pakistan pressed claims of foreign backing for Baloch militants.",
+   "briefs": [
+    {
+     "title": "India’s coal mine explosion toll rises to 42",
+     "text": "Rescuers recovered six more bodies from the Chinakuri No 3 mine in West Bengal, bringing the death toll from last Sunday’s explosion to 42, Al Jazeera reported. Up to 60 people were trapped, and carbon monoxide in parts of the mine exceeded 40 times the permitted limit.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "Death toll from India coal mine explosion rises to 42", "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42", "publishedAt": "2026-12-18", "kind": "Reporting"}
+     ]
+    },
+    {
+     "title": "Pakistan blames India and Afghanistan for Baloch attacks",
+     "text": "Pakistani forces killed six fighters who attacked installations in Pasni, Balochistan, in an attack that killed 10 civilians and a soldier, Al Jazeera reported. Pakistan’s interior minister has said India’s intelligence agency was behind an earlier attack at Reko Diq, but has not made evidence public, and India and the Taliban reject the claims.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "Al Jazeera", "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?", "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels", "publishedAt": "2026-12-18", "kind": "Analysis"}
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Australia investigated a labour-hire firm over crowded housing for Pacific seasonal workers.",
+   "briefs": [
+    {
+     "title": "Australia investigates housing for Pacific seasonal workers",
+     "text": "The Australian Workers’ Union found 26 workers under the Pacific labour mobility scheme sharing one house in Grafton, New South Wales, with one paying 110 dollars a week for a share of a garage, ABC News reported. The employment department briefly paused recruitment by the labour-hire firm Owen Pacific Workforce, then lifted the pause after improvements; its investigation continues.",
+     "eventDate": "2026-12-18",
+     "sources": [
+      {"publisher": "ABC News (Australia)", "title": "Labour-hire firm investigated over PALM scheme accommodation", "url": "https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940", "publishedAt": "2026-12-18", "kind": "Reporting"}
+     ]
+    }
+   ]
+  }
+ }
+}

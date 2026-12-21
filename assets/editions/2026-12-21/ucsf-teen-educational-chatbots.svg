@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A phone with chat bubbles beside a pencil and a test sheet with a short bar">
+<rect width="800" height="450" fill="#09131d"/>
+<rect x="190" y="80" width="160" height="300" rx="22" fill="#13283a" stroke="#cfe3f0" stroke-width="5"/>
+<rect x="215" y="125" width="95" height="34" rx="12" fill="#5b6f82"/>
+<rect x="235" y="175" width="95" height="34" rx="12" fill="#c98a5a"/>
+<rect x="215" y="225" width="80" height="34" rx="12" fill="#5b6f82"/>
+<rect x="245" y="275" width="85" height="34" rx="12" fill="#c98a5a"/>
+<rect x="430" y="95" width="200" height="270" rx="6" fill="#cfe3f0" fill-opacity="0.12" stroke="#cfe3f0" stroke-width="3"/>
+<g stroke="#cfe3f0" stroke-opacity="0.45" stroke-width="3"><line x1="455" y1="135" x2="605" y2="135"/><line x1="455" y1="165" x2="590" y2="165"/><line x1="455" y1="195" x2="600" y2="195"/></g>
+<rect x="455" y="300" width="70" height="26" rx="4" fill="#c98a5a"/>
+<g transform="rotate(35 660 260)"><rect x="645" y="150" width="22" height="190" fill="#c98a5a"/><polygon points="645,340 667,340 656,370" fill="#cfe3f0"/></g>
+</svg>

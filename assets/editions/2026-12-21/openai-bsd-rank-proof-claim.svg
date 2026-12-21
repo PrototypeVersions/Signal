@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="An elliptic curve rising above a tall stack of manuscript pages">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="#13283a" stroke="#5b6f82" stroke-width="2">
+<rect x="250" y="370" width="300" height="18" rx="2"/>
+<rect x="246" y="352" width="300" height="18" rx="2"/>
+<rect x="254" y="334" width="300" height="18" rx="2"/>
+<rect x="248" y="316" width="300" height="18" rx="2"/>
+<rect x="252" y="298" width="300" height="18" rx="2"/>
+<rect x="247" y="280" width="300" height="18" rx="2"/>
+<rect x="251" y="262" width="300" height="18" rx="2"/>
+</g>
+<g stroke="#cfe3f0" stroke-opacity="0.35" stroke-width="2">
+<line x1="270" y1="271" x2="520" y2="271"/><line x1="270" y1="289" x2="500" y2="289"/><line x1="270" y1="307" x2="525" y2="307"/>
+</g>
+<g fill="none" stroke="#c98a5a" stroke-width="7" stroke-linecap="round">
+<ellipse cx="330" cy="150" rx="48" ry="62"/>
+<path d="M640 30 C 520 70, 450 110, 438 150 C 450 190, 520 230, 640 270"/>
+</g>
+<line x1="180" y1="150" x2="680" y2="150" stroke="#5b6f82" stroke-width="2" stroke-dasharray="6 8"/>
+</svg>

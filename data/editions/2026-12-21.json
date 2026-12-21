@@ -1,0 +1,1049 @@
+{
+ "date": "2026-12-21",
+ "number": 62,
+ "cutoff": "2026-12-21T12:20:00Z",
+ "cutoffLabel": "6:20 AM CT",
+ "opening": "The US Senate failed to pass the annual defence bill for the first time in 65 years amid a fight over the Iran war. Ukraine said it cut the Crimean Bridge railway, Israel’s new prime minister condemned a violent protest, and OpenAI claimed a proof on a famous maths problem.",
+ "leadStoryId": "senate-defence-bill-fails",
+ "stories": [
+  {
+   "id": "senate-defence-bill-fails",
+   "section": "world",
+   "title": "The Senate fails to advance the annual defence bill for the first time in 65 years, after a fight over the Iran war",
+   "category": "Congress and defence",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-20",
+   "body": "Early on Sunday the Senate voted 56 to 42 to move forward the National Defense Authorization Act, worth up to about 1.15 trillion dollars, four votes short of the 60 it needed. The annual law, which sets Pentagon policy and authorizes pay rises and weapons purchases, has passed every year for six decades. Democrats wanted language restricting offensive military operations against Iran, which Republicans and the White House refused. The Senate then left for the year; a new Congress with Democratic majorities in both chambers convenes on January 3.",
+   "whatChanged": "Congress is now set to end a year without passing its annual defence policy law for the first time in 65 years.",
+   "whyMatters": "The impasse turns the Iran war into a fight over the defence budget: pay and allowance increases, money authorized for Ukraine and other Pentagon priorities now wait for a Democratic-led Congress that wants limits on the war.",
+   "uncertainty": "At least five Democrats voted to advance the bill, so accounts of who blocked it differ, and it is unclear what limits on Iran a new version would contain or whether President Trump would sign it.",
+   "watchNext": "Whether Democratic leaders bring a revised bill with restrictions on the Iran war soon after January 3, and how the White House responds.",
+   "keyFacts": [
+    "The procedural vote failed 56 to 42; 60 votes were needed",
+    "The bill would authorize an estimated 1 trillion to 1.15 trillion dollars for defence",
+    "The Senate draft authorized up to 750 million dollars for the Ukraine Security Initiative",
+    "The new Congress, with Democratic majorities, begins on January 3, 2027"
+   ],
+   "report": [
+    {
+     "heading": "The vote",
+     "paragraphs": [
+      "The Senate held the procedural vote in the early hours of Sunday, December 20, as it worked through its final business before the holidays. The bill won 56 votes, short of the 60 required to overcome a filibuster, CBS News and The National News Desk reported. The House had also failed to advance its version in recent weeks.",
+      "The dispute centred on the war with Iran that began in February. Democrats sought language limiting offensive operations; Republicans opposed it. Senator Jack Reed of Rhode Island, the senior Democrat on the Armed Services Committee, was among five Democrats who voted to advance the bill while pressing for a vote on an amendment to stop offensive operations against Iran, according to The National News Desk. Senator Bernie Sanders said he would not support a bill that raised military spending so sharply."
+     ]
+    },
+    {
+     "heading": "What is held up",
+     "paragraphs": [
+      "The authorization sets policy and spending limits rather than handing out money, but it carries a pay rise for service members, munitions purchases and other priorities. Legis1, citing Air & Space Forces Magazine, said troops would miss increases in hazard pay and housing allowances without it. The Senate draft also extended the Ukraine Security Initiative, authorizing up to 750 million dollars for weapons, equipment and training, along with intelligence sharing with Kyiv, the Kyiv Independent reported."
+     ]
+    },
+    {
+     "heading": "Blame and next steps",
+     "paragraphs": [
+      "Republican Senator John Kennedy told CBS’s Face the Nation that the outcome was a deep disappointment, saying President Trump and Secretary of State Marco Rubio could not accept the Democrats’ language, and predicted an eventual deal. Trump had said on December 17 that he would not sign a bill without something good in it, Legis1 reported. Democrats, who take control of both chambers in January, have said they will pass their own defence bill. The Senate has no further sessions scheduled this year, and Reuters reporting cited by Legis1 said the likeliest path is a new bill in January."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "The Senate vote on the defence bill",
+    "measure": "Senate votes on advancing the National Defense Authorization Act, December 20, 2026",
+    "unit": "votes",
+    "values": [
+     {
+      "label": "Voted to advance",
+      "value": 56
+     },
+     {
+      "label": "Needed to advance",
+      "value": 60
+     },
+     {
+      "label": "Voted against",
+      "value": 42
+     }
+    ],
+    "alt": "Bar chart showing 56 senators voting to advance the defence bill, short of the 60 needed, with 42 voting against.",
+    "caption": "Procedural vote in the early hours of December 20 · CBS News",
+    "sourceUrl": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war"
+   },
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Senate approves spy authority while defense bill falls short in final sprint",
+     "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National News Desk via NBC Montana",
+     "title": "Defense bill fails in Senate for first time in 65 years",
+     "url": "https://nbcmontana.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Legis1",
+     "title": "Senate Fails to Advance NDAA as Parties Split Over Blame",
+     "url": "https://legis1.com/news/ndaa-vote-senate-fails-to-advance-as-parties",
+     "publishedAt": "2026-12-20",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+     "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Legislative fights and deals between the Trump administration and Congress."
+  },
+  {
+   "id": "crimean-bridge-rail-strike",
+   "section": "world",
+   "title": "Ukraine says it has cut the railway on the Crimean Bridge in its second strike in three days, as a blackout hits Crimea",
+   "category": "War",
+   "region": "Europe · Ukraine and Crimea",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-20",
+   "body": "Ukraine’s General Staff said its forces hit the railway section of the bridge to occupied Crimea more than 20 times overnight into Sunday, using Ukrainian-made Flamingo and Neptune missiles and long-range drones, and that the rail connection had been completely halted. Crimea’s Russian-installed leader Sergei Aksyonov said more than 200 drones and missiles were fired. Rail and suburban train services were suspended, and later on Sunday power was cut across the peninsula. It was the second reported attack on the crossing in three days.",
+   "whatChanged": "After reports of explosions near Kerch on Sunday, Kyiv now says it has disabled the bridge’s rail line, and Russian-installed officials have confirmed suspended traffic and a blackout across Crimea.",
+   "whyMatters": "The bridge is Russia’s main rail link to Crimea and to its forces in southern Ukraine; with the road section wrecked in November, losing the railway would push supplies onto longer land routes days before a planned holiday truce.",
+   "uncertainty": "The extent of the damage has not been independently confirmed, Russia has not said how long repairs will take, and the cause of the blackout has not been officially established.",
+   "watchNext": "Satellite images of the rail arch, any Russian retaliation, and whether the Christmas truce that Moscow confirmed on December 14 goes ahead.",
+   "keyFacts": [
+    "Ukraine says the railway section was hit more than 20 times overnight on December 20",
+    "Kyiv says it used only Ukrainian-made weapons, including Flamingo and Neptune missiles",
+    "Aksyonov said more than 200 drones and missiles were launched",
+    "The bridge’s road section was destroyed just over a month earlier, in November"
+   ],
+   "report": [
+    {
+     "heading": "What Kyiv says",
+     "paragraphs": [
+      "Ukraine’s General Staff said several Flamingo missiles struck where an arch column meets the railway span, which it described as a particularly exposed part of the structure, and that Russian Pantsir and S-400 air defence systems were also hit, the Kyiv Independent reported. It said all the weapons used were made in Ukraine and that the connection with occupied Crimea had been completely stopped."
+     ]
+    },
+    {
+     "heading": "What Russian-installed officials said",
+     "paragraphs": [
+      "Sergei Aksyonov, the Russian-installed head of Crimea, put the number of drones and missiles at more than 200. Rail traffic was suspended after reports of explosions and gunfire in Kerch, and the local suburban rail operator halted trains without giving a reason. Later on Sunday Yuriy Gotsanyuk, head of the peninsula’s Russian-installed government, said power restrictions had been imposed across Crimea while crews repaired energy facilities. The Institute for the Study of War noted that Crimean authorities confirmed both the traffic suspension and a failure of the power grid."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Ukraine struck the bridge on December 18, and a satellite image from December 19 showed repairs under way, the Kyiv Independent said. The road section was destroyed in November. Robert Brovdi, who commands Ukraine’s drone forces, claims road traffic on the land corridor to Crimea has fallen by 89 percent, a figure that has not been independently verified. Russia’s defence ministry confirmed on December 14 that it would observe three holiday truces after a call between Presidents Trump and Putin."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Kerch Strait and the Crimean Bridge",
+    "bounds": [
+     32,
+     43.8,
+     39.5,
+     47.2
+    ],
+    "countries": [
+     "804",
+     "643"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 34,
+      "lat": 44.2,
+      "kind": "water"
+     },
+     {
+      "label": "Sea of Azov",
+      "lon": 36.8,
+      "lat": 46.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Crimean Peninsula and southern Russia, marking the Crimean Bridge across the Kerch Strait between the Black Sea and the Sea of Azov.",
+    "caption": "Crimea, Ukraine and southern Russia · approximate location of the bridge"
+   },
+   "locations": [
+    {
+     "label": "Crimean Bridge, Kerch Strait",
+     "mapLabel": "Crimean Bridge",
+     "lon": 36.51,
+     "lat": 45.3
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Ukraine war latest: Ukraine claims destruction of Crimean Bridge rail line in overnight attack as blackout hits occupied peninsula",
+     "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-claims-destruction-of-crimean-bridge-rail-line-in-overnight-attack-as-blackout-hits-occupied-peninsula/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Institute for the Study of War and Critical Threats",
+     "title": "Russian Offensive Campaign Assessment, December 20, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
+     "publishedAt": "2026-12-20",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+     "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "israel-protest-violence-eisenkot",
+   "section": "world",
+   "title": "Israel’s new prime minister condemns a violent pro-Netanyahu protest as he prepares to meet Trump",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-19 / 2026-12-20",
+   "body": "Thousands of supporters of former prime minister Benjamin Netanyahu blocked Tel Aviv’s main highway on Saturday night, setting fires and clashing with police, who used a water cannon and stun grenades. Police said 43 officers were hurt and 45 people arrested, and some protesters chanted against Arabs. On Sunday Prime Minister Gadi Eisenkot condemned the violence, while his public security minister accused Netanyahu, who addressed the rally by video, of inciting it. Eisenkot meets President Trump in Florida on Tuesday.",
+   "whatChanged": "The largest protest since Eisenkot ousted Netanyahu on December 10 turned violent, and a cabinet minister has openly blamed the former prime minister.",
+   "whyMatters": "Eisenkot leads a minority government that depends on outside support from Arab-led parties, so street pressure and fears for Arab citizens’ safety test it just as he tries to settle relations with Washington.",
+   "uncertainty": "Injury figures differ between the police and emergency services, and it is not yet clear whether the protests will grow or how Netanyahu’s camp will respond to the accusations.",
+   "watchNext": "Eisenkot’s meeting with Trump at Mar-a-Lago on December 22, expected to cover Iran, Gaza, Lebanon and Syria.",
+   "keyFacts": [
+    "Police said 43 officers were injured, 13 of them taken to hospital",
+    "45 people were arrested after the Saturday night protest",
+    "Eisenkot ousted Netanyahu in a parliamentary vote on December 10",
+    "Eisenkot is due to meet Trump at Mar-a-Lago at 4 p.m. local time on December 22"
+   ],
+   "report": [
+    {
+     "heading": "The protest",
+     "paragraphs": [
+      "Demonstrators blocked the Ayalon highway through Tel Aviv after the end of the Sabbath on Saturday, December 19, set fires and threw stones and fireworks, according to police quoted by the Associated Press. Officers used a water cannon and stun grenades, and train services were halted for about two hours while tracks were cleared. Police reported 43 officers injured and 45 arrests; emergency services said about two dozen other people were taken to hospital.",
+      "Netanyahu spoke to the crowd by livestream, and speakers included Itamar Ben-Gvir and Israel Katz. Some protesters chanted death to Arabs, and a crowd surrounded a home where the Knesset speaker, Matan Kahana, was present."
+     ]
+    },
+    {
+     "heading": "Accusations",
+     "paragraphs": [
+      "Eisenkot condemned the violence at Sunday’s cabinet meeting. Public Security Minister Yair Golan accused Netanyahu of stoking hatred and chaos, and a remark by Golan comparing the unrest to an internal uprising drew condemnation from Netanyahu’s Likud party. Residents of Abu Ghosh, an Arab town near Jerusalem, told the AP they feared attacks. Eisenkot governs without Arab-led parties in his coalition, though they backed him in the December 10 vote."
+     ]
+    },
+    {
+     "heading": "The Florida trip",
+     "paragraphs": [
+      "The Times of Israel reported that Eisenkot will fly to Mar-a-Lago for a meeting with Trump on Tuesday afternoon and return directly afterwards. Iran is expected to top the agenda; Trump has said he wants to put off any new offensive until after the new year. Gaza’s 20-point plan, buffer zones in Lebanon and Syria, and settler violence in the West Bank are also on the list. The US ambassador, Mike Huckabee, said he expected no real setback in relations."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Tel Aviv and Jerusalem",
+    "bounds": [
+     33.8,
+     30.6,
+     36.4,
+     33.4
+    ],
+    "countries": [
+     "376"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.2,
+      "lat": 32.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel marking Tel Aviv, where the protest took place, and Jerusalem, where the cabinet met.",
+    "caption": "Israel · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Tel Aviv",
+     "lon": 34.78,
+     "lat": 32.08
+    },
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.78
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Israel's prime minister condemns anti-government protest that turned violent",
+     "url": "https://www.pbs.org/newshour/world/israels-prime-minister-condemns-anti-government-protest-that-turned-violent",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AP via PBS NewsHour",
+     "title": "Thousands protest in Tel Aviv in largest demonstration since Eisenkot took office",
+     "url": "https://pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Eisenkot to meet Trump at Mar-a-Lago on Tuesday in ‘whirlwind’ visit",
+     "url": "https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/",
+     "publishedAt": "2026-12-17",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "canada-eu-ukraine-budget-aid",
+   "section": "world",
+   "title": "Canada pledges 3.15 billion dollars for Ukraine’s 2027 budget as the EU prepares to pay almost 10 billion euros",
+   "category": "War financing",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-20",
+   "body": "President Volodymyr Zelensky said on Sunday that Canada will give 2.95 billion euros, about 3.15 billion dollars, toward Ukraine’s 2027 budget, which faces a shortfall of roughly 70 billion euros. Hours earlier he said the European Union would pay a further 9.85 billion euros before the end of the year, the remaining part of a 90 billion euro loan agreed in April, which he said would fully fund this year’s defence budget. Ukraine’s own revenue covers only about a third of its spending.",
+   "whatChanged": "Two large payments for Ukraine were announced on the same weekend that the US defence bill carrying American aid stalled in the Senate.",
+   "whyMatters": "With domestic revenue covering about a third of spending, outside money decides whether Ukraine can pay soldiers and buy weapons in 2027, and Canada and Europe are carrying more of that load.",
+   "uncertainty": "The figures come from Zelensky; EU diplomats confirmed the EU amount to the Kyiv Independent, but Canada’s terms and timing were not set out, and most of next year’s gap is still unfunded.",
+   "watchNext": "Whether other partners follow with pledges for 2027, and when the EU money arrives before December 31.",
+   "keyFacts": [
+    "Canada: 2.95 billion euros (3.15 billion dollars) toward the 2027 budget",
+    "EU: 9.85 billion euros due before the end of 2026",
+    "Ukraine’s 2027 budget shortfall is about 70 billion euros",
+    "Canada has given 5.62 billion euros in budget support since 2022"
+   ],
+   "report": [
+    {
+     "heading": "The pledges",
+     "paragraphs": [
+      "Zelensky announced the Canadian contribution late on Sunday, December 20, calling it substantial and urging other partners to follow, the Kyiv Independent reported. Since 2022 Canada has provided about 5.62 billion euros in budget support, plus 3.28 billion euros drawn from the proceeds of frozen Russian assets. In October Prime Minister Mark Carney pledged an initial 500 million euros to the EU’s Ukraine Support Loan.",
+      "Earlier the same day Zelensky said the EU would pay out 9.85 billion euros before the end of the year. That is the unpaid remainder of a 90 billion euro EU loan agreed in April, and EU diplomats confirmed the figure, according to the Kyiv Independent."
+     ]
+    },
+    {
+     "heading": "The gap",
+     "paragraphs": [
+      "Ukraine’s domestic revenue covers only about a third of state spending. Kyiv estimates its 2027 shortfall at around 70 billion euros, and in October Zelensky put the cost of the war next year at 155 billion euros. The Canadian money therefore covers only a small part of what is needed."
+     ]
+    },
+    {
+     "heading": "American aid on hold",
+     "paragraphs": [
+      "The announcements came as the US Senate failed to advance the annual defence bill, whose draft extended the Ukraine Security Initiative with up to 750 million dollars for weapons and training. The Kyiv Independent said that money is now in limbo until the new Congress acts."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Money for Ukraine’s budget",
+    "measure": "New support announced on December 20, 2026, compared with Ukraine’s estimated 2027 budget shortfall",
+    "unit": "billion euros",
+    "values": [
+     {
+      "label": "Canada, for 2027",
+      "value": 2.95
+     },
+     {
+      "label": "EU, due by end of 2026",
+      "value": 9.85
+     },
+     {
+      "label": "Estimated 2027 shortfall",
+      "value": 70
+     }
+    ],
+    "alt": "Bar chart comparing Canada’s 2.95 billion euro pledge and the EU’s 9.85 billion euro payment with Ukraine’s estimated 70 billion euro shortfall for 2027.",
+    "caption": "The EU payment covers 2026; the shortfall is Kyiv’s estimate for 2027 · The Kyiv Independent",
+    "sourceUrl": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/"
+   },
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Canada to provide $3.15 billion to help support Ukraine's 2027 budget, Zelensky says",
+     "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Zelensky announces almost 10 billion euros in EU aid to come by end of 2026",
+     "url": "https://kyivindependent.com/zelensky-announces-almost-10-billion-euros-in-eu-aid-to-come-by-end-of-2026/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "U.S. Senate fails to pass national defense bill, stalling Ukraine funding",
+     "url": "https://kyivindependent.com/u-s-senate-fails-to-pass-national-defense-bill-stalling-ukraine-funding/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "fisa-702-short-extension",
+   "section": "more",
+   "title": "Congress renews a lapsed overseas surveillance power, but only until June",
+   "category": "Surveillance",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-20",
+   "whatChanged": "The Senate voted 73 to 25 early on Sunday to extend Section 702 until June 17, 2027, sending the House-passed bill to the president.",
+   "body": "Section 702 lets US intelligence agencies collect the communications of foreigners abroad without a warrant; critics object that it also sweeps in Americans who are in contact with them. Lawmakers had first sought a three-year renewal. The short extension means the debate returns next year under a Democratic-controlled Congress.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Senate approves spy authority while defense bill falls short in final sprint",
+     "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "white-house-and-congress",
+   "threadTitle": "The White House and Congress",
+   "threadSummary": "Legislative fights and deals between the Trump administration and Congress."
+  },
+  {
+   "id": "senate-ai-chip-export-curbs",
+   "section": "more",
+   "title": "The Senate unanimously passes curbs on exporting advanced AI chips to China",
+   "category": "Technology policy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america",
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-20",
+   "whatChanged": "The chip export legislation, approved in the Senate’s final weekend session, now goes to the House, which is due back on Monday for its last day of the session.",
+   "body": "CBS News reported that the Senate passed the measure without objection and that Senator Elizabeth Warren called it a critical step forward. Earlier this month Bloomberg reported that lawmakers were pushing three export bills: one to block sales of the most advanced chips to China, one to require tracking of chips sent abroad, and one to restrict chipmaking tools. Those bills had been attached to the defence bill, which has now stalled.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Senate approves spy authority while defense bill falls short in final sprint",
+     "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Emergent (from Bloomberg)",
+     "title": "Congress Nears Tougher China AI Chip Curbs in Defense Bill",
+     "url": "https://emergent.sh/news/congress-nears-tougher-china-ai-chip-curbs",
+     "publishedAt": "2026-12-04",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules governing them."
+  },
+  {
+   "id": "drone-hits-tanker-transfer-zone-iraq",
+   "section": "more",
+   "title": "A drone hits a tanker in a ship-to-ship transfer area off Iraq, as an expert doubts Iran’s claims about mines",
+   "category": "Gulf shipping",
+   "region": "Middle East · Iraq and the Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-18 / 2026-12-20",
+   "whatChanged": "After Iran’s Revolutionary Guards warned ships carrying out ship-to-ship oil transfers, a drone struck the tanker SHT2 in a transfer area near Khor Al Zubair in Iraqi waters.",
+   "body": "Iraq said the drone hit the Marshall Islands-flagged tanker’s funnel and debris fell on a second ship, the Ophelia1, without casualties or damage; India said all 21 Indian sailors aboard were safe. Maritime security expert Ian Ralby told The National that the evidence contradicts Iran’s near-daily claims that ships are hitting mines and points instead to drones. Washington says its blockade has cut Iran’s seaborne crude exports to zero, which is hard to verify independently.",
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iran issues threat over ship-to-ship oil transfers in Strait of Hormuz escalation",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war between the US, Israel and Iran, and its effects on Gulf shipping, energy and security."
+  },
+  {
+   "id": "zaporizhzhia-strikes-continue",
+   "section": "more",
+   "title": "Russian attacks kill six more people in Zaporizhzhia region, where 142 wounded are in hospital",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-20 / 2026-12-21",
+   "whatChanged": "All six deaths reported across Ukraine over the past day were in Zaporizhzhia region, where 37 of those in hospital are in serious condition, including six children.",
+   "body": "Russia launched 126 drones overnight into Monday, 101 of which were shot down, Ukraine’s air force said. President Zelensky said Russia was tormenting Zaporizhzhia and had made 180 strikes on Ukraine’s energy system in a week. People were also injured in Kramatorsk, Kherson, Kyiv and Nizhyn.",
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Russian attacks kill 6, injure 26 across Ukraine over past day as Moscow continues devastating strikes on Zaporizhzhia",
+     "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "operation-vivaldi-donbas-gains",
+   "section": "more",
+   "title": "Ukraine says it has retaken about 100 square kilometres in Donbas in a new phase of its Lyman counteroffensive",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-21",
+   "whatChanged": "Brigadier General Andrii Biletskyi announced a fifth stage of Operation Vivaldi, which he says has now reclaimed about 400 square kilometres in all.",
+   "body": "Biletskyi said Ukrainian forces eliminated a Russian bridgehead between two rivers near Lyman and named villages including Ivanivka and Bilohorivka. He claimed more than 5,000 Russian troops were killed or wounded in this phase. The figures are Ukrainian military claims and have not been independently verified.",
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Ukraine retakes another 100 square kilometers in Donbas, eliminates over 5,000 Russian troops in Operation Vivaldi, military says",
+     "url": "https://kyivindependent.com/ukraine-retakes-another-100-square-kilometers-in-donbas-eliminates-over-5-000-russian-troops-in-operation-vivaldi-military-says/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "serbia-blast-gru-assessment",
+   "section": "more",
+   "title": "US intelligence reportedly blames Russia’s military intelligence for the deadly blast at a Serbian explosives plant",
+   "category": "Sabotage",
+   "region": "Europe · Serbia",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-18 / 2026-12-19",
+   "whatChanged": "The New York Times reported that US intelligence agencies have assessed that Russia’s GRU was responsible for the December 12 explosion at the Prva Iskra plant in Barič, according to the Institute for the Study of War.",
+   "body": "The blast killed 16 people and injured about 1,700, and Serbia’s acting president, Aleksandar Cupic, said Belgrade would seek international investigators. Russian Foreign Ministry spokeswoman Maria Zakharova dismissed the accusations. Ammunition made with explosives from the plant had reached Ukraine through third countries, and Serbian officials had not ruled out sabotage.",
+   "sources": [
+    {
+     "publisher": "Institute for the Study of War and Critical Threats",
+     "title": "Russian Offensive Campaign Assessment, December 20, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-20-2026",
+     "publishedAt": "2026-12-20",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Atlantic Council",
+     "title": "Experts react: Why officials aren’t ruling out ‘sabotage’ after Serbia’s explosion",
+     "url": "https://www.atlanticcouncil.org/dispatches/experts-react-why-officials-arent-ruling-out-sabotage-after-serbias-explosion/",
+     "publishedAt": "2026-12-14",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "serbia-baric-explosion",
+   "threadTitle": "The Barič explosives plant disaster",
+   "threadSummary": "The December 2026 explosions at Serbia’s Prva Iskra explosives plant in Barič and the investigation into their cause."
+  },
+  {
+   "id": "openai-bsd-rank-proof-claim",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI posts an AI-generated proof of the core of the Birch and Swinnerton-Dyer conjecture, and an independent machine check passes",
+   "category": "AI and mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-19 / 2026-12-20",
+   "body": "OpenAI published papers dated December 19 claiming that, for every elliptic curve over the rational numbers, the curve’s rank equals the order of vanishing of its L-function, the central statement of one of the seven Millennium Prize problems. The main paper runs 896 pages, with companions bringing the total to about 2,600. MIT mathematician Andrew Sutherland reported that the formal Lean proof of the rank result passed his checks. The conjecture’s full formula remains unproved, and expert review has only begun.",
+   "hook": "A machine-checked claim on a famous problem is a genuine step, but the formal check covers only what was formalized, and mathematicians have barely started reading.",
+   "whatChanged": "OpenAI has moved from smaller conjectures to a claimed proof of the heart of a Millennium Prize problem, with an outside formal check within a day.",
+   "whyMatters": "If it holds, it would be the most significant mathematical result yet credited to an AI system, and it tests how mathematicians can verify thousands of pages produced by machines.",
+   "uncertainty": "Reports differ on how many checks Sutherland ran, the model is unnamed, parts of the argument fall outside the formal proof, and OpenAI withdrew three manuscripts in October after a sign error. The Clay Mathematics Institute still lists the problem as unsolved.",
+   "watchNext": "Responses from number theorists reading the manuscripts, and any statement from the Clay Mathematics Institute.",
+   "keyFacts": [
+    "Papers dated December 19 were posted to OpenAI’s mathematics repository on GitHub",
+    "The main manuscript is 896 pages; about 2,600 pages with companion papers",
+    "MIT’s Andrew Sutherland reported that the Lean proof of the rank result checked out",
+    "The leading-coefficient part of the conjecture is not proved in general",
+    "Clay rules require journal publication and two years of general acceptance"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "The Birch and Swinnerton-Dyer conjecture links the number of independent rational points on an elliptic curve, its rank, to the behaviour of an associated function at a single point. OpenAI’s main paper claims to prove this rank statement for all elliptic curves over the rationals, along with the analytic continuation it requires, according to ForkLog and Crypto Briefing. Companion papers claim results including finiteness of the Tate–Shafarevich group and a Riemann hypothesis for these curves. Sam Altman and Greg Brockman shared the work, but OpenAI issued no press release, MACCUS reported."
+     ]
+    },
+    {
+     "heading": "Checking it",
+     "paragraphs": [
+      "The proof comes with a large formalization in Lean, a language in which a computer checks every logical step. Andrew Sutherland of MIT ran checks on separate machines and reported that the rank proof and other results passed, according to Martin Cid Magazine and MACCUS; the outlets give different counts of how many checks he ran. Sutherland stressed that machine checks do not replace review by the mathematical community, ForkLog reported.",
+      "A formal proof confirms only the statement that was formalized. OpenAI’s own guide says an extension to higher symmetric powers is not part of the formalization, and the papers call themselves raw research data that may contain problems in unformalized parts, Crypto Briefing reported."
+     ]
+    },
+    {
+     "heading": "What is not settled",
+     "paragraphs": [
+      "The full conjecture also predicts the leading coefficient of the function, which the papers do not prove in general. Clay rules require publication in a journal and two years of acceptance before a prize, and the institute still lists the problem as unsolved. OpenAI has made earlier claims, including on the Navier-Stokes problem in September and on Beal’s conjecture this month, and withdrew three manuscripts in October after a sign error."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-21/openai-bsd-rank-proof-claim.svg",
+    "alt": "An elliptic curve drawn in copper, a looping curve with a separate oval, rising above a tall stack of manuscript pages, standing for the long machine-written proof about elliptic curves.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Crypto Briefing",
+     "title": "OpenAI posts claimed proof of Birch and Swinnerton-Dyer rank conjecture",
+     "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ForkLog",
+     "title": "OpenAI Claims Proof of Rank Part of Millennium Problem",
+     "url": "https://forklog.com/en/openai-claims-proof-of-rank-part-of-millennium-problem/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Martin Cid Magazine",
+     "title": "OpenAI’s Birch and Swinnerton-Dyer proof clears an MIT mathematician’s Lean check",
+     "url": "https://www.martincid.com/technology-sv/openai-birch-swinnerton-dyer-rank-conjecture-proof-lean/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "MACCUS",
+     "title": "OpenAI says its AI solved a $1 million Millennium Prize Problem",
+     "url": "https://maccus.fr/en/openai-birch-swinnerton-dyer-conjecture/",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to generate and test scientific results, and how far those claims hold up."
+  },
+  {
+   "id": "anthropic-limits-pretraining-research",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic says its next Opus model will refuse to help with research on pretraining large language models",
+   "category": "AI safeguards",
+   "region": "Global",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-18 / 2026-12-20",
+   "body": "Anthropic said on December 18 that its next Opus model will decline requests about pretraining large language models, including training data, tokenizers, architectures, optimizers and scaling, and will pass them to an earlier model instead. Coding and machine learning outside language models, such as fraud detection or recommendation systems, are not affected. The company presented the change as a safeguard against advances that could sharply speed up AI development, and acknowledged it would be unpopular. Some researchers criticised it, and others suggested it also suits the company commercially.",
+   "hook": "An unusual decision to limit what a commercial model will do for safety reasons, though its exact scope and its effect are not yet clear.",
+   "whatChanged": "A leading AI company has said it will restrict a future model’s help with the research used to build more capable AI systems, not only with weapons or cyberattacks.",
+   "whyMatters": "AI models are increasingly used to speed up AI research itself; limiting that is one way to slow an accelerating race, but it also affects outside researchers and Anthropic’s competitors.",
+   "uncertainty": "Accounts differ on whether reinforcement learning and hardware kernel work are restricted and on which model handles blocked requests, and Anthropic says its filters may misfire.",
+   "watchNext": "The release of the next Opus model, how often legitimate research requests are refused, and whether other labs adopt or reject similar limits.",
+   "keyFacts": [
+    "Announced on December 18 by co-founder Sam McCandlish",
+    "Restricted areas include pretraining data, tokenizers, architectures, optimizers and scaling",
+    "Non-language-model coding and machine learning work is not blocked",
+    "Nvidia criticised the policy publicly, and Elon Musk agreed with the criticism"
+   ],
+   "report": [
+    {
+     "heading": "What Anthropic announced",
+     "paragraphs": [
+      "In a post on December 18, Anthropic co-founder Sam McCandlish, who oversees the company’s scaling policy, said the next Opus model would refuse help with research on pretraining large language models, according to Bitdoze and AI eNews. AI Weekly reported that blocked requests would fall back to Claude Opus 5.5, while Bitdoze said developers using the API could opt in to an earlier model. The company described the target as so-called compute multipliers, discoveries that let developers get much more capability from the same computing power, and said it expected the change to be unpopular."
+     ]
+    },
+    {
+     "heading": "Scope and limits",
+     "paragraphs": [
+      "Ordinary software and machine learning outside language models are not covered, AI Weekly said. Reports diverge on other areas: AI Weekly said most reinforcement learning and kernel work is also restricted, while Bitdoze said most of that work is not yet blocked. Bitdoze also reported that Anthropic said its public models have been trained to improve more slowly at AI research and development, and that internal models are exempt. Anthropic acknowledged that its filters may sometimes misfire."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Nvidia criticised the policy on social media on Saturday and Elon Musk agreed, AI eNews reported. Academic Mark Riedl called it silly and said it would push scientific users to other providers, while commentator Dare Obasanjo remarked that safety and Anthropic’s business interests appeared to coincide, according to AI Weekly. Others questioned whether the move was aimed at safety or at competitors."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-21/anthropic-limits-pretraining-research.svg",
+    "alt": "A copper padlock closed across a rising staircase of stacked blocks, standing for a model refusing to help build the next, larger generation of AI.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "AI Weekly",
+     "title": "Anthropic to Block Its Next Opus Model From LLM Pretraining Research, Falling Back to Claude Opus 5.5",
+     "url": "https://aiweekly.co/alerts/anthropic-to-block-its-next-opus-model-from-llm-pretraining-research-falling",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Bitdoze",
+     "title": "AI & Tech News Digest — December 20, 2026",
+     "url": "https://www.bitdoze.com/news/2026-12-20/",
+     "publishedAt": "2026-12-20",
+     "kind": "News digest"
+    },
+    {
+     "publisher": "AI eNews",
+     "title": "AI News December 20, 2026: What Happened in AI That Day",
+     "url": "https://aienews.org/digest/2026-12-20/",
+     "publishedAt": "2026-12-20",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "Efforts by governments, courts and companies to oversee the risks of the most capable AI systems."
+  },
+  {
+   "id": "ucsf-teen-educational-chatbots",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "Teenagers who used educational chatbots scored lower on cognitive tests, a small study finds",
+   "category": "AI and learning",
+   "region": "North America · United States",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-19",
+   "body": "Researchers led by Jason Nagata at the University of California, San Francisco tracked app use on the Android phones of 780 teenagers, average age 16, for about three weeks between 2022 and 2024. The 40 who used educational AI apps scored about nine points lower on an overall cognitive index than their peers, while general and companion chatbots showed no significant link. Published in BMC Medicine, the study cannot tell whether the apps cause lower scores or whether struggling students turn to them.",
+   "hook": "An association in a small group of users, not proof that homework AI harms thinking, but a reason for better studies.",
+   "whatChanged": "A peer-reviewed study has linked educational chatbot use specifically, rather than AI use in general, to lower cognitive test scores in teenagers.",
+   "whyMatters": "Schools and families are adopting AI tutors quickly, and evidence on how they affect learning is thin.",
+   "uncertainty": "Only 40 teenagers used educational AI apps, the data predate newer homework tools, and the lead author says the study does not show that AI makes teenagers less intelligent.",
+   "watchNext": "Studies that follow the same students over time, which the authors say are needed to separate cause from effect.",
+   "keyFacts": [
+    "780 teenagers from the ABCD Study, average age 16",
+    "About one in five used any AI chatbot app",
+    "40 educational AI users scored about nine points lower on an overall cognitive index",
+    "Published in BMC Medicine"
+   ],
+   "report": [
+    {
+     "heading": "What the study found",
+     "paragraphs": [
+      "The team passively monitored smartphone use among teenagers enrolled in the long-running Adolescent Brain Cognitive Development Study, AI Weekly reported. About one in five used some AI chatbot app, but only 40 used apps designed for education. Those 40 scored about nine points lower on an overall measure from the NIH Toolbox cognitive tests and more than seven points lower on both crystallized and fluid cognition. For general-purpose and companion chatbots the association was not statistically significant."
+     ]
+    },
+    {
+     "heading": "Cause or effect",
+     "paragraphs": [
+      "Nagata offered two explanations: students may hand off thinking to the apps, or students who already struggle may be more likely to use homework helpers. He said nine points could separate an A from a B, but stressed that the study does not show AI makes teenagers less intelligent. The small number of educational app users, the short tracking window and the age of the data limit what it can show, and the authors say a design following the same students over time would be needed."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The study drew only on Android phones, and its data were collected between 2022 and 2024, before the latest generation of homework assistants. Futurism first reported the findings, and AI Weekly noted that only a design comparing the same students over time could separate the two explanations."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-21/ucsf-teen-educational-chatbots.svg",
+    "alt": "A phone showing chat bubbles beside a pencil and a test sheet with a short bar, standing for teenagers’ chatbot use and lower test scores.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "AI Weekly",
+     "title": "UCSF study ties educational chatbot use to lower teen test scores",
+     "url": "https://aiweekly.co/alerts/ucsf-study-ties-educational-chatbot-use-to-lower-teen-test-scores",
+     "publishedAt": "2026-12-19",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AI eNews",
+     "title": "AI News December 20, 2026: What Happened in AI That Day",
+     "url": "https://aienews.org/digest/2026-12-20/",
+     "publishedAt": "2026-12-20",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "ai-and-learning",
+   "threadTitle": "AI and learning",
+   "threadSummary": "How AI tools used for schoolwork and study affect what and how young people learn."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "still",
+   "title": "The WHO chief warns violence could keep Congo’s Ebola outbreak going until vaccines are ready",
+   "category": "Public health",
+   "region": "Africa · Democratic Republic of Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-20 / 2026-12-21",
+   "body": "After visiting Beni and Mabalako in North Kivu on Sunday, WHO Director-General Tedros Adhanom Ghebreyesus told the Associated Press that violence could prolong the Bundibugyo Ebola outbreak until vaccines and treatments are ready. The CDC counted 13,524 confirmed cases and 6,771 confirmed deaths as of December 17, nearly all in Congo, making it the second-largest Ebola outbreak on record. New cases have slowed to about 59 a day, but responders face attacks, shortages of protective equipment and distrust.",
+   "whatChanged": "The WHO chief has said publicly that insecurity may prevent responders from ending the outbreak before a vaccine is available, as confirmed cases rose by about 100 in the CDC’s latest count.",
+   "whyMatters": "With no approved vaccine or treatment for this strain, ending the outbreak depends on tracing contacts and isolating patients, which fighting in eastern Congo keeps disrupting.",
+   "uncertainty": "Official counts include only confirmed cases, so the true toll is likely higher, and there is no timetable for a vaccine; a candidate is in a ring vaccination trial.",
+   "watchNext": "Whether Tedros’s call for pauses in fighting is heeded, and early results from the vaccine trial.",
+   "keyFacts": [
+    "13,524 confirmed cases and 6,771 confirmed deaths as of December 17, per the CDC",
+    "It is Congo’s 17th Ebola outbreak and the second-largest on record",
+    "New cases averaged about 59 a day in early December, down from about 74",
+    "Moderna’s mRNA-1469 has joined a phase 2/3 ring vaccination trial"
+   ],
+   "report": [
+    {
+     "heading": "The warning",
+     "paragraphs": [
+      "Tedros visited Beni and the village of Mabalako in North Kivu on Sunday, December 20, on his latest trip to Congo, and told the AP that violence could make the outbreak last until vaccines and treatments are ready. Earlier in his visit he called for pauses in fighting across affected areas."
+     ]
+    },
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "The CDC’s update of December 18 counted 13,524 confirmed cases and 6,771 confirmed deaths, with 13,463 cases in Congo. Kenya has had nine cases, Uganda 20, and Nigeria and France one each, with no active cases outside Congo listed in Uganda or France. Confirmed cases rose by 355 between December 9 and 15, an average of about 59 a day, down from about 74, Contagion Live reported. Eight Congolese provinces have had cases. The CDC says the outbreak passed 1,000 confirmed cases within 40 days of the response starting, whereas Congo’s 2018 outbreak took about 235 days to reach that level, and about half of confirmed patients have died."
+     ]
+    },
+    {
+     "heading": "Obstacles",
+     "paragraphs": [
+      "The CDC lists limited health infrastructure, conflict, violence against health workers, shortages of protective equipment that have left health workers infected, movement across borders, and distrust and misinformation as the main challenges. Moderna’s candidate vaccine has joined a ring vaccination trial, but no vaccine or treatment is yet approved for the Bundibugyo strain. The United States bars travellers who were in Congo in the previous 21 days from commercial flights."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "AP via News4JAX",
+     "title": "WHO chief says violence could prolong Congo's Ebola outbreak until vaccines, treatments are ready",
+     "url": "https://www.news4jax.com/news/world/2026/12/21/who-chief-says-violence-could-prolong-congos-ebola-outbreak-until-vaccines-treatments-are-ready/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "US Centers for Disease Control and Prevention",
+     "title": "Ebola Outbreak: Current Situation",
+     "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+     "publishedAt": "2026-12-18",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Contagion Live",
+     "title": "Ebola Outbreak Tops 13,400 Cases as DRC Deaths Pass 6700",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-tops-13400-cases-as-drc-deaths-pass-6700",
+     "publishedAt": "2026-12-20",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak in eastern Democratic Republic of Congo and the international response."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Eisenkot meets Trump, December 22",
+   "text": "Israel’s prime minister is due at Mar-a-Lago on Tuesday afternoon, two days after condemning a violent protest by Netanyahu supporters, with Iran expected to top the agenda."
+  },
+  {
+   "title": "The UN’s caretaker chief, from December 21",
+   "text": "Security Council members were due to meet again on Monday after agreeing to appoint a temporary leader, because no successor to António Guterres has been chosen before his term ends on December 31."
+  },
+  {
+   "title": "Christmas truce in Ukraine, this week",
+   "text": "Whether the first of the holiday ceasefires that Russia confirmed on December 14 holds, after Ukraine’s strikes on the Crimean Bridge and Russia’s continued attacks on Zaporizhzhia."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The Senate failed to advance the defence bill, renewed a surveillance power only until June and passed curbs on AI chip exports before leaving for the year.",
+   "briefs": [
+    {
+     "title": "The Senate sends college sports and health bills to the president",
+     "text": "Before adjourning, the Senate approved House changes to a college sports overhaul and a health care package, sending both to President Trump, and confirmed a large batch of judges and other nominees, CBS News reported. The House is due back on Monday for its final day, closing the 119th Congress.",
+     "eventDate": "2026-12-19 / 2026-12-20",
+     "sources": [
+      {
+       "publisher": "CBS News",
+       "title": "Senate approves spy authority while defense bill falls short in final sprint",
+       "url": "https://cbsnews.com/news/senate-fisa-ndaa-iran-war",
+       "publishedAt": "2026-12-20",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Brazil named a banker as its next finance minister, and an explosive thrown near Colombia’s presidential palace killed one person.",
+   "briefs": [
+    {
+     "title": "A top banker resigns to become Brazil’s finance minister",
+     "text": "Luiz Carlos Trabuco stepped down on Friday as chairman of Bradesco, one of Brazil’s biggest banks, to become finance minister under President Lula from January, the Rio Times reported, citing O Tempo. Alexandre Glüher takes over at the bank. Separately, a congressional committee backed a 2027 budget framework with a primary surplus target of 0.5 percent of GDP.",
+     "eventDate": "2026-12-16 / 2026-12-18",
+     "sources": [
+      {
+       "publisher": "The Rio Times",
+       "title": "Latin American Pulse for Saturday, December 19, 2026",
+       "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/",
+       "publishedAt": "2026-12-19",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "An explosive attack near Colombia’s presidential palace kills one",
+     "text": "Two men on a motorcycle threw an explosive at people outside a house in central Bogotá on Thursday night, killing one person and injuring four, a few blocks from the Casa de Nariño presidential palace, the Rio Times reported, citing El Colombiano. Police commander Giovanni Cristancho called it a terrorist attack.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "The Rio Times",
+       "title": "Latin American Pulse for Saturday, December 19, 2026",
+       "url": "https://www.riotimesonline.com/latin-american-pulse-for-saturday-december-19-2026/",
+       "publishedAt": "2026-12-19",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Ukraine said it cut the Crimean Bridge railway, Canada and the EU announced large payments for Kyiv, and US intelligence reportedly blamed Russia for the Serbian plant blast.",
+   "briefs": [
+    {
+     "title": "The pope urges Russia and Ukraine to keep their holiday truces",
+     "text": "After the Angelus prayer on Sunday, Pope Leo XIV welcomed the planned Christmas and New Year ceasefires and said he hoped the guns would truly fall silent, the Kyiv Independent reported. Russia confirmed three temporary truces on December 14 after a call between Presidents Trump and Putin. Ukraine reported more than 10,000 Russian violations during a 32-hour Easter truce in April.",
+     "eventDate": "2026-12-20",
+     "sources": [
+      {
+       "publisher": "The Kyiv Independent",
+       "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+       "url": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+       "publishedAt": "2026-12-21",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "The WHO chief warned Congo’s Ebola outbreak could last until vaccines are ready, a rebel alliance blamed drone strikes in South Kivu on Congolese and Burundian forces, and aid groups said Sudan’s crisis will worsen.",
+   "briefs": [
+    {
+     "title": "A Congolese rebel alliance says drone strikes killed 12 in South Kivu",
+     "text": "The Front for the Refoundation of the Nation, a rebel alliance that includes M23, said bombardments killed 12 people and injured 35 in Minembwe and Rugezi on Saturday, Rwanda’s New Times reported. Its vice-president, Bertrand Bisimwa, blamed Congolese and Burundian forces and allied militias and said the drones flew from Burundi; Burundi has denied that drones were launched from its territory. The casualty figures have not been independently verified.",
+     "eventDate": "2026-12-19 / 2026-12-20",
+     "sources": [
+      {
+       "publisher": "The New Times via allAfrica",
+       "title": "Burundi Linked to Drone Attacks That Killed 12, Injured Dozens in Minembwe",
+       "url": "https://allafrica.com/stories/202612210106.html",
+       "publishedAt": "2026-12-20",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "allAfrica",
+       "title": "Africa: All of Africa Today - December 21, 2026",
+       "url": "https://allafrica.com/stories/202612210176.html",
+       "publishedAt": "2026-12-21",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Aid groups expect Sudan’s crisis to deepen in 2027",
+     "text": "The International Rescue Committee has put Sudan at the top of its emergency watch list for the fourth year running, Deutsche Welle reported. UNICEF says about 34 million people, nearly 18 million of them children, will need aid next year, with 8.6 million displaced inside the country and 4.7 million refugees abroad. Funding cuts and El Niño are adding to the strain.",
+     "eventDate": "2026-12-19",
+     "sources": [
+      {
+       "publisher": "Deutsche Welle via allAfrica",
+       "title": "Sudan War Still World's Largest Humanitarian Crisis",
+       "url": "https://allafrica.com/stories/202612210173.html",
+       "publishedAt": "2026-12-19",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Israel’s new prime minister condemned a violent pro-Netanyahu protest before meeting President Trump, and a drone struck a tanker in a ship-to-ship transfer area off Iraq.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "Japan began recalling ice-maker parts in about 22 million refrigerators, while its northern Pacific coast remains under a special earthquake advisory.",
+   "briefs": [
+    {
+     "title": "Japan recalls ice-maker parts in about 22 million refrigerators",
+     "text": "Japan’s health ministry said on Saturday that a plastic part in the automatic ice makers of about 22.3 million household refrigerators contains a chemical above regulatory limits, prompting a voluntary recall, News On Japan reported. The part, made by Nidec Instruments, is used in fridges sold by Panasonic, Sharp and others. No health effects have been reported, and owners are advised to consider using ice trays instead.",
+     "eventDate": "2026-12-19",
+     "sources": [
+      {
+       "publisher": "News On Japan",
+       "title": "Millions of Refrigerators in Japan Breach Chemical Safety Limits",
+       "url": "https://newsonjapan.com/article/151786.php",
+       "publishedAt": "2026-12-19",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "New Zealand’s coalition talks continued, with a record number of Māori MPs due to sit in the new Parliament.",
+   "briefs": [
+    {
+     "title": "A record 37 Māori MPs will sit in New Zealand’s new Parliament",
+     "text": "Thirty-seven Māori MPs from across the parties will sit in the 55th Parliament, a record, Te Ao News reported in a piece highlighted by the Democracy Project. Ngāpuhi is the best-represented iwi with 12 MPs. Coalition talks are still under way, and Prime Minister Christopher Luxon has turned down an offer from Labour’s Chris Hipkins to open Parliament before Christmas.",
+     "eventDate": "2026-12-20",
+     "sources": [
+      {
+       "publisher": "The Democracy Project",
+       "title": "News Briefing: 21 December 2026",
+       "url": "https://www.democracyproject.org.nz/p/news-briefing-21-december-2026",
+       "publishedAt": "2026-12-20",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

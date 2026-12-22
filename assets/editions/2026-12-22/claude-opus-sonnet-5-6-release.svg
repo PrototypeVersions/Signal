@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A wireframe cube being assembled beside a path that branches in two">
+<rect width="800" height="450" fill="#09131d"/>
+<g fill="none" stroke="#cfe3f0" stroke-width="4" stroke-linejoin="round">
+<path d="M250 170 L350 120 L450 170 L350 220 Z"/>
+<path d="M250 170 L250 300 L350 350 L350 220"/>
+<path d="M450 170 L450 300 L350 350"/>
+</g>
+<g fill="none" stroke="#5b6f82" stroke-width="2" stroke-dasharray="6 7">
+<path d="M250 300 L350 250 L450 300"/><path d="M350 120 L350 250"/>
+</g>
+<g fill="#c98a5a"><circle cx="250" cy="170" r="7"/><circle cx="350" cy="120" r="7"/><circle cx="450" cy="170" r="7"/><circle cx="350" cy="220" r="7"/><circle cx="250" cy="300" r="7"/><circle cx="450" cy="300" r="7"/><circle cx="350" cy="350" r="7"/></g>
+<g fill="none" stroke="#c98a5a" stroke-width="6" stroke-linecap="round">
+<path d="M520 300 L600 300"/><path d="M600 300 C 640 300, 650 220, 700 200"/><path d="M600 300 C 640 300, 650 370, 700 385" stroke="#5b6f82"/>
+</g>
+</svg>

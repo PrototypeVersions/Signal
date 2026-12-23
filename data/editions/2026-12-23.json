@@ -1,0 +1,1341 @@
+{
+ "date": "2026-12-23",
+ "number": 64,
+ "cutoff": "2026-12-23T12:30:00Z",
+ "cutoffLabel": "6:30 AM CT",
+ "opening": "SpaceX caught both stages of its Starship rocket on one flight. Trump told Israel’s new prime minister he would back renewed war in Gaza if Hamas keeps its weapons. Congress sent him AI chip curbs, Iran claimed new tanker attacks, and Lebanon indicted officials over the Beirut blast.",
+ "leadStoryId": "starship-double-catch",
+ "stories": [
+  {
+   "id": "eisenkot-trump-mar-a-lago",
+   "section": "world",
+   "title": "Trump hosts Israel’s new prime minister, backing a return to war in Gaza if Hamas will not disarm",
+   "category": "Diplomacy",
+   "region": "Middle East · Israel and the United States",
+   "regions": [
+    "middle-east",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-22",
+   "body": "Gadi Eisenkot met Donald Trump at Mar-a-Lago on Tuesday, his first trip to the United States since replacing Benjamin Netanyahu as prime minister. Trump said he would support Israel resuming the fight against Hamas if the group does not give up its weapons, said the United States had no immediate plan to attack Iran and claimed Saudi Arabia was very close to normalising ties with Israel. Eisenkot said the two governments set up a joint strategic team on Iran and that Hamas would be dismantled one way or another.",
+   "whatChanged": "The first meeting between the two leaders produced a public US endorsement of renewed Israeli military action in Gaza if disarmament fails, and a new joint coordination team on Iran.",
+   "whyMatters": "It sets the terms the new Israeli government will work under with Washington on Gaza, Iran and Syria, as the Gulf war keeps oil prices high and Gaza’s ceasefire remains fragile.",
+   "uncertainty": "Most details come from Eisenkot’s own briefing to Israeli reporters; the White House has not published a readout, and the deadline for Hamas to disarm is described differently by different Israeli officials.",
+   "watchNext": "Whether Israel’s 90-day deadline for the Board of Peace to disarm Hamas becomes formal policy, and whether Saudi normalisation talks produce anything concrete.",
+   "keyFacts": [
+    "The meeting took place at Mar-a-Lago in Palm Beach, Florida, on December 22",
+    "About 20 minutes one-on-one were followed by roughly 75 minutes of talks, Eisenkot said",
+    "Eisenkot set a maximum of 18 months to dismantle Hamas’s military capabilities",
+    "Defence Minister Avigdor Liberman has given the Board of Peace 90 days to disarm Hamas",
+    "Israel’s current US aid agreement provides 38 billion dollars over ten years, through 2028"
+   ],
+   "report": [
+    {
+     "heading": "What was said",
+     "paragraphs": [
+      "Speaking alongside Eisenkot, Trump congratulated him on what he called a tremendous victory and said he would back Israel resuming fighting in Gaza if Hamas refuses to disarm, according to The Times of Israel. He also said the United States had no immediate plan to strike Iran, that Saudi Arabia was very close to joining the Abraham Accords, that Israel would probably return land to Syria and that Israel no longer needed American aid. Eisenkot praised Trump as Israel’s best friend and did not take questions.",
+      "In a briefing afterwards, reported by The Jerusalem Post, Eisenkot said the two sides had added a shared objective that Iran must not be able to acquire unconventional weapons, and agreed a joint strategic coordination team led on the Israeli side by national security adviser Nitzan Alon. He said Hamas would be dismantled the hard way or the easy way, and that targeted strikes in Gaza and Lebanon would continue."
+     ]
+    },
+    {
+     "heading": "Points of difference",
+     "paragraphs": [
+      "Eisenkot said an Israeli withdrawal from Syria had not been discussed and that a security zone was still needed, though Israel agreed to pursue dialogue with Damascus. On aid, he warned that an abrupt end in 2027 would create a serious problem, while saying the subject did not come up in the meeting itself.",
+      "Before the trip, Liberman, now defence minister, gave the Board of Peace that oversees Gaza 90 days to disarm Hamas, Just Security reported, citing The New York Times."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "The visit came amid a public dispute over Netanyahu’s claim that he ordered preparations for a unilateral strike on Iran shortly before leaving office, which he says Eisenkot cancelled. Eisenkot called the account fictitious. It also followed violent right-wing protests in Israel and repeated attacks on Gulf shipping blamed on Iran."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and its neighbours",
+    "bounds": [
+     30,
+     28,
+     40,
+     35.5
+    ],
+    "countries": [
+     "376",
+     "760",
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 32.2,
+      "lat": 33.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Israel with Syria and Lebanon highlighted, marking Gaza City.",
+    "caption": "Israel, Syria and Lebanon, the fronts discussed at Mar-a-Lago · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Gaza City",
+     "mapLabel": "Gaza",
+     "lon": 34.47,
+     "lat": 31.5
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "Dec. 22: Meeting Eisenkot, Trump says he’d back Israel resuming fighting against Hamas if it doesn’t disarm",
+     "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "The Jerusalem Post",
+     "title": "Eisenkot briefing after Mar-a-Lago meeting",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Jerusalem Post",
+     "title": "Eisenkot on Iran coordination after meeting Trump",
+     "url": "https://www.jpost.com/israel-news/article-919071",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 22, 2026",
+     "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    },
+    {
+     "publisher": "Foundation for Defense of Democracies",
+     "title": "Overnight Brief, December 22, 2026",
+     "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "senate-ai-chip-export-curbs",
+   "section": "world",
+   "title": "Congress sends Trump a unanimous bill writing curbs on advanced AI chip sales to China into law",
+   "category": "Technology policy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america",
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-20 / 2026-12-21",
+   "body": "The House of Representatives passed a package of AI chip export controls by 331 votes to none on Monday, a day after the Senate approved it unanimously. It bans sales of Nvidia’s Blackwell chips to China, requires location checks on some exported chips, raises penalties for smuggling and pushes allies to stop selling chipmaking tools to Chinese firms. The White House has not said whether President Trump will sign it, and officials have warned that parts of it go too far.",
+   "whatChanged": "The House’s 331 to 0 vote completed congressional passage, sending the package to the president despite the administration’s reservations.",
+   "whyMatters": "It would take decisions on selling the most powerful AI chips to China partly out of the executive branch’s hands, and it is already straining relations with European and Japanese allies.",
+   "uncertainty": "The White House has given no decision on signing, and the outgoing Congress ends when the new one is sworn in on January 3. China’s promised response is unspecified.",
+   "watchNext": "Trump’s decision on the bill, any retaliation from Beijing, and how the Netherlands and Japan respond to the rules on chipmaking equipment.",
+   "keyFacts": [
+    "The Senate passed the package unanimously on Sunday, December 20",
+    "The House passed it 331 to 0 on Monday, December 21",
+    "It bans the sale of Nvidia’s Blackwell chips to China",
+    "The maximum civil fine per violation would rise from 300,000 to 1.2 million dollars",
+    "Commerce would have to notify Congress at least 15 days before approving certain chip sales to China"
+   ],
+   "report": [
+    {
+     "heading": "What the bill does",
+     "paragraphs": [
+      "The roughly 100-page package brings together several measures pulled from a stalled defence bill, including the Chip Security Act and the MATCH Act. It would require location verification for some exported chips within a year, lengthen the time prosecutors have to bring cases to ten years and quadruple the top civil fine. The administration would have to tell Congress before approving certain sales to China, The Next Web reported, citing WIRED.",
+      "The MATCH Act would stop Chinese companies from buying chipmaking equipment abroad that they cannot buy from American suppliers, and would press allied governments to align their rules with Washington’s."
+     ]
+    },
+    {
+     "heading": "The politics",
+     "paragraphs": [
+      "Lawmakers from both parties have pressed Nvidia’s chief executive, Jensen Huang, over where the company’s chips end up, and Commerce Secretary Howard Lutnick told senators last week that the administration was working on its own tracking rule, the Associated Press reported. Nvidia and AMD lobbied against the restrictions, while Anthropic and OpenAI supported them, according to The Next Web, citing The New York Times. Before the vote, Semafor reported that the White House was undecided and that officials thought the tracking rules went too far."
+     ]
+    },
+    {
+     "heading": "Reaction abroad",
+     "paragraphs": [
+      "China’s foreign ministry said it would protect the interests of Chinese companies. The European Union said it regretted the MATCH Act and called extraterritorial controls inappropriate between partners, and the Dutch prime minister, Rob Jetten, called it a bad bill. An analysis by JPMorgan cited by NBC estimated it could cut ASML’s revenue by about a tenth."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Votes on the chip export package",
+    "measure": "Votes in the House of Representatives",
+    "unit": "votes",
+    "values": [
+     {
+      "label": "For",
+      "value": 331
+     },
+     {
+      "label": "Against",
+      "value": 0
+     }
+    ],
+    "alt": "Bar chart showing 331 House votes in favour of the chip export package and none against.",
+    "caption": "House vote of December 21, 2026; the Senate passed it unanimously a day earlier",
+    "sourceUrl": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html"
+   },
+   "sources": [
+    {
+     "publisher": "The Philadelphia Inquirer (Associated Press)",
+     "title": "House unanimously passes bill tightening export controls on advanced computer chips",
+     "url": "https://www.inquirer.com/news/nation-world/house-unanimous-vote-export-control-advanced-computer-chips-nvidia-huang-lutnick-trump-20261221.html",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "The Next Web",
+     "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+     "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AI Weekly",
+     "title": "House Passes AI Chip Export Package 331-0, Sends Overwatch, MATCH and Chip Security Acts to Trump",
+     "url": "https://aiweekly.co/alerts/house-passes-ai-chip-export-package-331-0-sends-overwatch-match-and-chip",
+     "publishedAt": "2026-12-21",
+     "kind": "News summary"
+    },
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 22, 2026",
+     "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules governing them."
+  },
+  {
+   "id": "hormuz-tanker-attacks-brent-94",
+   "section": "world",
+   "title": "Iran claims more tankers set ablaze near Hormuz as Brent crude jumps to nearly 94 dollars",
+   "category": "War and energy",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-21 / 2026-12-22",
+   "body": "Iran’s Revolutionary Guards said four oil tankers in the Strait of Hormuz were hit by explosions and fires, two of them after striking naval mines, and vowed to break the American blockade of Iranian oil exports. Britain’s maritime agency separately reported ships fired on near Iran, including a tanker struck north of Sohar in Oman. The Guards also said they fired missiles at a US air defence battery in Kuwait. Brent crude settled at 93.90 dollars on Tuesday, up about 13 percent in five days.",
+   "whatChanged": "Iran claimed new mine and fire attacks on tankers and a missile strike on a US base in Kuwait, and oil settled at its highest in nearly three weeks.",
+   "whyMatters": "Shipping through Hormuz is already far below pre-war levels, and each new attack pushes up fuel costs worldwide while the war shows no sign of ending.",
+   "uncertainty": "No maritime authority has confirmed the mine strikes, and US Central Command has often disputed Iran’s near-daily claims. Iran’s four-tanker figure appears to be a running total.",
+   "watchNext": "Whether Iran tries to force the blockade, as it has threatened, and whether Trump’s statement that there is no immediate plan to strike Iran holds.",
+   "keyFacts": [
+    "Brent settled at 93.90 dollars a barrel on December 22, up 3.6 percent on the day",
+    "West Texas Intermediate settled at 84.34 dollars the same day",
+    "A tanker was hit by an unknown projectile 8 nautical miles north of Sohar, Oman, on December 21",
+    "At least 174 verified transits were recorded from December 10 to 16, about 80 percent below pre-war levels"
+   ],
+   "report": [
+    {
+     "heading": "The attacks",
+     "paragraphs": [
+      "The Guards’ navy said two tankers exploded after hitting mines, one in the eastern and one in the western part of the strait, FinScans reported. Britain’s UK Maritime Trade Operations centre reported a tanker struck by an unknown projectile off Sohar on Monday and, according to Democracy Now, three more ships fired on near Iran, including a liquefied natural gas carrier that caught fire off the Emirati coast. Bloomberg reported that attacks have also reached ship-to-ship transfer areas off Oman and the United Arab Emirates.",
+      "Separately, the Guards said they fired surface-to-surface missiles at a US Patriot battery at Ali Al Salem air base in Kuwait, citing an American incursion near Jask. Kuwait’s army reported hostile drone and missile threats and sirens sounded, according to Democracy Now and Just Security."
+     ]
+    },
+    {
+     "heading": "Markets and Washington",
+     "paragraphs": [
+      "Brent has risen nearly 50 percent this year, Bloomberg reported, though it remains well below its late October peak of about 117 dollars. Prices eased slightly in early Asian trading on Wednesday after Trump said at his meeting with Israel’s prime minister that there was no immediate plan for action against Iran.",
+      "Iran has turned to Caspian Sea ports to bring in food and supplies from Russia as the United States tries to extend its blockade, according to Bloomberg."
+     ]
+    },
+    {
+     "heading": "Disputed figures",
+     "paragraphs": [
+      "The Straits shipping brief noted that Iran’s tally of four burning tankers combines claims made at different times, and that satellite tracking undercounts transits because many ships have switched off their transponders. None of the sources reported crew casualties from the latest ship attacks."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz",
+    "bounds": [
+     46,
+     22,
+     60,
+     31
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784",
+     "414"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.5,
+      "lat": 27.0,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 59.2,
+      "lat": 23.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf highlighting Iran, Oman, the UAE and Kuwait, marking Sohar and Ali Al Salem air base.",
+    "caption": "The Gulf and the Strait of Hormuz · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Off Sohar, Oman",
+     "mapLabel": "Sohar",
+     "lon": 56.7,
+     "lat": 24.5
+    },
+    {
+     "label": "Ali Al Salem air base, Kuwait",
+     "mapLabel": "Ali Al Salem",
+     "lon": 47.52,
+     "lat": 29.35
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Rigzone (Bloomberg)",
+     "title": "Oil Surges as Tanker Attacks Intensify",
+     "url": "https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "FinScans",
+     "title": "Oil Prices Rally as Iran Claims Two More Tankers Hit Mines in Hormuz",
+     "url": "https://finscans.com/news/2026/12/22/oil-prices-rally-as-iran-claims-two-more-tankers-hit-mines",
+     "publishedAt": "2026-12-22",
+     "kind": "Market reporting"
+    },
+    {
+     "publisher": "Straits",
+     "title": "Strait of Hormuz News, December 22, 2026: Straits Daily Brief",
+     "url": "https://straits.live/briefs/2026-12-22",
+     "publishedAt": "2026-12-22",
+     "kind": "Shipping digest"
+    },
+    {
+     "publisher": "Political.org",
+     "title": "Oil Prices Dip After Trump Says No Plan to Attack Iran, Day After Hormuz Tanker Strikes",
+     "url": "https://political.org/2026/12/22/oil-prices-dip-after-trump-says-no-plan-to-attack-iran-day-after-hormuz-tanker-strikes/",
+     "publishedAt": "2026-12-22",
+     "kind": "Market reporting"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 22, 2026",
+     "url": "https://www.democracynow.org/2026/12/22/headlines",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 22, 2026",
+     "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the US naval blockade and attacks on shipping and energy sites in the Gulf region."
+  },
+  {
+   "id": "beirut-port-blast-indictment",
+   "section": "world",
+   "title": "A Lebanese judge indicts former officials over the 2020 Beirut port explosion, the first charges in the case",
+   "category": "Justice",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-21",
+   "body": "Judge Tarek Bitar issued his long-awaited indictment over the August 2020 explosion at Beirut’s port, which killed more than 220 people, and referred the case for trial. Former army chief Jean Kahwaji and several other former security officials were detained, and warrants were issued in absentia for former prime minister Hassan Diab and the former top prosecutor Ghassan Oueidat. Bitar sent former president Michel Aoun’s file to parliament. He described the blast as an accumulation of mistakes rather than a conspiracy.",
+   "whatChanged": "After more than six years and a probe frozen for nearly two, the investigating judge has charged officials and sent the case to trial.",
+   "whyMatters": "No one has yet been held to account for the explosion, and the case has long been a test of whether Lebanon’s powerful can be prosecuted.",
+   "uncertainty": "The indictment has not been published and Bitar has not said exactly who is charged. Several warrants against sitting MPs have never been executed, and Aoun can only be tried if parliament votes to allow it.",
+   "watchNext": "When the Judicial Council sets a trial, whether parliament acts on Aoun’s file, and whether the outstanding warrants are carried out.",
+   "keyFacts": [
+    "The blast on August 4, 2020 involved 2,750 tonnes of ammonium nitrate",
+    "Arab News puts the toll at 235 dead and more than 6,500 wounded",
+    "About 70 people are accused, and at least 10 face arrest warrants",
+    "Bitar recommended charges of neglect with possible intent, Reuters reported"
+   ],
+   "report": [
+    {
+     "heading": "Who is affected",
+     "paragraphs": [
+      "Kahwaji was detained after appearing before the judge, and Reuters reported that seven other former security officials were served warrants and held. Abbas Ibrahim, the former head of General Security, was placed under a warrant after skipping a hearing on medical grounds, and security forces secured his hospital room. Diab, who is in the United States, and Oueidat were charged in absentia; it is the first time Bitar has pursued the country’s highest civilian judicial official.",
+      "Others, including former interior minister Nohad Machnouk and two judges, were released on bail or given travel bans. Two MPs who served as finance and public works ministers were not summoned, and earlier warrants against them remain unexecuted."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "A lawyer for victims’ families called it a historic day, and Lebanese media described the indictment as an earthquake. Diab and Ibrahim deny personal responsibility, and Kahwaji says he recommended removing the chemicals years earlier. Aoun could not be reached, Reuters said."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "The investigation was repeatedly halted by legal challenges from politicians before Bitar resumed it in early 2025. The indictment covers officials who knew of the ammonium nitrate after it was unloaded at the port and had the authority to deal with the danger, according to Reuters."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Beirut, Lebanon",
+    "bounds": [
+     34,
+     32.5,
+     37.5,
+     35
+    ],
+    "countries": [
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.6,
+      "lat": 33.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Lebanon marking the port of Beirut.",
+    "caption": "Lebanon · approximate location of Beirut’s port"
+   },
+   "locations": [
+    {
+     "label": "Port of Beirut",
+     "mapLabel": "Beirut",
+     "lon": 35.52,
+     "lat": 33.9
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News",
+     "title": "Lebanese judge issues long-awaited indictment over 2020 port blast",
+     "url": "https://www.arabnews.com/middle-east/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast-3017251",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al-Monitor (Reuters)",
+     "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+     "url": "https://al-monitor.com/originals/2026/12/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 22, 2026",
+     "url": "https://www.democracynow.org/2026/12/22/headlines",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "beirut-port-blast",
+   "threadTitle": "The Beirut port explosion",
+   "threadSummary": "The investigation into the August 2020 explosion at Beirut’s port and the effort to hold officials responsible."
+  },
+  {
+   "id": "sotto-vice-president-nomination",
+   "section": "world",
+   "title": "The Philippine Congress approves Tito Sotto as vice president, six days after Sara Duterte was removed",
+   "category": "Politics",
+   "region": "Asia · Philippines",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-23",
+   "body": "Both houses of the Philippine Congress endorsed Senator Vicente Sotto, known as Tito, as vice president on Wednesday in separate resolutions, Reuters reported. President Ferdinand Marcos nominated the 78-year-old former comedian and five-term senator after an impeachment court convicted Sara Duterte of amassing unexplained wealth and barred her from public office for life. Sotto will serve the rest of the term, to June 2028, and gives up his Senate seat. Two senators allied with Duterte had asked the Supreme Court to halt the vote.",
+   "whatChanged": "Congress completed the confirmation Marcos requested on Monday, filling the vacancy left by Duterte’s conviction.",
+   "whyMatters": "It removes Duterte’s family from the line of succession and reshapes the race for the 2028 presidential election, in which she had led the polls.",
+   "uncertainty": "Vote tallies were not available in the sources reviewed, and a Supreme Court petition arguing there is no vacancy is pending, though legal experts expect it to struggle.",
+   "watchNext": "Sotto’s oath of office, how the Supreme Court handles the petition, and whether the Duterte camp shifts its 2028 hopes to Sebastian Duterte.",
+   "keyFacts": [
+    "Duterte was convicted of amassing more than 817 million pesos, about 12.7 million dollars, in unexplained wealth",
+    "The impeachment court voted 15 to 4, with one abstention, to convict her",
+    "Confirmation needed a majority of all members of both houses voting separately",
+    "Sotto lost the 2022 vice-presidential race to Duterte"
+   ],
+   "report": [
+    {
+     "heading": "The vote",
+     "paragraphs": [
+      "The Senate and House of Representatives voted separately on Wednesday afternoon, as the 1987 constitution requires when a vice president is replaced, GMA News reported. Reuters said Sotto won backing in both chambers, six days after Duterte’s removal.",
+      "Senators Robin Padilla and Bong Go, through their lawyer, had asked the Supreme Court for an order to stop the confirmation, arguing that no vacancy exists. Sotto said the petition had no legal standing, and a law school associate dean told GMA it faced a difficult path, noting that the court is in its holiday recess."
+     ]
+    },
+    {
+     "heading": "Who is Sotto",
+     "paragraphs": [
+      "Sotto entered politics as vice mayor of Quezon City in 1988 and was first elected to the Senate in 1992. He is best known to many Filipinos as a host of a long-running noontime television show. He has not said whether he will run in 2028.",
+      "In 2022 he lost the vice-presidential race to Duterte, who won 32.2 million votes. Moving to the vice presidency means leaving the Senate four years before his term was due to end."
+     ]
+    },
+    {
+     "heading": "Duterte’s fall",
+     "paragraphs": [
+      "Duterte accepted the verdict but called the trial a power struggle not based on evidence. She had been the frontrunner for the presidency, and her younger brother Sebastian has been mentioned as a possible contender, Reuters reported."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Manila, the Philippines",
+    "bounds": [
+     116,
+     4.5,
+     127.5,
+     20.5
+    ],
+    "countries": [
+     "608"
+    ],
+    "labels": [
+     {
+      "label": "South China Sea",
+      "lon": 117.8,
+      "lat": 10.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Philippines marking Manila, where Congress sits.",
+    "caption": "The Philippines · approximate location of Congress"
+   },
+   "locations": [
+    {
+     "label": "Manila",
+     "lon": 120.98,
+     "lat": 14.6
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Interaksyon (Reuters)",
+     "title": "Congress approves Tito Sotto as vice president",
+     "url": "https://interaksyon.philstar.com/politics-issues/2026/12/23/323929/congress-approves-tito-sotto-as-vice-president/",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "GMA News",
+     "title": "Congress set to act on Tito Sotto's nomination as vice president",
+     "url": "https://www.gmanetwork.com/news/topstories/nation/1013490/congress-set-to-act-on-tito-sotto-s-nomination-as-vice-president/story/",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "philippines-duterte-impeachment",
+   "threadTitle": "Sara Duterte’s impeachment",
+   "threadSummary": "The impeachment and removal of Philippine Vice President Sara Duterte and its political aftermath."
+  },
+  {
+   "id": "dnipro-bridges-strike-campaign",
+   "section": "more",
+   "title": "Russia keeps striking bridges over the Dnipro, splitting Zaporizhzhia’s transport in two",
+   "category": "War",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-21 / 2026-12-22",
+   "whatChanged": "Two main bridges in Zaporizhzhia halted traffic and a road and rail bridge at Kremenchuk was hit, as Russia widened attacks on river crossings.",
+   "body": "The acting head of Zaporizhzhia region said the hydroelectric dam overpass and a cable-stayed bridge had stopped operating and the city’s public transport was being split into eastern and western systems, the Institute for the Study of War reported. Ukrainian officials said a strike on the Kremenchuk bridge temporarily halted traffic. Overnight Russia launched 154 drones and decoys, and Ukraine said it carried out its first successful strike with its own FP-7 ballistic missile, in occupied Kherson region.",
+   "sources": [
+    {
+     "publisher": "Critical Threats / Institute for the Study of War",
+     "title": "Russian Offensive Campaign Assessment, December 22, 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Kyiv Post",
+     "title": "ISW Russian Offensive Campaign Assessment, December 22, 2026",
+     "url": "https://www.kyivpost.com/post/93714",
+     "publishedAt": "2026-12-23",
+     "kind": "Analysis (republished)"
+    },
+    {
+     "publisher": "Ukraine Daily",
+     "title": "Ukraine Daily — December 22, 2026: Teenager killed in Zhmerynka as Russia launches 154 drones and decoys",
+     "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-22-2026-teenager",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "malaysia-bn-quits-anwar-government",
+   "section": "more",
+   "title": "Anwar puts off his cabinet reshuffle after the king says some Barisan Nasional ministers want to stay",
+   "category": "Politics",
+   "region": "Asia · Malaysia",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-22",
+   "whatChanged": "Malaysia’s prime minister deferred naming a new line-up, and only three Barisan Nasional office holders had formally resigned by Tuesday.",
+   "body": "Anwar Ibrahim said the king advised him to wait for formal resignation letters, as some coalition ministers and deputies had agreed to keep serving. He said he still has the support of 126 of 218 members of parliament. Barisan Nasional’s leader, Ahmad Zahid Hamidi, who has resigned as deputy prime minister, accused Anwar of misrepresenting the king’s role in the reshuffle.",
+   "sources": [
+    {
+     "publisher": "The Edge Malaysia",
+     "title": "Decision on Cabinet line-up deferred as King says some BN ministers willing to stay — PM",
+     "url": "https://theedgemalaysia.com/node/830685",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "malaysia-politics",
+   "threadTitle": "Malaysia’s politics",
+   "threadSummary": "The stability of Prime Minister Anwar Ibrahim’s coalition government in Malaysia."
+  },
+  {
+   "id": "gaza-strikes-un-building-winter",
+   "section": "more",
+   "title": "Israeli strikes in Gaza kill a family in a former UN building as infants die of cold",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-21",
+   "whatChanged": "Strikes on Monday killed at least seven people, according to Gaza’s civil defence, including a man, woman and child sheltering in a closed UN office.",
+   "body": "Democracy Now, citing local reports, put Monday’s toll at 11, including two children killed when a UNRWA building was hit. Gaza’s health ministry says at least five infants have died of hypothermia this winter, two of them since Sunday, while aid groups say Israel is holding back large quantities of tents and winter supplies.",
+   "sources": [
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 22, 2026",
+     "url": "https://www.democracynow.org/2026/12/22/headlines",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 22, 2026",
+     "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Conditions for Gaza’s population, aid access and reconstruction after two years of war."
+  },
+  {
+   "id": "saudi-missile-warning-sale",
+   "section": "more",
+   "title": "The State Department approves a possible 12 billion dollar missile warning system for Saudi Arabia",
+   "category": "Defence",
+   "region": "Middle East · Saudi Arabia",
+   "regions": [
+    "middle-east",
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-18 / 2026-12-21",
+   "whatChanged": "Washington cleared the sale of a ballistic missile warning and satellite communications system, notified to Congress on December 18.",
+   "body": "The approval, reported by Reuters, comes as fighting between Saudi Arabia and Yemen’s Houthis intensifies and the Houthis claim attacks on Saudi energy facilities. It follows Riyadh’s signing last week of the paperwork to buy up to 48 F-35 fighters.",
+   "sources": [
+    {
+     "publisher": "Foundation for Defense of Democracies",
+     "title": "Overnight Brief, December 22, 2026",
+     "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Dec. 22: Meeting Eisenkot, Trump says he’d back Israel resuming fighting against Hamas if it doesn’t disarm",
+     "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "Political.org",
+     "title": "Oil Prices Dip After Trump Says No Plan to Attack Iran, Day After Hormuz Tanker Strikes",
+     "url": "https://political.org/2026/12/22/oil-prices-dip-after-trump-says-no-plan-to-attack-iran-day-after-hormuz-tanker-strikes/",
+     "publishedAt": "2026-12-22",
+     "kind": "Market reporting"
+    }
+   ],
+   "threadId": "gulf-arms-sales",
+   "threadTitle": "US arms sales to the Gulf",
+   "threadSummary": "American sales of advanced weapons to Gulf states and the debate over their effect on the regional balance."
+  },
+  {
+   "id": "iran-chemical-scientist-killed",
+   "section": "more",
+   "title": "A car bomb in Iran kills a scientist said to have led its chemical weapons programme",
+   "category": "Security",
+   "region": "Middle East · Iran",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-20",
+   "whatChanged": "Axios reported that Reza Shahrabi Farahani, killed on Sunday, headed Iran’s chemical weapons project.",
+   "body": "No one has claimed the killing, though Iranian commentators blame Israel, according to Just Security’s summary of the Axios report. It came the day before a strike on a highway in southern Iraq killed three Iranians and an Iraqi militia commander, after which Iran’s security council secretary, Mohsen Rezaei, promised painful revenge.",
+   "sources": [
+    {
+     "publisher": "Just Security",
+     "title": "Early Edition: December 22, 2026",
+     "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 22, 2026",
+     "url": "https://www.democracynow.org/2026/12/22/headlines",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the US naval blockade and attacks on shipping and energy sites in the Gulf region."
+  },
+  {
+   "id": "starship-double-catch",
+   "section": "frontiers",
+   "field": "Space",
+   "title": "SpaceX catches both stages of Starship on one flight, the first time an orbital rocket has been fully recovered",
+   "category": "Reusable rockets",
+   "region": "North America · Texas",
+   "regions": [],
+   "status": "Major development",
+   "eventDate": "2026-12-21 / 2026-12-22",
+   "body": "On its 16th test flight, Starship’s Super Heavy booster flew back to the launch tower at Starbase in South Texas minutes after lifting off on Monday and was caught by its mechanical arms. The upper stage, Ship 43, released 24 Starlink satellites, spent more than 22 hours in orbit and was caught by the same tower on Tuesday afternoon. It is the first time both stages of an orbital rocket have been recovered intact on a single flight. Elon Musk said both would fly again.",
+   "whatChanged": "After catching a booster in earlier tests and a ship from orbit last month, SpaceX recovered both halves of the rocket on the same flight.",
+   "whyMatters": "A rocket that can be caught and flown again whole could make launches far cheaper, and Starship is central to NASA’s plans to return astronauts to the Moon.",
+   "hook": "A genuine engineering milestone; whether it cuts costs depends on SpaceX turning the stages around quickly, which it has yet to show.",
+   "uncertainty": "Neither stage has yet been refurbished and reflown, and the test did not involve the in-orbit refuelling Starship needs for lunar missions.",
+   "watchNext": "How quickly SpaceX reflies Ship 43 and its booster, and Starship’s first launch from Florida, expected within a couple of months.",
+   "keyFacts": [
+    "Starship launched from Starbase, near Boca Chica, Texas, on December 21",
+    "The booster was caught about six and a half minutes after liftoff",
+    "Ship 43 was caught about 22 and a half hours after launch",
+    "The ship deployed 24 Starlink V3 satellites",
+    "Only a couple of heat shield tiles were lost during reentry, Universe Today reported"
+   ],
+   "report": [
+    {
+     "heading": "The flight",
+     "paragraphs": [
+      "The launch was a redo after a fuel leak in ground equipment scrubbed an attempt on Sunday, the Associated Press reported. The booster turned around after separation and returned to the pad, where the tower’s arms caught it. The upper stage went on to orbit, released two dozen Starlink satellites one at a time, and returned to Starbase on Tuesday afternoon, surviving reentry temperatures of about 1,425 degrees Celsius.",
+      "A SpaceX launch commentator called full reuse the holy grail of rocketry. NASA’s administrator, Jared Isaacman, described the flight as an extraordinary threshold crossed in space exploration."
+     ]
+    },
+    {
+     "heading": "How it got here",
+     "paragraphs": [
+      "SpaceX first caught a Super Heavy booster in 2024. Last month it caught a ship returning from orbit for the first time, but on that flight the booster was lost in the Gulf of Mexico, according to the AP. Tuesday’s catch completed what the company calls a double catch."
+     ]
+    },
+    {
+     "heading": "What remains",
+     "paragraphs": [
+      "Recovering the stages is only part of reuse: they still have to be inspected, repaired and flown again, and SpaceX has not said how long that will take. Under NASA’s current plans, a Starship lander is to be tested in Earth orbit by the Artemis III crew next year, with a Moon landing to follow on a later mission. Musk has spoken of uncrewed lunar landings in 2028, a timeline that, like his earlier ones, may slip."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-23/starship-double-catch.svg",
+    "alt": "A launch tower whose two copper arms grip a rocket booster while a second stage descends from above, standing for both Starship stages being caught.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Texas Public Radio",
+     "title": "SpaceX catches both stages of Starship rocket in South Texas",
+     "url": "https://www.tpr.org/science-technology/2026-12-22/spacex-catches-both-stages-of-starship-rocket-in-south-texas",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Universe Today",
+     "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
+     "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Arab News (Associated Press)",
+     "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+     "url": "https://www.arabnews.com/world/spacex-starship-blasts-off-on-a-test-flight-redo-booster-returns-to-pad-this-time-3017339",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Interesting Engineering",
+     "title": "SpaceX catches both Starship stages in historic rocket recovery",
+     "url": "https://interestingengineering.com/space/spacex-starship-historic-double-recovery",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "spacex-starship",
+   "threadTitle": "SpaceX’s Starship",
+   "threadSummary": "SpaceX’s test campaign for Starship, the fully reusable rocket meant for satellite launches, NASA’s Moon landings and Mars."
+  },
+  {
+   "id": "openai-gpt-ada-voyager",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI offers selected partners an unreleased model, GPT-Ada, that it says can design working computer chips",
+   "category": "Model access",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-21",
+   "body": "OpenAI launched Voyager, a programme giving chosen companies and research groups early access to its most capable systems, starting with a model called GPT-Ada. Launch partners include AMD, Shopify and Epic Games. OpenAI says the model wrote designs for a 64-bit processor core that met its specification nine times in ten, and that teams of its agents built a JavaScript engine in two days. Access is granted case by case for specific problems, and pricing has not been published.",
+   "whatChanged": "OpenAI is restricting its newest model to vetted partners rather than releasing it publicly, and published claims of large gains in chip design and engineering work.",
+   "whyMatters": "It marks a shift toward handing the most capable models to a small set of companies first, which could widen the gap between those firms and everyone else.",
+   "hook": "The claims are striking, but nearly all come from OpenAI’s own tests, and it is unclear how much outsiders were allowed to probe the model.",
+   "uncertainty": "Most results are on benchmarks OpenAI chose or built, and its chip-design comparison with Anthropic’s model used different settings. TechCrunch reported it did not appear that independent evaluators tested the model’s alignment.",
+   "watchNext": "Whether partners publish results of their own, and whether OpenAI releases the model’s safety documentation for outside review.",
+   "keyFacts": [
+    "Ninety percent of GPT-Ada’s processor designs met all three checks at maximum reasoning, OpenAI says",
+    "Passing designs averaged five times the reference core’s estimated throughput",
+    "About 70 agents built a JavaScript engine passing over 98 percent of conformance tests",
+    "OpenAI rates the model Critical for cybersecurity under its own risk framework"
+   ],
+   "report": [
+    {
+     "heading": "What OpenAI announced",
+     "paragraphs": [
+      "Voyager admits companies through an interest form, and OpenAI says it will grant access for particular use cases. The company says GPT-Ada can be used in its Codex tool, through its API and on partner platforms, but TechCrunch described the model as unreleased and said enterprise customers will pay for tokens at undisclosed prices.",
+      "Among OpenAI’s claims: kernel code written by GPT-Ada agents raised the throughput of another OpenAI model by more than 30 percent, and in benchmarks it says were validated by the research firm SemiAnalysis, could cut a hypothetical 100 million dollar hardware bill to 28 million for the same traffic."
+     ]
+    },
+    {
+     "heading": "Safety and scrutiny",
+     "paragraphs": [
+      "OpenAI says the model went through its full safety testing, including with third parties, and classes it at its highest risk level for cybersecurity and high for biology and AI self-improvement. TechCrunch reported that although internal alignment results looked good, independent evaluators did not appear to have tested the model’s alignment, a reading that differs from OpenAI’s description of outside capability testing."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "The announcement came the same day OpenAI gave vetted security customers a specialised hacking model, and days after Anthropic restricted parts of its newest public models. An OpenAI researcher, Noam Brown, wrote that the model’s ability to do AI research now resembles where language models were in mathematics early this year."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-23/openai-gpt-ada-voyager.svg",
+    "alt": "A drafting pen drawing circuit lines on a computer chip, standing for an AI model writing chip designs.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "OpenAI",
+     "title": "Introducing OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "publishedAt": "2026-12-21",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "frontier-models",
+   "threadTitle": "Frontier model releases",
+   "threadSummary": "New releases of the most capable AI models, and what they can and cannot yet do."
+  },
+  {
+   "id": "openai-gpt-6-2-cyber",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI gives vetted security teams a hacking model it says can chain flaws into full control of network devices",
+   "category": "AI and cybersecurity",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-21",
+   "body": "OpenAI released GPT-6.2 Cyber to selected customers of its Daybreak security programme, including through Amazon’s cloud. The company says it found and chained six vulnerabilities in a network security appliance to gain remote control without credentials, and that it succeeded on 83 percent of a browser exploit benchmark. Britain’s AI Security Institute found that closely related models solved a test range designed to stay unsolved until the end of 2027. OpenAI also added safeguards on cryptography that it admits may block legitimate research.",
+   "whatChanged": "A model built to find and exploit software flaws is now in the hands of outside customers, with fewer refusals for approved defenders.",
+   "whyMatters": "Tools that can find serious flaws faster than people can fix them help defenders who get them first, but raise the stakes if similar capability spreads to attackers.",
+   "hook": "The most notable figure is the independent one: a UK government test range meant to last until 2027 has already been beaten.",
+   "uncertainty": "Almost all performance figures are OpenAI’s own, and the affected device vendors have not been named. How well access controls keep the model from misuse is untested in public.",
+   "watchNext": "OpenAI’s promised wider access in the new year, and whether rivals or regulators respond to the AI Security Institute result.",
+   "keyFacts": [
+    "GPT-6.2 Cyber scored 82.7 percent on OpenAI’s browser exploit benchmark, against 63.5 percent for Google’s Gemini Titanium",
+    "OpenAI says the model lost only 2.9 points when tested against hardened software",
+    "The AI Security Institute’s range was solved in 12 of 12 runs by GPT-6.2 Astra with safeguards off",
+    "Access requires an application, and some high-risk activity is blocked even for approved users"
+   ],
+   "report": [
+    {
+     "heading": "What was released",
+     "paragraphs": [
+      "GPT-6.2 Cyber is available to selected members of Daybreak Red, OpenAI’s programme for offensive security teams, while all members get a general model with fewer refusals. OpenAI also opened a preview for scanning compiled software and a pilot for trusted cryptography work, and said it plans to widen access next year.",
+      "OpenAI described internal findings including unauthenticated control of a firewall and a route from a guest wireless network to an enterprise access point, and said vendors were notified through coordinated disclosure."
+     ]
+    },
+    {
+     "heading": "The evidence",
+     "paragraphs": [
+      "Most results are on benchmarks OpenAI ran itself, and testimonials on its page come from partner companies. The exception is the AI Security Institute’s Zero Energy range, on which OpenAI’s Astra models succeeded in every run with safeguards disabled while an earlier model failed every time. A digest of the day’s AI news noted that the model also produced working exploits in more than 75 percent of attempts on a separate benchmark.",
+      "OpenAI also says the model held up better against hardened software than its predecessor, losing 2.9 points where GPT-6 Cyber lost 13.7, and that it found Windows kernel flaws worth more than a million dollars in estimated bug bounties."
+     ]
+    },
+    {
+     "heading": "Safeguards",
+     "paragraphs": [
+      "OpenAI says it tightened account security and misuse monitoring and added controls that block high-risk tasks even for approved users. It says new limits on attacks against cryptography may also stop some legitimate mathematics and security research."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-23/openai-gpt-6-2-cyber.svg",
+    "alt": "A network router with an unlocked padlock above it, standing for an AI model that breaks into network devices.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "OpenAI",
+     "title": "Introducing GPT-6.2 Cyber",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "publishedAt": "2026-12-21",
+     "kind": "Company announcement"
+    },
+    {
+     "publisher": "Bitdoze",
+     "title": "AI & Tech News Digest — December 22, 2026",
+     "url": "https://www.bitdoze.com/news/2026-12-22/",
+     "publishedAt": "2026-12-22",
+     "kind": "News digest"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How rapidly improving AI is changing the balance between cyber attackers and defenders."
+  },
+  {
+   "id": "south-sudan-famine-projection",
+   "section": "still",
+   "title": "Famine is projected in three counties of South Sudan by March, with a record 8.7 million facing acute hunger",
+   "category": "Humanitarian",
+   "region": "Africa · South Sudan",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-21",
+   "body": "The global hunger monitoring system’s famine review committee projects famine in Nyirol, Uror and Akobo West counties of Jonglei state by the end of March, and a risk of famine in Akobo East. The UN’s food, agriculture and children’s agencies say 8.7 million people, more than half the population analysed, are expected to face acute food insecurity between April and July 2027. Conflict, displacement, a severe dry spell and cuts to aid are driving the crisis, and fighting makes road deliveries dangerous.",
+   "whatChanged": "The UN agencies issued a joint appeal on December 21 after the review committee confirmed famine projections for parts of Jonglei.",
+   "whyMatters": "A declared famine means people are already dying of hunger; aid agencies say it can still be prevented if help arrives before the rainy season cuts off roads.",
+   "uncertainty": "The projection depends on how fighting develops before elections scheduled for February 11, and the agencies have not published the size of the funding gap.",
+   "watchNext": "Whether donors respond before the lean season begins in April, and whether violence around February’s elections blocks aid.",
+   "keyFacts": [
+    "Famine is projected in Nyirol, Uror and Akobo West counties of Jonglei state",
+    "About 111,000 people are expected to face catastrophic hunger",
+    "2.2 million children under five are expected to be acutely malnourished",
+    "Rainfall was up to 60 percent below average in eastern and southeastern South Sudan"
+   ],
+   "report": [
+    {
+     "heading": "The projection",
+     "paragraphs": [
+      "The Integrated Food Security Phase Classification’s famine review committee found reasonable evidence that famine will occur in three of Jonglei’s nine counties, the World Food Programme said. The number expected to face acute food insecurity next year is close to a million more than in 2026, and 681,000 young children are expected to suffer severe acute malnutrition, according to Vatican News."
+     ]
+    },
+    {
+     "heading": "The response",
+     "paragraphs": [
+      "In Nyirol, the WFP says it has reached 63,500 people with more than 700 tonnes of food, and UNICEF says it has treated almost 20,000 severely malnourished children across the three counties. The agencies say funding and access have fallen far short. The head of the Food and Agriculture Organization said famine is not inevitable.",
+      "The FAO plans to support about 2,000 households in Nyirol and about 5,000 in Uror, and UNICEF has repaired 93 hand pumps. The agencies are urging donors to give early, flexible and sustained funding before the rains make roads impassable."
+     ]
+    },
+    {
+     "heading": "Why it is happening",
+     "paragraphs": [
+      "Clashes have driven thousands from their homes in recent weeks, and a WFP official told Democracy Now that families report children and elderly people dying. Democracy Now also reported that American funding fell 60 percent in 2025, leaving more than 100 health centres without support. High food prices and economic instability add to the strain."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Jonglei state, South Sudan",
+    "bounds": [
+     23,
+     3,
+     36.5,
+     13
+    ],
+    "countries": [
+     "728"
+    ],
+    "alt": "Map of South Sudan marking the Jonglei counties where famine is projected and the capital, Juba.",
+    "caption": "South Sudan · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Uror and Nyirol counties, Jonglei",
+     "mapLabel": "Uror and Nyirol",
+     "lon": 32.0,
+     "lat": 8.1
+    },
+    {
+     "label": "Juba",
+     "lon": 31.58,
+     "lat": 4.85
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "World Food Programme",
+     "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+     "url": "https://www.wfp.org/news/famine-projected-three-areas-south-sudan-un-agencies-call-urgent-action",
+     "publishedAt": "2026-12-21",
+     "kind": "Primary (UN agencies)"
+    },
+    {
+     "publisher": "Vatican News",
+     "title": "South Sudan: UN agencies appeal over hunger, violence and instability",
+     "url": "https://www.vaticannews.va/en/world/news/2026-12/south-sudan-un-agencies-appeal-hunger-violence-instability.html",
+     "publishedAt": "2026-12-11",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 22, 2026",
+     "url": "https://www.democracynow.org/2026/12/22/headlines",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "south-sudan-hunger",
+   "threadTitle": "South Sudan’s hunger crisis",
+   "threadSummary": "Conflict, drought and aid cuts pushing parts of South Sudan toward famine."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Trump’s decision on the chip bill",
+   "text": "Whether the president signs or vetoes the AI chip export package that passed the House on Monday, before the new Congress convenes on January 3."
+  },
+  {
+   "title": "UN force in Lebanon, December 31",
+   "text": "The UNIFIL peacekeeping mandate ends on December 31, with France proposing a new multinational mission and Israel opposing an extension."
+  },
+  {
+   "title": "Malaysia’s cabinet, this week",
+   "text": "Whether more Barisan Nasional ministers formally resign, and when Anwar names his new line-up and deputy prime minister."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Congress sent Trump a unanimous bill on AI chip exports, and he hosted Israel’s new prime minister in Florida.",
+   "briefs": [
+    {
+     "title": "Red Cross headquarters sale to Trump library foundation disputed",
+     "text": "The General Services Administration reportedly agreed to sell the American Red Cross complex in Washington to the Trump Presidential Library Foundation for 25 million dollars, The New York Times reported, according to Just Security. The site was assessed at more than 111 million dollars, and the Red Cross disputes the legality of the deal.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      },
+      {
+       "publisher": "The Times of Israel",
+       "title": "Dec. 22: Meeting Eisenkot, Trump says he’d back Israel resuming fighting against Hamas if it doesn’t disarm",
+       "url": "https://www.timesofisrael.com/liveblog-december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "Reporting (live blog)"
+      }
+     ]
+    },
+    {
+     "title": "Court dismisses bid to block Peltola’s Alaska win",
+     "text": "A federal appeals court dismissed the Trump administration’s lawsuit seeking to halt certification of Democrat Mary Peltola’s victory in Alaska’s Senate race, the Associated Press reported, according to Just Security.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "Washington revoked visas over alleged Chinese influence in the region, and a senior senator warned against military action in Cuba.",
+   "briefs": [
+    {
+     "title": "US revokes visas over alleged Chinese influence",
+     "text": "Secretary of State Marco Rubio revoked the visas of nine people from the Caribbean and Central America over alleged Chinese influence, The Hill reported, according to Just Security.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Senator warns against military action in Cuba",
+     "text": "Senator Jack Reed, who is due to chair the Armed Services Committee, said military action against Cuba would be an invitation to disaster, the BBC reported. Democracy Now reported that the island’s humanitarian crisis is at its worst.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      },
+      {
+       "publisher": "Democracy Now!",
+       "title": "Headlines for December 22, 2026",
+       "url": "https://www.democracynow.org/2026/12/22/headlines",
+       "publishedAt": "2026-12-22",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia widened strikes on Dnipro bridges while Ukraine hit routes into Crimea; Spain’s conservatives struck a deal with the far right over parliament.",
+   "briefs": [
+    {
+     "title": "Spain’s People’s Party and Vox agree on parliament’s leadership",
+     "text": "The conservative People’s Party and the far-right Vox agreed that People’s Party lawmakers will lead both houses of Spain’s parliament, taking the speakership of the lower house and the presidency of the Senate.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      },
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Merz opposes moves toward an AfD ban",
+     "text": "German Chancellor Friedrich Merz said he opposes moves by state governments to study banning the far-right AfD, and called the party’s success in Saxony-Anhalt a democratic choice, Reuters reported.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Just Security",
+       "title": "Early Edition: December 22, 2026",
+       "url": "https://justsecurity.org/180354/early-edition-december-22-2026",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "UN agencies projected famine in parts of South Sudan, and eastern Libya’s military leadership passed from father to son.",
+   "briefs": [
+    {
+     "title": "Saddam Haftar replaces his father at the head of eastern Libya’s forces",
+     "text": "Saddam Haftar has replaced his father, Khalifa Haftar, as leader of the Libyan National Army that controls the east of the country, Reuters reported.",
+     "eventDate": "2026-12-22",
+     "sources": [
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Congo’s Ebola outbreak passes 13,390 confirmed cases",
+     "text": "Congo had recorded 13,392 confirmed Ebola cases and 6,710 related deaths as of December 16, the European Centre for Disease Prevention and Control reported, with 435 new cases in a week. The agency said the outbreak is probably larger than reported. Its next weekly update is due on Thursday.",
+     "eventDate": "2026-12-17",
+     "sources": [
+      {
+       "publisher": "European Centre for Disease Prevention and Control",
+       "title": "Ebola disease outbreak caused by Bundibugyo virus, update of 17 December 2026",
+       "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+       "publishedAt": "2026-12-17",
+       "kind": "Primary (public health agency)"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Iran claimed new tanker attacks and a strike on Kuwait, Lebanon indicted officials over the 2020 port blast, and Israel’s new leader met Trump.",
+   "briefs": [
+    {
+     "title": "France’s foreign minister enters Gaza",
+     "text": "French Foreign Minister Jean-Noël Barrot briefly entered Gaza on Monday, the first non-Israeli minister to do so since October 7, 2023, AFP reported.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Iraq reshuffles its military command",
+     "text": "Iraq’s defence ministry replaced senior commanders, including the head of ground forces and the director of military intelligence, as Prime Minister Ali al-Zaidi seeks to strengthen state control over the armed forces.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "The Philippines confirmed a new vice president, Malaysia’s government crisis paused, and North Korea vowed to expand its nuclear forces.",
+   "briefs": [
+    {
+     "title": "Kim Jong Un vows to expand North Korea’s nuclear forces",
+     "text": "North Korea’s state media reported that Kim Jong Un said the ruling party had adopted new measures to strengthen the country’s nuclear posture and pledged to expand its nuclear forces, according to Reuters.",
+     "eventDate": "2026-12-22",
+     "sources": [
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "South Korean students rally against the Chief Justice’s impeachment",
+     "text": "Student assemblies at five universities, including Seoul National University, denounced the impeachment of Chief Justice Jo Hee-de, and about 5,000 students planned to march to the National Assembly on Wednesday, SBS reported.",
+     "eventDate": "2026-12-23",
+     "sources": [
+      {
+       "publisher": "SBS News",
+       "title": "Morning Wide: Today's Major News (December 23, 2026)",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008905696",
+       "publishedAt": "2026-12-23",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Clashes over recovery at an Indian coal mine",
+     "text": "Ten days after a coal mine disaster in eastern India, rescuers were still struggling to recover dozens of bodies, and families clashed with authorities over the delays and compensation, Reuters reported.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Foundation for Defense of Democracies",
+       "title": "Overnight Brief, December 22, 2026",
+       "url": "https://www.fdd.org/overnight-brief/december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Fiji set a February vote on a new government and constitution, and Australia’s wave of cyberattacks reached a government department.",
+   "briefs": [
+    {
+     "title": "Fiji sets a dual election and constitutional referendum for February 3",
+     "text": "Fiji’s president, Ratu Naiqama Lalabalavu, issued writs for a general election and a referendum on replacing the 2013 constitution, both on February 3, 2027. Parliament was dissolved on December 20 on the advice of Prime Minister Sitiveni Rabuka.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Pacific Islands News Association",
+       "title": "WRIT ISSUED: Fijians face dual vote on government and new Constitution on 03 February",
+       "url": "https://pina.com.fj/2026/12/21/writ-issued-fijians-face-dual-vote-on-government-and-new-constitution-on-03-february/",
+       "publishedAt": "2026-12-21",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "Australia’s Home Affairs department hit in cyberattack wave",
+     "text": "Australia’s Department of Home Affairs said it contained an incident affecting a public-facing system and took some online services offline, as retailers including Kmart and Aldi reported separate attacks. Prime Minister Anthony Albanese has said several incidents are being investigated for links to criminal groups.",
+     "eventDate": "2026-12-20",
+     "sources": [
+      {
+       "publisher": "Sahara Reporters",
+       "title": "Australia’s department hit by cyberattack amid wave of hacks targeting major companies",
+       "url": "https://saharareporters.com/2026/12/20/australias-department-national-security-hit-cyberattack-amid-wave-hacks-targeting-major",
+       "publishedAt": "2026-12-20",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "The Next Web",
+       "title": "Australia investigates whether criminal groups are behind cyberattack wave",
+       "url": "https://thenextweb.com/news/australia-cyberattacks-criminal-groups",
+       "publishedAt": "2026-12-16",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

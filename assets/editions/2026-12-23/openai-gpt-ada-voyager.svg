@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A drafting pen drawing circuit lines on the surface of a computer chip">
+<rect width="800" height="450" fill="#09131d"/>
+<g stroke="#5b6f82" stroke-width="5" stroke-linecap="round">
+<path d="M250 140 H210 M250 190 H210 M250 240 H210 M250 290 H210"/>
+<path d="M470 140 H510 M470 190 H510 M470 240 H510 M470 290 H510"/>
+<path d="M300 100 V60 M360 100 V60 M420 100 V60 M300 330 V370 M360 330 V370 M420 330 V370"/>
+</g>
+<rect x="250" y="100" width="220" height="230" rx="14" fill="#13283a" stroke="#5b6f82" stroke-width="3"/>
+<g fill="none" stroke="#cfe3f0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M285 140 H340 V190 H400"/><path d="M285 290 H330 V240 H380 V200"/><path d="M435 140 V180 H410"/>
+</g>
+<g fill="#c98a5a"><circle cx="285" cy="140" r="6"/><circle cx="285" cy="290" r="6"/><circle cx="435" cy="140" r="6"/></g>
+<path d="M400 190 L430 240" stroke="#c98a5a" stroke-width="4" stroke-dasharray="4 6"/>
+<g transform="rotate(-35 520 160)"><rect x="505" y="30" width="30" height="190" rx="8" fill="#c98a5a"/><path d="M505 220 L520 262 L535 220 Z" fill="#cfe3f0"/></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A network router with its antennas raised and an unlocked padlock hovering above it">
+<rect width="800" height="450" fill="#09131d"/>
+<g stroke="#5b6f82" stroke-width="8" stroke-linecap="round"><path d="M290 300 L250 180"/><path d="M510 300 L550 180"/></g>
+<rect x="240" y="290" width="320" height="80" rx="16" fill="#13283a" stroke="#5b6f82" stroke-width="3"/>
+<g fill="#c98a5a"><circle cx="300" cy="330" r="7"/><circle cx="330" cy="330" r="7"/><circle cx="360" cy="330" r="7"/></g>
+<g fill="#2c4458"><rect x="430" y="320" width="20" height="20" rx="3"/><rect x="460" y="320" width="20" height="20" rx="3"/><rect x="490" y="320" width="20" height="20" rx="3"/></g>
+<path d="M370 150 V105 A30 30 0 0 1 430 105 V95" fill="none" stroke="#cfe3f0" stroke-width="12" stroke-linecap="round"/>
+<rect x="345" y="150" width="110" height="90" rx="12" fill="#cfe3f0"/>
+<circle cx="400" cy="190" r="10" fill="#09131d"/><rect x="396" y="190" width="8" height="25" fill="#09131d"/>
+</svg>

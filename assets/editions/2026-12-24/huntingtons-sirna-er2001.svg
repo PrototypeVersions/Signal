@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A liver on the lower left releasing a stream of small round vesicles that travel upward to a brain on the upper right">
+<rect width="800" height="450" fill="#09131d"/>
+<path d="M120 330 C110 270 170 240 250 245 C320 250 360 270 365 300 C370 340 320 360 270 370 C210 382 135 380 120 330 Z" fill="#13283a" stroke="#c98a5a" stroke-width="4"/>
+<path d="M250 250 C255 300 245 340 230 372" fill="none" stroke="#5b6f82" stroke-width="3"/>
+<g fill="none" stroke="#cfe3f0" stroke-width="4" stroke-linecap="round">
+<path d="M470 170 C460 110 520 70 585 80 C640 60 705 95 700 150 C720 190 690 235 640 232 C610 255 560 250 540 228 C495 232 465 205 470 170 Z" fill="#13283a"/>
+<path d="M530 120 C550 140 575 120 590 140 M610 105 C620 130 650 125 655 150 M520 180 C545 170 560 195 585 185 M615 185 C630 200 655 195 670 205"/>
+</g>
+<path d="M375 300 C430 290 470 260 505 225" fill="none" stroke="#2c4458" stroke-width="2" stroke-dasharray="4 8"/>
+<g fill="#c98a5a"><circle cx="385" cy="296" r="8"/><circle cx="420" cy="285" r="7"/><circle cx="452" cy="268" r="8"/><circle cx="480" cy="248" r="7"/></g>
+<g fill="none" stroke="#cfe3f0" stroke-width="1.5" opacity="0.7"><circle cx="385" cy="296" r="12"/><circle cx="452" cy="268" r="12"/></g>
+<rect x="0" y="428" width="800" height="22" fill="#13283a"/>
+</svg>

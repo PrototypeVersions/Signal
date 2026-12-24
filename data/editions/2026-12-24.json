@@ -1,0 +1,1183 @@
+{
+ "date": "2026-12-24",
+ "number": 65,
+ "cutoff": "2026-12-24T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "A two-day Christmas truce took hold in Ukraine after a day of deadly Russian strikes. Attacks on Gulf shipping spread beyond Hormuz, the US stepped up planning for possible strikes on Cuba, and Israel’s leaders clashed over Netanyahu’s claim that he ordered an Iran attack.",
+ "leadStoryId": "ukraine-christmas-ceasefire",
+ "stories": [
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "A 48-hour Christmas truce takes hold in Ukraine after a day of Russian strikes that killed at least 20 people",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-22 / 2026-12-24",
+   "body": "A two-day holiday ceasefire between Russia and Ukraine took effect at 11:01 pm Kyiv time on Wednesday, the first of three pauses agreed after Trump spoke separately with both leaders on December 11. It followed one of the heaviest bombardments of the month: Al Jazeera reported that at least 20 people were killed across Ukraine in the 24 hours before it began, including at least five in Kyiv and 11 in Zaporizhzhia. Both governments promised to answer any violation in kind. The pause is due to end late on Friday.",
+   "whatChanged": "The first holiday truce is now in force, after Russia fired 40 cruise missiles, 243 drones and, by Zelensky’s count, nearly 30 ballistic missiles in the day before it began.",
+   "whyMatters": "It is the first real test of whether the American-brokered pauses can hold, at a time when talks on a lasting settlement have made no progress.",
+   "uncertainty": "Death tolls differ between reports, with the Kyiv Independent counting at least seven dead in the capital. Both sides have broken earlier truces, and Russian and American accounts of the later pause dates do not fully match.",
+   "watchNext": "Whether the guns stay quiet until the truce expires at 11:01 pm Kyiv time on Friday, and whether the New Year pause begins as planned on December 30.",
+   "keyFacts": [
+    "The truce runs from 11:01 pm on December 23 to 11:01 pm on December 25, Kyiv time",
+    "Ukraine’s air force counted 243 drones and 40 cruise missiles between the evening of December 22 and the afternoon of December 23",
+    "Further pauses are set for December 30 to January 1 and January 5 to 7, according to Russia’s Defence Ministry",
+    "Moscow said it shot down more than 850 Ukrainian drones in the day before the truce"
+   ],
+   "report": [
+    {
+     "heading": "The final barrage",
+     "paragraphs": [
+      "Waves of missiles and drones hit Kyiv from Tuesday evening into Wednesday, damaging energy, water and transport systems and cutting power, heating and water across much of the city, the Kyiv Independent reported. Ukrenergo ordered emergency outages in the capital and surrounding districts. A ballistic missile left about a dozen cars burning on a bridge, traffic on the Podilskyi Bridge was halted, and Mayor Vitali Klitschko said the Northern Bridge was also targeted.",
+      "Foreign Minister Andrii Sybiha said Russia had tried to damage the dam of the Kyiv hydroelectric plant and had struck the Red Cross delegation in the city centre. The International Committee of the Red Cross confirmed a drone hit one of its main Kyiv offices and injured a staff member, but did not say who launched it. Zelensky called the attacks senseless evil."
+     ]
+    },
+    {
+     "heading": "The terms",
+     "paragraphs": [
+      "Russia’s Defence Ministry has said it will halt artillery fire and strikes by missiles, aircraft and drones across Ukraine during each pause, and warned it would respond to any Ukrainian attack, including on Russian regions. Zelensky said Ukraine was ready to keep the silence but would respond in kind to violations.",
+      "Trump described the truce on social media as a step towards peace and said he expected both sides to honour their commitments. The EU’s foreign policy chief, Kaja Kallas, said the world would be watching whether Russia respects it."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Trump announced the holiday pauses after his December 11 calls with Zelensky and Vladimir Putin, though the dates he gave for the later truces differ from those the Russian ministry published. Earlier ceasefires were widely broken: Ukraine’s General Staff recorded more than 10,000 Russian violations of the Orthodox Easter truce. Putin, at his year-end news conference, declined to say when the war might end."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ukraine before the Christmas truce",
+    "bounds": [
+     22,
+     44,
+     40.5,
+     52.6
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.6,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine marking Kyiv and Zaporizhzhia, where most of the deaths before the truce were reported.",
+    "caption": "Ukraine · approximate locations of the deadliest strikes on December 22–23"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with AFP)",
+     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "‘Utterly senseless evil’ — Russia pounds Kyiv in waves of attacks ahead of Christmas truce",
+     "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+     "publishedAt": "2026-12-22 (updated 2026-12-23)",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Russia confirms ceasefire for Christmas, New Year holidays",
+     "url": "https://kyivindependent.com/russia-confirms-ceasefire-for-christmas-new-year-holidays/",
+     "publishedAt": "2026-12-14",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Xinhua",
+     "title": "Daily World Briefing, Dec. 24",
+     "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+     "publishedAt": "2026-12-24",
+     "kind": "News digest (state media)"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "hormuz-attacks-widen-fujairah-basra",
+   "section": "world",
+   "title": "Attacks on ships spread from Hormuz to Fujairah, Basra and Oman as traffic through the strait falls by two-fifths",
+   "category": "Security",
+   "region": "Middle East · The Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-22 / 2026-12-24",
+   "body": "At least four vessels were struck on Tuesday, including two liquefied natural gas carriers, one of them Qatari, and more were hit off Iraq on Wednesday and off Oman early on Thursday, The National reported. Iran’s Revolutionary Guards said on Thursday that three tankers had hit mines and caught fire near the Strait of Hormuz, a claim not independently confirmed. Ship-tracking data showed 126 transits of the strait last week, down from 215 the week before. Trump said the United States had no immediate plan to strike Iran.",
+   "whatChanged": "The attacks now reach well beyond the strait itself, hitting gas carriers and tankers near Fujairah, off Basra and off the Omani coast within three days.",
+   "whyMatters": "Each widening of the attacks makes Gulf oil and gas harder and costlier to move, with effects on fuel prices far beyond the region.",
+   "uncertainty": "Responsibility for individual attacks has not been independently established. Iraq has not accused Iran directly, though shipping experts told AFP Iran was the likely culprit, and counts of ships hit vary between reports.",
+   "watchNext": "The findings of the Iraqi officials sent to Tehran, and whether Trump acts on his warning that he will make a decision if Iran does not, in his words, virtually surrender.",
+   "keyFacts": [
+    "Hormuz transits fell 41.4 percent week on week, to 126, according to Kpler and MarineTraffic data cited by The National",
+    "Qatar’s gas carrier Al Shamal and the GasLog Greece were among the ships hit on December 22",
+    "The US military says it disabled the Panama-flagged Ken G in the Gulf of Oman on December 22 for evading its blockade",
+    "An Indian ship rescued 13 of the Ken G’s 23 crew, India’s shipping minister said"
+   ],
+   "report": [
+    {
+     "heading": "Three days of strikes",
+     "paragraphs": [
+      "On Tuesday the GasLog Greece was hit by an unidentified projectile near Fujairah; the fire was put out and the crew were safe. Qatar’s Al Shamal was damaged by an unidentified object, its operator Nakilat said, and a tanker was struck near the Basra oil terminal without casualties, according to the British maritime agency UKMTO.",
+      "On Wednesday Iraq said drones hit three vessels in its waters south of Basra, while UKMTO reported one tanker with minor damage there. Early on Thursday a tug attached to a tanker was hit off Shinas in Oman; all crew were safe. A joint maritime information centre judged deliberate hostile action highly likely."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "Qatar’s foreign ministry condemned Iran for targeting its carrier, calling it a flagrant breach of international law. Iraq’s prime minister, Ali al-Zaidi, set up two committees and sent officials to Tehran to establish the causes of the attacks; an Iraqi investigative panel said they were not launched from Iraqi territory.",
+      "Accounts of the Ken G differ: Gulf News reported it was hit by a projectile, while the US military said it disabled the ship for repeatedly trying to slip through the blockade of Iranian ports in force since July 14."
+     ]
+    },
+    {
+     "heading": "Washington’s stance",
+     "paragraphs": [
+      "After meeting Israel’s prime minister, Gadi Eisenkot, on Tuesday, Trump said there was no immediate plan for action against Iran, and he told Israel’s Channel 12 on Wednesday that there was no rush. Later the same day he said a decision would come if Iran did not, in his words, virtually surrender. Eisenkot said Trump had agreed to oppose any Iranian development of chemical or other unconventional weapons, which Tehran denies pursuing."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Ships through the Strait of Hormuz",
+    "measure": "Transits in a week",
+    "unit": "ships",
+    "values": [
+     {
+      "label": "Week before last",
+      "value": 215
+     },
+     {
+      "label": "Last week",
+      "value": 126
+     }
+    ],
+    "alt": "Bar chart showing 215 ship transits through the Strait of Hormuz in the week before last and 126 last week.",
+    "caption": "Kpler and MarineTraffic data cited by The National; the earlier figure is revised, and both weeks predate the latest attacks",
+    "sourceUrl": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+   },
+   "sources": [
+    {
+     "publisher": "The National",
+     "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+     "publishedAt": "2026-12-24 (live updates)",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war involving Iran, the US naval blockade and attacks on shipping and energy sites in the Gulf region."
+  },
+  {
+   "id": "us-cuba-strike-planning",
+   "section": "world",
+   "title": "The US steps up planning for possible strikes on Cuba and sends hundreds of troops to Guantanamo",
+   "category": "Security",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-22",
+   "body": "American officials told The New York Times that planning for possible military or covert strikes on Cuba is accelerating, with options that include attacking the island’s drone fleet. Hundreds of Marines and special operations forces are heading to the Guantanamo Bay naval base for a month-long exercise that officials said includes a raid rehearsal meant as a signal to Havana. Surveillance flights near Cuba have increased. Officials said Trump has not made a final decision, and the Pentagon called the deployment a routine part of military readiness.",
+   "whatChanged": "Planning has moved from options on paper to troop movements, with forces flowing to Guantanamo for exercises that officials describe as a message to Havana.",
+   "whyMatters": "A strike on Cuban weapons would be an act of war against a close neighbour whose people already face worsening blackouts and food shortages under a US fuel blockade.",
+   "uncertainty": "Trump has offered no evidence that Cuba is building drones, and it is unclear whether the planning is preparation for an attack or part of a pressure campaign.",
+   "watchNext": "The Guantanamo exercise in the coming weeks, and January 1, the anniversary of the 1959 revolution, a date the Times noted any strike could coincide with.",
+   "keyFacts": [
+    "Officials say Trump has not made a final decision on strikes",
+    "The Times reported that a raid to seize Raúl Castro, who is 95, is seen as less likely for now",
+    "Secretary of State Marco Rubio said action would be a process rather than a single event",
+    "The UN says power cuts and food shortages in Cuba have worsened under the US fuel blockade"
+   ],
+   "report": [
+    {
+     "heading": "The planning",
+     "paragraphs": [
+      "Four Times reporters, citing US officials, described faster preparations for strikes that could target Cuba’s drones, alongside more surveillance flights near the island. Southern Command said the Guantanamo exercise covers maritime interdiction, personnel recovery and casualty evacuation; officials said it would also rehearse a raid.",
+      "Asked about Cuban drones on December 13, Trump said the United States would not take it lightly if Cuba built such weapons, without offering evidence. At the G20 summit in Florida he called Cuba a failed nation."
+     ]
+    },
+    {
+     "heading": "Havana’s response",
+     "paragraphs": [
+      "General Roberto Legrá Sotolongo told Cuba’s national assembly that the country’s defences were being reinforced, and President Miguel Díaz-Canel said on Saturday that defence preparations had been intensive all year. Democracy Now reported that US forces are training in the Caribbean near the island and that UN agencies describe worsening shortages of power and food."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "Analysts quoted by the Times were divided. Brian Fonseca of Florida International University saw the threats mainly as part of a wider pressure campaign, while Renee Novakoff said there was no sign of a plan for what would follow a strike. The reporting recalled a CIA drone strike on a Venezuelan port late last December, and noted that a military strike on Cuban weaponry would amount to an act of war."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Cuba and Guantanamo Bay",
+    "bounds": [
+     -86,
+     18.5,
+     -73,
+     25.5
+    ],
+    "countries": [
+     "192"
+    ],
+    "labels": [
+     {
+      "label": "Caribbean Sea",
+      "lon": -79.5,
+      "lat": 19.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Cuba marking Havana and the US naval base at Guantanamo Bay on the island’s south-eastern tip.",
+    "caption": "Cuba · Havana and the Guantanamo Bay base, where US forces are arriving"
+   },
+   "locations": [
+    {
+     "label": "Havana",
+     "lon": -82.38,
+     "lat": 23.13
+    },
+    {
+     "label": "Guantanamo Bay",
+     "mapLabel": "Guantanamo",
+     "lon": -75.15,
+     "lat": 19.9
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Philadelphia Inquirer (The New York Times)",
+     "title": "U.S. ramps up planning for possible strikes on Cuba",
+     "url": "https://inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (syndicated)"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 23, 2026",
+     "url": "https://www.democracynow.org/2026/12/23/headlines",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "Washington’s decades-old embargo on Cuba, its tightening in 2026, and international opposition to it."
+  },
+  {
+   "id": "netanyahu-iran-strike-order-row",
+   "section": "world",
+   "title": "A row erupts in Israel over Netanyahu’s claim that he ordered a strike on Iran in his last days in office",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-21 / 2026-12-23",
+   "body": "Former prime minister Benjamin Netanyahu said on Monday that, a day before Gadi Eisenkot’s government took office, he told the military to prepare a major attack on Iran within days, even without the United States, and that the plan was then cancelled. Defence Minister Avigdor Liberman called the directive manifestly illegal. Eisenkot’s Yashar party said Netanyahu was lying and that no attack had been called off. Israeli media reported that Liberman told the army chief to ignore a letter Netanyahu had sent him.",
+   "whatChanged": "Reports this week by i24 and Ynet described a December 10 letter from Netanyahu to the army chief, which the new defence minister reportedly told him to disregard.",
+   "whyMatters": "The dispute goes to who controls decisions on war during a transfer of power, and it signals that Israel’s new leaders intend any future Iran action to be coordinated with Washington.",
+   "uncertainty": "Accounts conflict on whether there was a formal order or only an alert letter. A White House official, an Israeli security official and Channel 12 all disputed Netanyahu’s version.",
+   "watchNext": "Whether Liberman’s promised examination of the directive goes ahead, and Netanyahu’s demand that a parliamentary intelligence subcommittee obtain the documents.",
+   "keyFacts": [
+    "Netanyahu says he and then defence minister Israel Katz told the army on December 9 to prepare to strike within days",
+    "Eisenkot’s government was sworn in on December 10",
+    "Army chief Eyal Zamir opposed attacking without the United States, Ynet reported",
+    "Eisenkot’s office says it learned of the letter only on December 21"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "Netanyahu said he was ready to go ahead without American participation after repeated delays to a joint operation, and warned, without detail, that certain Iranian capabilities would shift the regional balance. He said Liberman cancelled the order in writing and asked the intelligence subcommittee to obtain both documents. The Times of Israel noted it was unclear why he acted on the eve of leaving office."
+     ]
+    },
+    {
+     "heading": "The new government’s response",
+     "paragraphs": [
+      "Liberman said the directive would have meant the deaths of thousands of civilians and soldiers and that Netanyahu would be held to account, without explicitly confirming or denying his account. Yashar accused Netanyahu of exploiting security for political ends and said security chiefs could confirm nothing had been cancelled."
+     ]
+    },
+    {
+     "heading": "What the army did",
+     "paragraphs": [
+      "According to Ynet, Zamir told Netanyahu and Katz that the army needed more days to prepare and that at a minimum Trump’s approval was needed, citing American help with aerial refuelling and air defence; no order with a set timeframe was issued. i24 reported that Netanyahu’s December 10 letter asked for a high state of alert, that Zamir replied that an independent operation depended on political and strategic circumstances, and that the army was not in the end put on high alert. Liberman, briefed at his first meeting with Zamir, reportedly told him to ignore it."
+     ]
+    },
+    {
+     "heading": "Washington",
+     "paragraphs": [
+      "Trump had said he would wait for the new government before deciding on any joint strike and cast doubt on Netanyahu’s claims about Iranian chemical weapons. After meeting Eisenkot at Mar-a-Lago on Tuesday, he said there was no immediate plan to attack Iran."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Israel and Iran",
+    "bounds": [
+     32,
+     25,
+     63,
+     40
+    ],
+    "countries": [
+     "376",
+     "364"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51,
+      "lat": 27,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Middle East highlighting Israel and Iran, with Jerusalem and Tehran marked.",
+    "caption": "Israel and Iran · capitals marked for context"
+   },
+   "locations": [
+    {
+     "label": "Jerusalem",
+     "lon": 35.21,
+     "lat": 31.77
+    },
+    {
+     "label": "Tehran",
+     "lon": 51.39,
+     "lat": 35.69
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF ‘illegal order’",
+     "url": "https://www.timesofisrael.com/after-netanyahu-claims-his-iran-attack-plan-was-nixed-liberman-says-ex-pm-gave-idf-illegal-order/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Ynet",
+     "title": "Netanyahu's Iran strike controversy: the last-minute meeting and the order that never came",
+     "url": "https://www.ynetnews.com/article/sjxoagpbxl",
+     "publishedAt": "2026-12-21",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "i24NEWS",
+     "title": "How did Netanyahu's order to strike in Iran unfold, and when was PM Eisenkot informed?",
+     "url": "https://www.i24news.tv/en/news/analysis-opinion/artc-how-did-netanyahu-s-order-to-strike-in-iran-unfold-and-when-was-pm-eisenkot-informed-analysis",
+     "publishedAt": "2026-12-22",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+     "publishedAt": "2026-12-24 (live updates)",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "yemen-sanaa-camp-attack",
+   "section": "world",
+   "title": "Houthi authorities say an attack on a camp for poor families near Sanaa killed 19, and blame Saudi Arabia",
+   "category": "Conflict",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-22 / 2026-12-23",
+   "body": "An attack on a camp housing poor families in Bani al-Harith, north of Yemen’s capital, killed 19 people and wounded 35 on Tuesday, according to the Houthi-run authorities, who blamed Saudi aircraft. A spokesman for Yemen’s Saudi-backed government said a Houthi ballistic missile launched from Dhamar province had fallen on the area. Neither account has been independently verified. On Wednesday, Houthi health officials said Saudi air strikes on Sanaa and Taiz killed one person and wounded 11, and the Saudi-led coalition said it destroyed a Houthi cruise missile and a drone.",
+   "whatChanged": "Civilian deaths are mounting as direct Saudi–Houthi strikes continue daily, with each side blaming the other for Tuesday’s toll.",
+   "whyMatters": "Yemen’s renewed war is increasingly killing civilians in Houthi-held areas, while Houthi launches towards Saudi Arabia tie it to the wider Gulf crisis.",
+   "uncertainty": "Who carried out the camp attack is disputed, and the casualty figures come from Houthi authorities alone.",
+   "watchNext": "Whether strikes on Sanaa and Houthi launches towards Saudi Arabia continue through the holidays, and any independent account of the camp attack.",
+   "keyFacts": [
+    "The Houthi health ministry first reported 17 dead and 30 wounded, later raising the toll to 19 and 35",
+    "Yemen’s government says a Houthi ballistic missile fired from Dhamar fell in Bani al-Harith",
+    "A strike on Sanaa’s Nour al-Asimah market on December 23 killed one person and wounded eight, Houthi officials said",
+    "Washington has approved Saudi Arabia’s purchase of 12 billion dollars of US missile warning and satellite communications systems"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "The Houthi-run health ministry, cited by the Saba news agency, said women and children were among the casualties at the camp in Bani al-Harith district and blamed what it called the Saudi enemy, Reuters reported. Democracy Now said the toll later rose to 19 dead and 35 wounded and described the site as a camp for poor families."
+     ]
+    },
+    {
+     "heading": "Conflicting accounts",
+     "paragraphs": [
+      "Colonel Majed al-Nuzaily, a military spokesman for Yemen’s internationally recognised government, said on social media that its forces had tracked a Houthi ballistic missile launched from Dhamar that came down in Bani al-Harith. A photo agency caption described a reported strike by the Saudi-led coalition. No independent investigation has been reported."
+     ]
+    },
+    {
+     "heading": "The next day",
+     "paragraphs": [
+      "On Wednesday the Houthi-run health department said Saudi strikes on Sanaa and Taiz killed one person and wounded 11, with one death and eight injuries at a market in northern Sanaa, where 21 shops burned, according to Xinhua. Coalition spokesman Turki al-Malki said air defences destroyed a Houthi cruise missile and a drone aimed at western Saudi Arabia early that morning, with no damage reported."
+     ]
+    },
+    {
+     "heading": "Outside support",
+     "paragraphs": [
+      "The fighting has drawn in Saudi Arabia’s main arms supplier. Democracy Now reported that the Trump administration’s approval cleared the way for Saudi Arabia to buy 12 billion dollars of American missile warning and satellite communications systems, announced in the same week as the camp attack."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Sanaa and Taiz, Yemen",
+    "bounds": [
+     41,
+     12,
+     50,
+     19.5
+    ],
+    "countries": [
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 41.8,
+      "lat": 15.8,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Aden",
+      "lon": 47.5,
+      "lat": 12.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Yemen marking Sanaa, near which the camp was hit, and Taiz, where strikes were reported the next day.",
+    "caption": "Yemen · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Sanaa",
+     "lon": 44.21,
+     "lat": 15.35
+    },
+    {
+     "label": "Taiz",
+     "lon": 44.02,
+     "lat": 13.58
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel (Reuters)",
+     "title": "17 reported killed in strike on Sanaa that Houthis blame on Saudi Arabia",
+     "url": "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 23, 2026",
+     "url": "https://www.democracynow.org/2026/12/23/headlines",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Xinhua",
+     "title": "Daily World Briefing, Dec. 24",
+     "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+     "publishedAt": "2026-12-24",
+     "kind": "News digest (state media)"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+     "publishedAt": "2026-12-24 (live updates)",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s renewed war between the Houthis and Saudi-backed government forces, now including direct Saudi–Houthi strikes."
+  },
+  {
+   "id": "un-interim-chief-pollard",
+   "section": "more",
+   "title": "The General Assembly confirms Catherine Pollard as the UN’s caretaker chief, and she takes the oath",
+   "category": "Diplomacy",
+   "region": "Global · United Nations",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-23",
+   "whatChanged": "The General Assembly approved by acclamation on Wednesday the Security Council’s recommendation that Pollard lead the UN for January and February.",
+   "body": "Pollard, a 66-year-old Guyanese official who runs the UN’s management and budget department, was sworn in straight away and will serve from January 1 to February 28, Xinhua reported. She will be the first woman to lead the organisation, and the Council’s resolution rules her out as the permanent successor to António Guterres, who leaves on December 31. The Council failed in 11 votes to agree on a successor.",
+   "sources": [
+    {
+     "publisher": "Xinhua",
+     "title": "Daily World Briefing, Dec. 24",
+     "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+     "publishedAt": "2026-12-24",
+     "kind": "News digest (state media)"
+    },
+    {
+     "publisher": "The Times of Israel (AP)",
+     "title": "Security Council taps senior UN official Catherine Pollard as caretaker secretary-general",
+     "url": "https://www.timesofisrael.com/security-council-taps-senior-un-official-catherine-pollard-as-caretaker-secretary-general/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "un-secretary-general-selection",
+   "threadTitle": "Choosing the next UN chief",
+   "threadSummary": "The race to succeed António Guterres as UN secretary-general, whose term ends on December 31, 2026."
+  },
+  {
+   "id": "japan-lower-house-seat-cut",
+   "section": "more",
+   "title": "Japan cuts 31 seats from its lower house, the biggest reduction since the Second World War",
+   "category": "Politics",
+   "region": "Asia · Japan",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-23",
+   "whatChanged": "Parliament enacted the law on Wednesday, the last day of its session, shrinking the House of Representatives from 465 seats to 434.",
+   "body": "All 31 seats come from those filled by proportional representation, of which there are 176, Xinhua reported, citing Kyodo. The bill was put forward by the Liberal Democratic Party with the Japan Innovation Party and the Democratic Party for the People. It passed the lower house on December 1, but the upper house began debating it only on December 22 after opposition parties held it up, Jiji Press reported.",
+   "sources": [
+    {
+     "publisher": "Xinhua",
+     "title": "Daily World Briefing, Dec. 24",
+     "url": "https://english.news.cn/20261224/be89ff48e77f467ca043ad6b104b1e8f/c.html",
+     "publishedAt": "2026-12-24",
+     "kind": "News digest (state media)"
+    },
+    {
+     "publisher": "Nippon.com (Jiji Press)",
+     "title": "Japan's Senate Begins Debate on Lower House Seat Cut Bill",
+     "url": "https://www.nippon.com/en/articles/-/59366",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "japan-politics",
+   "threadTitle": "Japan’s politics",
+   "threadSummary": "Domestic politics and electoral reform in Japan under Prime Minister Sanae Takaichi."
+  },
+  {
+   "id": "poland-fuel-cyberattacks",
+   "section": "more",
+   "title": "Poland tells people to keep cash at home and fill their tanks over the holidays after hacks on fuel stations",
+   "category": "Cybersecurity",
+   "region": "Europe · Poland",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-17 / 2026-12-22",
+   "whatChanged": "Deputy Energy Minister Piotr Maslowski urged households on Tuesday to prepare for disruption, after cyberattacks left many petrol stations unable to operate last week.",
+   "body": "A cyberattack on the state fuel company Orlen on December 17 stopped pumps and card payments at stations in Poland, Lithuania and the Czech Republic; operations were restored the next day. The power company Tauron said customers’ personal data may have been taken. Polish ministers said Russia was the most likely culprit, though no attribution has been confirmed.",
+   "sources": [
+    {
+     "publisher": "Taipei Times",
+     "title": "World News Quick Take",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire roundup)"
+    },
+    {
+     "publisher": "Notes from Poland",
+     "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+     "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+     "publishedAt": "2026-12-18",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Help Net Security",
+     "title": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+     "url": "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/",
+     "publishedAt": "2026-12-21",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "industrial-cyberattacks",
+   "threadTitle": "Cyberattacks on industry",
+   "threadSummary": "Cyberattacks that disrupt factories and companies, and the supply chains that depend on them."
+  },
+  {
+   "id": "somali-refugees-lawsuit",
+   "section": "more",
+   "title": "Refugee groups sue to stop the deportation of more than 4,400 Somali refugees",
+   "category": "Immigration",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-22 / 2026-12-23",
+   "whatChanged": "The International Refugee Assistance Project and Democracy Forward filed an emergency lawsuit after the government set out how the removals would work.",
+   "body": "Homeland Security Secretary Markwayne Mullin said on Tuesday that the refugees would be offered a payment and two months to leave, or face forced removal from February, Democracy Now reported. Secretary of State Marco Rubio ordered last week that Somali refugees without green cards be classed as a threat to US foreign policy.",
+   "sources": [
+    {
+     "publisher": "Democracy Now!",
+     "title": "Headlines for December 23, 2026",
+     "url": "https://www.democracynow.org/2026/12/23/headlines",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-immigration-enforcement",
+   "threadTitle": "America’s immigration crackdown",
+   "threadSummary": "The Trump administration’s expanding deportation and immigration enforcement measures."
+  },
+  {
+   "id": "clint-eastwood-dies",
+   "section": "more",
+   "title": "Clint Eastwood, the actor and Oscar-winning director, dies at 96",
+   "category": "Culture",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-22",
+   "whatChanged": "His family’s spokeswoman said he died of natural causes at his ranch in Carmel, California.",
+   "body": "Eastwood won four Academy Awards, for best picture and best director for Unforgiven and Million Dollar Baby, and appeared in more than 70 films over a career that began in 1955. He was elected mayor of Carmel in 1986. His last film as director, Juror Number 2, came out in 2024. Steven Spielberg, Morgan Freeman and Warner Bros were among those paying tribute.",
+   "sources": [
+    {
+     "publisher": "CBS News",
+     "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ITV News",
+     "title": "Hollywood ‘icon’ Clint Eastwood dies aged 96, family representative says",
+     "url": "https://www.itv.com/news/2026-12-23/hollywood-icon-clint-eastwood-dies-aged-96-family-representative-says",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "notable-deaths",
+   "threadTitle": "Notable deaths",
+   "threadSummary": "The deaths of widely known public figures and the legacies they leave."
+  },
+  {
+   "id": "anthropic-ai-research-automation",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic says AI agents now lead about half of its AI research work, up from almost none in February",
+   "category": "AI research automation",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-21",
+   "body": "In a report published on Monday, Anthropic estimated that by late November about 51 percent of its AI research and development work was done with AI agents driving the task and people supervising, up from under 1 percent in February and 26 percent in August. Code changed per contributor reached about 150 times its 2021 to 2024 average. Staff time spent on reducing risks rose 191 percent between January and October. The company says it is delaying its next major training run and moving more staff to safety and security.",
+   "whatChanged": "A leading AI developer has published its own measurements of how far AI is already automating the work of building AI.",
+   "whyMatters": "If AI systems increasingly build their own successors, progress could outpace outside oversight, which is why Anthropic pairs these figures with a deliberate slowdown.",
+   "hook": "The numbers are striking but self-reported and largely labelled by Claude itself: read them as one lab’s estimate, not a measured fact.",
+   "uncertainty": "The data are Anthropic’s own, mostly end in October, and were classified largely by AI tools not yet checked against human raters; the company calls the estimates approximate.",
+   "watchNext": "Whether other developers publish comparable measurements, and when Anthropic resumes its delayed training run.",
+   "keyFacts": [
+    "About 51 percent of Anthropic’s AI research work was at its Automation Level 4 by late November",
+    "The median researcher’s spending on AI agents rose about 100 times from January to November, at list prices",
+    "Core training researchers launched about six times as many runs a week as in 2025",
+    "No workstream has reached Level 5, full automation"
+   ],
+   "report": [
+    {
+     "heading": "What Anthropic measured",
+     "paragraphs": [
+      "Anthropic sorted its staff’s research work into automation levels. At Level 4, people manage while AI agents carry out the task; Level 5 would mean no human involvement. By the company’s estimate, the share of research work at Level 4 rose from under 1 percent in February to about half by late November.",
+      "Other indicators moved in the same direction. Median completed work per person in research teams grew about ninefold between January and October. In October, 58 percent of model development work was at Level 4 or above, against 37 percent of risk-reduction work, a gap Anthropic attributes partly to fuzzier goals in safety research."
+     ]
+    },
+    {
+     "heading": "Limits of the evidence",
+     "paragraphs": [
+      "The report is internal and not peer reviewed. Most labels were produced by Claude agents and classifiers that have not yet been validated against human raters, private channels are missed, and spending figures depend on assumed prices for unreleased internal models. The company says the estimates should be treated as approximate."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "The report arrived during a rush of releases. CNBC noted that Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI released a security-focused model, and that co-founder Sam McCandlish had said Anthropic’s next Opus model would refuse to help with research on pretraining. Anthropic’s Jack Clark told CNBC that next year would feel like ten times this one."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "AI research work led by AI agents at Anthropic",
+    "measure": "Share of AI research work at Automation Level 4",
+    "unit": "%",
+    "values": [
+     {
+      "label": "August 2026",
+      "value": 26
+     },
+     {
+      "label": "Late November 2026",
+      "value": 51
+     }
+    ],
+    "alt": "Bar chart showing Anthropic’s estimate that 26 percent of its AI research work was led by AI agents in August 2026 and 51 percent in late November.",
+    "caption": "Anthropic’s own estimate; the February figure, under 1 percent, is not shown",
+    "sourceUrl": "https://www.anthropic.com/research/ai-changing-ai-research"
+   },
+   "sources": [
+    {
+     "publisher": "Anthropic",
+     "title": "How AI is changing AI research",
+     "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+     "publishedAt": "2026-12-21",
+     "kind": "Company research report"
+    },
+    {
+     "publisher": "Longbridge (CNBC)",
+     "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "url": "https://longbridge.com/news/309489325",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (syndicated)"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to generate and test scientific results, and how far those claims hold up."
+  },
+  {
+   "id": "huntingtons-sirna-er2001",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "A gene-silencing drug given by drip reached the brain in a first small Huntington’s trial, its Chinese developers report",
+   "category": "Early clinical trial",
+   "region": "Asia · China",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-22",
+   "body": "Researchers from Nanjing University and the company ExoRNA reported in NEJM Evidence that ER2001, given intravenously, lowered levels of the harmful mutant huntingtin protein in the spinal fluid of 10 people with early Huntington’s disease. The drug makes liver cells package a gene-silencing RNA into tiny vesicles that then travel to the brain, avoiding injections into the spine. The team reported signs of better movement from the third week and no dose-limiting side effects. The trial had no placebo group.",
+   "whatChanged": "A way of delivering drugs to the brain, previously shown only in mice and monkeys, has produced its first published results in people.",
+   "whyMatters": "Huntington’s has no treatment that slows it, and a drug that reaches the brain from a simple infusion would be far easier to give than repeated spinal injections.",
+   "hook": "A promising delivery idea, but ten patients and no placebo cannot show the drug works, and earlier huntingtin-lowering drugs disappointed.",
+   "uncertainty": "The study was small and unblinded, so apparent improvements may reflect expectation or chance. A trial registry lists a different trial number and 27 participants, a discrepancy the sources do not explain.",
+   "watchNext": "Results from the randomized, placebo-controlled part of ExoRNA’s trial at three hospitals in China.",
+   "keyFacts": [
+    "Ten participants received one of four doses, from 0.04 to 0.32 milligrams per kilogram",
+    "Signs of improvement were seen for four to six months after treatment, the researchers say",
+    "Most side effects were mild or moderate, and there were no deaths",
+    "ExoRNA Bioscience of Nanjing designed and manufactured the drug"
+   ],
+   "report": [
+    {
+     "heading": "The study",
+     "paragraphs": [
+      "The first-in-human study enrolled ten adults with early symptoms of Huntington’s, an inherited disease that destroys brain cells and causes movement, thinking and psychiatric problems. According to the university’s release, participants showed less motor impairment and better scores on combined disease measures, starting around week three, and their spinal fluid contained less mutant huntingtin.",
+      "The trial was led by neurologists at the First Affiliated Hospital of Guangzhou Medical University and the First Affiliated Hospital of Sun Yat-sen University, with the delivery platform developed by Chen-Yu Zhang and Xi Chen at Nanjing University."
+     ]
+    },
+    {
+     "heading": "How it works",
+     "paragraphs": [
+      "Instead of injecting the drug directly into the spine or brain, ER2001 uses the liver as a factory. After an infusion, liver cells produce a small interfering RNA that silences the huntingtin gene and pack it into engineered vesicles that cross the barrier protecting the brain."
+     ]
+    },
+    {
+     "heading": "Reasons for caution",
+     "paragraphs": [
+      "The release itself says the results justify randomized, double-blind, placebo-controlled trials rather than establishing benefit, and cites Roche’s tominersen, a huntingtin-lowering drug whose results disappointed, as a reason for scepticism. A registry entry for a company trial describes a randomized phase with 27 participants and placebo controls; its results have not been published.",
+      "According to that record, participants in the randomized part receive weekly infusions for six weeks followed by 24 weeks of safety monitoring, and the main measure is side effects rather than symptoms. The three sites are all in China, including West China Hospital of Sichuan University."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-24/huntingtons-sirna-er2001.svg",
+    "alt": "A liver releasing a stream of small round vesicles that travel up to a brain, showing how the drug is made in the liver and carried to the brain.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "BrightSurf (Nanjing University release)",
+     "title": "First intravenous siRNA therapy designed to cross the blood-brain barrier reports clinical results in Huntington's disease",
+     "url": "https://www.brightsurf.com/news/8OMXR231/first-intravenous-sirna-therapy-designed-to-cross-the-bloodbrain-barrier-reports-clinical-results-in-huntingtons-disease.html",
+     "publishedAt": "2026-12-22",
+     "kind": "Institution press release (study in NEJM Evidence)"
+    },
+    {
+     "publisher": "MedPath (ClinicalTrials.gov record)",
+     "title": "NCT07339514: ER2001 intravenous injection in adults with early Huntington's disease",
+     "url": "https://trial.medpath.com/clinical-trial/20162b2081dfeb8a/nct07339514-er2001-intravenous-injection-adults-early-huntingtons-disease",
+     "publishedAt": "undated (record updated 2026-01-14)",
+     "kind": "Trial registry"
+    }
+   ],
+   "threadId": "huntingtons-disease-treatment",
+   "threadTitle": "Treating Huntington’s disease",
+   "threadSummary": "Efforts to slow or treat Huntington’s disease, an inherited brain disorder, including drugs that lower the harmful huntingtin protein."
+  },
+  {
+   "id": "healthy-ageing-gap-lancet",
+   "section": "frontiers",
+   "field": "Medicine",
+   "title": "The gap in healthy ageing between countries has grown to 35 years, a Lancet study finds",
+   "category": "Global health study",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-22",
+   "body": "A Global Burden of Disease analysis in The Lancet Public Health estimated the age at which people in each country carry the disease burden of an average 65-year-old worldwide. In Nauru that point comes at 42; in San Marino, at 77. The gap between the highest and lowest widened from 25.4 years in 1990 to 35.4 years in 2023. Rates of years lost to early death from age-related diseases fell by about a third, but years lived with disability fell only about 6 percent.",
+   "whatChanged": "A new measure, comparing how early people develop age-related disease, shows longer lives worldwide but little gain in healthy years and a widening gap between places.",
+   "whyMatters": "Governments planning pensions, health care and retirement ages need to know not just how long people live but how early they fall ill.",
+   "hook": "A sober reminder that living longer is not the same as staying well, though the figures are modelled estimates rather than direct counts.",
+   "uncertainty": "Global Burden of Disease figures are modelled from patchy data in many countries, and the release does not set out the study’s limitations.",
+   "watchNext": "Whether health agencies adopt the equivalent-age measure in planning, and how the next Global Burden of Disease round revises it.",
+   "keyFacts": [
+    "The study covered 140 age-related diseases in 204 countries and territories from 1990 to 2023",
+    "Singapore had the lowest age-adjusted burden and Nauru the highest, a nearly fivefold difference",
+    "Women reached the reference burden later than men in 196 of 204 countries, by 6.1 years on average",
+    "Heart disease, brain haemorrhage and diarrhoeal disease accounted for 41.5 percent of the gains"
+   ],
+   "report": [
+    {
+     "heading": "What the study did",
+     "paragraphs": [
+      "Researchers at the Institute for Health Metrics and Evaluation, part of the Global Burden of Disease 2023 collaboration, combined estimates of death and disability from 140 diseases that become more common with age. For each country and for 509 subnational areas, they calculated an equivalent age: when the local population reaches the burden carried by the average 65-year-old in the world.",
+      "Singapore had the lightest age-adjusted burden, at 135.4 disability-adjusted life years per 1,000 adults, and Nauru the heaviest, at 656.9."
+     ]
+    },
+    {
+     "heading": "Longer lives, not healthier ones",
+     "paragraphs": [
+      "Between 1990 and 2023 the global rate of years of life lost to these diseases fell 34.3 percent, while the rate of years lived with disability fell only 5.8 percent. In other words, people are surviving longer with illness rather than avoiding it. Falling deaths from heart disease, brain haemorrhage and diarrhoeal disease drove much of the improvement.",
+      "Women generally fare better: in 196 of 204 countries and territories they reached the reference level of disease later than men, by an average of 6.1 years."
+     ]
+    },
+    {
+     "heading": "Caveats",
+     "paragraphs": [
+      "The figures come from statistical models that fill gaps where national data are weak, and the institute’s summary does not list the study’s limitations or funding. The comparison is best read as a broad picture of differences between countries rather than a precise ranking."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "How early disease burden arrives",
+    "measure": "Age at which people carry the disease burden of an average 65-year-old worldwide",
+    "unit": "years",
+    "values": [
+     {
+      "label": "Nauru",
+      "value": 42
+     },
+     {
+      "label": "San Marino",
+      "value": 77
+     }
+    ],
+    "alt": "Bar chart comparing Nauru, where people reach an average 65-year-old’s disease burden at 42, with San Marino, where they reach it at 77.",
+    "caption": "Equivalent age in 2023, Global Burden of Disease study in The Lancet Public Health",
+    "sourceUrl": "https://www.brightsurf.com/news/1WRD6DZL/global-gap-in-healthy-aging-widens-to-35-years-new-lancet-study-finds.html"
+   },
+   "sources": [
+    {
+     "publisher": "BrightSurf (IHME release)",
+     "title": "Global gap in healthy aging widens to 35 years, new Lancet study finds",
+     "url": "https://www.brightsurf.com/news/1WRD6DZL/global-gap-in-healthy-aging-widens-to-35-years-new-lancet-study-finds.html",
+     "publishedAt": "2026-12-22",
+     "kind": "Institution press release (study in The Lancet Public Health)"
+    }
+   ],
+   "threadId": "global-ageing-health",
+   "threadTitle": "Health as the world ages",
+   "threadSummary": "How the burden of age-related disease differs between countries as populations grow older."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "still",
+   "title": "Congo’s Ebola outbreak nears 13,700 confirmed cases as Kenya declares its own cluster over",
+   "category": "Health",
+   "region": "Africa · DR Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-19 / 2026-12-23",
+   "body": "The Bundibugyo Ebola outbreak had reached 13,668 confirmed cases and 6,847 confirmed deaths by December 19, almost all in Congo, according to US Centers for Disease Control figures reported by Contagion Live. New cases averaged about 61 a day in the latest four-day period, slightly more than in the previous update. Kenya’s health ministry declared its outbreak over after 42 days without a new confirmed case, having recorded nine cases and two deaths. Uganda has recorded 20 confirmed cases.",
+   "whatChanged": "Kenya has ended its outbreak, but new infections in Congo are arriving at about the same pace as the week before.",
+   "whyMatters": "It is the second-largest Ebola outbreak on record, killing about half of those confirmed infected, and it continues to spread across eight Congolese provinces amid armed conflict.",
+   "uncertainty": "Official counts exclude probable cases and suspected deaths, so the true toll is higher, and reports on how many cases remain active in Uganda are inconsistent.",
+   "watchNext": "Whether daily case numbers in Congo begin to fall in January, and whether Uganda can follow Kenya in declaring an end.",
+   "keyFacts": [
+    "Cases in Congo rose by 245 between December 15 and December 19",
+    "Confirmed cases have been recorded in eight Congolese provinces",
+    "Outside Congo: Kenya 9, Uganda 20, Nigeria 1 and France 1 confirmed cases",
+    "Travellers who were in Congo in the previous 21 days cannot board commercial flights to the United States"
+   ],
+   "report": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "Congo accounts for 13,637 of the confirmed cases and 6,843 of the deaths, with infections in Bas-Uele, Haut-Uele, Ituri, Nord-Kivu, Sud-Kivu, Sud-Ubangi, Nord-Ubangi and Tshopo; Sud-Kivu has had no new confirmed case since May. Between December 15 and December 19, confirmed deaths in Congo rose by 133, and roughly half of all confirmed patients have died. The outbreak passed 1,000 confirmed cases within 40 days of the response starting, far faster than the 2018 outbreak in Congo, according to the CDC figures summarised by Contagion Live.",
+      "The CDC rates the risk to the United States as low and has about 500 staff working on the response, more than 120 of them deployed."
+     ]
+    },
+    {
+     "heading": "Kenya’s end",
+     "paragraphs": [
+      "Kenya’s outbreak began in October with a traveller who arrived from Congo through Uganda, the Taipei Times reported, citing the health ministry. All of its cases were in Nairobi. Reaching 42 days without a new confirmed case, twice the virus’s maximum incubation period, is the standard for declaring an outbreak over."
+     ]
+    },
+    {
+     "heading": "Elsewhere",
+     "paragraphs": [
+      "Uganda has recorded 20 confirmed cases and two confirmed deaths, plus one probable case and death, while Nigeria and France have each confirmed one imported case. The CDC lists no active cases in Uganda or France, which sits awkwardly with some other counts. There have been no cases in the United States."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Contagion Live",
+     "title": "Ebola Outbreak Nears 13,700 Cases as DRC Deaths Top 6800",
+     "url": "https://www.contagionlive.com/view/ebola-outbreak-nears-13700-cases-as-drc-deaths-top-6800",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting (CDC data)"
+    },
+    {
+     "publisher": "Taipei Times",
+     "title": "World News Quick Take",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire roundup)"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak centred on eastern Congo, which has spread to neighbouring countries."
+  }
+ ],
+ "watch": [
+  {
+   "title": "The truce deadline, Friday night",
+   "text": "The Christmas ceasefire is due to end at 11:01 pm Kyiv time on December 25; the next pause is set to begin on the night of December 30."
+  },
+  {
+   "title": "Trump’s decision on the chip bill",
+   "text": "Whether the president signs the AI chip export bill before the current Congress ends on January 3; if he holds it past then, it could die unsigned."
+  },
+  {
+   "title": "A caretaker at the UN, January 1",
+   "text": "Guterres leaves office on December 31 and Catherine Pollard takes charge the next day, while the Security Council keeps looking for a permanent successor."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Washington moved troops to Guantanamo as it weighed strikes on Cuba, refugee groups sued over Somali deportations, and Clint Eastwood died at 96.",
+   "briefs": [
+    {
+     "title": "Immigration agent who killed a father in Maine reportedly fired",
+     "text": "The Department of Homeland Security has reportedly fired David Brouillette, the immigration agent who fatally shot Joan Sebastián Durán Guerrero, a Colombian father, during a traffic stop in Biddeford, Maine, in July. He has not been charged.",
+     "eventDate": "2026-12-22",
+     "sources": [
+      {
+       "publisher": "Democracy Now!",
+       "title": "Headlines for December 23, 2026",
+       "url": "https://www.democracynow.org/2026/12/23/headlines",
+       "publishedAt": "2026-12-23",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "ProPublica traces 366 million dollars moved through Trump family crypto firm",
+     "text": "ProPublica reported that Trump and his sons used World Liberty Financial to move 366 million dollars, with about 42 million dollars going to Trump-linked accounts, according to Democracy Now’s summary. A crypto billionaire facing a fraud lawsuit from securities regulators put in 45 million dollars.",
+     "eventDate": "2026-12-23",
+     "sources": [
+      {
+       "publisher": "Democracy Now!",
+       "title": "Headlines for December 23, 2026",
+       "url": "https://www.democracynow.org/2026/12/23/headlines",
+       "publishedAt": "2026-12-23",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "US forces headed to Guantanamo as Washington weighed possible strikes on Cuba, where blackouts and food shortages have worsened.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "A Christmas truce began in Ukraine after heavy strikes on Kyiv, and Poland warned households to prepare for more cyberattacks over the holidays.",
+   "briefs": [
+    {
+     "title": "Nearly 4,000 unaccompanied minors remain in Spain’s Ceuta",
+     "text": "Spain’s government said on December 21 that nearly 4,000 unaccompanied minors are still in Ceuta after a mass crossing in July, and that only 460 have been moved to the mainland. Requests to Morocco to take back 198 more have gone unanswered, according to Reuters reporting summarised by the Africa Center for Strategic Studies.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Africa Center for Strategic Studies",
+       "title": "Africa Media Review for December 22, 2026",
+       "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Kenya ended its Ebola outbreak while Congo’s kept growing, Nigeria shut some border crossings with Niger, and the IMF approved emergency aid for Senegal.",
+   "briefs": [
+    {
+     "title": "Nigeria closes some border crossings with Niger",
+     "text": "President Bola Tinubu ordered selected crossings with Niger closed over a refugee influx. Interior Minister Olubunmi Tunji-Ojo said more than 20,000 Mahamid Arab people had been registered in Yobe and Borno states, up from 13,000 a week earlier, Reuters reported.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Africa Center for Strategic Studies",
+       "title": "Africa Media Review for December 22, 2026",
+       "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "IMF approves a 2 billion dollar loan for Senegal",
+     "text": "The International Monetary Fund’s board approved urgent financing of 2 billion dollars for Senegal, a week after the country’s 2027 budget was signed, Le Monde reported. Senegal’s public debt stood at about 132 percent of economic output at the end of 2024.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Africa Center for Strategic Studies",
+       "title": "Africa Media Review for December 22, 2026",
+       "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    },
+    {
+     "title": "Algeria says six kidnapped Chinese nationals have been freed",
+     "text": "Algeria’s defence ministry said six Chinese nationals held for more than a year by militants linked to the Islamic State group in the Sahel were handed over after an intelligence operation and flown to Boufarik, Africanews reported.",
+     "eventDate": "2026-12-21",
+     "sources": [
+      {
+       "publisher": "Africa Center for Strategic Studies",
+       "title": "Africa Media Review for December 22, 2026",
+       "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-22-2026/",
+       "publishedAt": "2026-12-22",
+       "kind": "News digest"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Attacks on shipping spread across the Gulf, a deadly attack hit a camp near Sanaa, and Israel’s leaders clashed over a claimed order to strike Iran.",
+   "briefs": [
+    {
+     "title": "UN appeals for 4.6 billion dollars for Gaza and the West Bank",
+     "text": "The UN and its partners launched a 2027 appeal for 4.6 billion dollars to help 3 million Palestinians, about 4 billion of it for Gaza. Plans include 140,000 tents and drinking water for 1.5 million people; this year’s appeal received just over a third of what it sought. It is part of a 37 billion dollar global UN appeal for 2027.",
+     "eventDate": "2026-12-22",
+     "sources": [
+      {
+       "publisher": "UN OCHA",
+       "title": "UN and humanitarian partners appeal US$4.6 billion to assist 3 million people across the Occupied Palestinian Territory",
+       "url": "https://www.ochaopt.org/content/un-and-humanitarian-partners-appeal-us46-billion-assist-3-million-people-across-occupied-palestinian-territory",
+       "publishedAt": "2026-12-22",
+       "kind": "Primary"
+      },
+      {
+       "publisher": "Anadolu Agency",
+       "title": "UN says $37 billion needed to help 148 million people in 2027",
+       "url": "https://aa.com.tr/en/world/un-says-37-billion-needed-to-help-148-million-people-in-2027/4167758",
+       "publishedAt": "2026-12-22",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Japan passed its largest cut to the lower house since the war, and a commuter train derailed in Tokyo.",
+   "briefs": [
+    {
+     "title": "Commuter train derails in eastern Tokyo",
+     "text": "Two of eight cars on a Keisei Oshiage Line train came off the tracks between Oshiage and Keisei Hikifune stations on Wednesday morning, injuring at least five people, one seriously. The cause is under investigation, the operator said.",
+     "eventDate": "2026-12-23",
+     "sources": [
+      {
+       "publisher": "Taipei Times",
+       "title": "World News Quick Take",
+       "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+       "publishedAt": "2026-12-24",
+       "kind": "Reporting (wire roundup)"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Auckland’s mayor apologised for threatening a journalist and agreed to take leave, after the council censured him.",
+   "briefs": [
+    {
+     "title": "Auckland’s mayor apologises for threatening a journalist",
+     "text": "Auckland Mayor Wayne Brown, 80, apologised for threatening to kill journalist Anna Fifield at a Christmas event after she asked about his ties to China. He said he would stop drinking at public functions and take leave until February; the council voted to censure him.",
+     "eventDate": "2026-12-23",
+     "sources": [
+      {
+       "publisher": "Taipei Times",
+       "title": "World News Quick Take",
+       "url": "https://www.taipeitimes.com/News/world/archives/2026/12/24/2003870040",
+       "publishedAt": "2026-12-24",
+       "kind": "Reporting (wire roundup)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

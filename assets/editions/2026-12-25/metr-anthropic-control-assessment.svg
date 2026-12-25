@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="A funnel-shaped filter with many small copper squares falling through it and only a few caught in its mesh">
+<rect width="800" height="450" fill="#09131d"/>
+<path d="M230 110 L570 110 L440 260 L440 330 L360 330 L360 260 Z" fill="#13283a" stroke="#cfe3f0" stroke-width="4" stroke-linejoin="round"/>
+<g stroke="#5b6f82" stroke-width="1.5" fill="none" opacity="0.9">
+<path d="M262 140 L538 140 M290 170 L510 170 M318 200 L482 200 M346 230 L454 230"/>
+<path d="M300 110 L380 260 M370 110 L400 260 M430 110 L420 260 M500 110 L440 250"/>
+</g>
+<g fill="#c98a5a">
+<rect x="300" y="60" width="16" height="16"/><rect x="350" y="40" width="16" height="16"/><rect x="410" y="55" width="16" height="16"/><rect x="465" y="35" width="16" height="16"/><rect x="520" y="62" width="16" height="16"/><rect x="380" y="78" width="16" height="16"/>
+<rect x="372" y="345" width="16" height="16"/><rect x="408" y="362" width="16" height="16"/><rect x="386" y="384" width="16" height="16"/><rect x="420" y="400" width="16" height="16"/><rect x="365" y="408" width="16" height="16"/><rect x="398" y="420" width="12" height="12"/>
+</g>
+<g fill="#cfe3f0"><rect x="330" y="160" width="16" height="16"/><rect x="452" y="188" width="16" height="16"/></g>
+<rect x="0" y="438" width="800" height="12" fill="#13283a"/>
+</svg>

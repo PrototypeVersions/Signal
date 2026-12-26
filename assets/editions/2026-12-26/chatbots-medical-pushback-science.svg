@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <circle cx="400" cy="250" r="210" fill="#0f1e2c"/>
+  <!-- main chat bubble with medical cross, tilting -->
+  <g transform="rotate(-9 330 230)">
+    <rect x="200" y="140" width="260" height="170" rx="28" fill="#13283a" stroke="#cfe3f2" stroke-width="5"/>
+    <path d="M250 310 L232 362 L292 310 Z" fill="#13283a" stroke="#cfe3f2" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="312" y="172" width="36" height="106" rx="6" fill="#cfe3f2"/>
+    <rect x="277" y="207" width="106" height="36" rx="6" fill="#cfe3f2"/>
+  </g>
+  <!-- pushing bubbles from the right -->
+  <g fill="none" stroke="#c98a5b" stroke-width="5" stroke-linejoin="round">
+    <rect x="500" y="120" width="150" height="80" rx="22"/>
+    <path d="M610 200 L630 236 L590 200"/>
+    <rect x="520" y="230" width="150" height="80" rx="22"/>
+    <path d="M630 310 L650 346 L610 310"/>
+    <rect x="505" y="340" width="150" height="80" rx="22"/>
+  </g>
+  <g fill="#c98a5b">
+    <circle cx="545" cy="160" r="7"/><circle cx="575" cy="160" r="7"/><circle cx="605" cy="160" r="7"/>
+    <circle cx="565" cy="270" r="7"/><circle cx="595" cy="270" r="7"/><circle cx="625" cy="270" r="7"/>
+    <circle cx="550" cy="380" r="7"/><circle cx="580" cy="380" r="7"/><circle cx="610" cy="380" r="7"/>
+  </g>
+  <path d="M470 250 L492 250" stroke="#5f7486" stroke-width="4" stroke-dasharray="6 6"/>
+</svg>

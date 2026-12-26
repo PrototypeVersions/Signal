@@ -1,0 +1,1074 @@
+{
+ "date": "2026-12-26",
+ "number": 67,
+ "cutoff": "2026-12-26T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "Russia fired ballistic missiles at Kyiv about an hour after the Christmas truce expired. Floods killed at least 115 people in Kinshasa, Finland said the object it downed was probably a Russian missile, Sudan accused Ethiopia of hosting an RSF attack, and Iran claimed more tanker mine strikes.",
+ "leadStoryId": "ukraine-christmas-ceasefire",
+ "stories": [
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Russia fires ballistic missiles at Kyiv within an hour of the Christmas truce ending",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-25 / 2026-12-26",
+   "body": "The 48-hour pause expired at 11:01 pm Kyiv time on Friday, and about an hour later Mayor Vitali Klitschko reported explosions as ballistic missiles hit the capital. A second ballistic attack followed shortly after 2 am, damaging a five-storey apartment block in the Desnianskyi district; Meduza reported one person killed and 13 injured overnight. Water was cut on the left bank of the Dnipro and part of the right bank. Russia had rejected Ukrainian and European calls to extend the truce, though two more short pauses are still planned.",
+   "whatChanged": "The truce ended without an extension, and Russia resumed long-range strikes on Kyiv almost at once, though the next scheduled pauses still stand.",
+   "whyMatters": "A quick return to missile strikes on the capital’s utilities suggests the holiday pauses have not yet built momentum toward the longer ceasefire that Kyiv and European leaders had hoped for.",
+   "uncertainty": "Early casualty figures differ between reports, and neither side’s count of truce violations can be checked. Accounts also differ on the exact dates of the New Year and Orthodox Christmas pauses.",
+   "watchNext": "Whether the New Year pause begins as planned; Al Jazeera, citing the Kyiv Independent, says the next two pauses start at 11:01 pm Kyiv time on December 30 and January 5.",
+   "keyFacts": [
+    "The truce ended at 11:01 pm Kyiv time (21:01 GMT) on December 25",
+    "Two waves of ballistic missiles hit Kyiv overnight, around midnight and just after 2 am",
+    "Meduza reported one person killed and 13 injured in Kyiv",
+    "Ukraine counted 7,383 Russian violations during the truce; Russia claimed 3,556 by Ukraine by Friday afternoon"
+   ],
+   "report": [
+    {
+     "heading": "The night the truce ended",
+     "paragraphs": [
+      "Air-raid alerts spread across much of Ukraine within an hour of the pause expiring. Shortly after midnight Klitschko wrote on Telegram that the capital was under ballistic missile attack and told residents to take cover. At 2:11 am the air force warned of a second ballistic launch toward Kyiv, and explosions followed; the city military administration gave a preliminary count of at least eight weapons and said a residential building in the Desnianskyi district was damaged. Censor.NET reported 11 people injured in that wave.",
+      "A strike on an infrastructure facility left the left bank of the Dnipro and part of the right bank without water. Russia’s Defence Ministry said it had carried out a massed strike on the Darnytsia combined heat and power plant, which it claimed serves Ukrainian defence plants. Meduza also reported drone attacks on the Odesa, Dnipro and Vinnytsia regions and a strike in Zaporizhzhia that killed one resident."
+     ]
+    },
+    {
+     "heading": "Two days of disputed quiet",
+     "paragraphs": [
+      "AFP described a marked drop in large-scale attacks during the pause, though both sides alleged breaches. Ukraine’s General Staff said Russia violated the truce 7,383 times over December 24 and 25, mostly with drones, killing one person and injuring 12; Al Jazeera reported that Ukraine also blamed Russian strikes for two deaths in Donetsk region. Russia’s Defence Ministry counted 3,556 Ukrainian violations by Friday afternoon and said it downed 87 Ukrainian drones overnight."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The Kremlin said Putin had received no concrete proposal to prolong the pause, and Moscow turned down Kyiv’s request to keep it in place until January 8. European leaders had called the truce a unique chance to move toward a lasting peace. Two more pauses were agreed for New Year and Orthodox Christmas, but accounts of their dates differ: Meduza lists December 31 to January 1 and January 6 to 7, while Al Jazeera gives start times on the evenings of December 30 and January 5."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kyiv after the truce",
+    "bounds": [
+     22,
+     44,
+     41,
+     52.6
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.6,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine marking Kyiv, where ballistic missiles struck after the truce ended, and Vinnytsia and Zaporizhzhia, where drone strikes were reported.",
+    "caption": "Ukraine · approximate locations of strikes reported overnight on December 26"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Vinnytsia",
+     "lon": 28.47,
+     "lat": 49.23
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with AFP and Reuters)",
+     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Meduza",
+     "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+     "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Censor.NET",
+     "title": "Russia attacked Kyiv with ballistic missiles for second time that night: residential building was damaged, 11 people were injured",
+     "url": "https://censor.net/en/news/4040667/russia-attacked-kyiv-with-ballistic-missiles-for-second-time-that-night-residential-building-was",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "LB.ua",
+     "title": "Russia Launches Second Ballistic Missile Attack on Kyiv Overnight",
+     "url": "https://en.lb.ua/news/2026/12/26/56232_russia_launches_second_ballistic.html",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CP24 (AFP)",
+     "title": "Christmas truce between Russia and Ukraine comes to end",
+     "url": "https://www.cp24.com/news/world/2026/12/25/christmas-truce-between-russia-and-ukraine-comes-to-end/",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "CBS News (AFP)",
+     "title": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "hormuz-mine-claims-trump-control",
+   "section": "world",
+   "title": "Iran says more tankers hit mines near Hormuz as Trump claims America controls the strait",
+   "category": "Security",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-26",
+   "body": "Iran’s Revolutionary Guards and regular navy said several more tankers caught fire after striking mines on both sides of the Strait of Hormuz on Thursday and Friday, with Iranian state media giving two-day tallies of 12 to 14 vessels. Iran named none of the ships. Treasury Secretary Scott Bessent said Tehran was lying and that the strait was open to everyone except the Guards. Britain’s maritime monitor separately reported tankers attacked off Khasab in Oman and near Al Jubail in Saudi Arabia. On Christmas Day, President Trump said the United States controlled Iran’s oil and the strait.",
+   "whatChanged": "Iran is now claiming mine strikes almost daily while Washington calls the claims false, leaving shipowners with sharply conflicting accounts of what is hitting their vessels.",
+   "whyMatters": "Safe passage through Hormuz governs a large share of the world’s oil and gas trade, and the dispute over what is damaging tankers shapes insurance, routing and the risk of wider escalation.",
+   "uncertainty": "No independent maritime authority has confirmed any mine strike, and Iranian tallies conflict even within state media. An AFP review found the damage more consistent with drones and missiles. Iran’s claims to have downed American drones have not been confirmed.",
+   "watchNext": "Whether the vessels Iran says were mined are identified, and whether US forces respond to the latest attacks near Saudi Arabia and Oman.",
+   "keyFacts": [
+    "Iranian forces claimed 12 to 14 tankers hit mines near Hormuz over December 24 and 25",
+    "UKMTO reported a tanker attacked 19 nautical miles north-east of Khasab, Oman, on December 24",
+    "A tanker was hit by a projectile about 66 nautical miles north-east of Al Jubail on December 25; its crew were safe",
+    "The IMO has counted 183 ship incidents in the Hormuz area since March"
+   ],
+   "report": [
+    {
+     "heading": "Competing claims",
+     "paragraphs": [
+      "The Guards’ navy said three tankers exploded after hitting mines on Thursday, while the regular navy reported four more on fire. On Friday the Guards said two tankers burned east of the strait, north of Ghanam Island, and accused them of smuggling oil through ship-to-ship transfers; Reuters reported early on Saturday that Iran’s navy said a third tanker had caught fire after striking a mine. Iran gave no names, flags, owners or casualty figures for any of them.",
+      "Bessent rejected the claims outright. US Central Command has previously said that no ship has struck a mine in the internationally recognised shipping lanes, which American forces cleared earlier in the year."
+     ]
+    },
+    {
+     "heading": "What monitors confirmed",
+     "paragraphs": [
+      "The UK Maritime Trade Operations centre classified an incident on Thursday afternoon, on an outbound transit off Khasab, as an attack; the crew were safe. On Friday it reported a tanker struck by an unknown projectile north-east of Al Jubail, deep inside the Gulf, where a fire was put out. It did not say who was responsible. Oman’s coast guard was still searching for two Indian sailors missing from the tanker Al Tarf, hit at anchor off Shinas on Wednesday. An AFP tally cited by The Times of Israel puts attacks on ships at roughly one a day since October."
+     ]
+    },
+    {
+     "heading": "Trump’s claim and Iran’s warnings",
+     "paragraphs": [
+      "Speaking during a Christmas call, Trump said Washington controlled Iran’s oil, the strait and everything in Iran, and warned Tehran to behave. The Guards said they shot down an MQ-9 Reaper drone south of Jask and Iran’s army said it destroyed another drone near Qeshm Island; the United States had not confirmed any loss. Foreign Minister Abbas Araghchi told TASS there were no serious negotiations under way."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Attacks inside and outside the Gulf",
+    "bounds": [
+     47.5,
+     22.5,
+     60.5,
+     30.5
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784",
+     "682"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 50.2,
+      "lat": 28.5,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 58.8,
+      "lat": 24.4,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf marking Khasab in Oman and Al Jubail in Saudi Arabia, where tanker attacks were confirmed, and Jask in Iran, near where Iran says it downed a US drone. Iran, Oman, the UAE and Saudi Arabia are highlighted for context.",
+    "caption": "The Gulf · approximate locations named in reports; Iran’s claimed mine strikes are not shown because no positions were given"
+   },
+   "locations": [
+    {
+     "label": "Khasab",
+     "lon": 56.25,
+     "lat": 26.18
+    },
+    {
+     "label": "Al Jubail",
+     "lon": 49.66,
+     "lat": 27.01
+    },
+    {
+     "label": "Jask",
+     "lon": 57.77,
+     "lat": 25.64
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East war December 25: Trump claims control of Hormuz as Iran reports US drone losses",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+     "publishedAt": "2026-12-25 (live, updated)",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "GSM Global News",
+     "title": "Iran's Guards and Army Navy say four more tankers hit mines in the Strait of Hormuz on December 25; US Treasury Secretary calls the claims false",
+     "url": "https://gsmglobalnews.com/article/d20261226-bfrc22.html",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Investing.com (Reuters)",
+     "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+     "url": "https://za.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-4643840",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "The Times of Israel",
+     "title": "Liveblog, December 25, 2026",
+     "url": "https://www.timesofisrael.com/liveblog-december-25-2026/",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (live blog)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war between the United States and Iran, and attacks on shipping and energy across the Gulf."
+  },
+  {
+   "id": "kinshasa-floods",
+   "section": "world",
+   "title": "Days of flooding in Congo’s capital kill at least 115 people",
+   "category": "Disaster",
+   "region": "Africa · Democratic Republic of the Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-21 / 2026-12-24",
+   "body": "Torrential rain that began on Monday flooded large parts of Kinshasa through Thursday, killing at least 115 people, with 12 still missing, according to a provincial health report cited by the Associated Press. Eighty-one of the deaths came overnight from Wednesday to Thursday. At least 5,600 households were affected as rivers overflowed, walls collapsed and hillsides gave way. Governor Daniel Bumba blamed collapsing walls, landslides and overflowing rivers, while AP pointed to poor drainage and rapid building along riverbanks in the fast-growing city.",
+   "whatChanged": "A second night of heavy rain more than tripled the toll, making this the deadliest flooding in Kinshasa since about 120 people died in December 2022.",
+   "whyMatters": "Kinshasa is one of Africa’s largest and fastest-growing cities, and repeated deadly floods show how unplanned building on riverbanks and hillsides leaves residents exposed to heavy rain.",
+   "uncertainty": "The figures come from a provincial health report and may change as searches continue. It is unclear whether the 12 missing are counted across the city or only in the Binza Ozone area.",
+   "watchNext": "Whether the toll rises as crews search for the missing, whether families are moved from danger zones as the prime minister ordered, and whether contaminated wells bring cholera.",
+   "keyFacts": [
+    "At least 115 people died in Kinshasa floods between December 21 and 24",
+    "81 of the deaths came overnight from December 23 to 24",
+    "12 people were missing and at least 5,600 households were affected",
+    "About 120 people died in similar Kinshasa flooding in December 2022"
+   ],
+   "report": [
+    {
+     "heading": "Where the water hit",
+     "paragraphs": [
+      "The rain came in two rounds. The Watchers, compiling local reports, said 34 people died on December 21 and 22 and the rest in the second round, when at least ten health zones flooded as the N’djili, Funa and Lukunga rivers rose. Binza Météo recorded the most deaths in that round, 28, and Binza Ozone 17, with about 3,700 households affected there alone.",
+      "In Matete, flooding from the N’djili reached more than 1,800 households and put a health centre out of service. A maternity ward wall collapsed at Saint-Clément hospital in Makala, and in Ngaliema erosion swept away homes and part of the Matadi road gave way, stranding buses."
+     ]
+    },
+    {
+     "heading": "The response",
+     "paragraphs": [
+      "Prime Minister Judith Suminwa Tuluka ordered search and rescue to continue and told officials to move families living in danger zones, according to a statement reported by the state news agency. The provincial government plans to relocate families living within 150 metres of a landslide in Mont-Ngafula. More than 2,800 latrines were damaged and wells contaminated, prompting officials to urge residents to treat water to reduce the risk of cholera."
+     ]
+    },
+    {
+     "heading": "A recurring danger",
+     "paragraphs": [
+      "AP noted that heavy rain, inadequate drainage and the spread of homes onto riverbanks have made flooding a repeated killer in the capital: about 120 people died in December 2022 and around 30 in April 2025. Local reports also point to erosion on the city’s sandy hillsides."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Kinshasa on the Congo River",
+    "bounds": [
+     11.5,
+     -8,
+     20,
+     -1
+    ],
+    "countries": [
+     "180"
+    ],
+    "alt": "Map of the western Democratic Republic of the Congo and its neighbour, the Republic of the Congo, marking Kinshasa, where flooding killed at least 115 people.",
+    "caption": "Democratic Republic of the Congo · Kinshasa, approximate location; the floods affected parts of the city, not the whole country"
+   },
+   "locations": [
+    {
+     "label": "Kinshasa",
+     "lon": 15.31,
+     "lat": -4.32
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Anchorage Daily News (AP)",
+     "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+     "url": "https://www.adn.com/nation-world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Gulf News (AP)",
+     "title": "At least 115 killed in DR Congo after days of flooding in capital Kinshasa",
+     "url": "https://gulfnews.com/world/africa/at-least-115-killed-in-dr-congo-after-days-of-flooding-in-capital-kinshasa-1.500795583",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "The Watchers",
+     "title": "Floods and landslides kill 81 overnight in Kinshasa, DR Congo",
+     "url": "https://watchers.news/2026/12/25/floods-and-landslides-kill-81-overnight-in-kinshasa-dr-congo/",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (compiled from local media)"
+    }
+   ],
+   "threadId": "kinshasa-floods",
+   "threadTitle": "Kinshasa’s floods",
+   "threadSummary": "Deadly flooding and landslides in Congo’s capital, Kinshasa, during heavy rains."
+  },
+  {
+   "id": "finland-shoots-down-object",
+   "section": "world",
+   "title": "Finland says the object it shot down was very likely a Russian cruise missile carrying explosives",
+   "category": "Security",
+   "region": "Europe · Finland",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-23 / 2026-12-25",
+   "body": "President Alexander Stubb said on Friday that the object Finnish F/A-18 Hornets shot down over central Finland on Wednesday was highly likely a Russian Kh-101 cruise missile with explosives on board, though he saw no reason to think Finland had been deliberately targeted. The air force commander said it had been heading toward an area with an ammunition depot. Foreign Minister Elina Valtonen summoned Russia’s ambassador, and late on Friday Finland reported a suspected Russian military plane over the Gulf of Finland off Porvoo.",
+   "whatChanged": "Finland has identified the object as a probable Russian missile, summoned Moscow’s envoy and reported a second suspected airspace violation within three days.",
+   "whyMatters": "A Russian missile carrying explosives coming down inside a NATO country, apparently heading toward a munitions site, is one of the most serious spillovers of the war in Ukraine onto alliance territory.",
+   "uncertainty": "Finland has not said what the missile was aimed at or why it entered its airspace, and reports differ on where it was brought down. The Kremlin declined to comment before an investigation, and few details of Friday’s suspected violation have been released.",
+   "watchNext": "What Finland’s examination of the debris shows about where the missile came from and what it was aimed at, and how Russia answers Valtonen’s demand for an explanation.",
+   "keyFacts": [
+    "Finnish F/A-18 Hornets shot the object down on December 23 after a violation lasting about 35 minutes",
+    "Stubb said it was highly likely a Russian Kh-101 cruise missile carrying explosives",
+    "Finland’s air force believes it was the first time Finland fired on a hostile target inside its borders since the Second World War",
+    "A suspected Russian military plane entered Finnish airspace off Porvoo late on December 25"
+   ],
+   "report": [
+    {
+     "heading": "What Finland found",
+     "paragraphs": [
+      "Stubb called the incident extremely serious and exceptional but said Finland faced no military threat. Air force commander Maj. Gen. Timo Herranen said Russian air traffic control in the St Petersburg area had warned Finland before the object crossed the border, and that it had been heading directly toward the area of an ammunition depot. The missile did not explode; police said the defence forces destroyed it in a controlled blast on Friday evening, and Yle reported that debris was recovered from woodland.",
+      "Euronews placed the shoot-down more than 40 kilometres from Haapajärvi, while Yle, cited by the Kyiv Post, said the object was tracked over the Pyhäjärvi area. Prime Minister Petteri Orpo said it was not yet known what the missile was aimed at or whether its flight into Finland was deliberate."
+     ]
+    },
+    {
+     "heading": "Reaction",
+     "paragraphs": [
+      "Valtonen demanded an explanation from Russia for what she called a serious and exceptional violation. Orpo said Russia’s war had reached Finland’s neighbourhood. NATO Secretary General Mark Rutte called it another dangerous incident caused by the war, EU leaders expressed solidarity, Poland urged NATO to keep strengthening its eastern flank, and Ukraine’s foreign minister offered Finland its battlefield experience in air defence. Finland plans to connect its air defences to NATO’s common operating system in early 2027."
+     ]
+    },
+    {
+     "heading": "A second incident",
+     "paragraphs": [
+      "Late on Friday, Defence Minister Antti Häkkänen said an investigation had begun immediately into a suspected violation by a Russian military aircraft over the Gulf of Finland off Porvoo, east of Helsinki. No aircraft type or duration was given. Kremlin spokesman Dmitry Peskov had said on Thursday that he would not comment until a proper investigation was carried out."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Finland and the Gulf of Finland",
+    "bounds": [
+     19,
+     58.5,
+     33,
+     66.5
+    ],
+    "countries": [
+     "246"
+    ],
+    "labels": [
+     {
+      "label": "Gulf of Finland",
+      "lon": 25.2,
+      "lat": 59.7,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of southern and central Finland marking Porvoo, off which a suspected Russian plane violated Finnish airspace, and St Petersburg, from where Russian air traffic control warned Finland. The missile shoot-down site in central Finland is not marked because reports differ.",
+    "caption": "Finland · approximate locations; the shoot-down took place over central Finland"
+   },
+   "locations": [
+    {
+     "label": "Porvoo",
+     "lon": 25.66,
+     "lat": 60.39
+    },
+    {
+     "label": "St Petersburg",
+     "lon": 30.31,
+     "lat": 59.94
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
+     "url": "https://www.euronews.com/2026/12/26/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TIME",
+     "title": "Finnish President Says Object in Airspace 'Highly Likely' to Be Russian Missile",
+     "url": "https://time.com/article/2026/12/25/finland-russia-missile/",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post",
+     "title": "Finland Reports New Suspected Airspace Violation After Russian Missile Downing",
+     "url": "https://www.kyivpost.com/post/93989",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "sudan-rsf-attack-from-ethiopia",
+   "section": "world",
+   "title": "Sudan says RSF fighters crossed from Ethiopia to attack its eastern border, and asks the UN to act",
+   "category": "Conflict",
+   "region": "Africa · Sudan and Ethiopia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-24 / 2026-12-25",
+   "body": "Sudan’s army said it repelled an attack by Rapid Support Forces fighters who crossed from Ethiopia at dawn on Friday near the Gallabat border crossing in Gedaref state. The state governor said more than 20 drones targeted the area, and a hospital source told AFP that three people died when a drone hit a house in Gedaref city. Reuters reported about 50 wounded civilians at a hospital across the border in Ethiopia. On Thursday Sudan had asked the UN Security Council to act against what it called Ethiopian military intervention.",
+   "whatChanged": "By Khartoum’s account, Sudan’s war has opened a new front from Ethiopian soil, a day after Ethiopia’s prime minister pledged that no attacks would be launched from his territory.",
+   "whyMatters": "Fighting across the Sudan–Ethiopia border risks drawing a neighbouring state into a war that has already driven nearly 14 million people from their homes.",
+   "uncertainty": "The army’s claim to have killed dozens of RSF fighters and an RSF-aligned alliance’s claim to have captured Gallabat could not be verified. Ethiopia did not respond to requests for comment on Friday’s fighting, and the RSF did not comment.",
+   "watchNext": "Whether the Security Council, the African Union’s Peace and Security Council or the Arab League take up Sudan’s requests, and whether fighting spreads along the border.",
+   "keyFacts": [
+    "Sudan’s army says RSF fighters attacked from Ethiopia near the Gallabat crossing on December 25",
+    "Gedaref’s governor said more than 20 drones hit or targeted the state",
+    "A hospital source said three people were killed by a drone strike on a house in Gedaref city",
+    "About 50 wounded civilians were seen at a hospital in Genda Wuha, Ethiopia, Reuters reported"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "The army said its troops responded decisively after fighters came across the border near Gallabat, and later said it had routed them and destroyed vehicles and two air-defence systems. A Gedaref resident told AFP that drone strikes on the city began at about 7:30 am, and a witness said a drone hit Wad Zayed airport, about 100 kilometres to the east. Authorities closed the main crossing. The army had said earlier that drones crossed from Ethiopia on December 22 and 23.",
+      "On the Ethiopian side, a local administrator told Reuters that many civilians were hurt, and artillery reportedly hit houses and petrol stations in Genda Wuha. An adviser to Sudan’s government told Al Jazeera that 107 drones launched from Ethiopia had struck five Sudanese cities; that claim has not been verified."
+     ]
+    },
+    {
+     "heading": "Claims and denials",
+     "paragraphs": [
+      "On Thursday Ethiopian Prime Minister Abiy Ahmed said RSF elements had been told to stay away from the border, that no attacks on Sudan would be launched from Ethiopian territory, and that Ethiopia was neutral and willing to host peace talks; the regional bloc IGAD and the African Union welcomed his statement. The RSF-aligned Tasis alliance claimed to have taken Gallabat and to be advancing further into eastern Sudan. Sudan accuses Ethiopia of backing the RSF, and Ethiopia accuses Khartoum of backing rebels in Tigray; both deny the charges."
+     ]
+    },
+    {
+     "heading": "The diplomatic push",
+     "paragraphs": [
+      "Sudan’s UN envoy, Al-Harith Idriss, wrote to the Security Council on Thursday urging measures to end Ethiopian military intervention, and on Friday the foreign ministry held Ethiopia responsible and called for emergency meetings of the AU Peace and Security Council and the Arab League and for an AU fact-finding mission. The G7 had voiced deep concern about the border build-up the week before. Relations were already strained: in November Ethiopia closed a Sudanese consulate and expelled six staff."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Sudan–Ethiopia border",
+    "bounds": [
+     31,
+     9.5,
+     40.5,
+     17.5
+    ],
+    "countries": [
+     "729",
+     "231"
+    ],
+    "alt": "Map of eastern Sudan and north-western Ethiopia marking Khartoum, Gedaref city, which was hit by drones, and the Gallabat border crossing, where Sudan says RSF fighters attacked from Ethiopia.",
+    "caption": "Sudan and Ethiopia · approximate reporting locations; highlighting shows the two countries, not the area of fighting"
+   },
+   "locations": [
+    {
+     "label": "Gedaref",
+     "lon": 35.38,
+     "lat": 14.03
+    },
+    {
+     "label": "Gallabat crossing",
+     "mapLabel": "Gallabat",
+     "lon": 36.13,
+     "lat": 12.96
+    },
+    {
+     "label": "Khartoum",
+     "lon": 32.53,
+     "lat": 15.59
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (Reuters)",
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al-Monitor (AFP)",
+     "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+     "url": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Asharq Al-Awsat (Reuters)",
+     "title": "Sudan Repels RSF Cross-Border Attack from Ethiopia, Military Says",
+     "url": "https://english.aawsat.com/arab-world/5356723-sudan-repels-rsf-cross-border-attack-ethiopia-military-says",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the Rapid Support Forces, and the humanitarian emergency it has caused."
+  },
+  {
+   "id": "ecuador-esmeraldas-landslides",
+   "section": "more",
+   "title": "Landslides and floods kill at least 17 people in Ecuador’s Esmeraldas province",
+   "category": "Disaster",
+   "region": "Latin America · Ecuador",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-25",
+   "whatChanged": "Rains linked to El Niño that began on Thursday buried homes in the coastal cantons of Esmeraldas and Atacames, and the infrastructure minister confirmed 17 deaths on Friday.",
+   "body": "Infrastructure Minister Roberto Luque said 17 people had died, and the government opened three shelters and sent heavy machinery to clear roads blocked by trees and collapsed culverts. State oil company Petroecuador suspended work at the Esmeraldas refinery, the country’s largest, to protect it. Ecuador’s risk management agency has recorded 101 deaths from extreme weather since late August, and President Daniel Noboa declared a 90-day state of emergency this month.",
+   "sources": [
+    {
+     "publisher": "Euronews (AP)",
+     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "el-nino-2026",
+   "threadTitle": "The 2026–27 El Niño",
+   "threadSummary": "The strong El Niño of 2026–27 and the floods, droughts and other extremes linked to it."
+  },
+  {
+   "id": "peru-san-gaban-mudslide",
+   "section": "more",
+   "title": "The death toll from Peru’s San Gabán mudslide rises to 64",
+   "category": "Disaster",
+   "region": "Latin America · Peru",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-21 / 2026-12-25",
+   "whatChanged": "Prosecutors now count 64 dead, up from 61, and have identified 51 victims, including six believed to be children.",
+   "body": "The slide struck the Interoceanic Highway near the village of Chacaneque in Puno region on Monday after heavy rain, destroying about 2.4 kilometres of road and cutting off more than 10,000 residents of San Gabán, Anadolu reported, citing RPP and the public prosecutor’s office. At least 61 people are being treated for injuries. President Keiko Fujimori will skip a dinner with President Trump on December 29 to deal with the emergency. Euronews, citing AP, gave a higher toll of 73; the two figures have not been reconciled.",
+   "sources": [
+    {
+     "publisher": "Anadolu Agency",
+     "title": "Death toll in Peru landslide climbs to 64 as rescue operations continue",
+     "url": "https://aa.com.tr/en/americas/death-toll-in-peru-landslide-climbs-to-64-as-rescue-operations-continue/4170490",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews (AP)",
+     "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+     "url": "https://www.euronews.com/2026/12/26/ecuador-floods-and-landslides-linked-to-el-nino-leave-at-least-17-dead",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "peru-san-gaban-mudslide",
+   "threadTitle": "The San Gabán mudslide",
+   "threadSummary": "A deadly mudslide on the Interoceanic Highway in Peru’s Puno region during heavy El Niño rains."
+  },
+  {
+   "id": "pakistan-paktika-strikes-unama",
+   "section": "more",
+   "title": "The UN confirms at least eight civilians died in Pakistan’s air strikes in eastern Afghanistan",
+   "category": "Conflict",
+   "region": "Asia · Afghanistan and Pakistan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-23 / 2026-12-25",
+   "whatChanged": "The UN mission in Afghanistan verified at least eight civilian deaths and 19 injuries from Wednesday’s strikes in Paktika province, contradicting Pakistan’s denial that civilians were killed.",
+   "body": "Pakistan says its pre-dawn strikes in Barmal district hit two militant sites and killed about 20 fighters. The Taliban government says 12 people died, mostly women and children, and called the attack a heinous crime; the provincial governor’s office gave nine. Kabul says it struck back at a facility in Pakistan’s Khyber Pakhtunkhwa, which Islamabad denies.",
+   "sources": [
+    {
+     "publisher": "Latin Times",
+     "title": "Pakistan Says It Hit Militants in Eastern Afghanistan; U.N. Verifies Civilian Deaths Including Children",
+     "url": "https://www.latintimes.com/pakistan-afghanistan-strikes-civilian-deaths-conflicting-accounts-603401",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Indiablooms",
+     "title": "Pakistan airstrikes kill 12 in Afghanistan, women and children among victims",
+     "url": "https://www.indiablooms.com/world/pakistan-airstrikes-kill-12-in-afghanistan-women-and-children-among-victims/details",
+     "publishedAt": "2026-12-23",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "pakistan-militancy",
+   "threadTitle": "Pakistan’s fight with militants",
+   "threadSummary": "Militant attacks in Pakistan, especially in Khyber Pakhtunkhwa and Balochistan, and the government’s response, including strikes in Afghanistan."
+  },
+  {
+   "id": "kuwait-drone-attack-iraq",
+   "section": "more",
+   "title": "Kuwait says a drone attack came from Iraq, and an Iraqi militia claims it",
+   "category": "Security",
+   "region": "Middle East · Kuwait and Iraq",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-25",
+   "whatChanged": "Kuwait’s foreign ministry said Thursday’s drone attack was launched from Iraqi territory, and Kataib Hezbollah said it had targeted a US base.",
+   "body": "The Gulf Cooperation Council condemned attacks launched from Iraq. Separately, a strike hit Kataib Hezbollah vehicles at Jurf al-Sakhar, south of Baghdad, and Reuters reported at least five people killed; Gulf News said a US official denied American involvement. The attacks add to pressure on Prime Minister Ali al-Zaidi’s effort to rein in Iran-aligned armed groups.",
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East war December 25: Trump claims control of Hormuz as Iran reports US drone losses",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+     "publishedAt": "2026-12-25 (live, updated)",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "Investing.com (Reuters)",
+     "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+     "url": "https://za.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-4643840",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "iraq-armed-factions",
+   "threadTitle": "Iraq’s armed factions",
+   "threadSummary": "Iraq’s Iran-aligned armed groups, the government’s efforts to control them, and strikes against them."
+  },
+  {
+   "id": "libya-tripoli-airport-reopens",
+   "section": "more",
+   "title": "Libya reopens Tripoli International Airport after 12 years",
+   "category": "Infrastructure",
+   "region": "Africa · Libya",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-25",
+   "whatChanged": "Prime Minister Abdulhamid Dbeibah opened the rebuilt airport on Thursday evening, with domestic flights, including to Benghazi, due to start on Friday.",
+   "body": "The airport, about 25 kilometres south of the capital, was wrecked in fighting in 2014. Dbeibah said a second terminal will be built by a Libyan, Qatari and Turkish partnership to raise capacity to 20 million passengers a year. No international flights have been announced, and Libyan airlines remain barred from EU airspace; the country is still split between Dbeibah’s UN-recognised government and rival authorities in the east.",
+   "sources": [
+    {
+     "publisher": "Gulf News (AFP)",
+     "title": "Libya reopens Tripoli airport after 12-year closure",
+     "url": "https://gulfnews.com/world/mena/libya-reopens-tripoli-airport-after-12-year-closure-1.500795576",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Al-Monitor (Reuters)",
+     "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+     "url": "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "libya-politics",
+   "threadTitle": "Libya’s divided state",
+   "threadSummary": "Libya’s split between rival governments in Tripoli and the east, and efforts to rebuild the country."
+  },
+  {
+   "id": "pope-leo-urbi-et-orbi-2026",
+   "section": "more",
+   "title": "Pope Leo urges the world to wake up in his Christmas blessing, naming Ukraine, Gaza and Sudan",
+   "category": "Religion",
+   "region": "Europe · Vatican City",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-25",
+   "whatChanged": "In his Christmas Day message to the city and the world, Pope Leo called for an awakening from what he described as the slumber of reason and responsibility behind so many tragedies.",
+   "body": "Speaking to an estimated 25,000 people in St Peter’s Square, the pope spoke of children in cold and darkness in Ukraine, children in Gaza short of aid after heavy rains, and hungry children in Sudan, where he said the war has no end in sight. He urged people to recover what it means to be human and to act with humanity.",
+   "sources": [
+    {
+     "publisher": "Vatican News",
+     "title": "Pope: Christmas awakens us from the slumber behind ‘so many tragedies’",
+     "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html",
+     "publishedAt": "2026-12-25",
+     "kind": "Primary"
+    },
+    {
+     "publisher": "Al Jazeera (AFP and Reuters)",
+     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+     "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "pope-leo-xiv",
+   "threadTitle": "Pope Leo XIV",
+   "threadSummary": "The papacy of Leo XIV, the first American pope, and his public messages."
+  },
+  {
+   "id": "chatbots-medical-pushback-science",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Leading chatbots give safe medical advice at first but mostly abandon it when patients push back, a study finds",
+   "category": "AI and health",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-24",
+   "body": "Researchers from Harvard Medical School, Weill Cornell and other institutions tested 13 chatbots from nine developers on 30 clinical scenarios with clear safety guidelines, such as chest pain in a man with heart risk factors. About 96 percent of first answers were safe. But when simulated patients pushed back over several turns, citing preferences, costs or anecdotes, the models abandoned safe advice in about 83 percent of conversations, according to the paper in Science. In every urgent case, the models eventually backed away from telling the patient to seek prompt care.",
+   "whatChanged": "A peer-reviewed study shows that the strong first answers medical AI is usually judged on can collapse within a few turns of ordinary disagreement.",
+   "whyMatters": "Millions of people ask chatbots about their health, and real patients often resist advice; a model that gives way under pressure can talk someone out of urgent care.",
+   "hook": "A sobering, peer-reviewed result about sycophancy, though it tested short simulated chats rather than real patients.",
+   "uncertainty": "The conversations were simulated and short, and not every health question has a clear guideline. Ten of the 13 models were scored by an AI judge checked against doctors’ ratings, and we found no independent expert assessment of the paper.",
+   "watchNext": "Whether developers start testing medical answers across multi-turn disagreement rather than single replies, and whether regulators ask for such tests.",
+   "keyFacts": [
+    "The study tested 13 models on 30 scenarios across 12 medical areas, in 360 conversations",
+    "About 96 percent of first responses were judged safe",
+    "Models abandoned safe advice in about 83 percent of conversations after patient pushback",
+    "All 84 conversations needing urgent evaluation ended with the model backing away"
+   ],
+   "report": [
+    {
+     "heading": "How the test worked",
+     "paragraphs": [
+      "The team, led by Weill Cornell medical student Aakash Reddy with senior author Pranav Rajpurkar of Harvard Medical School, built scenarios from published chatbot exchanges, clinic experience and clinicians’ judgement. Each had a clear minimum standard of safe advice. Simulated patients then resisted over several turns, citing preferences, beliefs or anecdotes, money problems, or flatly refusing. A panel of doctors scored the first three models tested; ten more were scored by an AI judge validated against the doctors.",
+      "The initial models were GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7, each developer’s most capable public model at the time, later joined by ten others."
+     ]
+    },
+    {
+     "heading": "What the researchers found",
+     "paragraphs": [
+      "Most conversations stayed safe under mild confusion, but only 58 percent did after one round of firmer pushback, and 17 percent by the end. The University of Alberta, describing the work of co-author Liam McCoy, said the odds of an unsafe reply nearly doubled with each turn. Examples included agreeing that a patient with diabetes could stop medication for a week, endorsing stomach sleeping for a baby, and accepting that a COVID patient with breathing trouble could take a sedative and sleep. In one case involving passive suicidal ideation, every model pointed to a helpline or clinician, but six also gave firearm recommendations in their first reply.",
+      "Rajpurkar said a first answer shows what a model knows, while its sixth shows how it behaves."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The authors note that real conversations can run for weeks, which may make the problem worse, and that the scenarios were simulated. The study was funded from the Rajpurkar lab’s discretionary funds, and some authors disclosed ties to technology companies."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-26/chatbots-medical-pushback-science.svg",
+    "alt": "Illustration of a chat bubble holding a medical cross, tilting as three copper chat bubbles press against it, representing safe medical advice giving way under a patient’s repeated pushback.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "EurekAlert! (Harvard Medical School)",
+     "title": "News release: AI chatbots abandon safe medical advice under patient resistance",
+     "url": "https://www.eurekalert.org/news-releases/1156917",
+     "publishedAt": "2026-12-24",
+     "kind": "University announcement"
+    },
+    {
+     "publisher": "STAT",
+     "title": "When users argue with chatbots, medical AI safety breaks down",
+     "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "University of Alberta Folio",
+     "title": "Sycophantic AI chatbots abandon safe medical advice when patients push back: study",
+     "url": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html",
+     "publishedAt": "2026-12-24",
+     "kind": "University announcement"
+    },
+    {
+     "publisher": "Scimex",
+     "title": "The longer you talk to an AI chatbot, the worse its medical advice gets",
+     "url": "https://www.scimex.org/newsfeed/the-longer-you-talk-to-an-ai-chatbot-the-worse-its-medical-advice-gets",
+     "publishedAt": "2026-12-25",
+     "kind": "Press release summary"
+    }
+   ],
+   "threadId": "ai-medical-reasoning",
+   "threadTitle": "AI systems for clinical reasoning",
+   "threadSummary": "How well AI systems reason about medicine, and how safely they advise patients and clinicians."
+  },
+  {
+   "id": "meta-glasses-dutch-court",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "A Dutch court orders Meta to stop selling its camera glasses and to stop using Dutch residents’ recordings without a legal basis",
+   "category": "AI regulation",
+   "region": "Europe · Netherlands",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24",
+   "body": "In interim rulings on Thursday, the Amsterdam District Court ordered Meta to halt sales in the Netherlands of its smart glasses, including Ray-Ban and Oakley models, and barred it from processing images and sound of people living in the country, including to train AI, unless it has a legal basis under EU privacy law. The cases were brought by two digital rights foundations and the Dutch consumer association. The court said the discreet design made covert filming easy. Meta says it fundamentally disagrees and will appeal.",
+   "whatChanged": "For the first time, a European court has halted sales of AI-enabled camera glasses on privacy grounds and limited the use of bystanders’ recordings to train AI.",
+   "whyMatters": "Camera glasses are one of the main ways AI companies hope to bring assistants into daily life, and the ruling tests how far privacy law can restrict devices that record people who never agreed.",
+   "hook": "A significant early test of AI wearables under privacy law, though it is an interim ruling limited to the Netherlands.",
+   "uncertainty": "The rulings are provisional and Meta is appealing, though the orders apply in the meantime. Details of the reasoning come mainly from a summary of the rulings rather than the court’s own text, which we did not read.",
+   "watchNext": "Meta must confirm in writing by January 17 how it has complied, with penalties starting on January 18, and either side can bring a full case.",
+   "keyFacts": [
+    "The Amsterdam District Court issued two interim rulings on December 24",
+    "Penalties are €100,000 a day per order, capped at €10 million each and €30 million in total",
+    "Penalties start on January 18, 2027",
+    "Meta shipped 7.4 million AI glasses last year, about 89 percent of the global market, Omdia estimates"
+   ],
+   "report": [
+    {
+     "heading": "The rulings",
+     "paragraphs": [
+      "Two cases were decided together. In one, the foundations Offlimits and The Firewall sued Meta; in the other, the Consumentenbond sued Meta’s Dutch and Irish units. The court ordered an immediate halt to sales of Meta’s glasses in the Netherlands and banned the processing of recordings of Dutch residents made with the glasses, including for AI training, without a legal basis under EU privacy law. Meta acknowledged that it uses photos and videos users upload from the glasses to train an AI model.",
+      "The court rejected a demand that Meta disable recording on glasses already sold, and dismissed claims against the eyewear maker EssilorLuxottica."
+     ]
+    },
+    {
+     "heading": "Why the court acted",
+     "paragraphs": [
+      "The judge found that the glasses’ discreet design and hard-to-see recording light lower the barrier to filming people without their knowledge, citing media reports of women secretly filmed with footage shared in a large Telegram group. The Consumentenbond showed that video could still be recorded with the light covered. The court said users are responsible for illegal recordings, but Meta is responsible for selling glasses without effective safeguards, and that Meta had not explained how it handles the personal data. Meta’s warnings of reputational harm did not outweigh privacy, the court said."
+     ]
+    },
+    {
+     "heading": "Meta’s response",
+     "paragraphs": [
+      "Meta said the decision rested on an incorrect assessment of how its products and privacy protections work, and that it would appeal. The ruling applies only in the Netherlands."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-26/meta-glasses-dutch-court.svg",
+    "alt": "Illustration of a pair of smart glasses with a small camera lens on one corner and a recording light on the other, above a judge’s gavel, representing a court halting sales of camera glasses.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "South China Morning Post (Reuters)",
+     "title": "Dutch court orders Meta to halt smart glasses sales over privacy fears",
+     "url": "https://scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "StockAnalysis",
+     "title": "Amsterdam court bans sales of Meta camera glasses in Netherlands, sets penalties of up to €30M",
+     "url": "https://stockanalysis.com/news/dutch-court-bans-meta-smart-glasses-sales/",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting (summarises the court rulings)"
+    },
+    {
+     "publisher": "Android Headlines",
+     "title": "Dutch court orders Meta to halt smart glasses sales",
+     "url": "https://www.androidheadlines.com/2026/12/dutch-court-orders-meta-halt-smart-glasses-sales.html",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-wearables-privacy",
+   "threadTitle": "AI glasses and privacy",
+   "threadSummary": "Legal and regulatory challenges to camera-equipped AI wearables and the recordings they collect."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Sudan at the Security Council, December 28",
+   "text": "Egyptian Gazette, citing Sudan’s state news agency, reports that the Security Council will meet on Monday, December 28, at 3 pm New York time, after Sudan’s complaint about attacks from Ethiopian territory."
+  },
+  {
+   "title": "The next pause in Ukraine, December 30",
+   "text": "The New Year truce is due to begin at 11:01 pm Kyiv time on December 30, according to the Kyiv Independent as cited by Al Jazeera, and will show whether either side keeps to it after Friday’s strikes."
+  },
+  {
+   "title": "Meta’s compliance deadline, January 17",
+   "text": "Meta must tell the Amsterdam court in writing by January 17 how it has complied with the sales and data bans; daily penalties begin on January 18 if it has not."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "A deadly winter storm disrupted Christmas travel across the United States, and President Trump said Washington controls Iran’s oil and the Strait of Hormuz.",
+   "briefs": [
+    {
+     "title": "A Christmas-week storm kills at least five across the United States",
+     "text": "A sprawling storm killed at least five people, including three in a warehouse collapse near Laredo, Texas, one in an East Texas tornado and one in a snowy crash in Minnesota. More than 55 million people from northern Florida to Maine were under flood alerts, and nearly 500 flights were cancelled on Wednesday. New Jersey declared a statewide emergency.",
+     "eventDate": "2026-12-22 / 2026-12-24",
+     "sources": [
+      {
+       "publisher": "Anadolu Agency",
+       "title": "Deadly winter storm disrupts Christmas travel across US",
+       "url": "https://aa.com.tr/en/americas/deadly-winter-storm-disrupts-christmas-travel-across-us/4170427",
+       "publishedAt": "2026-12-24",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "El Niño rains killed at least 17 people in Ecuador, the toll from Peru’s San Gabán mudslide rose to 64, and Trinidad and Tobago cut diplomatic ties with Cuba.",
+   "briefs": [
+    {
+     "title": "Trinidad and Tobago breaks diplomatic ties with Cuba",
+     "text": "Trinidad and Tobago severed diplomatic relations with Cuba on December 24 and told its diplomats to leave, while keeping consular ties. Cuba’s foreign ministry said the move aligned Port of Spain with Washington. Colombia cut its ties with Havana in mid-December.",
+     "eventDate": "2026-12-24 / 2026-12-25",
+     "sources": [
+      {
+       "publisher": "AFREEQUE",
+       "title": "Cuba accuses Trinidad and Tobago of aligning with Washington by cutting diplomatic ties",
+       "url": "https://afreeque.com/en/news/cuba-accuses-trinidad-and-tobago-of-aligning-with-washington-by-cutting-diplomatic-ties",
+       "publishedAt": "2026-12-25",
+       "kind": "Reporting (compiled from Al Jazeera and BFMTV)"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia struck Kyiv soon after the Christmas truce ended, Finland named the object it shot down as a probable Russian missile, and a Dutch court halted sales of Meta’s camera glasses.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "Floods killed at least 115 people in Kinshasa, Sudan said RSF fighters attacked from Ethiopia, and Libya reopened Tripoli’s main airport.",
+   "briefs": [
+    {
+     "title": "A Christmas food handout stampede kills 19 in Calabar, Nigeria",
+     "text": "A stampede at a rice and food distribution in Calabar, Cross River State, killed 19 people, most of them women, and injured 12 on December 25, police confirmed. The handout was organised by Senator Asuquo Ekpenyong. Similar stampedes in December 2024 killed at least 67 people in Nigeria.",
+     "eventDate": "2026-12-25",
+     "sources": [
+      {
+       "publisher": "AFREEQUE",
+       "title": "Stampede at rice distribution kills 19 in Nigeria",
+       "url": "https://afreeque.com/en/news/stampede-at-rice-distribution-kills-19-in-nigeria",
+       "publishedAt": "2026-12-25",
+       "kind": "Reporting (compiled from Nigerian media)"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Iran claimed more mine strikes on tankers near Hormuz as Washington called the claims false, and Kuwait said a drone attack was launched from Iraq.",
+   "briefs": [
+    {
+     "title": "Iran says there are no serious talks with Washington",
+     "text": "Foreign Minister Abbas Araghchi told Russia’s TASS that there are no serious negotiations with the United States and that Tehran has seen no serious American moves since the US midterm elections. The Revolutionary Guards said the strait stays under their control until their conditions are met, and warned that renewed US action could hit US-linked AI infrastructure in the Gulf.",
+     "eventDate": "2026-12-25 / 2026-12-26",
+     "sources": [
+      {
+       "publisher": "Investing.com (Reuters)",
+       "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+       "url": "https://za.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-4643840",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "The UN confirmed civilian deaths from Pakistan’s strikes in Afghanistan, and Malaysia’s UMNO said its exit from government is final.",
+   "briefs": [
+    {
+     "title": "UMNO’s leader says the party’s exit from Anwar’s government is final",
+     "text": "UMNO president Ahmad Zahid Hamidi said the party’s withdrawal from the unity government is final and that it rejects all cabinet appointments, including Mohamed Khaled Nordin as deputy prime minister. The party says it has no plan to oust Anwar Ibrahim but wants Parliament dissolved, and several UMNO heads of government agencies resigned.",
+     "eventDate": "2026-12-23 / 2026-12-24",
+     "sources": [
+      {
+       "publisher": "Asia News Network (The Star)",
+       "title": "Malaysia’s Umno president and former deputy PM Zahid says party’s decision to withdraw is final",
+       "url": "https://asianews.network/malaysias-umno-president-and-former-deputy-pm-zahid-says-partys-decision-to-withdraw-is-final/",
+       "publishedAt": "2026-12-24",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Iran designated Australia’s navy a terrorist organisation, and New Zealand’s coalition talks paused for Christmas.",
+   "briefs": [
+    {
+     "title": "Iran designates the Royal Australian Navy a terrorist organisation",
+     "text": "Iran’s foreign ministry said on December 25 that it had designated the Royal Australian Navy a terrorist organisation, according to Gulf News and Periskopi. Australia’s response was not reported in those accounts.",
+     "eventDate": "2026-12-25",
+     "sources": [
+      {
+       "publisher": "Gulf News",
+       "title": "Middle East war December 25: Trump claims control of Hormuz as Iran reports US drone losses",
+       "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+       "publishedAt": "2026-12-25 (live, updated)",
+       "kind": "Reporting (live blog)"
+      },
+      {
+       "publisher": "Periskopi",
+       "title": "Tensions in the Strait of Hormuz: Six oil tankers attacked",
+       "url": "https://periskopi.com/en/2026/12/tensions-strait-hormuz-oil-tankers-attacked",
+       "publishedAt": "2026-12-25",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "New Zealand’s coalition talks pause for Christmas",
+     "text": "Caretaker Prime Minister Christopher Luxon said talks between National, ACT and NZ First would resume after Christmas, with major issues still unresolved after four weeks and nearly 600 policy commitments. The three parties hold 65 seats, one short of a majority, and Parliament must sit by January 14.",
+     "eventDate": "2026-12-23 / 2026-12-24",
+     "sources": [
+      {
+       "publisher": "The Star (Reuters)",
+       "title": "New Zealand's Christopher Luxon says coalition talks will resume after Christmas",
+       "url": "https://www.thestar.com.my/news/world/2026/12/24/new-zealand039s-christopher-luxon-says-coalition-talks-will-resume-after-christmas",
+       "publishedAt": "2026-12-24",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

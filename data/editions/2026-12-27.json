@@ -1,0 +1,1164 @@
+{
+ "date": "2026-12-27",
+ "number": 68,
+ "cutoff": "2026-12-27T12:10:00Z",
+ "cutoffLabel": "6:10 AM CT",
+ "opening": "Israel killed Hezbollah’s military chief just south of Beirut, Sudan accused Ethiopia of a declaration of war as thousands fled the border, Kyiv struggled without water and heat after post-truce strikes, Bangladesh braced for Sheikh Hasina’s return, and Boko Haram killed 56 Chadian soldiers.",
+ "leadStoryId": "israel-kills-hezbollah-chief-of-staff",
+ "stories": [
+  {
+   "id": "israel-kills-hezbollah-chief-of-staff",
+   "section": "world",
+   "title": "Israel kills Hezbollah’s military chief in its closest strike to Beirut since the June ceasefire",
+   "category": "Conflict",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "body": "An Israeli air strike on Saturday night hit an apartment building in Dohat al-Hoss, a residential area just south of Beirut, targeting Bilal Abu Issa, Hezbollah’s chief of staff. Early on Sunday Hezbollah announced his death, naming him as Mohammad Ali Sharaf. He is the third Hezbollah military chief Israel has targeted in the war. President Joseph Aoun called the attack a dangerous escalation and a flagrant breach of Lebanese sovereignty, while Prime Minister Gadi Eisenkot praised the killing. Israel said it had informed Washington beforehand.",
+   "whatChanged": "Israel’s new government carried out its first strike on a senior Hezbollah figure, the closest to Beirut since the June ceasefire, and Hezbollah confirmed its commander was dead.",
+   "whyMatters": "The killing tests both the June truce and Lebanon’s fragile domestic politics, landing while Hezbollah supporters are already blockading Beirut’s roads in protest at the government’s moves against the group.",
+   "uncertainty": "No casualty figure for the strike itself had been published by Sunday morning. Hezbollah has not said whether or how it will respond, and Israel says it is on alert.",
+   "watchNext": "Hezbollah’s funeral for the commander in Beirut on Sunday, any retaliation, and whether Lebanon follows through on Aoun’s pledge to pursue the case through diplomatic and international channels.",
+   "keyFacts": [
+    "The strike hit an apartment in Dohat al-Hoss, about 10 miles south of Beirut, on the night of December 26",
+    "Hezbollah confirmed the death on December 27, naming him Mohammad Ali Sharaf, known as Hajj Abu Issa",
+    "He took over in late 2025 after Israel killed his predecessor, Haytham Ali Tabatabai",
+    "Israel told the United States through military channels before the strike",
+    "Lebanon’s Health Ministry counts at least 4,390 people killed by Israeli attacks since March"
+   ],
+   "report": [
+    {
+     "heading": "The strike",
+     "paragraphs": [
+      "The Israeli military said on Telegram that it struck Abu Issa at a hideout in the Mount Lebanon area to remove what it called an immediate threat. Lebanon’s national news agency said the target was an apartment building in Dohat al-Hoss. Reuters witnesses saw workers from the Hezbollah-affiliated Islamic Health Authority searching for bodies in a low-rise building whose upper floors had been hit. Reuters described it as the closest Israeli strike to the capital since the US-brokered ceasefire in June.",
+      "Israeli officials were at first unsure whether he had died. Hezbollah removed the doubt early on Sunday, announcing the death of a senior commander it named as Mohammad Ali Sharaf. He was the group’s chief of staff, second only to Secretary-General Naim Qassem according to the Times of Israel, and the third person in that role in about three years."
+     ]
+    },
+    {
+     "heading": "Reactions",
+     "paragraphs": [
+      "Eisenkot and Defence Minister Avigdor Lieberman praised the killing in a joint statement and said Israel would keep acting with strength. A senior Israeli officer told Axios the strike concerned only Israeli interests and not Lebanon’s internal politics. Washington was informed in advance through military channels; Israeli officials stressed this was not a request for approval.",
+      "Aoun said the attack breached the June agreement and that Lebanon would defend its sovereignty through diplomacy. Hezbollah had not said how it would respond, and organisers of the group’s sit-in on the airport road said they would pause it so supporters could attend the funeral."
+     ]
+    },
+    {
+     "heading": "Context",
+     "paragraphs": [
+      "It is the most significant military action since Eisenkot’s minority government took office on December 10. It comes as Lebanon’s government presses ahead with measures against Hezbollah’s armed wing, which the group has answered with weeks of street protests."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The strike south of Beirut",
+    "bounds": [
+     33.6,
+     32.4,
+     37.2,
+     35.0
+    ],
+    "countries": [
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 34.3,
+      "lat": 33.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Lebanon marking Dohat al-Hoss, just south of Beirut, where the Israeli strike hit an apartment building.",
+    "caption": "Lebanon · approximate location of the strike, December 26"
+   },
+   "locations": [
+    {
+     "label": "Dohat al-Hoss, south of Beirut",
+     "mapLabel": "Dohat al-Hoss",
+     "lon": 35.5,
+     "lat": 33.79
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "IDF strikes Hezbollah's latest military chief in Lebanon, believes he was likely killed",
+     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News Australia (Reuters)",
+     "title": "Israel targets Hezbollah chief of staff in Lebanon as Tel Aviv protesters clash with police",
+     "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel says Hezbollah's chief of staff targeted in strike near Beirut",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Axios",
+     "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Middle East Eye",
+     "title": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (live blog)"
+    },
+    {
+     "publisher": "Unbiased Headlines",
+     "title": "Hezbollah Confirms Chief of Staff Abu Issa Is Dead, Lebanon's President Calls Strike a 'Flagrant Violation'",
+     "url": "https://unbiasedheadlines.com/article/hezbollah-confirms-chief-of-staff-abu-issa-is-dead-lebanons-president-calls",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (aggregates NNA and other outlets)"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government push to disarm Hezbollah, the group’s campaign of protests against it, and Israeli strikes on its commanders."
+  },
+  {
+   "id": "sudan-rsf-attack-from-ethiopia",
+   "section": "world",
+   "title": "Sudan calls Ethiopia’s role a declaration of war as thousands flee fighting at the border town of Gallabat",
+   "category": "Conflict",
+   "region": "Africa · Sudan and Ethiopia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-25 / 2026-12-27",
+   "body": "Sudan’s foreign minister, Mohieddin Salem, said on Saturday that Ethiopia’s aggression through the Rapid Support Forces amounted to a declaration of war, and called for international intervention. Ethiopia’s foreign ministry rejected the charge, called for a ceasefire and accused Sudan’s army of backing rebels fighting Ethiopia. Both the army and the RSF claim the upper hand around Gallabat in Gedaref state, and the UN migration agency says about 5,000 people fled the town on Friday alone. The Security Council is due to meet on Monday.",
+   "whatChanged": "Khartoum escalated its accusation to a declaration of war, Ethiopia formally denied involvement, and the first large displacement from the border fighting was recorded.",
+   "whyMatters": "Open hostility between Sudan and Ethiopia would turn a civil war into an interstate confrontation, drawing in neighbours such as Egypt and Eritrea that already have tense relations with Addis Ababa.",
+   "uncertainty": "Neither side’s battlefield claims can be verified, and no source confirms who now holds Gallabat. Reuters has previously reported an RSF training camp in Ethiopia, but that does not show Ethiopian forces took part in this week’s fighting.",
+   "watchNext": "The Security Council’s emergency meeting on Monday, December 28, requested by Sudan, and whether the African Union or Arab League hold the emergency sessions Khartoum asked for.",
+   "keyFacts": [
+    "Foreign Minister Mohieddin Salem used the phrase declaration of war on December 26",
+    "The UN migration agency says about 4,975 people fled Gallabat on December 25",
+    "Drone strikes killed three people in Gedaref city on December 25, a hospital source told AFP",
+    "Sudan has closed the Gallabat crossing into Ethiopia indefinitely"
+   ],
+   "report": [
+    {
+     "heading": "The fighting",
+     "paragraphs": [
+      "The army says RSF fighters crossed from Ethiopia at dawn on Friday and attacked its positions in Gedaref state, and that it destroyed combat vehicles and two air defence systems. The RSF-led Tasis alliance says it took Gallabat and surrounding areas. Sudan Tribune, citing military sources, reported that the army pushed the RSF back from Kunaina, about 23 kilometres north of Gallabat, after heavy fighting; residents there described homes being burned and the market looted.",
+      "The UN migration agency said about 4,975 people fled Gallabat in a single day, on top of 5,750 displaced in the wider Basunda area since early December. Many are heading toward Gedaref city, where drone strikes killed three people on Friday."
+     ]
+    },
+    {
+     "heading": "The diplomatic rupture",
+     "paragraphs": [
+      "Salem made his remarks to Sudan’s state news agency on returning from Moscow, warning of a firm response. Ethiopia’s foreign ministry said it categorically rejected attempts to blame the Ethiopian state for the RSF’s actions, described the border as long and poorly controlled, and urged an immediate ceasefire and talks. Prime Minister Abiy Ahmed told French President Emmanuel Macron that Ethiopia was not involved and had no intention of joining the war, Macron said."
+     ]
+    },
+    {
+     "heading": "Why the region is watching",
+     "paragraphs": [
+      "Analysts quoted by Al Jazeera warned that the eastern front could become a regional powder keg. Egypt, locked in a dispute with Ethiopia over the Nile dam, generally favours Sudan’s army, and Eritrea’s relations with Addis Ababa are strained. Sudan’s acting UN envoy said the Council agreed to hold an emergency meeting on what he called aggression from Ethiopian soil."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Sudan’s eastern border",
+    "bounds": [
+     30,
+     9,
+     42.5,
+     18.5
+    ],
+    "countries": [
+     "729",
+     "231"
+    ],
+    "alt": "Map of eastern Sudan and northwestern Ethiopia marking Gallabat on the border and Gedaref city to the northwest, where fighting and drone strikes were reported.",
+    "caption": "Sudan and Ethiopia · approximate reporting locations, December 25–27"
+   },
+   "locations": [
+    {
+     "label": "Gallabat",
+     "lon": 36.36,
+     "lat": 12.97
+    },
+    {
+     "label": "Gedaref",
+     "lon": 35.39,
+     "lat": 14.04
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Sudan says Ethiopia's 'aggression' through RSF is a 'declaration of war'",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera (with Anadolu)",
+     "title": "Thousands flee Sudan's Gallabat as army, RSF battle near Ethiopia border",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Sudan Tribune",
+     "title": "Sudanese army halts RSF advance in Gedaref state after border clashes",
+     "url": "https://sudantribune.com/article/322764",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Arabiya English (AFP)",
+     "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+     "url": "https://english.alarabiya.net/News/world/2026/12/26/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Could Sudan's eastern front trigger a wider regional conflict?",
+     "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+     "publishedAt": "2026-12-27",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "TAFS (citing Anadolu)",
+     "title": "Ethiopia rejects Sudan's accusations of involvement in RSF attacks",
+     "url": "https://tafs.uz/en/2026/12/26/ethiopia-rejects-sudans-accusations-of-involvement-in-rsf-attacks",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the Rapid Support Forces, and the humanitarian emergency it has caused."
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Kyiv is left short of water, power and heat after the post-truce strikes, and Zelensky warns of more before New Year",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-25 / 2026-12-26",
+   "body": "Russia’s strikes after the Christmas pause killed at least four people and injured 22, in Kyiv, Kharkiv, Sloviansk and Zaporizhzhia, according to reports from CNN and UPI. President Volodymyr Zelensky said 11 ballistic missiles and dozens of drones hit power plants, transmission lines and a pumping station that supplies the capital. The left bank of the Dnipro in Kyiv lost water and about 3,000 apartment buildings were without heat. Zelensky said military intelligence shows Moscow stockpiling missiles for the last days of the year.",
+   "whatChanged": "The full toll of Friday night’s strikes emerged, and Kyiv said its intelligence points to another mass attack before the New Year pause.",
+   "whyMatters": "Strikes on heat and water in midwinter put civilians under heavy strain and suggest the holiday pauses are being treated as interludes rather than a step toward a lasting ceasefire.",
+   "uncertainty": "Casualty figures may change, and Zelensky’s warning rests on intelligence that cannot be checked. Reports differ on the exact span of the New Year pause.",
+   "watchNext": "Whether a large attack comes before the New Year pause, which CNN says covers December 31 and January 1, and whether that pause holds.",
+   "keyFacts": [
+    "At least four people were killed and 22 injured across Ukraine",
+    "Zelensky said 11 ballistic missiles and dozens of drones were used",
+    "About 3,000 apartment buildings in Kyiv were without heat, city officials said",
+    "DTEK said it restored power to 265,000 Kyiv homes, though emergency cuts continued"
+   ],
+   "report": [
+    {
+     "heading": "The damage",
+     "paragraphs": [
+      "Ukraine’s air force said Russia launched ballistic missiles and 73 long-range strike drones between 11 pm on Friday and 8:30 am on Saturday. Zelensky said the targets included power plants, the electricity transmission system and a water pumping station in Kyiv, and that some of the ballistic missiles were made in North Korea. Russia’s Defence Ministry said it targeted a thermal power station in the capital.",
+      "Mayor Vitali Klitschko said the entire left bank of the Dnipro and part of the right bank had no water. The energy company DTEK restored power to 265,000 homes but kept emergency cuts in eastern districts, and power was also cut in the Volyn, Zhytomyr and Zaporizhzhia regions. About 1,000 more buildings lost heating, bringing the total in Kyiv to roughly 3,000."
+     ]
+    },
+    {
+     "heading": "The warning",
+     "paragraphs": [
+      "After a government call on Saturday, Zelensky said military intelligence had clear information that Russia was accumulating missiles for the final days of the year. He said Ukraine was arranging emergency help with the European Union, including mobile generators and diesel, and urged the United States to take a more active role in protecting diplomacy."
+     ]
+    },
+    {
+     "heading": "The truces",
+     "paragraphs": [
+      "The Christmas pause was the first of three 48-hour truces brokered by Washington. The Kremlin rejected Ukraine’s request to turn it into a continuous truce until January 7, saying only the three pauses had been agreed; spokesman Dmitry Peskov said the first had worked. CNN says the next pauses cover December 31 and January 1, then January 6 and 7, while UPI gives slightly longer spans."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ukraine after the truce",
+    "bounds": [
+     22,
+     44,
+     41,
+     52.6
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.6,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine marking Kyiv, Kharkiv, Sloviansk and Zaporizhzhia, where deaths were reported after the Christmas truce ended.",
+    "caption": "Ukraine · approximate locations of reported deaths, December 25–26"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Kharkiv",
+     "lon": 36.23,
+     "lat": 49.99
+    },
+    {
+     "label": "Sloviansk",
+     "lon": 37.62,
+     "lat": 48.85
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "CNN (via Yahoo News Singapore)",
+     "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave large swaths without water, power",
+     "url": "https://sg.news.yahoo.com/russian-missiles-drones-pummel-ukraine-034305338.html",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "UPI (via Yahoo News)",
+     "title": "4 dead in Ukraine as Russia attacks after Christmas truce ends",
+     "url": "https://www.yahoo.com/news/world/articles/4-dead-ukraine-russia-attacks-161653997.html",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post",
+     "title": "Zelensky Warns of New Russian Strike Before Year-End",
+     "url": "https://www.kyivpost.com/post/94031",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s war in Ukraine, the diplomacy around it and its spillover into European security."
+  },
+  {
+   "id": "hasina-return-benapole",
+   "section": "world",
+   "title": "Bangladesh braces for Sheikh Hasina’s planned return on Monday, with arrest promised if she crosses",
+   "category": "Politics",
+   "region": "Asia · Bangladesh",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-25 / 2026-12-28",
+   "body": "The Awami League says Sheikh Hasina, the former prime minister sentenced to death in absentia last year, will try to re-enter Bangladesh from India through the Benapole land crossing on the morning of Monday, December 28. On Sunday she urged supporters to march for Benapole. The government says she has no valid passport and faces immediate arrest, and ministers say her sentence will be carried out. Border guards have built sandbag bunkers and planted bamboo poles in fields to stop helicopter landings.",
+   "whatChanged": "After several postponements, Hasina’s party set a firm date and route, and both governments put border forces on high alert.",
+   "whyMatters": "A confrontation at the border could set off fresh unrest in a country where clashes since November have already killed at least 26 people, and it puts India, which has sheltered her since 2024, in a difficult position.",
+   "uncertainty": "It is unclear how Hasina could cross without travel documents, and Indian officials have not confirmed any planned movement. She has announced and postponed returns before.",
+   "watchNext": "Events at the Benapole and Petrapole crossing on Monday morning, December 28, and how India responds to Dhaka’s extradition request.",
+   "keyFacts": [
+    "The Awami League says she will return through Benapole on the morning of December 28",
+    "A Dhaka tribunal sentenced her to death in absentia on November 17, 2025, for crimes against humanity",
+    "At least 26 people have been killed in clashes since mid-November, according to police and rights groups",
+    "Jashore police say 39 checkpoints line the 102-kilometre border stretch"
+   ],
+   "report": [
+    {
+     "heading": "The plan",
+     "paragraphs": [
+      "The Awami League announced on Friday that Hasina, 79, would cross at Benapole and asked supporters to gather in Jashore district. Former foreign minister Hasan Mahmud said she would come with leaders from Kolkata through the Petrapole crossing on the Indian side. The party called a 48-hour nationwide lockdown over the weekend with torchlight marches. Earlier target dates, starting with Victory Day on December 16, passed without a return."
+     ]
+    },
+    {
+     "heading": "Dhaka’s response",
+     "paragraphs": [
+      "The government of Prime Minister Tarique Rahman says she can return only by extradition. Press minister Saidur Rahman called the announcement a deception, noted that she holds no valid passport and said all measures would be taken to carry out her sentence. The chief prosecutor warned that she faces immediate arrest.",
+      "Border guards have set up temporary bunkers and are using thermal drones, searchlights and night-vision equipment. Activists from parties including the BNP and Jamaat have patrolled border villages at night, and a rumour of an Awami League convoy near Satkhira prompted a two-hour road blockade, The Wire reported."
+     ]
+    },
+    {
+     "heading": "India and the background",
+     "paragraphs": [
+      "India says Bangladesh’s extradition request is still being considered, and neither New Delhi nor West Bengal has confirmed her presence in Kolkata. Indian border forces have stepped up patrols and checks in North 24 Parganas. Hasina was ousted by a 2024 uprising in which the UN estimates about 1,400 people were killed; she calls the tribunal that convicted her a kangaroo court. Her party has been barred from activity since May 2025 and was excluded from the February election."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Benapole crossing",
+    "bounds": [
+     86.5,
+     20.5,
+     93,
+     26.8
+    ],
+    "countries": [
+     "050",
+     "356"
+    ],
+    "labels": [
+     {
+      "label": "Bay of Bengal",
+      "lon": 89.5,
+      "lat": 21.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Bangladesh and neighbouring India marking the Benapole land crossing on the western border, Kolkata in India and Dhaka.",
+    "caption": "Bangladesh and India · Benapole crossing and nearby cities"
+   },
+   "locations": [
+    {
+     "label": "Benapole crossing",
+     "mapLabel": "Benapole",
+     "lon": 88.9,
+     "lat": 23.04
+    },
+    {
+     "label": "Kolkata",
+     "lon": 88.36,
+     "lat": 22.57
+    },
+    {
+     "label": "Dhaka",
+     "lon": 90.41,
+     "lat": 23.81
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "publishedAt": "2026-12-27",
+     "kind": "Explainer"
+    },
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "March to Benapole: Hasina to Awami League supporters ahead of Bangladesh return",
+     "url": "https://www.tribuneindia.com/news/bangladesh-awami-league/march-to-benapole-hasina-to-awami-league-supporters-ahead-of-bangladesh-return",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "The Wire",
+     "title": "Awami League Sets December 28 for Hasina Return; Dhaka Brands It 'Deception'",
+     "url": "https://m.thewire.in/article/south-asia/awami-league-sets-december-28-for-hasina-return-dhaka-brands-it-deception",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Arab News (AFP)",
+     "title": "Bangladesh, India locked in standoff over ex-Prime Minister Hasina's return",
+     "url": "https://www.arabnews.com/world/bangladesh-india-locked-in-standoff-over-ex-prime-minister-hasinas-return-3015403",
+     "publishedAt": "2026-12-06",
+     "kind": "Reporting (wire, background)"
+    }
+   ],
+   "threadId": "bangladesh-politics",
+   "threadTitle": "Bangladesh’s politics",
+   "threadSummary": "Bangladesh’s politics after the fall of Sheikh Hasina, and the tensions over her planned return."
+  },
+  {
+   "id": "chad-boko-haram-attack",
+   "section": "world",
+   "title": "Boko Haram kills 56 Chadian soldiers in one of its deadliest attacks on the country’s army",
+   "category": "Conflict",
+   "region": "Africa · Chad",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-24 / 2026-12-25",
+   "body": "Boko Haram fighters stormed a Chadian army patrol in the Lake Chad region near the border with Niger on Thursday, killing 56 soldiers and wounding 145, three of them seriously, the army said in a statement read on state television on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 militants were killed. The fighting lasted about five hours and the area commander was among the wounded. French President Emmanuel Macron condemned the attack.",
+   "whatChanged": "Chad’s army disclosed a death toll that makes this one of the deadliest jihadist attacks on its forces, larger than the October 2024 base attack that killed about 40 soldiers.",
+   "whyMatters": "The attack shows the jihadist threat around Lake Chad is growing as regional cooperation frays, with Niger having left the joint military task force that coordinated the fight.",
+   "uncertainty": "The casualty figures, including the count of militants killed, come only from Chad’s army and cannot be independently verified. The exact location was not given.",
+   "watchNext": "Any Chadian counter-offensive, and whether Chad and its neighbours move to rebuild the Multinational Joint Task Force after Niger’s departure.",
+   "keyFacts": [
+    "56 soldiers were killed and 145 wounded, three of them critically, the army said",
+    "The army says more than 200 Boko Haram fighters were killed and 79 wounded",
+    "The fighting lasted about five hours on December 24",
+    "An October 2024 attack in the same region killed at least 40 Chadian soldiers"
+   ],
+   "report": [
+    {
+     "heading": "The attack",
+     "paragraphs": [
+      "An initial army statement said the clashes lasted about five hours and that the area commander, General Baradine Souleymane Ahmat, was wounded, but gave no death toll. A second statement on Friday evening, read by the army spokesman on national television, said the army mourned 56 soldiers killed in the line of duty and 145 wounded. It said more than 200 insurgents, including four senior figures, were killed and 79 were wounded.",
+      "The Associated Press described it as one of the deadliest attacks ever carried out on Chad’s military. In October 2024 an assault on a base in the same region killed at least 40 soldiers. Neither account gave the exact place where the patrol was ambushed, and the army’s figures for militant losses could not be checked independently."
+     ]
+    },
+    {
+     "heading": "The wider picture",
+     "paragraphs": [
+      "Boko Haram and its rival, Islamic State West Africa Province, have stepped up attacks in Nigeria in recent months, according to Reuters. Niger withdrew from the Multinational Joint Task Force, the regional coalition against the groups, in March 2025, leaving gaps along the lake’s shoreline.",
+      "Chad ended its military partnership with France in 2024, though the two countries have recently revived some cooperation, and Macron publicly condemned Thursday’s attack."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The army paid tribute to those killed and wished the wounded a quick recovery, but did not announce a new operation. Attention will turn to whether Chad mounts a counter-offensive around the lake and whether the remaining members of the regional task force can fill the space Niger left."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Lake Chad region",
+    "bounds": [
+     8,
+     8,
+     20,
+     18
+    ],
+    "countries": [
+     "148"
+    ],
+    "labels": [
+     {
+      "label": "Lake Chad",
+      "lon": 14.0,
+      "lat": 13.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Chad and its western neighbours with Lake Chad labelled, near where the army says the patrol was attacked; the exact location was not disclosed.",
+    "caption": "Chad · Lake Chad region, where the attack took place; exact location not disclosed"
+   },
+   "sources": [
+    {
+     "publisher": "ABC News (AP)",
+     "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+     "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Egypt Independent (Reuters)",
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists",
+     "url": "https://www.egyptindependent.com/boko-haram-attack-kills-56-chadian-soldiers-army-says-one-of-the-deadliest-attacks-by-the-jihadists/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "lake-chad-insurgency",
+   "threadTitle": "Boko Haram around Lake Chad",
+   "threadSummary": "Attacks by Boko Haram and Islamic State fighters on armies and civilians in the countries around Lake Chad."
+  },
+  {
+   "id": "beirut-airport-hezbollah-sit-in",
+   "section": "more",
+   "title": "Beirut airport halts flights for six hours as Hezbollah supporters block its access roads",
+   "category": "Politics",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "whatChanged": "The protests resumed after a Christmas pause with the group’s longest sit-in yet, forcing aviation authorities to suspend all flights from 6 am to noon on Sunday.",
+   "body": "Hezbollah supporters blocked the airport road with rubble from about midday on Saturday, leaving crews and staff unable to reach work; at least 53 flights were cancelled, including 36 by Middle East Airlines. Protesters want detainees in an explosives case freed and the government to reverse decisions against the group’s armed activities. President Aoun has offered talks without preconditions but ruled out reversing the decisions. After the strike on Hezbollah’s military chief, organisers said they would pause the sit-in for his funeral.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with AFP and Reuters)",
+     "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+     "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National",
+     "title": "Beirut airport protests: At least 53 flights cancelled amid six-hour shutdown",
+     "url": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-protests-at-least-53-flights-cancelled-amid-six-hour-shutdown/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The New Arab",
+     "title": "Beirut airport suspends Sunday morning flights as Hezbollah supporters blockade roads",
+     "url": "https://www.newarab.com/news/beirut-airport-suspends-sunday-morning-flights",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Unbiased Headlines",
+     "title": "Hezbollah Confirms Chief of Staff Abu Issa Is Dead, Lebanon's President Calls Strike a 'Flagrant Violation'",
+     "url": "https://unbiasedheadlines.com/article/hezbollah-confirms-chief-of-staff-abu-issa-is-dead-lebanons-president-calls",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (aggregates NNA and other outlets)"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government push to disarm Hezbollah, the group’s campaign of protests against it, and Israeli strikes on its commanders."
+  },
+  {
+   "id": "hormuz-mine-claims-trump-control",
+   "section": "more",
+   "title": "Iran claims up to four more tankers hit mines and caught fire around the Strait of Hormuz",
+   "category": "Conflict",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-25 / 2026-12-26",
+   "whatChanged": "Iran’s Revolutionary Guards and regular navy reported new mine strikes on Friday and early Saturday, saying some tankers were smuggling oil under US air cover.",
+   "body": "Iranian accounts differ on the number: Iran International counted three tankers from military statements, while Anadolu and AP reported four hit since dawn on Friday, two of them west of the strait. No vessels were named and no casualties were reported. Iran International noted that an AFP review of some 200 attacks found no evidence of ships striking mines, with experts pointing instead to missiles and drones. The Guards warned that switching off tracking systems would not prevent detection.",
+   "sources": [
+    {
+     "publisher": "Iran International",
+     "title": "Iran says three tankers hit mines near Hormuz",
+     "url": "https://www.iranintl.com/en/202612260274",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Africanews (AP)",
+     "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+     "url": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "aNews (Anadolu)",
+     "title": "Iran says 2 tankers hit mines, catch fire west of Strait of Hormuz",
+     "url": "https://www.anews.com.tr/world/2026/12/26/iran-says-2-tankers-hit-mines-catch-fire-west-of-strait-of-hormuz",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "The war between the United States and Iran, and attacks on shipping and energy across the Gulf."
+  },
+  {
+   "id": "kataib-hezbollah-us-embassy-warning",
+   "section": "more",
+   "title": "Iraq deploys forces across Baghdad after Kataib Hezbollah tells residents to keep away from the US embassy",
+   "category": "Security",
+   "region": "Middle East · Iraq",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26",
+   "whatChanged": "The Iran-backed group told residents to stay at least 250 metres from the embassy from 6 pm on Saturday, and the interior minister ordered all security units onto Baghdad’s streets.",
+   "body": "Kataib Hezbollah also threatened business partners of Prime Minister Ali al-Zaidi and told depositors at a bank it links to him to withdraw their money within three days. Al-Zaidi has been trying to bring armed factions under state control and this month forced the group out of its Jurf al-Sakhar stronghold. The group claimed a drone attack on a US base in Kuwait on Thursday.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with Reuters)",
+     "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+     "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iraq-armed-factions",
+   "threadTitle": "Iraq’s armed factions",
+   "threadSummary": "Iraq’s Iran-aligned armed groups, the government’s efforts to control them, and strikes against them."
+  },
+  {
+   "id": "tel-aviv-pro-netanyahu-riot",
+   "section": "more",
+   "title": "Pro-Netanyahu protesters block a Tel Aviv highway for seven hours in a third weekend of rioting",
+   "category": "Politics",
+   "region": "Middle East · Israel",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "whatChanged": "Police said about 100 people were arrested and more than 70 hurt, including 31 officers, after protesters torched a police van and closed the Ayalon Highway until after 3 am on Sunday.",
+   "body": "Thousands answered former prime minister Benjamin Netanyahu’s call to protest against Gadi Eisenkot’s new government; Netanyahu addressed them by video, calling the government an enemy of democracy while urging them not to attack police. Rioters set bonfires, chanted anti-Arab slogans and targeted journalists, according to the Times of Israel. Eisenkot said protest is essential in a democracy but warned against lies meant to set the streets ablaze.",
+   "sources": [
+    {
+     "publisher": "The Times of Israel",
+     "title": "Hours of rioting for 3rd week as Netanyahu tells rally Eisenkot plans Iran-style dictatorship",
+     "url": "https://www.timesofisrael.com/hours-of-rioting-for-3rd-week-as-netanyahu-tells-rally-eisenkot-plans-iran-style-dictatorship/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "israel-election-2026",
+   "threadTitle": "Israel's 2026 election",
+   "threadSummary": "Israel’s 2026 election and the formation of Gadi Eisenkot’s minority government after Netanyahu’s defeat."
+  },
+  {
+   "id": "us-warship-off-cuba",
+   "section": "more",
+   "title": "A US Navy ship is filmed off eastern Cuba as Trump says he will decide on military action within weeks",
+   "category": "Security",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-26",
+   "whatChanged": "Video verified by Reuters showed the expeditionary sea base USS Hershel “Woody” Williams about 12 kilometres off the Cuban coast, as the Pentagon described training near Guantanamo Bay.",
+   "body": "The footage was shot from a cruise ship on Thursday. Trump said that day he would decide in the next couple of weeks whether military operations against Cuba were necessary, and ABC reported that Pentagon officials reviewed plans last week. Cuba’s UN ambassador warned against an invasion and called for dialogue. The FAA rerouted some international arrivals to southern Florida until Saturday night, citing unspecified special operations.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with Anadolu and Reuters)",
+     "title": "US warship spotted off Cuban coast as fears of a strike grow",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (via ABC7)",
+     "title": "US Navy warship spotted near Cuba amid mounting tensions",
+     "url": "https://abc7.com/story/us-warship-uss-hershel-woody-williams-spotted-headed-cuba/20196598/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "Washington’s pressure campaign on Cuba’s government, including a fuel blockade and talk of military action."
+  },
+  {
+   "id": "taiz-school-drone-strike",
+   "section": "more",
+   "title": "A drone strike on a Taiz school sheltering displaced families kills seven, Yemen’s army says",
+   "category": "Conflict",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26",
+   "whatChanged": "Government forces blamed a Houthi suicide drone for killing seven civilians and wounding 60 at a school in the besieged city, and two medical sources confirmed seven deaths to Reuters.",
+   "body": "A Houthi statement on Saturday did not mention the school, and the army’s account could not be independently verified. The same day, debris from a Houthi cruise missile intercepted over the Riyadh region killed two women and injured 24, Saudi civil defence said. About one million people in Taiz are cut off from essential supplies, the UN human rights chief warned last week.",
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Yemen Army Says Houthi Drone Strike on Taiz School Shelter Killed 7",
+     "url": "https://thedefensepost.com/2026/12/26/yemen-army-says-houthi-drone-strike-on-taiz-school-shelter-killed-7/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The National",
+     "title": "Two women killed by debris of Houthi cruise missile in Riyadh",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s renewed war between the Houthis and Saudi-backed government forces, now including direct Saudi–Houthi strikes."
+  },
+  {
+   "id": "north-korea-hackers-us-chatbots",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "North Korean hackers used American chatbots at almost every stage of a crypto theft campaign, the Wall Street Journal reports",
+   "category": "AI misuse",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-25 / 2026-12-26",
+   "body": "A Wall Street Journal investigation, based on data from servers linked to the operation the FBI calls FaceStealer, found the hackers used ChatGPT, Gemini, Claude and Grok to pick targets, build malware, lure victims and sort stolen files. The group hijacked victims’ accounts, impersonated them on video calls and reused recordings to fool others. The FBI ties it to more than $400 million in crypto theft and over 1,400 victims. OpenAI and Anthropic said they had closed linked accounts.",
+   "whatChanged": "A detailed public account now shows a state hacking group leaning on several mainstream AI assistants for a year, not just experimenting with them.",
+   "whyMatters": "It is concrete evidence of how general-purpose chatbots can speed up each step of a criminal operation, and of the limits of the safeguards and account bans meant to stop it.",
+   "hook": "A sobering, well-documented case of everyday AI tools helping a real theft campaign, though the findings rest on one newspaper’s analysis of the data.",
+   "uncertainty": "The usage figures come from the Journal’s own analysis, which the outlets we read could not verify. It is not clear how much the AI tools added beyond what the hackers could have done without them.",
+   "watchNext": "Whether AI companies publish their own accounts of the activity, and any further US charges or seizures against the FaceStealer network.",
+   "keyFacts": [
+    "The FBI links the FaceStealer operation to more than $400 million in stolen crypto",
+    "More than 1,400 people were victims, including at least five Binance employees",
+    "By the Journal’s count, the hackers used Gemini on 121 days, ChatGPT on 107, Claude on 49 and Grok on 39 over a year",
+    "The server the Journal examined stayed online until December 12"
+   ],
+   "report": [
+    {
+     "heading": "What the Journal found",
+     "paragraphs": [
+      "Reporters reviewed a year of browsing history and chatbot conversation titles from infrastructure linked to the group. The titles point to help writing password-stealing malware, building fake meeting links and getting into crypto wallets and messaging apps. Some requests were refused, and one hacker posed as a company technology chief who wanted to monitor staff browsing. The security firm Symantec separately found a tool the group built to write psychological profiles of victims and choose whom to impersonate."
+     ]
+    },
+    {
+     "heading": "The theft",
+     "paragraphs": [
+      "Victims’ accounts were taken over and the hackers then appeared as those people on video calls, secretly recording the calls and reusing the footage to lure the next target. Stolen material included company documents, financial records, passwords, private messages and passport details. At least five Binance employees, two of them executives, were compromised; the exchange said it dealt with the breaches at the time and lost no funds. The Journal found no link to a separate North Korean theft from Binance in October."
+     ]
+    },
+    {
+     "heading": "The companies’ response",
+     "paragraphs": [
+      "OpenAI and Anthropic told the Journal they had shut accounts tied to the group earlier this year, and Google said its services prohibit use for cyberattacks. The Next Web reported that xAI did not respond. US authorities seized part of the infrastructure in November, though the server examined stayed online and added more than 50 victims in its final week."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-27/north-korea-hackers-us-chatbots.svg",
+    "alt": "Illustration of a video call window showing a faceless figure with a mask lifting away, beside chat bubbles, representing hackers who used chatbots and impersonated victims on video calls.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "The Next Web",
+     "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+     "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (summarises a Wall Street Journal investigation)"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "North Korean hackers use US AI tools to steal over $400M in crypto: Report",
+     "url": "https://www.aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Seoul Economic Daily",
+     "title": "North Korean Hackers Used ChatGPT, Gemini to Steal Crypto",
+     "url": "https://en.sedaily.com/business/2026/12/26/north-korean-hackers-used-chatgpt-gemini-to-steal-crypto",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (machine-translated)"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How rapidly improving AI is changing the balance between cyber attackers and defenders."
+  },
+  {
+   "id": "senate-ai-chip-export-curbs",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "China threatens countermeasures as Trump says he will sign a law locking in AI chip export curbs",
+   "category": "AI policy",
+   "region": "North America and Asia · United States and China",
+   "regions": [
+    "north-america",
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-22 / 2026-12-25",
+   "body": "The Export Controls Modernization Act of 2026 passed the Senate by unanimous consent and the House by 331 votes to none. It keeps a ban on selling Nvidia’s Blackwell chips and similarly powerful processors to China for at least 18 months and requires safeguards to track where exported chips end up. Trump told NBC News he would not veto it. China’s commerce ministry and its embassy in Washington warned of resolute countermeasures and accused the United States of weaponising trade.",
+   "whatChanged": "The bill cleared both chambers without opposition and Trump said he will sign it, turning a contested export policy into law and drawing Beijing’s threat of retaliation.",
+   "whyMatters": "Writing chip curbs into law makes them harder for any administration to trade away, shaping how quickly China can build advanced AI with American hardware.",
+   "hook": "A meaningful hardening of the AI chip divide, though China has not yet said what its countermeasures would be.",
+   "uncertainty": "Trump had not signed the bill by our cutoff, and China has not specified any response. Some reported provisions beyond the Blackwell ban could not be confirmed in the sources we read.",
+   "watchNext": "Trump’s signature and any Chinese retaliation, which could test the six-month extension of the trade truce that runs to July 10.",
+   "keyFacts": [
+    "The House passed the bill 331 to 0 after unanimous Senate approval",
+    "It bars Blackwell-class chip sales to China for at least 18 months",
+    "Trump said he is not going to veto it",
+    "The US–China trade truce was extended to July 10"
+   ],
+   "report": [
+    {
+     "heading": "The law",
+     "paragraphs": [
+      "The Senate approved the bill by unanimous consent and the House followed with a 331 to 0 vote the next day. Its central provision keeps Nvidia’s Blackwell processors and chips of similar power out of China for at least 18 months, and it requires tracking to confirm where exported chips end up. Trump told NBC News he would sign it soon after receiving it and that his relationship with China’s leader remained good."
+     ]
+    },
+    {
+     "heading": "Beijing’s reply",
+     "paragraphs": [
+      "China’s commerce ministry threatened countermeasures on Tuesday, after Congress sent the bill to the White House, according to AFP. On Thursday the Chinese embassy in Washington told Reuters it urged the United States to halt the legislation and warned that China would otherwise respond firmly. The same day the ministry published its annual report on American compliance with World Trade Organization rules, accusing Washington of weaponising trade."
+     ]
+    },
+    {
+     "heading": "Why it matters for AI",
+     "paragraphs": [
+      "Export limits on the most capable chips have been Washington’s main lever in the AI race. Placing them in statute rather than executive rules limits the room for a future deal to relax them, at a moment when the two governments have only recently extended a trade truce by six months, to July 10. Beijing has not said what form its countermeasures would take, and the outlets we read did not report any immediate step. Some coverage describes further provisions, including steps against smuggling, which we could not confirm."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-27/us-chip-export-bill-china.svg",
+    "alt": "Illustration of a computer chip with a copper padlock across its centre, representing a law that locks in limits on exporting advanced AI chips.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Al Jazeera (with AFP and Reuters)",
+     "title": "China accuses US of 'weaponising' trade as Trump to sign chip export bill",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules that govern them."
+  },
+  {
+   "id": "yougov-ai-distrust-poll",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Most people in six Western countries distrust AI companies and want slower development, a YouGov poll finds",
+   "category": "Public opinion",
+   "region": "Europe and North America",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-26",
+   "body": "A December YouGov survey in Denmark, France, Germany, Italy, Britain and the United States found that 62 to 80 percent of people had little or no confidence that AI companies would develop the technology responsibly. Pessimists outnumbered optimists roughly two to one. Between 49 percent in France and 71 percent in Britain said there was too little regulation, and the most popular option, chosen by 54 to 61 percent, was to slow development while letting it continue.",
+   "whatChanged": "A large cross-country poll put numbers on a broad Western distrust of AI developers and a preference for tighter rules.",
+   "whyMatters": "Public scepticism of this scale shapes the political room for regulation, at a time when governments are weighing how hard to rein in AI companies.",
+   "hook": "A useful snapshot of public mood, though a single poll measures attitudes, not behaviour.",
+   "uncertainty": "We read summaries of the poll rather than YouGov’s own tables, and sample sizes and fieldwork dates were not given. Attitudes also vary with how often people use AI.",
+   "watchNext": "Whether governments in these countries cite public concern as they set AI rules in 2027.",
+   "keyFacts": [
+    "The poll covered Denmark, France, Germany, Italy, the UK and the US",
+    "62 to 80 percent lacked confidence that AI companies will act responsibly",
+    "Pessimism ranged from 39 to 53 percent and optimism from 17 to 24 percent",
+    "54 to 61 percent preferred slowing development while allowing it to continue"
+   ],
+   "report": [
+    {
+     "heading": "What the poll found",
+     "paragraphs": [
+      "The survey, reported by The Guardian on December 26, asked people in six countries about AI’s effects and its makers. Large majorities doubted that companies would build the technology responsibly. Very few wanted less regulation: between 3 and 11 percent said there was too much. Only 4 to 12 percent thought it fairly likely that AI would strengthen freedom and democracy, and 20 to 32 percent ranked robots and AI among the three likeliest causes of human extinction."
+     ]
+    },
+    {
+     "heading": "Differences between countries",
+     "paragraphs": [
+      "Britain was the most eager for more regulation and France the least. Germans and Italians were more willing than others to accept the current pace of development. A separate YouGov survey of Britons in September found pessimism had risen to 52 percent from 34 percent in 2024, and that daily AI users were far more optimistic than people who never use it."
+     ]
+    },
+    {
+     "heading": "Limits",
+     "paragraphs": [
+      "The figures here come from secondary reports of the poll, which did not give sample sizes or exact fieldwork dates, so we give ranges across the six countries rather than precise national results. Opinion polls capture stated attitudes; they do not show whether distrust changes how people use AI products; the September survey of Britons suggests views also track how often people use the tools."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-27/yougov-ai-distrust-poll.svg",
+    "alt": "Illustration of a survey clipboard with most boxes marked with a cross and one with a tick, beside a small chip, representing a poll showing widespread distrust of AI companies.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Let's Data Science",
+     "title": "YouGov Poll Finds Western Public Distrusts AI Companies and Wants Tighter Rules",
+     "url": "https://letsdatascience.com/news/yougov-poll-finds-western-public-distrusts-ai-companies-and-98daf3eb",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (summarises The Guardian's report of the poll)"
+    },
+    {
+     "publisher": "Startup Fortune",
+     "title": "YouGov Finds Deep Distrust of AI Companies in Six Western Countries",
+     "url": "https://startupfortune.com/yougov-finds-deep-distrust-of-ai-companies-in-six-western-countries/",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "public-attitudes-to-ai",
+   "threadTitle": "What people want from AI",
+   "threadSummary": "Surveys and studies of how the public and AI users see the technology’s benefits and risks."
+  },
+  {
+   "id": "gaza-ceasefire-deaths-continue",
+   "section": "still",
+   "title": "Deadly Israeli strikes continue in Gaza more than a year into the ceasefire",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-26",
+   "body": "Palestinian civil defence said Israeli strikes killed eight people, including a small child, across Gaza on Saturday, while Al Jazeera reported deaths in Beit Lahiya and the Shati refugee camp. The Israeli military said it struck militants and killed two who crossed the line its forces hold. Gaza’s health ministry says more than 1,800 people have been killed since the October 2025 ceasefire, and Palestinian officials count at least 57 deaths since Gadi Eisenkot took office on December 10.",
+   "whatChanged": "Saturday brought one of the deadliest days in Gaza in recent weeks, adding to a steady toll under a ceasefire that has not stopped the killing.",
+   "whyMatters": "Daily deaths under a nominal truce show how far Gaza remains from security or reconstruction, even as attention shifts to Lebanon and Iran.",
+   "uncertainty": "Tolls differ between sources and cover different incidents. Israel says those it targets are militants but gave no evidence for Saturday’s claims.",
+   "watchNext": "Whether the new Israeli government steps up operations in Gaza, after Trump said he would back military action if Hamas refuses to disarm.",
+   "keyFacts": [
+    "Palestinian civil defence reported eight killed on December 26",
+    "Gaza’s health ministry counts 1,833 killed since the October 2025 ceasefire",
+    "Five Israeli soldiers have been killed in Gaza in the same period",
+    "The ministry’s total since the war began is 74,982 killed"
+   ],
+   "report": [
+    {
+     "heading": "Saturday’s strikes",
+     "paragraphs": [
+      "Civil defence spokesman Mahmoud Basal said there had possibly been more than five separate targeting operations since early Saturday. Medical sources told Al Jazeera that two people were killed west of Beit Lahiya in the north, where a girl was wounded by gunfire, and al-Shifa hospital reported two killed in a drone strike on the Shati camp in Gaza City. The Israeli military said it carried out several strikes against militants."
+     ]
+    },
+    {
+     "heading": "A ceasefire in name",
+     "paragraphs": [
+      "Since the truce took effect in October 2025, Gaza’s health ministry has counted 1,833 people killed and 6,637 wounded. Five Israeli soldiers have died in Gaza over the same period, Reuters reported. Palestinian health officials say at least 57 people have been killed since Eisenkot took office, and the Israeli military has named at least 20 Hamas members it targeted in that time."
+     ]
+    },
+    {
+     "heading": "What is at stake",
+     "paragraphs": [
+      "President Trump has said he would support Israeli military action if Hamas refuses to disarm, raising the possibility of a wider return to fighting. The health ministry’s overall count since the war began stands at 74,982 dead and 176,786 wounded; it does not distinguish civilians from fighters. Deputy health minister Maher Shamia said more than 38,000 women and girls are among the dead. He said 28,560 women have been widowed. These figures cannot be independently verified."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al-Monitor (Reuters)",
+     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+     "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Conditions for Gaza’s population, aid access and reconstruction after two years of war."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Sudan at the Security Council, December 28",
+   "text": "The Council holds an emergency meeting on Monday at Sudan’s request over what Khartoum calls aggression from Ethiopian territory."
+  },
+  {
+   "title": "Hasina at the border, December 28",
+   "text": "The Awami League says Sheikh Hasina will try to cross into Bangladesh at Benapole on Monday morning, where the government says she faces arrest."
+  },
+  {
+   "title": "The New Year pause in Ukraine, December 31",
+   "text": "The next 48-hour truce covers December 31 and January 1, and Zelensky has warned of a mass Russian strike before it begins."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "President Trump said he would sign a law locking in AI chip export limits on China, and a US Navy ship was filmed off Cuba as he weighs military action.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "A US warship was seen off eastern Cuba, and the toll from Peru’s San Gabán mudslide rose to 73.",
+   "briefs": [
+    {
+     "title": "The toll from Peru’s San Gabán mudslide rises to 73",
+     "text": "San Gabán’s mayor told AFP that 73 people had died in Monday night’s mudslide in the Puno region, up from 61 reported by civil defence on Thursday, with about 60 still missing. The Defence Ministry said renewed rain had made the area impassable since Thursday night. President Keiko Fujimori cancelled a planned trip to the United States on December 29.",
+     "eventDate": "2026-12-21 / 2026-12-26",
+     "sources": [
+      {
+       "publisher": "Malay Mail (AFP)",
+       "title": "Peru mudslide death toll climbs to 73, with 60 still missing as heavy rain hampers rescuers",
+       "url": "https://www.malaymail.com/news/world/2026/12/26/peru-mudslide-death-toll-climbs-to-73-with-60-still-missing-as-heavy-rain-hampers-rescuers/248525",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia’s post-truce strikes left much of Kyiv without water and heat, and Finland investigated another suspected Russian airspace violation.",
+   "briefs": [
+    {
+     "title": "Finland investigates a suspected Russian airspace violation off Porvoo",
+     "text": "Finland’s defence ministry said late on December 25 that a Russian military aircraft was suspected of briefly entering Finnish airspace over the Gulf of Finland off Porvoo, about 50 kilometres east of Helsinki, and the Border Guard opened an investigation. The foreign ministry summoned Russia’s ambassador the same day over the object shot down on December 23, which President Alexander Stubb said was very likely a Russian cruise missile.",
+     "eventDate": "2026-12-25",
+     "sources": [
+      {
+       "publisher": "Türkiye Today",
+       "title": "Finland spots suspected Russian military aircraft after summoning Moscow envoy",
+       "url": "https://www.turkiyetoday.com/region/finland-spots-suspected-russian-military-aircraft-after-summoning-moscow-envoy-3235255",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Greek Reporter",
+       "title": "Finland Scrambles Fighter Jets on Christmas Day Over Suspected Russian Incursion",
+       "url": "https://greekreporter.com/2026/12/25/finland-scrambles-fighter-jets-christmas-russian-incursion/",
+       "publishedAt": "2026-12-25",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Sudan called Ethiopia’s role in the border fighting a declaration of war, Boko Haram killed 56 Chadian soldiers, and a second Christmas crowd crush struck Nigeria.",
+   "briefs": [
+    {
+     "title": "A second Christmas crowd crush kills at least 20 in Nigeria",
+     "text": "At least 20 people died when a crowd broke through the main gate of Government House in Bauchi during a Christmas gift distribution for mostly Christian women on December 26, Governor Bala Mohammed said. It came a day after 19 people were killed in a crush in Calabar. Amnesty International says at least 180 people have died in food stampedes in Nigeria since 2023, not counting Bauchi.",
+     "eventDate": "2026-12-26",
+     "sources": [
+      {
+       "publisher": "Reuters (via Yahoo News)",
+       "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+       "url": "https://www.yahoo.com/news/world/articles/christmas-crowd-crush-kills-least-132251600.html",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting (wire)"
+      },
+      {
+       "publisher": "Reuters (via Yahoo News)",
+       "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+       "url": "https://www.yahoo.com/news/world/articles/least-20-dead-nigeria-suffers-154343086.html",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "Israel killed Hezbollah’s military chief near Beirut as protests shut the city’s airport, Iraq put forces on alert over a militia threat, and Iran claimed more tanker mine strikes.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "Bangladesh fortified its western border ahead of Sheikh Hasina’s planned return on Monday, and North Korea opened a new ski resort.",
+   "briefs": [
+    {
+     "title": "Kim Jong Un opens the Samjiyon ski resort",
+     "text": "North Korean state media said on December 26 that Kim Jong Un attended the opening of a ski resort at Samjiyon, near the Chinese border, with his wife and daughter. He praised the project as proof that the ruling party’s construction policy works and said it should promote physical training and a civilised life for the people.",
+     "eventDate": "2026-12-26",
+     "sources": [
+      {
+       "publisher": "Devdiscourse (Reuters)",
+       "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+       "url": "https://www.devdiscourse.com/article/international/4025926-north-koreas-kim-marks-ski-resort-opening-as-revolutionary-success",
+       "publishedAt": "2026-12-26",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "No major verified developments in the region cleared our bar since yesterday’s edition.",
+   "briefs": []
+  }
+ }
+}

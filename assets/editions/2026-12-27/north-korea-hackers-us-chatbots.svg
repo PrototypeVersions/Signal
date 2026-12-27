@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="430" rx="290" ry="22" fill="#0f1e2c"/>
+  <!-- video call window -->
+  <rect x="170" y="90" width="460" height="300" rx="18" fill="#13283a" stroke="#cfe3f2" stroke-width="8"/>
+  <rect x="170" y="90" width="460" height="40" rx="18" fill="#1b3448"/>
+  <circle cx="200" cy="110" r="7" fill="#5f7486"/>
+  <circle cx="224" cy="110" r="7" fill="#5f7486"/>
+  <!-- faceless head and shoulders on the call -->
+  <circle cx="400" cy="220" r="52" fill="#5f7486"/>
+  <path d="M300 380 Q300 290 400 290 Q500 290 500 380 Z" fill="#5f7486"/>
+  <!-- a mask being lifted away, copper -->
+  <g transform="rotate(-14 545 205)">
+    <path d="M500 170 Q545 150 590 170 Q600 215 545 250 Q490 215 500 170 Z" fill="#c98a5b"/>
+    <ellipse cx="527" cy="192" rx="10" ry="6" fill="#09131d"/>
+    <ellipse cx="563" cy="192" rx="10" ry="6" fill="#09131d"/>
+  </g>
+  <!-- chat bubbles beside the call -->
+  <rect x="650" y="150" width="110" height="46" rx="16" fill="#cfe3f2"/>
+  <path d="M660 196 L650 214 L676 196 Z" fill="#cfe3f2"/>
+  <rect x="650" y="230" width="90" height="40" rx="14" fill="#1b3448" stroke="#cfe3f2" stroke-width="4"/>
+  <circle cx="676" cy="250" r="5" fill="#cfe3f2"/><circle cx="695" cy="250" r="5" fill="#cfe3f2"/><circle cx="714" cy="250" r="5" fill="#cfe3f2"/>
+  <!-- recording dot -->
+  <circle cx="600" cy="110" r="8" fill="#c98a5b"/>
+</svg>

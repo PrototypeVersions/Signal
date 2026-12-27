@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="440" rx="280" ry="22" fill="#0f1e2c"/>
+  <!-- survey clipboard -->
+  <rect x="250" y="80" width="300" height="350" rx="20" fill="#13283a" stroke="#cfe3f2" stroke-width="8"/>
+  <rect x="345" y="62" width="110" height="40" rx="10" fill="#5f7486"/>
+  <!-- rows of tick boxes: most marked with caution, few with approval -->
+  <g stroke="#cfe3f2" stroke-width="5" fill="none">
+    <rect x="290" y="140" width="34" height="34" rx="6"/>
+    <rect x="290" y="210" width="34" height="34" rx="6"/>
+    <rect x="290" y="280" width="34" height="34" rx="6"/>
+    <rect x="290" y="350" width="34" height="34" rx="6"/>
+  </g>
+  <g fill="#5f7486">
+    <rect x="345" y="150" width="160" height="14" rx="7"/>
+    <rect x="345" y="220" width="130" height="14" rx="7"/>
+    <rect x="345" y="290" width="150" height="14" rx="7"/>
+    <rect x="345" y="360" width="110" height="14" rx="7"/>
+  </g>
+  <g stroke="#c98a5b" stroke-width="8" stroke-linecap="round">
+    <path d="M296 146 L318 168 M318 146 L296 168"/>
+    <path d="M296 216 L318 238 M318 216 L296 238"/>
+    <path d="M296 286 L318 308 M318 286 L296 308"/>
+  </g>
+  <path d="M296 368 L305 378 L320 356" stroke="#cfe3f2" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- a small chip icon beside the clipboard, the subject of the survey -->
+  <rect x="590" y="200" width="90" height="90" rx="12" fill="#1b3448" stroke="#cfe3f2" stroke-width="6"/>
+  <rect x="612" y="222" width="46" height="46" rx="6" fill="#5f7486"/>
+  <g stroke="#5f7486" stroke-width="6" stroke-linecap="round">
+    <path d="M610 200 V185"/><path d="M635 200 V185"/><path d="M660 200 V185"/>
+    <path d="M610 290 V305"/><path d="M635 290 V305"/><path d="M660 290 V305"/>
+  </g>
+</svg>

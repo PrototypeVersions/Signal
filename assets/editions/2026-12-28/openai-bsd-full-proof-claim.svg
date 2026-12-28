@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <!-- faint axes -->
+  <g stroke="#1b3448" stroke-width="4">
+    <path d="M80 250 H720"/>
+    <path d="M330 60 V440"/>
+  </g>
+  <!-- elliptic curve y^2 = x^3 - x + 1 style: one connected branch -->
+  <path d="M560 70 C470 130 380 175 300 205 C245 225 225 250 245 272 C265 295 300 300 300 300 C380 325 470 370 560 430" fill="none" stroke="#cfe3f2" stroke-width="9" stroke-linecap="round"/>
+  <!-- rational points on the curve -->
+  <g fill="#c98a5b">
+    <circle cx="300" cy="205" r="11"/>
+    <circle cx="246" cy="270" r="11"/>
+    <circle cx="455" cy="355" r="11"/>
+  </g>
+  <!-- magnifying glass examining the curve: review still to come -->
+  <circle cx="560" cy="250" r="78" fill="none" stroke="#5f7486" stroke-width="12"/>
+  <path d="M615 305 L690 380" stroke="#5f7486" stroke-width="20" stroke-linecap="round"/>
+  <path d="M520 230 Q560 205 600 230" fill="none" stroke="#cfe3f2" stroke-width="5" opacity="0.6"/>
+</svg>

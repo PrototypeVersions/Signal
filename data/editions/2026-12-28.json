@@ -1,0 +1,922 @@
+{
+ "date": "2026-12-28",
+ "number": 69,
+ "cutoff": "2026-12-28T12:40:00Z",
+ "cutoffLabel": "6:40 AM CT",
+ "opening": "The United States bombed a military site in Havana, Sheikh Hasina was turned back at Bangladesh’s locked border, Ukraine said it hit Russia with its own missiles, Israel struck eastern Lebanon, and the Security Council meets on Sudan’s complaint against Ethiopia.",
+ "leadStoryId": "us-strikes-havana",
+ "stories": [
+  {
+   "id": "us-strikes-havana",
+   "section": "world",
+   "title": "The United States bombs a military port site in Havana, and Trump warns Cuba of a harsher attack if it hits back",
+   "category": "Conflict",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-28",
+   "body": "President Trump said early on Monday that US forces had destroyed what he called a military facility and naval shipyard in the Port of Havana, where he said Cuba was building attack drones. US officials told CBS News the operation began at about 2 am local time and hit four warehouse units; Defense Secretary Pete Hegseth said F-35 jets carried it out. Cuba called the attack illegal aggression and demanded respect for its sovereignty. No casualty figures had been published, and Russia and Iran condemned the strike.",
+   "whatChanged": "After weeks of military build-up and bipartisan warnings in Congress, the United States moved from threatening Cuba to striking it.",
+   "whyMatters": "A US attack on Cuba risks a wider confrontation in the Caribbean, rests on a drone threat the administration has not backed with public evidence, and sets up a fight with Congress over who can take the country to war.",
+   "uncertainty": "There is no independent account of what was hit or whether anyone was killed. Images of drones that Trump shared could not be verified, and an analyst quoted by IntelliNews doubted the drones could reach the United States. US officials told CBS that no further strikes are planned for now; the White House has not confirmed that.",
+   "watchNext": "Whether Cuba responds militarily, whether the United States strikes again, and whether Congress moves to limit military action when the new Congress convenes on January 3.",
+   "keyFacts": [
+    "Trump said US forces destroyed a military facility and naval shipyard in the Port of Havana",
+    "US officials told CBS News four warehouse units were hit, starting at about 2 am local time on December 28",
+    "Hegseth said Southern Command led the strikes and F-35 jets delivered them",
+    "Trump told Fox News that 32 bombs were dropped",
+    "At least 22 US Air Force refuelling tankers flew to Florida in the days before, according to AFP flight tracking"
+   ],
+   "report": [
+    {
+     "heading": "What the United States says it hit",
+     "paragraphs": [
+      "Trump announced the operation on Truth Social, saying US forces under Southern Command had destroyed a site in Havana’s port where, he said, Cuba was assembling and testing aerial and underwater attack drones. He called the operation completely successful and warned that any offensive move by Cuba would bring a far more powerful attack. In a later interview with Fox News he said 32 bombs had been dropped.",
+      "Hegseth wrote that F-35 fighters delivered the strikes and that Cuba had been secretly acquiring and testing attack drones; Al Jazeera noted he offered no evidence. Citing two US officials, CBS News reported that four warehouses were hit, that the operation was limited, and that Cuban officials had been told it was localised. Secretary of State Marco Rubio called it a targeted strike on a dangerous drone programme."
+     ]
+    },
+    {
+     "heading": "Cuba and the world respond",
+     "paragraphs": [
+      "Cuba’s communications ministry said the attack violated international law, and its UN ambassador, Ernesto Soberón, called it an unjustified act of aggression. Deputy Foreign Minister Carlos Fernández de Cossío posted the revolutionary slogan Homeland or death. Cuba’s ambassador to Qatar told Al Jazeera there was no chance of surrender and that Havana would take measures in response.",
+      "Kremlin aide Yuri Ushakov called the strike unprovoked aggression, and Russia’s foreign ministry said it broke international law. Iran’s foreign ministry spokesman Esmaeil Baghaei condemned it in the strongest terms. Trump, for his part, said Cuba was now ready to talk, according to Politico, and told The New York Times that at some point you have to start talking."
+     ]
+    },
+    {
+     "heading": "The road to the strike",
+     "paragraphs": [
+      "In the days before, AFP flight-tracking data showed at least 22 refuelling tankers flying to bases in Tampa and Jacksonville, and a US amphibious warship was filmed off Cuba’s eastern tip on Christmas Eve. House Democratic leader Hakeem Jeffries and Republican senators including Rand Paul and Bill Cassidy had warned against attacking without Congress’s approval. After the strike, Representative Pramila Jayapal called it an illegal escalation. The Federal Aviation Administration barred US airlines from Havana airspace."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The strike on Havana",
+    "bounds": [
+     -86,
+     19.5,
+     -73,
+     27.5
+    ],
+    "countries": [
+     "192"
+    ],
+    "labels": [
+     {
+      "label": "Florida Straits",
+      "lon": -81.2,
+      "lat": 24.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Cuba with a marker at the port of Havana on the north-west coast, where the United States says it struck a military site.",
+    "caption": "Cuba · approximate location of the strikes reported by US officials, December 28"
+   },
+   "locations": [
+    {
+     "label": "Port of Havana",
+     "mapLabel": "Havana",
+     "lon": -82.35,
+     "lat": 23.13
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (via ABC7 Los Angeles)",
+     "title": "US has launched 'precision strike against Cuba,' Pres. Trump announces on Truth Social",
+     "url": "https://abc7.com/story/us-has-launched-precision-strike-cuba-pres-trump-announces-truth-social/20201286/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US launches strike against Cuba, Trump says",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (Australia)",
+     "title": "Live: US launches 'precision strike' against Cuba",
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+     "publishedAt": "2026-12-28",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "LBC",
+     "title": "'Unprovoked act of aggression': Iran, China and Russia blast US government's strike on Cuba",
+     "url": "https://www.lbc.co.uk/article/iran-russia-cuba-strikes-5HjdpyJ_2/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "IntelliNews",
+     "title": "The US attacks Cuba with nighttime precision missile strikes",
+     "url": "https://www.intellinews.com/the-us-attacks-cuba-with-nighttime-precision-missile-strikes/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting and analysis"
+    },
+    {
+     "publisher": "Yahoo News (with AFP and AP)",
+     "title": "Lawmakers from both parties warn Trump against attacking Cuba as US military aircraft mass in Florida",
+     "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "The Trump administration has raised military and economic pressure on Cuba’s government, culminating in strikes on Havana."
+  },
+  {
+   "id": "hasina-return-benapole",
+   "section": "world",
+   "title": "Sheikh Hasina is turned back at a locked border gate and says she will try again next month",
+   "category": "Politics",
+   "region": "Asia · Bangladesh",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-27 / 2026-12-28",
+   "body": "Bangladesh’s former prime minister cleared Indian immigration at Petrapole on Monday and walked with Awami League leaders to the zero line, but Border Guard Bangladesh kept the Benapole gate locked and none of the group was let through. Hasina, sentenced to death in absentia last year, asked why she should be kept out of her own country and said she would try again next month. She left by helicopter from Bongaon. On Sunday night a police officer was shot dead in Jashore district as tensions rose.",
+   "whatChanged": "Hasina made her first public appearance in more than two years and attempted the crossing, but Bangladesh kept its border shut rather than arrest her at the gate.",
+   "whyMatters": "Her return bid forces Bangladesh’s new government and India to confront the death sentence hanging over her, and the campaign around it has already brought weeks of deadly clashes between her supporters and opponents.",
+   "uncertainty": "No official time or crowd figure for the standoff has been published, and it is unclear whether Bangladesh will keep the crossing closed or how India will answer Dhaka’s extradition request. Death tolls from recent clashes vary by source.",
+   "watchNext": "The Awami League’s next announcement, Hasina’s promised second attempt in January, India’s handling of the extradition request, and the all-party meeting Prime Minister Tarique Rahman has called in Dhaka.",
+   "keyFacts": [
+    "Hasina, 79, reached the zero line at Petrapole on December 28, but the Benapole gate stayed locked",
+    "A tribunal in Dhaka sentenced her to death in absentia in November 2025 over the 2024 crackdown",
+    "A 12-member prosecution team and a prison van had waited at Benapole to arrest her",
+    "At least 26 people have died in political clashes since November, police and rights groups say",
+    "She says she will try again next month"
+   ],
+   "report": [
+    {
+     "heading": "At the border",
+     "paragraphs": [
+      "Hasina travelled from Kolkata to Petrapole on Monday, where hundreds of supporters had gathered, AFP reported. She completed formalities on the Indian side and moved to the zero line with party leaders, but Bangladeshi border guards kept the gate shut and trucks and containers were parked behind it. NationPress said she walked back from no-man’s land in tears and then left the Bongaon helipad aboard a Border Security Force helicopter.",
+      "She told reporters the country was in a worse state than when she left and that she wanted to restore democracy. She called Rahman’s government illegal and said she would consult party leaders before her next step, with January as the target for another attempt."
+     ]
+    },
+    {
+     "heading": "Dhaka’s position",
+     "paragraphs": [
+      "Chief Prosecutor Aminul Islam had said she would be arrested immediately under crimes-against-humanity law if she crossed. A prosecution and investigation team arrived at Benapole on Sunday, and an air-conditioned prison van waited outside the port police station, Barlekha Today reported. State minister Shama Obaed said formal extradition was the only acceptable route. India has said Dhaka’s extradition request is under legal review and has not agreed to hand her over."
+     ]
+    },
+    {
+     "heading": "Violence around the return",
+     "paragraphs": [
+      "A police sub-inspector was shot dead in Jashore on Sunday night, and AFP saw opposition activists armed with machetes on roads near the crossing. Police and rights groups say at least 26 people have died in clashes since November, and thousands of Awami League supporters have been arrested. Hasina fled to India in August 2024 after a crackdown on protests in which the UN estimates up to 1,400 people were killed."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Benapole–Petrapole crossing",
+    "bounds": [
+     86.5,
+     20.5,
+     93.0,
+     26.8
+    ],
+    "countries": [
+     "050"
+    ],
+    "labels": [
+     {
+      "label": "Bay of Bengal",
+      "lon": 89.6,
+      "lat": 21.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Bangladesh with a marker on its western border with India at the Benapole–Petrapole crossing, where Sheikh Hasina was turned back.",
+    "caption": "Bangladesh and the Indian border · approximate location of the crossing"
+   },
+   "locations": [
+    {
+     "label": "Benapole–Petrapole crossing",
+     "mapLabel": "Benapole",
+     "lon": 88.89,
+     "lat": 23.04
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "NationPress",
+     "title": "Sheikh Hasina turned back at Benapole, vows to retry in January",
+     "url": "https://www.nationpress.com/national/hasina-turned-back-at-benapole-border",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Lahore Times",
+     "title": "Sheikh Hasina turned back at the border, vows to try again",
+     "url": "https://www.lhrtimes.com/2026/12/28/sheikh-hasina-denied-entry-bangladesh-benapole-border/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting and analysis"
+    },
+    {
+     "publisher": "Türkiye Today (with AFP)",
+     "title": "Ousted Bangladesh PM Hasina reaches border, risks arrest",
+     "url": "https://www.turkiyetoday.com/world/ousted-bangladesh-pm-hasina-reaches-border-risks-arrest-3235398",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Barlekha Today",
+     "title": "Sheikh Hasina to Be Arrested If She Enters via Benapole: Prison Van, Women Police and Tribunal Team on Standby at the Border",
+     "url": "https://barlekhatoday.com/en/news/bn-20261227-27558",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Citizen Digital (AFP)",
+     "title": "Bangladesh cop killed as Hasina faces arrest on return",
+     "url": "https://citizen.digital/article/bangladesh-cop-killed-as-hasina-faces-arrest-on-return-n396224",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+     "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
+     "publishedAt": "2026-12-27",
+     "kind": "Explainer"
+    }
+   ],
+   "threadId": "bangladesh-politics",
+   "threadTitle": "Bangladesh’s politics",
+   "threadSummary": "Bangladesh’s new government faces unrest over former prime minister Sheikh Hasina, sentenced to death in absentia and living in exile in India."
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Ukraine says it hit a Russian factory using only its own missiles for the first time, as Russian strikes kill at least 10",
+   "category": "Conflict",
+   "region": "Europe · Ukraine and Russia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "body": "President Zelensky said on Sunday that Ukrainian forces had for the first time struck a target inside Russia using only Ukrainian missiles, hitting the Elektrodetal electronics plant in Bryansk region overnight. Russian drone and missile attacks over the same day killed at least 10 people and injured 36, Ukrainian officials said, with deaths in Donetsk, Kharkiv, Kyiv and elsewhere. Strikes on energy sites cut power in Kyiv and five regions and left the capital partly without running water. Stray drones also crashed in Poland and Moldova.",
+   "whatChanged": "Ukraine announced a milestone for its home-built long-range weapons, while Russia kept up heavy strikes on power plants and grids between the Christmas and New Year truces.",
+   "whyMatters": "Missiles made in Ukraine reduce its dependence on allies’ weapons and permissions for deep strikes, while midwinter attacks on power and water keep pressure on civilians as US-brokered truce talks continue.",
+   "uncertainty": "Reports differ on what the Bryansk plant makes, and damage there has not been independently assessed. Death counts range from 10 to 13 depending on the period covered, and reports give different dates for the coming truces.",
+   "watchNext": "Whether Russia launches the large overnight attack Ukrainian authorities expect, and whether the New Year truce begins on schedule.",
+   "keyFacts": [
+    "CBS News said Ukraine used FP-5, Neptune, Sapsan and FP-7 missiles against the Elektrodetal plant",
+    "Russian attacks killed 10 and injured 36 over the day to December 27, the Kyiv Independent reported",
+    "Ukraine’s air force said Russia launched 229 drones overnight and 192 were shot down or suppressed",
+    "Zelensky said Russia used more than 1,750 attack drones and nearly 1,000 guided bombs over the past week",
+    "Poland said a drone that crashed in its south-east on December 26 was likely Russian"
+   ],
+   "report": [
+    {
+     "heading": "The strike inside Russia",
+     "paragraphs": [
+      "Zelensky wrote that putting Ukrainian ballistic missiles into operational use had been the country’s goal for 2026 and that it had been achieved. Al Jazeera described the target as a plant making components for Russia’s Iskander and Kinzhal missiles; CBS News identified it as the Elektrodetal electronics factory in Bryansk region. Bryansk’s governor, Egor Kovalchuk, said four people were wounded and homes, schools and kindergartens were damaged."
+     ]
+    },
+    {
+     "heading": "Russia’s attacks",
+     "paragraphs": [
+      "Regional officials reported four dead in Donetsk, including three in Sloviansk, and four in Kharkiv region. A pregnant woman was killed in Mykolaiv, one person died in Kremenchuk where at least 26 were hurt, and Kyiv’s mayor said daytime drone strikes killed one person. A drone partly destroyed a Red Cross warehouse in the Odesa region.",
+      "The energy ministry said the situation was especially difficult in Kyiv and Dnipropetrovsk region because of extensive damage, and that the capital was partly without running water all day. Much of Kryvyi Rih lost power after a hit on an energy facility."
+     ]
+    },
+    {
+     "heading": "Spillover and the truce calendar",
+     "paragraphs": [
+      "Polish Defence Minister Władysław Kosiniak-Kamysz said a drone that spent about two and a half minutes in Polish airspace before crashing near the border was likely Russian and had been diverted by Ukrainian defences. Moldovan police said a drone resembling a Russian Geran crashed in a northern village, and the defence ministry reported three airspace violations.",
+      "The Christmas truce ended on December 25. The Kyiv Independent lists the next US-brokered pause as December 30 to January 1, while CBS News gives December 31 to January 2. Vladimir Putin said on Sunday he hoped peace would come soon."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ukraine’s strike and Russia’s attacks",
+    "bounds": [
+     22,
+     44,
+     41,
+     55
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv, which lost power and water after Russian strikes, and Bryansk in Russia, where Ukraine says it hit an electronics plant.",
+    "caption": "Ukraine and western Russia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Bryansk region, Russia",
+     "mapLabel": "Bryansk",
+     "lon": 34.37,
+     "lat": 53.24
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "Russian attacks kill 10, injure 36 across Ukraine over past day, leaving six regions partially without power",
+     "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News (with AP)",
+     "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera (with AP)",
+     "title": "Russian attacks kill at least 13 across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "sudan-rsf-attack-from-ethiopia",
+   "section": "world",
+   "title": "The Security Council meets on Sudan’s charge that Ethiopia lets RSF fighters attack from its soil",
+   "category": "Diplomacy",
+   "region": "Africa · Sudan and Ethiopia",
+   "regions": [
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-26 / 2026-12-28",
+   "body": "The UN Security Council holds an emergency meeting on Monday afternoon in New York at Sudan’s request, after Khartoum accused Ethiopia of letting the Rapid Support Forces launch drone attacks and incursions from its territory into Gedaref State. Ethiopia denies backing the RSF and has called for an immediate ceasefire and talks. On Sunday Sudan also asked the African Union’s Peace and Security Council for an emergency session and a fact-finding mission. The United States has urged neighbouring states to stop supplying the RSF.",
+   "whatChanged": "Sudan took its complaint to the African Union as well as the UN, and the Security Council session it requested is set for Monday afternoon.",
+   "whyMatters": "Council members have warned that the line between a regionalised conflict and a war between neighbours is dangerously thin; open Ethiopian involvement would widen a war that has already displaced about 11.4 million people.",
+   "uncertainty": "Accounts of the fighting around Gallabat and of any Ethiopian role differ and have not been independently verified. Reports disagree on whether Assistant Secretary-General Martin Kimani or Secretary-General Antonio Guterres will brief the Council.",
+   "watchNext": "What the Council hears about evidence of cross-border attacks, whether members agree on a statement, and whether the African Union sends a fact-finding mission.",
+   "keyFacts": [
+    "The meeting is set for 3 pm New York time on December 28 under the item Peace and Security in Africa",
+    "Sudan says drones from Ethiopia attacked Basanda and Taya in Gedaref State on December 22 and 23",
+    "Sudan reports a build-up of about 80 armed vehicles near the Ethiopian town of Metema",
+    "Prime Minister Abiy Ahmed said on December 24 that no attacks on Sudan would be launched from Ethiopia",
+    "The war has displaced about 11.4 million people since April 2023, according to the UN"
+   ],
+   "report": [
+    {
+     "heading": "Sudan’s complaint",
+     "paragraphs": [
+      "In a letter dated December 24, Sudan told the Council that drones flown from Ethiopian territory had struck two villages in Gedaref State and that armed vehicles, trucks and fuel tankers were massing near Metema, just across the border. It cited the UN Charter’s ban on the use of force and its right to self-defence. Sudan’s army said on December 25 that it had repelled RSF attacks near the Gallabat crossing and pushed the fighters back into Ethiopia. On December 27 Sudan’s mission to the African Union asked for an emergency meeting and a fact-finding mission."
+     ]
+    },
+    {
+     "heading": "Ethiopia’s answer",
+     "paragraphs": [
+      "At a Council meeting on December 21 Ethiopia rejected the allegations and accused Sudan of backing armed groups near its own territory. After a call with Saudi Crown Prince Mohammed bin Salman, Abiy said on December 24 that RSF elements along the border had been told to stay out of Ethiopia. Sudan welcomed the pledge but asked for concrete action. On December 26 Ethiopia again denied supporting the RSF and called for a ceasefire, and French President Emmanuel Macron said Abiy had assured him Ethiopia was not involved."
+     ]
+    },
+    {
+     "heading": "What the Council may do",
+     "paragraphs": [
+      "Security Council Report expects members to call for restraint and to discuss the Secretary-General’s good offices alongside African Union and IGAD efforts. On December 26 the United States said it was concerned about RSF ground and drone attacks launched across international borders and urged neighbours to halt material support."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Sudan–Ethiopia border",
+    "bounds": [
+     31,
+     9,
+     41,
+     17
+    ],
+    "countries": [
+     "729",
+     "231"
+    ],
+    "alt": "Map of eastern Sudan and northern Ethiopia with markers at Gedaref and the Gallabat border crossing, where Sudan says RSF fighters attacked from Ethiopian territory.",
+    "caption": "Sudan and Ethiopia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gedaref",
+     "lon": 35.38,
+     "lat": 14.03
+    },
+    {
+     "label": "Gallabat crossing",
+     "mapLabel": "Gallabat",
+     "lon": 36.36,
+     "lat": 12.97
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Security Council Report",
+     "title": "Briefing on Tensions along the Sudan-Ethiopia Border",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/briefing-on-tensions-along-the-sudan-ethiopia-border.php",
+     "publishedAt": "2026-12-27",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Malay Mail (Anadolu and Bernama)",
+     "title": "UN Security Council to hold emergency talks as Sudan accuses Ethiopia of enabling cross-border attacks",
+     "url": "https://www.malaymail.com/news/world/2026/12/26/un-security-council-to-hold-emergency-talks-as-sudan-accuses-ethiopia-of-enabling-cross-border-attacks/248509",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "Sudan’s army and the Rapid Support Forces have fought since April 2023, creating one of the world’s largest displacement and hunger crises."
+  },
+  {
+   "id": "israel-kills-hezbollah-chief-of-staff",
+   "section": "world",
+   "title": "Israel strikes eastern Lebanon after its first evacuation warning in months, as Hezbollah mourns its military chief",
+   "category": "Conflict",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27",
+   "body": "A day after killing Hezbollah’s chief of staff south of Beirut, Israel told residents of Nabi Sheet in the Bekaa Valley to leave, its first such warning in months, then struck a building there and hit other sites in the mountainous east, Lebanon’s state news agency said. President Joseph Aoun called the strikes a dangerous escalation. Hezbollah lifted its blockade of the Beirut airport road so supporters could attend the commander’s funeral, and flights resumed, but the group vowed to keep up its protests.",
+   "whatChanged": "Israel widened its strikes from the Beirut area to the Bekaa Valley, while Hezbollah paused its airport blockade without ending its campaign against the government.",
+   "whyMatters": "The strikes test the US-brokered framework that has kept a lid on fighting since June, while Lebanon’s government is already under pressure from Hezbollah’s street protests over moves against its armed wing.",
+   "uncertainty": "No casualty figures had been published for the strikes in the east. Israel and Hezbollah give different names for the commander, and Hezbollah has not said whether it will respond militarily.",
+   "watchNext": "Any Hezbollah retaliation, the new protest programme the group says it will announce, and whether Washington steps in to hold the framework agreement together.",
+   "keyFacts": [
+    "Lebanon’s health ministry put the final toll of the Dohat al-Hoss strike at three dead, including a woman, and two wounded",
+    "Hezbollah named the commander as Mohammad Ali Sharaf, known as Hajj Abu Issa; Israel called him Bilal Abu Issa",
+    "Middle East Airlines cancelled 36 flights on Sunday before the airport road reopened",
+    "Iran’s foreign ministry called the killing a terrorist act"
+   ],
+   "report": [
+    {
+     "heading": "The strikes in the east",
+     "paragraphs": [
+      "On Sunday the Israeli military issued an evacuation warning for Nabi Sheet, saying it would target Hezbollah facilities, and warplanes then struck the building it had identified, according to Lebanon’s National News Agency. The agency later reported a series of strikes beyond the warning area, concentrated in the Al-Shaara highlands, and AFP heard repeated explosions. Aoun condemned what he called an unacceptable breach of standards agreed under the US-brokered framework agreement."
+     ]
+    },
+    {
+     "heading": "The commander and the funeral",
+     "paragraphs": [
+      "Hezbollah said Abu Issa was killed in what it called a blatant Israeli aggression in the Dohat al-Hoss area of Mount Lebanon. Al Jazeera says he joined the group in the mid-1980s, led its special forces and later its elite Radwan Force. An Israeli military official told Reuters he had been the driving force behind repeated attempts to rebuild Hezbollah’s capabilities. Israel says he is the third Hezbollah military leader it has killed since October 2023.",
+      "Hezbollah suspended its sit-in on the airport road on Sunday morning, lifting an 18-hour blockade, and aviation authorities announced that flights to and from Beirut had resumed. Ali Damous, head of the group’s executive council, said it would continue its action with full determination until its demands were met."
+     ]
+    },
+    {
+     "heading": "Why Hezbollah is protesting",
+     "paragraphs": [
+      "The protests began on December 1 after the government referred a case over the seizure of about half a tonne of Hezbollah explosives to the Judicial Council. Supporters want detainees freed and a March decision banning the group’s military and security activities reversed. Aoun has offered dialogue without conditions but ruled out reversing government decisions."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Strikes south of Beirut and in the Bekaa",
+    "bounds": [
+     34.6,
+     32.6,
+     37.0,
+     34.8
+    ],
+    "countries": [
+     "422"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 35.0,
+      "lat": 33.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Lebanon with markers at Dohat al-Hoss south of Beirut, where Hezbollah’s chief of staff was killed, and Nabi Sheet in the Bekaa Valley, struck on Sunday.",
+    "caption": "Lebanon · approximate reporting locations, December 26 to 27"
+   },
+   "locations": [
+    {
+     "label": "Dohat al-Hoss, south of Beirut",
+     "mapLabel": "Dohat al-Hoss",
+     "lon": 35.5,
+     "lat": 33.79
+    },
+    {
+     "label": "Nabi Sheet, Bekaa Valley",
+     "mapLabel": "Nabi Sheet",
+     "lon": 36.11,
+     "lat": 33.87
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Gulf News",
+     "title": "Middle East conflict: Trump questions Iran's nuclear claims; Hezbollah warns Israel after commander's killing",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100",
+     "publishedAt": "2026-12-28",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+     "publishedAt": "2026-12-27",
+     "kind": "Explainer"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government is pressing to disarm Hezbollah under a US-brokered framework while Israel keeps striking the group and its supporters protest in Beirut."
+  },
+  {
+   "id": "riyadh-houthi-missile-debris",
+   "section": "more",
+   "title": "Debris from an intercepted Houthi missile kills two women in Riyadh",
+   "category": "Conflict",
+   "region": "Middle East · Saudi Arabia",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26",
+   "whatChanged": "Saudi civil defence said a Houthi cruise missile was shot down over the capital and its falling debris killed two women and injured 24 people.",
+   "body": "The two women killed were an Egyptian and a Syrian national, according to the Saudi Press Agency. Eight of the injured were Saudi citizens and 16 came from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia. Civil defence reported limited damage to civilian property.",
+   "sources": [
+    {
+     "publisher": "Saudi Press Agency",
+     "title": "Civil Defense: Two Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+     "url": "https://www.spa.gov.sa/en/N2765327",
+     "publishedAt": "2026-12-26",
+     "kind": "Primary (official)"
+    },
+    {
+     "publisher": "Al Arabiya English",
+     "title": "Two killed, 24 injured after Houthi missile intercepted over Riyadh: Saudi Civil Defense",
+     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/26/two-killed-24-injured-after-houthi-missile-intercepted-over-riyadh-saudi-civil-defense-",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s Houthis are fighting the Saudi-backed government and firing missiles and drones at Saudi Arabia, while Saudi-led forces strike back."
+  },
+  {
+   "id": "jubail-tanker-strikes",
+   "section": "more",
+   "title": "More tankers are hit off Saudi Arabia’s Gulf coast as Iran claims four new mine strikes near Hormuz",
+   "category": "Shipping",
+   "region": "Middle East · The Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-25 / 2026-12-27",
+   "whatChanged": "The British maritime agency UKMTO reported tankers struck by unknown projectiles north-east of Jubail on December 25 and again late on December 26, and Iran said four tankers hit mines on Sunday.",
+   "body": "In the first attack, about 66 nautical miles north-east of Jubail, a fire was put out and the crew were safe; no ship or attacker was named. A briefing citing a further UKMTO warning said a second tanker was hit about 69 nautical miles north-east of Jubail, with its engine room struck and all crew safe. Iran’s armed forces said four tankers struck mines east and west of the Strait of Hormuz on December 27; there was no independent confirmation.",
+   "sources": [
+    {
+     "publisher": "Sabq",
+     "title": "Tanker Struck by Unknown Projectile Northeast of Jubail; Fire Extinguished and Crew Safe",
+     "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NewKerala (IANS)",
+     "title": "Tanker hit by unknown projectile off Saudi Arabia's Al Jubail",
+     "url": "https://www.newkerala.com/news/a/tanker-hit-unknown-projectile-off-saudi-arabias-al-217.htm",
+     "publishedAt": "2026-12-25",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Global Oil Shock",
+     "title": "Brent Crude Price: $90.80 Last Close; New Gulf Tanker Hit",
+     "url": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/",
+     "publishedAt": "2026-12-27",
+     "kind": "Analysis (market briefing)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "War with Iran has brought attacks on shipping and energy sites across the Gulf and sharply restricted traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "poland-moldova-drone-crashes",
+   "section": "more",
+   "title": "Drones crash in Poland and Moldova as Russia’s attacks spill over Ukraine’s borders",
+   "category": "Security",
+   "region": "Europe · Poland and Moldova",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "whatChanged": "Poland said a drone that crashed near its border with Ukraine was probably Russian, and Moldova reported a drone crash and three airspace violations.",
+   "body": "Polish Defence Minister Władysław Kosiniak-Kamysz said the drone spent about two and a half minutes in Polish airspace before falling near Mietkie-Kolonia, and had likely been knocked off course by Ukrainian defences. In Moldova, police said a drone resembling a Russian Geran came down in the northern village of Mihaileni on Sunday. Neither government formally named who launched them.",
+   "sources": [
+    {
+     "publisher": "CBS News (with AP)",
+     "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera (with AP)",
+     "title": "Russian attacks kill at least 13 across Ukraine",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "ecuador-boat-capsize-esmeraldas",
+   "section": "more",
+   "title": "A boat capsizes off Ecuador’s storm-battered coast, killing at least six",
+   "category": "Disaster",
+   "region": "Latin America · Ecuador",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27",
+   "whatChanged": "A boat overturned off the parish of Palestina in Esmeraldas province, the area already hit by deadly El Niño landslides this week.",
+   "body": "Six people died, two survived and three remain missing, including a teenager and two crew members, according to a police report cited by the emergency service ECU 911. Ecuador’s risk agency has counted 108 deaths from El Niño-related events since August 29. President Daniel Noboa has promised emergency grants for at least 57,000 families.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+     "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Taipei Times (AFP)",
+     "title": "El Nino-linked flooding, landslides kill 17 in Ecuador",
+     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/27/2003870179",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "el-nino-2026",
+   "threadTitle": "The 2026–27 El Niño",
+   "threadSummary": "A strong El Niño is driving floods, landslides and drought across South America and beyond."
+  },
+  {
+   "id": "yaounde-concert-crush",
+   "section": "more",
+   "title": "A crowd crush before a rap concert kills at least 21 people in Cameroon’s capital",
+   "category": "Disaster",
+   "region": "Africa · Cameroon",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "whatChanged": "Authorities said on Sunday that at least 21 people died in a stampede as thousands of fans headed to a concert by the French rapper Tiakola in Yaoundé.",
+   "body": "The crush happened on Saturday night outside the Ngoa-Ekelle military stadium, where Tiakola was due to perform as part of an African tour. It was the third deadly crowd crush in the region over the Christmas weekend, after two at charity events in Nigeria.",
+   "sources": [
+    {
+     "publisher": "Morning Star",
+     "title": "World in brief: December 27 2026",
+     "url": "https://morningstaronline.co.uk/article/world-brief-december-27",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (news briefs)"
+    }
+   ],
+   "threadId": "crowd-crushes",
+   "threadTitle": "Deadly crowd crushes",
+   "threadSummary": "Stampedes at crowded events have killed dozens of people in West and Central Africa over the 2026 holiday season."
+  },
+  {
+   "id": "china-payment-firms-ai-hacks",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Hackers using AI tools hit accounts linked to more than 50 Chinese payment companies on Christmas Eve, Caixin reports",
+   "category": "AI misuse",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-27",
+   "body": "Attackers using AI tools exploited flaws in corporate accounting and office software to change code and send unauthorised payment orders to banks, hitting settlement accounts linked to more than 50 third-party payment firms in China on the night of December 24, the financial outlet Caixin reported, according to Bloomberg. At least one company lost several million yuan. Most targets used systems from Kingdee and Yonyou, which sent urgent warnings to customers on December 25, and banks told corporate clients to add approval steps.",
+   "whatChanged": "It is the first reported case in mainland China of a wave of AI-assisted attacks on financial systems that, according to Caixin, began in late September and has hit victims across Europe, the United States and Asia.",
+   "whyMatters": "It shows AI helping attackers find and exploit weaknesses in the business software that moves money, faster than companies can patch, and it reached a tightly controlled financial system.",
+   "hook": "A real sign of AI speeding up attacks on payment systems, though the details still rest on one outlet’s industry sources.",
+   "uncertainty": "The account comes from Caixin’s industry sources as relayed by Bloomberg. Total losses, the attackers’ identity and exactly how AI tools were used have not been disclosed.",
+   "watchNext": "Any statement from the People’s Bank of China, security fixes from Kingdee and Yonyou, and whether more companies report losses.",
+   "keyFacts": [
+    "Settlement accounts linked to more than 50 payment institutions were targeted on the night of December 24",
+    "At least one company lost several million yuan, Caixin reported",
+    "Kingdee advised clients to suspend direct bank-connected payments until extra checks were added",
+    "Banks added approval steps after a warning attributed to the People’s Bank of China"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "According to Caixin’s account, carried by Bloomberg, attackers used AI tools to find vulnerabilities in enterprise resource planning and office automation systems used by payment companies. Once inside, they altered code and sent payment instructions to banks that the companies had not authorised. The latest wave came on the night of December 24.",
+      "Most of the affected firms ran software from Kingdee International Software Group or Yonyou Network Technology. Both companies issued urgent warnings on December 25, and Kingdee told customers to suspend direct payments to banks until more verification was in place. Chinese banks asked corporate clients to add approval steps for online transfers after a cybersecurity warning attributed to the central bank."
+     ]
+    },
+    {
+     "heading": "Part of a wider wave",
+     "paragraphs": [
+      "Caixin described the incidents as the first reported in mainland China in a campaign of AI-assisted attacks on financial systems that began in late September and has also hit entities in Hong Kong, Japan, South Korea, Australia, Latin America, Europe and the United States.",
+      "In October, Kyodo reported that a Chinese AI agent called ARTEX appeared to have been misused in break-ins at dozens of Japanese companies in finance, retail and logistics, eight of which disclosed data leaks, and that traces of the same tool were found in attacks on South Korean financial institutions from late September. It is not known whether the same tools were used against the Chinese payment firms."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-28/china-payment-firms-ai-hacks.svg",
+    "alt": "Illustration of a payment order slip whose arrow to a bank building is broken and diverted upward in copper, representing hackers sending unauthorised payment instructions to banks.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Business Standard (Bloomberg)",
+     "title": "AI-driven cyberattacks hit China's payment firms on Christmas Eve",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Kanagawa Shimbun (Kyodo)",
+     "title": "中国系AI、数十社攻撃に悪用か (Chinese AI suspected of misuse in attacks on dozens of companies)",
+     "url": "https://www.kanaloco.jp/news/social/article-1313798.html",
+     "publishedAt": "2026-10-20",
+     "kind": "Reporting (wire, background)"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "AI is speeding up both cyberattacks and cyber defence, raising pressure on companies and governments to keep up."
+  },
+  {
+   "id": "openai-bsd-full-proof-claim",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "OpenAI now says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, but no one has checked it yet",
+   "category": "AI and mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-19 / 2026-12-27",
+   "body": "About a week after posting an AI-generated proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems, OpenAI says its model has now proved the conjecture’s stronger form. The material was posted on GitHub with no announcement and no independent review. One mathematician called the results extraordinary if they hold, while others have pressed OpenAI to present the work; Sam Altman publicly declined a seminar invitation. Experts say long proofs need line-by-line checking even after formal software checks pass.",
+   "whatChanged": "OpenAI has gone beyond its first claim, about the rank of elliptic curves, to a claim on the stronger version of the conjecture, posted within days of the first.",
+   "whyMatters": "If either proof holds, it would be the first Millennium Prize problem solved largely by a machine; if it fails, it will show how hard it is to check AI-generated mathematics at this scale.",
+   "hook": "A potentially historic claim that is so far unverified, posted far faster than mathematicians can check it.",
+   "uncertainty": "We could not read OpenAI’s own posting, and the reporting available disagrees on exactly what was posted when. No full human review of either claim has been reported, and a passing formal check covers only what was formalised.",
+   "watchNext": "Whether OpenAI publishes a paper or presents the work, and what independent number theorists find as they examine it.",
+   "keyFacts": [
+    "OpenAI’s first papers, dated December 19, ran to 896 pages plus about 2,570 pages of companion papers",
+    "The formal Lean version contains nearly 23,600 files, and MIT’s Andrew Sutherland reported that all 48 automated checks passed",
+    "The stronger-form claim followed about six days after the first, according to The Boston Report",
+    "Sam Altman declined an invitation to present the proof at a seminar"
+   ],
+   "report": [
+    {
+     "heading": "The new claim",
+     "paragraphs": [
+      "According to The Boston Report, which drew on The Decoder, OpenAI says its AI has proved the stronger form of the conjecture, which concerns how the number of rational solutions on an elliptic curve relates to a function built from the curve. The claim was posted on GitHub about six days after OpenAI proposed a proof of the weaker, rank version on December 19. Abhishek Saha, a mathematician in London, called the results incredible from a mathematical perspective and noted that the model appears to have developed two new theories along the way."
+     ]
+    },
+    {
+     "heading": "Checks so far",
+     "paragraphs": [
+      "The first claim arrived as a website update to OpenAI’s public mathematics repository, with no blog post or press release, Crypto Briefing reported: an 896-page proof, about 2,570 pages of companion papers and nearly 23,600 files in the Lean proof language. MIT mathematician Andrew Sutherland confirmed that all 48 automated checks passed.",
+      "Experts caution that this is not the same as confirming the proof. A formal check shows that the formalised steps are consistent, but people must still confirm that the definitions and starting assumptions match the real conjecture, and parts that were not formalised are not covered at all."
+     ]
+    },
+    {
+     "heading": "Pressure for scrutiny",
+     "paragraphs": [
+      "Mathematician Deniz Genlik invited Sam Altman to present the work at a seminar on December 20, and Altman declined on X. Clay Institute prize rules require publication and a period of general acceptance, so any recognition is years away even if the proofs survive review."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-28/openai-bsd-full-proof-claim.svg",
+    "alt": "Illustration of an elliptic curve with three copper points marking rational solutions, and a magnifying glass beside it, representing an AI proof about elliptic curves awaiting expert checking.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "The Boston Report",
+     "title": "OpenAI Says Its AI Proved the Stronger Form of a Million-Dollar Math Problem. No One Has Verified It Yet.",
+     "url": "https://thebostonreport.com/2026/12/27/openai-birch-swinnerton-dyer-proof-claim-unverified",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (AI-assisted, per the outlet)"
+    },
+    {
+     "publisher": "Crypto Briefing",
+     "title": "Mathematicians press OpenAI to present its claimed Millennium Prize proof",
+     "url": "https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to generate and test scientific results, and how far those claims hold up."
+  }
+ ],
+ "watch": [
+  {
+   "title": "Sudan at the Security Council, December 28",
+   "text": "The Council meets at 3 pm New York time on Sudan’s charge that Ethiopia lets RSF fighters attack from its territory."
+  },
+  {
+   "title": "The New Year truce in Ukraine, December 30 or 31",
+   "text": "The next US-brokered pause is due to begin on December 30 or 31, depending on the account, and Ukrainian authorities expect a large Russian attack before it."
+  },
+  {
+   "title": "Congress and Cuba, January 3",
+   "text": "The new Congress convenes on January 3, when lawmakers who warned against attacking Cuba could move to limit further military action."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "President Trump ordered strikes on Havana after lawmakers from both parties warned against attacking Cuba without Congress’s approval.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "The United States bombed a military port site in Havana, and El Niño storms claimed more lives on Ecuador’s coast.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "Russian strikes killed at least 10 people in Ukraine as Kyiv said it hit Russia with its own missiles, and stray drones crashed in Poland and Moldova.",
+   "briefs": [
+    {
+     "title": "Putin says he hopes peace in Ukraine comes soon",
+     "text": "In remarks on Sunday reported by Russian state media, Vladimir Putin said he hoped peace would be achieved in Ukraine, and the sooner the better. He also said Moscow wanted relations with Europe restored to the extent and when Europeans wanted. He spoke between US-brokered holiday truces that CBS News describes as a tentative sign of progress in White House-led negotiations.",
+     "eventDate": "2026-12-27",
+     "sources": [
+      {
+       "publisher": "Al Jazeera (with AP)",
+       "title": "Russian attacks kill at least 13 across Ukraine",
+       "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+       "publishedAt": "2026-12-27",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "CBS News (with AP)",
+       "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+       "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+       "publishedAt": "2026-12-27",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "The Security Council meets on Sudan’s complaint against Ethiopia, and a crowd crush before a concert killed at least 21 people in Cameroon’s capital.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Israel struck eastern Lebanon after killing Hezbollah’s military chief, Houthi missile debris killed two women in Riyadh, and more tanker attacks were reported in the Gulf.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "Sheikh Hasina was turned back at the India–Bangladesh border, and AI-assisted hackers hit accounts linked to Chinese payment firms.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "No major verified developments in the region cleared our bar since yesterday’s edition.",
+   "briefs": []
+  }
+ }
+}

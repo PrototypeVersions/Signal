@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="440" rx="300" ry="20" fill="#0f1e2c"/>
+  <!-- bank building on the right -->
+  <g fill="#13283a" stroke="#cfe3f2" stroke-width="7" stroke-linejoin="round">
+    <path d="M520 190 L640 135 L760 190 Z"/>
+    <rect x="535" y="190" width="210" height="22"/>
+    <rect x="535" y="395" width="210" height="25"/>
+  </g>
+  <g fill="#1b3448" stroke="#cfe3f2" stroke-width="6">
+    <rect x="555" y="222" width="26" height="165"/>
+    <rect x="610" y="222" width="26" height="165"/>
+    <rect x="665" y="222" width="26" height="165"/>
+    <rect x="720" y="222" width="14" height="165"/>
+  </g>
+  <!-- payment order slip on the left -->
+  <g>
+    <rect x="70" y="150" width="220" height="270" rx="14" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+    <g stroke="#5f7486" stroke-width="9" stroke-linecap="round">
+      <path d="M105 205 H255"/><path d="M105 245 H230"/><path d="M105 285 H250"/><path d="M105 325 H200"/>
+    </g>
+    <circle cx="230" cy="370" r="26" fill="none" stroke="#c98a5b" stroke-width="6"/>
+  </g>
+  <!-- intended path to the bank, broken -->
+  <path d="M300 285 H380" stroke="#cfe3f2" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 22"/>
+  <!-- diverted arrow in copper, bending away from the bank -->
+  <path d="M300 285 C390 285 420 280 450 230 C470 195 470 140 455 95" fill="none" stroke="#c98a5b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M430 110 L455 80 L478 112" fill="none" stroke="#c98a5b" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- small break mark where the instruction was altered -->
+  <path d="M400 300 L418 270 L408 268 L426 240" fill="none" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="450" rx="300" ry="18" fill="#0f1e2c"/>
+  <!-- chip pins -->
+  <g stroke="#5f7486" stroke-width="10" stroke-linecap="round">
+    <path d="M300 230 V200"/><path d="M350 230 V200"/><path d="M400 230 V200"/><path d="M450 230 V200"/><path d="M500 230 V200"/>
+    <path d="M300 430 V460"/><path d="M350 430 V460"/><path d="M400 430 V460"/><path d="M450 430 V460"/><path d="M500 430 V460"/>
+    <path d="M260 270 H230"/><path d="M260 330 H230"/><path d="M260 390 H230"/>
+    <path d="M540 270 H570"/><path d="M540 330 H570"/><path d="M540 390 H570"/>
+  </g>
+  <!-- chip body -->
+  <rect x="260" y="230" width="280" height="200" rx="18" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+  <rect x="320" y="280" width="160" height="110" rx="8" fill="#1b3448" stroke="#5f7486" stroke-width="5"/>
+  <!-- location pin rising from the chip -->
+  <path d="M400 255 C400 255 335 175 335 125 A65 65 0 0 1 465 125 C465 175 400 255 400 255 Z" fill="#09131d" stroke="#c98a5b" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="400" cy="125" r="24" fill="#c98a5b"/>
+  <!-- signal arcs -->
+  <g fill="none" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round">
+    <path d="M490 80 A70 70 0 0 1 510 160"/>
+    <path d="M310 80 A70 70 0 0 0 290 160"/>
+  </g>
+</svg>

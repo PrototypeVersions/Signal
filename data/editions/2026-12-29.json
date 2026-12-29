@@ -1,0 +1,976 @@
+{
+ "date": "2026-12-29",
+ "number": 70,
+ "cutoff": "2026-12-29T12:00:00Z",
+ "cutoffLabel": "6:00 AM CT",
+ "opening": "Cuba broke off diplomatic relations with the United States after the strike on Havana, a student-backed professor won Serbia’s presidency, Ukraine braced for a large missile attack before the New Year truce, the Security Council split over Sudan’s complaint, and Putin admitted a Russian missile strayed into Finland.",
+ "leadStoryId": "us-strikes-havana",
+ "stories": [
+  {
+   "id": "us-strikes-havana",
+   "section": "world",
+   "title": "Cuba cuts diplomatic ties with the United States after the Havana strike, as the Security Council prepares to meet",
+   "category": "Diplomacy",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-28 / 2026-12-29",
+   "body": "Hours after US jets bombed a naval shipyard in Havana’s port, Cuba’s foreign minister, Bruno Rodríguez, declared diplomatic relations with the United States severed on Monday, said American diplomats would be given a strict deadline to leave, and suspended flights returning Cuban migrants. Cuba says one worker was injured and denies having any offensive weapons. China and Russia condemned the strike, and the UN Security Council is due to meet on Tuesday morning. The State Department told Americans to reconsider travel to Cuba.",
+   "whatChanged": "Cuba answered the strike by breaking off diplomatic relations and halting deportation flights, and the dispute is moving to the UN Security Council.",
+   "whyMatters": "Breaking ties removes the last formal channel between Washington and Havana just as President Trump warns of harsher attacks, and the halt to return flights cuts into a central part of US migration policy.",
+   "uncertainty": "No departure date for US diplomats has been announced. Accounts conflict over whether Washington warned Havana beforehand: US officials told CBS News it did, while Rodríguez denies any contact. Damage at the shipyard has not been independently assessed beyond AFP reporters’ observation of heavy destruction.",
+   "watchNext": "The Security Council meeting at 10 am New York time on Tuesday, the deadline Cuba sets for US diplomats, and whether the United States strikes again.",
+   "keyFacts": [
+    "Rodríguez announced the break in diplomatic relations at a press conference in Havana on December 28",
+    "Cuba suspended flights returning Cuban migrants under existing migration agreements",
+    "Cuba says one worker was injured; about 6,000 people live in the nearby Casablanca neighbourhood",
+    "China’s foreign minister, Wang Yi, said Beijing opposes the arbitrary use of force by the United States against Cuba",
+    "The State Department raised its Cuba travel advisory to level 3, reconsider travel"
+   ],
+   "report": [
+    {
+     "heading": "Cuba’s response",
+     "paragraphs": [
+      "Rodríguez announced the rupture at a press conference in Havana on Monday, saying a firm deadline would be set for US diplomatic staff to depart. He also suspended the flights that return Cuban migrants under bilateral migration agreements. The Miami Herald reported that the suspension covers deportation and repatriation flights only, not ordinary passenger services, and does not by itself cancel existing deportation orders.",
+      "President Miguel Díaz-Canel described the operation as limited but entirely unjustified, wrote that Cuba had never acquired or developed weapons to attack US territory and would not do so, and urged Cubans to carry on with daily life. The government said one worker was hurt and noted that some 6,000 people, about 1,000 of them children and teenagers, live in the adjacent Casablanca community. It called a demonstration outside the US embassy."
+     ]
+    },
+    {
+     "heading": "Washington’s position",
+     "paragraphs": [
+      "Trump said the strike had wiped out Cuba’s offensive drone and missile programme and warned that any offensive move by Havana would bring a far heavier attack. Defense Secretary Pete Hegseth said F-35 stealth jets carried it out, and a US official told CBS News that the drones Trump had shown in photographs were destroyed. US officials also told CBS that Cuba had been told the strike was limited; Rodríguez rejected that, and denied Trump’s claim that Secretary of State Marco Rubio had spoken to Cuban leaders the night before.",
+      "The State Department said its embassy staff were safe, that it was talking to Cuban authorities about an orderly departure if needed, and that commercial flights out of Cuba could resume on Tuesday."
+     ]
+    },
+    {
+     "heading": "International reaction",
+     "paragraphs": [
+      "Kremlin spokesman Dmitry Peskov said Trump had not told Vladimir Putin in advance, pointed to a foreign ministry statement condemning the strike as an unprovoked and unlawful use of force, and said contacts with Washington would continue. China’s foreign ministry spokeswoman Mao Ning called on the United States to stop its military operations against Cuba at once. The Security Council’s agenda lists a meeting on threats to international peace and security at 10 am on Tuesday, where the strike is expected to be raised. Protesters rallied against the strikes in New York."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The strike on Havana",
+    "bounds": [
+     -86,
+     19.5,
+     -73,
+     27.5
+    ],
+    "countries": [
+     "192"
+    ],
+    "labels": [
+     {
+      "label": "Florida Straits",
+      "lon": -81.2,
+      "lat": 24.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Cuba with a marker at the port of Havana on the north-west coast, where US jets struck a naval shipyard on December 28.",
+    "caption": "Cuba · approximate location of the December 28 strike"
+   },
+   "locations": [
+    {
+     "label": "Port of Havana",
+     "mapLabel": "Havana",
+     "lon": -82.35,
+     "lat": 23.13
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Arab News (AFP)",
+     "title": "Cuba severs ties with US after shipyard strike, denies having offensive weapons",
+     "url": "https://www.arabnews.com/world/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister-3018058",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Yahoo News (Miami Herald)",
+     "title": "Cuba breaks diplomatic ties with U.S., suspends deportation flights after strike",
+     "url": "https://www.yahoo.com/news/us/articles/cuba-breaks-diplomatic-ties-u-145924619.html",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "NBC Miami (AP)",
+     "title": "Cuba orders American diplomats to leave as it severs remaining ties with U.S.",
+     "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "ABC News",
+     "title": "Cuba strike live updates: UN Security Council expected to hold meeting Tuesday",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "publishedAt": "2026-12-29",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Photos show scenes and damage in Havana after U.S. military strikes on Cuba",
+     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+     "publishedAt": "2026-12-29",
+     "kind": "Live reporting"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "The Trump administration has raised military and economic pressure on Cuba’s government, culminating in strikes on Havana."
+  },
+  {
+   "id": "serbia-presidential-election-2026",
+   "section": "world",
+   "title": "A student-backed chemistry professor wins Serbia’s presidency by a landslide on a low turnout",
+   "category": "Elections",
+   "region": "Europe · Serbia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-27 / 2026-12-28",
+   "body": "Radomir Saičić, a 65-year-old chemistry professor at Belgrade University backed by the student protest movement, won Sunday’s early presidential election with about 85 percent of the vote, according to the electoral commission’s count from nearly all polling stations. Ivica Dačić, the outgoing interior minister and a longtime ally of Aleksandar Vučić, came a distant second. Vučić’s party fielded no candidate, and only about a third of voters turned out. The European Commission president, Ursula von der Leyen, congratulated Saičić on Monday.",
+   "whatChanged": "The student movement that won October’s parliamentary election now also holds the presidency, completing the defeat of Vučić’s camp.",
+   "whyMatters": "Serbia’s president commands the army and has a say in foreign policy, so the win removes the last major office held by Vučić’s allies, with a new student-backed government due to take office next month.",
+   "uncertainty": "Final official results had not been published, and preliminary figures differ: the students said 86.6 percent, the monitoring group CRTA estimated 83.7 percent and the electoral commission’s partial count showed 84.75 percent. The low turnout, after the main former governing party boycotted the vote, may be used to question the mandate.",
+   "watchNext": "Official results from the electoral commission, the date of Saičić’s swearing-in, and parliament’s vote on a new government expected next month.",
+   "keyFacts": [
+    "The electoral commission put Saičić on 84.75 percent with nearly 98 percent of polling stations counted",
+    "CRTA estimated Saičić’s vote at about 1.8 million and Dačić’s at 9.2 percent, about 200,000 votes",
+    "Turnout was about 33 percent, the students said, against 58 percent at the 2022 presidential election",
+    "Vučić’s Serbian Progressive Party neither fielded nor endorsed a candidate"
+   ],
+   "report": [
+    {
+     "heading": "The result",
+     "paragraphs": [
+      "Saičić, a political newcomer standing for the Student List, declared victory on Sunday night. The student movement said its preliminary count gave him 86.6 percent, Dačić 9 percent and Bogoljub Karić, a businessman whose movement was also allied with Vučić, 4.4 percent. CRTA, an independent election monitor, estimated 83.7 percent for Saičić, and the electoral commission’s figures from nearly 98 percent of polling stations put him on 84.75 percent. Official results had not been released by Tuesday morning.",
+      "Turnout was about one in three voters, far below the nearly 70 percent recorded at October’s parliamentary election. Vučić’s Serbian Progressive Party stayed out of the race, citing a wave of detentions and investigations into alleged abuses of power."
+     ]
+    },
+    {
+     "heading": "Why Serbia voted early",
+     "paragraphs": [
+      "Vučić cut short his second presidential term to run for prime minister, but the Student List, which grew out of more than a year of protests, defeated his party heavily at the parliamentary election on October 25. The campaign took place in the shadow of the December 12 explosion at the Prva Iskra plant in Barič, which killed at least 20 people; Saičić opened his victory remarks by remembering the victims. Western reports have suggested Russian military intelligence may have been behind the blast, which Moscow denies."
+     ]
+    },
+    {
+     "heading": "What the president can do",
+     "paragraphs": [
+      "The presidency’s powers are limited. The president represents the state, signs laws into force and can send them back to parliament, proposes a prime minister, can dissolve parliament in specified cases, commands the armed forces and grants pardons, while executive power rests with the government. Saičić said he would work with the government within his constitutional role and would set up a team of experts to reform the presidency. Von der Leyen called the landslide a mandate for strong democratic institutions."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Serbia’s presidential election",
+    "bounds": [
+     18.0,
+     41.6,
+     23.5,
+     46.4
+    ],
+    "countries": [
+     "688"
+    ],
+    "alt": "Map of Serbia with a marker at Belgrade, the capital, where Radomir Saičić declared victory in the December 27 presidential election.",
+    "caption": "Serbia · the election was nationwide; marker shows the capital"
+   },
+   "locations": [
+    {
+     "label": "Belgrade",
+     "lon": 20.46,
+     "lat": 44.82
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Free Malaysia Today (AFP)",
+     "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "South China Morning Post (AFP)",
+     "title": "Student movement declares victory for Radomir Saicic in Serbia’s presidential election",
+     "url": "https://scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "ITV News (AP)",
+     "title": "Student movement declares victory in Serbia's presidential election",
+     "url": "https://www.itv.com/news/2026-12-27/student-movement-declares-victory-of-candidate-radomir-saicic-in-serbias-presidential-election",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "N1",
+     "title": "Saicic declares victory",
+     "url": "https://n1info.rs/english/news/saicic-declares-victory/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "L’Unione Sarda",
+     "title": "Serbian elections: Saicic elected president with 83.7% of the vote",
+     "url": "https://www.unionesarda.it/en/world/serbian-elections-saicic-elected-president-with-837-of-the-vote-yu6zpdl8",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "serbia-politics",
+   "threadTitle": "Serbia's protest movement and politics",
+   "threadSummary": "A student-led protest movement has swept Serbia’s elections, ending more than a decade of dominance by Aleksandar Vučić’s camp."
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Russian attacks kill at least 14 people in a day as Ukraine warns of a 70-missile strike before the New Year truce",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-29",
+   "body": "Russian drone and missile attacks killed at least 14 people and wounded more than 20 across five regions in the 24 hours to Monday evening, according to Ukraine’s public broadcaster, Suspilne, with deaths in Shostka, Zaporizhzhia, Kharkiv region and Zhytomyr region. Three more people died in Zaporizhzhia on Tuesday morning. Strikes cut power in parts of Kyiv. Ukraine’s General Staff warned that Russia was readying about 70 missiles for an attack on energy, water and transport within two days, before a US-backed truce due to start on December 31.",
+   "whatChanged": "Ukraine’s leaders now expect a heavy missile strike before the New Year pause, while daily drone attacks killed more civilians in the north, east and south.",
+   "whyMatters": "A large barrage on power and water in midwinter would hit civilians already living with daily blackouts and test whether the holiday truces brokered by Washington mean anything on the ground.",
+   "uncertainty": "Counts differ by source and period: prosecutors said four people died in Barvinkove, while regional officials and police later said two. The 70-missile figure is a Ukrainian forecast, not an observed attack, and sources give the truce’s start as late on December 30 or on December 31.",
+   "watchNext": "Whether the expected missile attack comes before the pause, and whether the New Year truce begins on schedule.",
+   "keyFacts": [
+    "Suspilne counted at least 14 dead and more than 20 wounded in five regions over 24 hours to December 28",
+    "Ukraine’s air force said Russia sent 197 drones overnight into December 28, 155 of them jet-powered, and 165 were stopped",
+    "Overnight into December 29 it reported 169 drones and decoys, with 130 downed or suppressed by 7:30 am",
+    "Zelensky said Russia was preparing about 70 missiles of various types",
+    "The New Year pause is due to run from December 31 to January 2, with another on January 6 to 8"
+   ],
+   "report": [
+    {
+     "heading": "Where people died",
+     "paragraphs": [
+      "In Shostka, in Sumy region, three people were killed at two sites and eight wounded, and repeat drone strikes hit the area where rescuers were working; the regional governor said people had simply come to work in the morning. Three people died in Zaporizhzhia early on Monday, and on Tuesday morning the regional administration reported three more deaths, including a woman pulled from rubble, after a strike that hit a dormitory.",
+      "In Kharkiv region, prosecutors first reported four dead in Barvinkove, a figure regional officials later revised to two, and one person was killed in Izium. A first-person-view drone killed two people on a motorcycle in Synelnykove, and a 55-year-old worker on a railway firefighting train died in Korosten."
+     ]
+    },
+    {
+     "heading": "Power cuts and jet drones",
+     "paragraphs": [
+      "The energy company DTEK said the attacks caused outages in Kyiv and surrounding districts, where months of strikes mean electricity is supplied only for part of each day. Drones hit an empty building and a stretch of road in the capital. Overnight into Tuesday, the air force warned of jet-powered drones approaching Kyiv from the east, and Suspilne reported explosions in the city. Zelensky has said Russia used about 1,750 attack drones and nearly 1,000 guided bombs over the past week."
+     ]
+    },
+    {
+     "heading": "The truce calendar",
+     "paragraphs": [
+      "A 48-hour Christmas pause ended on December 25 with each side accusing the other of breaches. The next pause is scheduled from December 31 to January 2, and a third for Orthodox Christmas from January 6 to 8. Zelensky said the second phase must go ahead and that Moscow wanted one more massive strike first, calling that a mockery of diplomacy. The UN has recorded at least 117 civilian deaths in Zaporizhzhia region between June and November alone."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Russian attacks before the New Year truce",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv, which lost power, and at Shostka and Zaporizhzhia, where Russian strikes killed civilians.",
+    "caption": "Ukraine · approximate reporting locations, December 28 to 29"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Shostka, Sumy region",
+     "mapLabel": "Shostka",
+     "lon": 33.48,
+     "lat": 51.87
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Euromaidan Press",
+     "title": "Russia kills at least 14 in a day by one count, then sends jet drones at Kyiv",
+     "url": "https://euromaidanpress.com/2026/12/29/russia-kills-at-least-14-in-a-day-by-one-count-then-sends-jet-drones-at-kyiv/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Latin Times",
+     "title": "At least 16 people killed in Russian attacks across Ukraine ahead of another planned truce",
+     "url": "https://www.latintimes.com/russian-attacks-kill-ukraine-before-truce-603546",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "sudan-rsf-attack-from-ethiopia",
+   "section": "world",
+   "title": "Russia and China block a Security Council statement naming Ethiopia over RSF attacks, diplomats say, as Guterres urges talks",
+   "category": "Diplomacy",
+   "region": "Africa · Sudan and Ethiopia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27 / 2026-12-29",
+   "body": "The Security Council met behind closed doors for more than two hours on Monday on Sudan’s charge that Ethiopia lets the Rapid Support Forces attack from its territory. Afterwards, according to diplomats quoted by Sudan Tribune, Russia and China objected to a British and Liberian draft statement that named Ethiopia as the launch point of the offensive. Secretary-General António Guterres said he was gravely concerned by reports of cross-border ground attacks and drone strikes in Gedaref State, and urged Sudan and Ethiopia to talk directly.",
+   "whatChanged": "The Council heard Sudan’s complaint but produced no joint statement, after the meeting was switched from public to private at the last minute.",
+   "whyMatters": "Without a united Council, pressure to keep the war from spreading across the border falls to the African Union, Gulf states and Egypt, which has warned that it would treat aggression against Sudan as an attack on itself.",
+   "uncertainty": "The account of a blocked statement rests on unnamed diplomats quoted by one outlet, and the reasons for any objection are unclear. Neither Sudan’s accusations nor Ethiopia’s denials have been independently verified, and it has not been confirmed who briefed the Council.",
+   "watchNext": "Whether Council members try again for a statement, whether the African Union sends the fact-finding mission Sudan requested, and further fighting around the Gallabat crossing.",
+   "keyFacts": [
+    "The closed meeting on December 28 lasted more than two hours",
+    "Britain and Liberia drafted the statement that Russia and China reportedly objected to",
+    "Sudan’s ambassador, Al-Harith Idriss, regretted the last-minute switch to a private format",
+    "Gedaref State already hosted more than 55,000 refugees and 150,000 displaced people before the latest flight, the UN says"
+   ],
+   "report": [
+    {
+     "heading": "Inside the Council",
+     "paragraphs": [
+      "Sudan requested the meeting under Article 35 of the UN Charter after accusing Ethiopia, in a December 24 letter, of allowing drone attacks on two villages in Gedaref and a build-up of about 80 armed vehicles near the border town of Metema. The session had been planned as an open briefing but was moved behind closed doors shortly beforehand, a change Sudan’s ambassador said he regretted.",
+      "Diplomatic sources told Sudan Tribune that Russia and China objected to the opening paragraph of the draft statement prepared afterwards, which explicitly named Ethiopia. France said after the meeting that the attacks had been carried out from Ethiopia, and the United States condemned the RSF attacks."
+     ]
+    },
+    {
+     "heading": "Guterres and regional pressure",
+     "paragraphs": [
+      "Guterres called for an end to hostilities and cross-border attacks, urged outside powers to stop military and financial support to the warring sides, and offered his good offices alongside the African Union. On Sunday the African Union Commission chairperson, Mahmoud Ali Youssouf, urged the utmost restraint and said every state must ensure its territory is not used against its neighbours. The European Union said Ethiopia’s assurance that its land would not be used to attack Sudan must be upheld. The regional bloc IGAD, and Turkey, Egypt, Kuwait, Pakistan, Qatar and Saudi Arabia in a joint statement, also called for calm."
+     ]
+    },
+    {
+     "heading": "Ethiopia’s denial and the human cost",
+     "paragraphs": [
+      "Getachew Reda, an adviser to Prime Minister Abiy Ahmed, told Al Jazeera that the RSF had not launched its attack on Gallabat from Ethiopian territory, while acknowledging the group had been present there before. Denise Brown, the UN’s top official in Sudan, said on Sunday that thousands of civilians had fled the border area in recent days."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Sudan–Ethiopia border",
+    "bounds": [
+     31,
+     9,
+     41,
+     17
+    ],
+    "countries": [
+     "729",
+     "231"
+    ],
+    "alt": "Map of eastern Sudan and northern Ethiopia with markers at Gedaref and the Gallabat border crossing, where Sudan says RSF fighters attacked from Ethiopian territory.",
+    "caption": "Sudan and Ethiopia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gedaref",
+     "lon": 35.38,
+     "lat": 14.03
+    },
+    {
+     "label": "Gallabat crossing",
+     "mapLabel": "Gallabat",
+     "lon": 36.36,
+     "lat": 12.97
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Sudan Tribune",
+     "title": "Russia and China block UN statement naming Ethiopia in RSF attacks as Guterres urges talks",
+     "url": "https://sudantribune.com/article/322886",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "UN Security Council Meets Behind Closed Doors on Sudan-Ethiopia Border",
+     "url": "https://thedefensepost.com/2026/12/29/un-sudan-ethiopia-meeting/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Defense Post",
+     "title": "African Union, EU Urge Restraint on Ethiopia-Sudan Border",
+     "url": "https://thedefensepost.com/2026/12/28/african-union-eu-restraint-ethiopia-sudan/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "Sudan’s army and the Rapid Support Forces have fought since April 2023, creating one of the world’s largest displacement and hunger crises."
+  },
+  {
+   "id": "finland-shoots-down-object",
+   "section": "world",
+   "title": "Putin admits that a Russian cruise missile strayed into Finland and blames a technical malfunction",
+   "category": "Security",
+   "region": "Europe · Finland and Russia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28",
+   "body": "Vladimir Putin told reporters on Monday, after a phone call with Finland’s president, Alexander Stubb, that the missile Finnish fighter jets shot down on December 23 was a Russian Kh-101 cruise missile that had crossed the border because of a technical malfunction. He said Russia understood its responsibility and the seriousness of the incident, promised an investigation, and said Moscow would do everything it could to prevent a repeat. Finland has said it sees no sign that the missile was aimed at it deliberately.",
+   "whatChanged": "Russia has now acknowledged that the missile was its own, confirming the assessment Stubb gave on Christmas Day.",
+   "whyMatters": "It is a rare Russian admission that one of its weapons entered NATO territory, after what Finland’s air force commander described as the country’s first shots at a hostile target inside its borders since the Second World War.",
+   "uncertainty": "Putin gave no detail of the malfunction or of the missile’s intended target, and Finland has not published the findings of its own investigation.",
+   "watchNext": "The results of Finland’s inquiry, whether Russia shares the findings it promised, and how NATO responds along its north-eastern border.",
+   "keyFacts": [
+    "Finnish jets shot the missile down over a forested area on December 23",
+    "Stubb said on December 25 that it was highly likely a Russian Kh-101 carrying explosives",
+    "Putin confirmed the Kh-101 identification on December 28 after speaking to Stubb",
+    "Finland’s government said on December 26 there was no indication the missile was deliberately directed at Finland"
+   ],
+   "report": [
+    {
+     "heading": "Putin’s account",
+     "paragraphs": [
+      "Speaking after his call with Stubb, Putin agreed with the Finnish president that the weapon was a Kh-101, an air-launched cruise missile Russia has used throughout its war on Ukraine. He attributed its flight into Finland to a technical failure, said Moscow took the incident seriously and accepted responsibility, and pledged to investigate and to try to make sure nothing similar happened again. Stubb also relayed Putin’s acknowledgement, the Morning Star reported."
+     ]
+    },
+    {
+     "heading": "What Finland had said",
+     "paragraphs": [
+      "Finnish fighters brought the missile down on December 23. Two days later Stubb said it was highly likely to have been a Russian Kh-101 carrying explosives, and air force commander Timo Herranen said it was believed to be the first time Finland had opened fire on a hostile target within its borders since the Second World War.",
+      "On December 26 the Finnish government said there was no indication that the missile had been deliberately aimed at Finland, and Stubb said the country did not face a direct military threat. NATO Secretary General Mark Rutte called it yet another dangerous incident caused by Russia’s war on Ukraine."
+     ]
+    },
+    {
+     "heading": "A pattern of spillover",
+     "paragraphs": [
+      "The admission came days after Poland said a drone that crashed near its border with Ukraine was probably Russian and Moldova reported a drone crash and several airspace violations, as Russia kept up large drone and missile attacks on Ukraine between the holiday truces."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The missile over Finland",
+    "bounds": [
+     18,
+     58.5,
+     34,
+     70.5
+    ],
+    "countries": [
+     "246"
+    ],
+    "alt": "Map of Finland, highlighted, with Russia to the east; the exact place where the missile was shot down is not marked.",
+    "caption": "Finland · the missile came down over a forested area; exact location not shown"
+   },
+   "sources": [
+    {
+     "publisher": "1News (AP)",
+     "title": "Putin confirms 'unintentional' incursion by Russian missile into Finland",
+     "url": "https://www.1news.co.nz/2026/12/29/putin-says-russian-missile-shot-down-over-finland-was-unintentional/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Morning Star",
+     "title": "World in brief: December 28, 2026",
+     "url": "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (news briefs)"
+    },
+    {
+     "publisher": "Newsweek",
+     "title": "Kh-101 missiles, Finland and Russia",
+     "url": "https://newsweek.com/kh-101-missiles-finland-russia-12873078",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News (with AP)",
+     "title": "Russian attacks kill 10 in Ukraine amid drone incursions and crashes in neighboring countries",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-attacks-donetsk-kharkiv-christmas-ceasefire-over/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "smolensk-aviation-plant-strike",
+   "section": "more",
+   "title": "Ukrainian drones damage an industrial plant in Smolensk that monitors say makes cruise missiles",
+   "category": "Conflict",
+   "region": "Europe · Russia",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28",
+   "whatChanged": "Russia’s defence ministry said it downed 198 Ukrainian drones overnight into Monday, and Smolensk’s governor said an industrial enterprise was damaged.",
+   "body": "Monitoring channels identified the site as the Smolensk Aviation Plant, which makes Kh-59 missiles and parts for other cruise missiles; Governor Vasily Anokhin did not name it. Ukrainian drones also injured six people in Rostov-on-Don and three in Nevinnomyssk, home to a large fertiliser plant, Euronews reported.",
+   "sources": [
+    {
+     "publisher": "Euronews",
+     "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+     "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "taiz-mafraq-market-strike",
+   "section": "more",
+   "title": "Houthis say 18 people were killed in a strike on a market near Taiz, and Yemen’s government blames a Houthi missile",
+   "category": "Conflict",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27",
+   "whatChanged": "Houthi-run Al-Masirah TV said a Saudi air strike on Sunday hit a market at Mafraq, south-east of Taiz, killing 18 people and wounding 21.",
+   "body": "Government forces said a missile fired by the Houthis fell on the market and gave no toll, while the Saudi-led coalition posted images of what it called Houthi military operations. The Houthi figures are preliminary, the Morning Star reported at least 12 dead, and neither side’s account has been independently verified.",
+   "sources": [
+    {
+     "publisher": "Free Malaysia Today (AFP)",
+     "title": "Houthis say 18 killed in Taiz strike, Yemen govt denies blame",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/houthis-say-18-killed-in-taiz-strike-yemen-govt-denies-blame",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Morning Star",
+     "title": "World in brief: December 28, 2026",
+     "url": "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (news briefs)"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s Houthis are fighting the Saudi-backed government and firing missiles and drones at Saudi Arabia, while Saudi-led forces strike back."
+  },
+  {
+   "id": "porto-belo-care-home-fire",
+   "section": "more",
+   "title": "A Christmas Day fire at a care home in southern Brazil kills at least 14 elderly residents",
+   "category": "Disaster",
+   "region": "Latin America · Brazil",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-25 / 2026-12-26",
+   "whatChanged": "Fire swept through a home for elderly people in Porto Belo, in Santa Catarina state, on the evening of December 25, killing at least 14 residents.",
+   "body": "Firefighters said the blaze spread very quickly and that most residents had limited mobility; seven or eight people were hurt, depending on the account. Santa Catarina’s governor declared seven days of mourning, a forensic investigation into the cause is under way, and President Luiz Inácio Lula da Silva called for inspections of care homes across the country.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "At least 14 people killed in retirement home fire in southern Brazil",
+     "url": "https://aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC News (AP)",
+     "title": "Fire in a Brazilian retirement home kills 14 people",
+     "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "porto-belo-care-home-fire",
+   "threadTitle": "The Porto Belo care home fire",
+   "threadSummary": "A fire at a home for elderly people in southern Brazil killed at least 14 residents on Christmas Day 2026."
+  },
+  {
+   "id": "china-maritime-operation-east-taiwan",
+   "section": "more",
+   "title": "Taiwan condemns a four-day Chinese maritime enforcement operation in the waters east of the island",
+   "category": "Security",
+   "region": "Asia · Taiwan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-26 / 2026-12-27",
+   "whatChanged": "China’s transport ministry said the operation east of Taiwan ended on Saturday, and Taiwan’s foreign ministry called it a blatant violation of international conventions.",
+   "body": "Beijing said the aim was to fully exercise its maritime jurisdiction, and the state news agency Xinhua reported that coast guard officers checked passing vessels. Taiwan’s coast guard said it sent patrol ships to shadow the operation and broadcast radio warnings in Mandarin and English.",
+   "sources": [
+    {
+     "publisher": "Focus Taiwan (CNA)",
+     "title": "Taiwan condemns China's maritime enforcement operation east of Taiwan",
+     "url": "https://focustaiwan.tw/politics/202612270005",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "taiwan-china-relations",
+   "threadTitle": "Taiwan and China",
+   "threadSummary": "Beijing’s military and political pressure on Taiwan and Taipei’s response."
+  },
+  {
+   "id": "west-melton-fire",
+   "section": "more",
+   "title": "Residents return to destroyed homes as New Zealand’s West Melton wildfire is brought under partial control",
+   "category": "Disaster",
+   "region": "Oceania · New Zealand",
+   "regions": [
+    "oceania"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-28",
+   "whatChanged": "People began returning to homes inside the cordon of the wildfire west of Christchurch, which has destroyed 16 houses since Christmas Eve.",
+   "body": "The fire broke out in the Waimakariri riverbed on the evening of December 24 and has burned about 2,900 hectares; officials said on Sunday it was 70 percent contained, with 130 firefighters and 16 helicopters at work. Selwyn district and Christchurch remain under local states of emergency, and caretaker Prime Minister Christopher Luxon said the fire could need attention for weeks.",
+   "sources": [
+    {
+     "publisher": "1News (RNZ)",
+     "title": "West Melton fire victims return home to scenes of devastation",
+     "url": "https://www.1news.co.nz/2026/12/28/west-melton-fire-victims-return-home-to-scenes-of-devastation/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Otago Daily Times (RNZ)",
+     "title": "Dunedin and Invercargill crews helping battle big Canterbury blaze",
+     "url": "https://www.odt.co.nz/canterbury/luxon-says-west-melton-fire-may-take-weeks-to-control-vwmc8q21",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "canterbury-wildfires-2026",
+   "threadTitle": "Canterbury’s summer wildfires",
+   "threadSummary": "A wildfire near West Melton, outside Christchurch, has destroyed homes and forced hundreds to evacuate since Christmas Eve 2026."
+  },
+  {
+   "id": "artex-agents-us-government",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "AI hacking agents probed 51 US government bodies and signed up to a Pentagon platform under fake military identities, a security firm says",
+   "category": "AI misuse",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Research result",
+   "eventDate": "2026-12-23 / 2026-12-26",
+   "body": "Researchers at the security company SOCRadar say operators using ARTEX, an open-source framework in which AI agents plan and carry out hacking steps, attacked or probed 51 US government organisations in three campaigns, compromising one and gaining unauthorised access to two. Agents also ran code inside three defence suppliers, and in one campaign registered on a Defense Department software platform under false military identities, enrolling in multi-factor authentication. The firm found the evidence on five attackers’ servers that had been left open to the internet.",
+   "whatChanged": "It is the most detailed public account so far of the ARTEX tool, already linked to break-ins in Japan and South Korea, being turned against US government networks and defence contractors.",
+   "whyMatters": "It shows freely available AI agents doing much of the hands-on work of intrusions, from scanning to exploiting flaws and abusing passwords, while human operators mainly choose the targets.",
+   "hook": "A detailed look at AI agents doing hackers’ legwork, though it comes from one vendor’s view of five servers.",
+   "uncertainty": "The findings come from a single company that sells threat-intelligence products and are based on five servers. Victims are not named, no government agency has commented, and SOCRadar does not attribute the activity to a state or a single group.",
+   "watchNext": "Any response from US agencies or the Pentagon, disclosures by affected suppliers, and whether others confirm the evidence in SOCRadar’s full report.",
+   "keyFacts": [
+    "SOCRadar published its findings on December 23",
+    "Of 51 US government organisations attacked or probed, one was compromised and two suffered unauthorised access",
+    "Agents achieved code execution at three unnamed defence suppliers",
+    "A search on November 4 found 1,852 exposed ARTEX-related control consoles online"
+   ],
+   "report": [
+    {
+     "heading": "What SOCRadar found",
+     "paragraphs": [
+      "SOCRadar’s threat research unit found five servers whose operators had left working folders exposed, revealing agent transcripts, custom scripts and stolen data. According to the company, the people running the campaigns picked targets and the routes for moving data out, while the AI agents handled reconnaissance, exploitation and the abuse of stolen credentials.",
+      "Beyond government bodies, the agents compromised five organisations and gained unauthorised access to 21 more. One unnamed firearms manufacturer lost 12 gigabytes of backups and uploads. In a campaign between November 15 and 17, agents posing as an Air Force colonel registered on a Defense Department software-development platform and obtained access tokens, though the accounts stayed in a low-privilege group without cloud roles, SiliconANGLE reported."
+     ]
+    },
+    {
+     "heading": "What ARTEX is",
+     "paragraphs": [
+      "ARTEX appeared on GitHub in July as a tool for authorised penetration testing. Its developer withdrew the original repository in October, but copies under other names continue to circulate. SOCRadar describes it as of Chinese origin. In every campaign with task records, the agents were told they were conducting an authorised test, yet nothing in the tool’s safeguards checks that a target has agreed. Chinese-language notes appeared in three of the five campaigns, and a Russian-speaking actor reviewed the code in another, but the report stops short of attribution.",
+      "In October, Kyodo reported that a Chinese AI agent called ARTEX appeared to have been misused in attacks on dozens of Japanese companies."
+     ]
+    },
+    {
+     "heading": "Limits of the evidence",
+     "paragraphs": [
+      "RuntimeWire noted that the figures describe what researchers could see in a small sample, not a success rate across all use of the tool, and that counts of exposed consoles do not measure the number of attacks or victims."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-29/artex-agents-us-government.svg",
+    "alt": "Illustration of a military-style identity badge with a copper star beside an unlocked padlock, representing AI agents using fake military identities to get past a Pentagon platform’s sign-up and login.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "SOCRadar",
+     "title": "ARTEX agents in US government networks",
+     "url": "https://socradar.io/research/artex-agents-us-government-networks/",
+     "publishedAt": "2026-12-23",
+     "kind": "Company research (primary)"
+    },
+    {
+     "publisher": "SiliconANGLE",
+     "title": "ARTEX agents posed as an Air Force colonel in attacks on US government organizations",
+     "url": "https://siliconangle.com/2026/12/24/artex-agents-posed-as-an-air-force-colonel-in-attacks-on-us-government-organizations/",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "RuntimeWire",
+     "title": "AI agents compromised one of 51 U.S. government organizations they probed or attacked, SOCRadar says",
+     "url": "https://runtimewire.com/article/ai-agents-compromised-one-of-51-u-s-government-organizations-they-probed-or",
+     "publishedAt": "2026-12-26",
+     "kind": "Reporting (AI-written, per the outlet)"
+    },
+    {
+     "publisher": "Kanagawa Shimbun (Kyodo)",
+     "title": "中国系AI、数十社攻撃に悪用か (Chinese AI suspected of misuse in attacks on dozens of companies)",
+     "url": "https://www.kanaloco.jp/news/social/article-1313798.html",
+     "publishedAt": "2026-10-20",
+     "kind": "Reporting (wire, background)"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "AI is speeding up both cyberattacks and cyber defence, raising pressure on companies and governments to keep up."
+  },
+  {
+   "id": "senate-ai-chip-export-curbs",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Trump lets the AI chip export law go ahead without his signature, saying it wrecked China’s farm purchases",
+   "category": "AI policy",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27",
+   "body": "President Trump said on Sunday he would not sign the Export Controls Modernization Act but would allow it to become law, which the Associated Press says will happen on January 1. The bill, passed unanimously by Congress, requires exported chips to carry location-verification technology, raises penalties for violations, bars sales of Nvidia’s advanced Blackwell chips to China and makes the administration tell Congress when certain chip sales to China are approved. Trump called it ridiculous and blamed it for China dropping a pledge to buy American wheat and soybeans.",
+   "whatChanged": "Trump reversed his Christmas Eve statement that he would sign the bill, but still let it pass into law rather than veto it.",
+   "whyMatters": "Putting chip curbs into law limits how far any White House can loosen them in bargaining with Beijing, even as the president who must enforce them says they are unnecessary.",
+   "hook": "A real shift: AI chip controls become law over the objections of the president who will enforce them.",
+   "uncertainty": "Beijing has not confirmed Trump’s claim that the bill led it to cancel farm purchases; it had protested and warned of retaliation without saying how. AP gave January 1 as the date the law takes effect but did not explain the timing.",
+   "watchNext": "The law’s expected entry into force on January 1, any Chinese countermeasures, and how the Commerce Department applies the location-verification requirement.",
+   "keyFacts": [
+    "Trump posted on December 27 that he would not sign the bill but would let it move forward",
+    "On December 24 he had told NBC News that he would sign it",
+    "Both chambers of Congress passed the bill unanimously in the week of December 21",
+    "AP says it is the third law enacted without Trump’s signature across his two terms"
+   ],
+   "report": [
+    {
+     "heading": "What Trump said",
+     "paragraphs": [
+      "In a social media post from West Palm Beach, Trump wrote that he would not sign the act because it did serious damage to relations with China, but that he would allow what he called misguided legislation to proceed. He argued that existing laws already gave him the necessary powers and said China’s promise to buy American agricultural products, including wheat and soybeans, was now dead. Three days earlier he had told NBC News that the bill could cause many problems but that he would sign it."
+     ]
+    },
+    {
+     "heading": "What the law does",
+     "paragraphs": [
+      "According to AP, the act requires chips sold abroad to include location verification or other safeguards against diversion, increases penalties for breaking export rules, directs agencies to work with allies to keep chipmaking equipment away from certain countries, requires notice to Congress when particular chips are cleared for sale to China, and bans sales of Nvidia’s Blackwell chips there. Axios reported that it also strengthens congressional oversight of Commerce Department licensing.",
+      "The bill grew out of bipartisan anger after Commerce Secretary Howard Lutnick testified that it was not his job to stop a Singapore-based company from buying advanced Nvidia chips. It was split off from the annual defence policy bill, and Axios noted that a veto would probably have been overridden."
+     ]
+    },
+    {
+     "heading": "Beijing’s response",
+     "paragraphs": [
+      "China had already protested against the legislation and warned of retaliation, and its embassy in Washington did not immediately comment on Trump’s decision. The only other laws to take effect without his signature, a housing bill and farm disaster aid, both did so in July 2026."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-29/senate-ai-chip-export-curbs.svg",
+    "alt": "Illustration of a computer chip with a copper location pin rising from it, representing the new law’s requirement that exported AI chips carry location-verification technology.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Global News (AP)",
+     "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+     "url": "https://globalnews.ca/news/12207730/us-chips-export-control-law-trump/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "The Washington Times (AP)",
+     "title": "Trump says he won't sign chips export control bill but it can become law without him",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/donald-trump-says-wont-sign-chips-export-control-bill-become-law/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Axios",
+     "title": "Trump says he will sign bill cracking down on chip exports",
+     "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+     "publishedAt": "2026-12-24",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "The Korea Times (AP)",
+     "title": "Trump says he won't sign chips export control bill but it will become law without him",
+     "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules that govern them."
+  },
+  {
+   "id": "gaza-ceasefire-deaths-continue",
+   "section": "still",
+   "title": "Gaza’s health ministry says the war’s death toll has reached 75,000, more than a year into the ceasefire",
+   "category": "Humanitarian",
+   "region": "Middle East · Gaza",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-22 / 2026-12-28",
+   "body": "Gaza’s health ministry says the number of Palestinians killed since October 2023 has reached 75,000, the Morning Star reported on Monday, naming the 75,000th as Anwar Abu Riala, a 43-year-old nurse at Rantisi Hospital who was shot in northern Gaza City. A week earlier the ministry put the toll at 74,956, including 1,817 people killed since the ceasefire took effect in October 2025. On December 22 alone, it said, nine bodies and 32 injured people were brought to hospitals.",
+   "whatChanged": "The ministry’s count has passed a symbolic milestone more than fourteen months into a ceasefire under which killings have not stopped.",
+   "whyMatters": "The ministry’s toll is the most widely cited measure of the war’s human cost, and its steady rise shows that the ceasefire has not ended deadly violence in Gaza.",
+   "uncertainty": "The ministry does not distinguish between civilians and fighters, the circumstances of the nurse’s death have not been independently confirmed, and the 75,000 figure comes from one report we could read.",
+   "watchNext": "The ministry’s daily figures over the New Year, and any further Israeli strikes or shootings reported inside the ceasefire lines.",
+   "keyFacts": [
+    "The ministry put the toll at 74,956 on December 22, with 176,709 injured since October 2023",
+    "1,817 people had been killed and 6,561 injured since the ceasefire of October 11, 2025, it said",
+    "860 bodies had been recovered from rubble since the ceasefire",
+    "The 75,000th death was reported on December 28"
+   ],
+   "report": [
+    {
+     "heading": "The milestone",
+     "paragraphs": [
+      "According to the Morning Star, the health ministry said the toll had reached 75,000 with the death of Anwar Abu Riala, a nurse at Rantisi Hospital who was shot in the northern part of Gaza City on Monday. No independent account of how she was shot was available.",
+      "Middle East Monitor, citing the ministry through the Turkish agency Anadolu, reported on December 22 that the toll then stood at 74,956 dead and 176,709 injured since October 2023. Nine bodies and 32 injured people had reached hospitals in the previous 24 hours."
+     ]
+    },
+    {
+     "heading": "Deaths under the ceasefire",
+     "paragraphs": [
+      "The ceasefire took effect on October 11, 2025. Since then, according to the ministry’s December 22 figures, 1,817 people have been killed and 6,561 injured, and 860 bodies have been recovered from the rubble of destroyed buildings. That works out at roughly four deaths a day on average, more than a year after the fighting was supposed to stop. The ministry’s figures do not say how many of the dead were fighters."
+     ]
+    },
+    {
+     "heading": "How reliable is the count",
+     "paragraphs": [
+      "Israel has long questioned the ministry’s figures, although an Israeli army official told journalists in January that the army accepted that about 70,000 people had been killed, Al Jazeera reported in February. A household survey published in The Lancet Global Health and led by Michael Spagat of Royal Holloway, University of London, estimated about 75,200 violent deaths between October 2023 and January 2025, roughly a third higher than the ministry’s count for the same period, suggesting the official toll is more likely to understate than overstate the losses."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Morning Star",
+     "title": "World in brief: December 28, 2026",
+     "url": "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (news briefs)"
+    },
+    {
+     "publisher": "Middle East Monitor (Anadolu)",
+     "title": "Gaza death toll from Israeli war nears 75,000 as 9 more Palestinians killed",
+     "url": "https://www.middleeastmonitor.com/20261222-gaza-death-toll-from-israeli-war-nears-75000-as-9-more-palestinians-killed/",
+     "publishedAt": "2026-12-22",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Gaza death toll exceeds 75,000 as independent data verify loss",
+     "url": "https://www.aljazeera.com/features/2026/2/18/gaza-death-toll-exceeds-75000-as-independent-data-verify-loss",
+     "publishedAt": "2026-02-18",
+     "kind": "Analysis (background)"
+    }
+   ],
+   "threadId": "gaza-humanitarian",
+   "threadTitle": "Gaza's humanitarian situation",
+   "threadSummary": "Conditions for Gaza’s population, aid access and reconstruction after two years of war."
+  }
+ ],
+ "watch": [
+  {
+   "title": "The Security Council on Cuba, December 29",
+   "text": "The Council is due to meet at 10 am New York time on threats to international peace and security, where the US strike on Havana is expected to be raised."
+  },
+  {
+   "title": "The New Year truce in Ukraine, December 31",
+   "text": "The next US-backed pause is due to run from December 31 to January 2, and Ukraine expects Russia to launch about 70 missiles before it begins."
+  },
+  {
+   "title": "The chip export law takes effect, January 1",
+   "text": "The Export Controls Modernization Act is due to become law on January 1 without the president’s signature, and China has warned of retaliation."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Cuba broke off diplomatic relations with the United States after the strike on Havana, President Trump let an AI chip export law go ahead without his signature, and a security firm said AI hacking agents probed dozens of US government bodies.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Cuba cut ties with Washington and halted deportation flights after the US strike, and a Christmas Day care home fire killed at least 14 people in southern Brazil.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "A student-backed professor won Serbia’s presidency, Russian attacks killed at least 14 people in Ukraine ahead of a planned truce, and Putin admitted a Russian missile strayed into Finland.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "The Security Council met in private on Sudan’s charge that Ethiopia lets RSF fighters attack from its territory, but no joint statement emerged.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Gaza’s health ministry said the war’s death toll reached 75,000, and the Houthis said a strike on a market near Taiz killed 18 people.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "Taiwan condemned a four-day Chinese maritime enforcement operation in the waters east of the island.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "Residents began returning to homes destroyed by the West Melton wildfire near Christchurch, which is 70 percent contained.",
+   "briefs": []
+  }
+ }
+}

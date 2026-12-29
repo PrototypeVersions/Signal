@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="445" rx="310" ry="18" fill="#0f1e2c"/>
+  <!-- military-style identity badge on a lanyard -->
+  <path d="M250 40 L300 150 M350 40 L300 150" stroke="#5f7486" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <rect x="285" y="140" width="30" height="26" rx="4" fill="#13283a" stroke="#cfe3f2" stroke-width="5"/>
+  <g transform="rotate(-6 300 300)">
+    <rect x="170" y="165" width="260" height="250" rx="16" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+    <rect x="170" y="165" width="260" height="46" rx="16" fill="#1b3448"/>
+    <rect x="170" y="195" width="260" height="16" fill="#1b3448"/>
+    <!-- star insignia -->
+    <path d="M300 232 L311 262 L343 263 L318 282 L327 313 L300 295 L273 313 L282 282 L257 263 L289 262 Z" fill="none" stroke="#c98a5b" stroke-width="6" stroke-linejoin="round"/>
+    <!-- blank name lines -->
+    <g stroke="#5f7486" stroke-width="9" stroke-linecap="round">
+      <path d="M215 345 H385"/><path d="M235 378 H365"/>
+    </g>
+  </g>
+  <!-- open padlock on the right: the login it got past -->
+  <g>
+    <path d="M560 250 V185 A60 60 0 0 1 680 185 V200" fill="none" stroke="#c98a5b" stroke-width="14" stroke-linecap="round"/>
+    <rect x="530" y="250" width="180" height="150" rx="18" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+    <circle cx="620" cy="310" r="16" fill="#cfe3f2"/>
+    <path d="M620 322 V360" stroke="#cfe3f2" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- dotted path from badge to lock -->
+  <path d="M440 300 C475 290 495 300 520 312" fill="none" stroke="#cfe3f2" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 18"/>
+</svg>

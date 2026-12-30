@@ -1,0 +1,957 @@
+{
+ "date": "2026-12-30",
+ "number": 71,
+ "cutoff": "2026-12-30T12:00:00Z",
+ "cutoffLabel": "6:00 AM CT",
+ "opening": "The UN chief and most of the Security Council condemned the US strike on Havana as Trump said Rubio is talking to Cuba. Russia and Ukraine prepared a 700-for-700 prisoner swap before a truce, Congo’s Ebola toll passed 7,000, and Google disclosed theft of Gemini code.",
+ "leadStoryId": "us-strikes-havana",
+ "stories": [
+  {
+   "id": "us-strikes-havana",
+   "section": "world",
+   "title": "The UN chief and most of the Security Council condemn the US strike on Havana, as Trump says Rubio is holding talks with Cuba",
+   "category": "Diplomacy",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-29",
+   "body": "At an emergency Security Council meeting on Tuesday, Secretary-General António Guterres said the US strike on Havana broke international law and the UN Charter, and Britain, France, Russia, China, Brazil and Denmark also criticised it. The US ambassador, Mike Waltz, said President Trump was right to order it and showed photographs of what he called purpose-built Cuban drone boats. No vote was held. Later, Trump said Secretary of State Marco Rubio was in hourly contact with Cuba’s government in what he called very good talks.",
+   "whatChanged": "The dispute reached the Security Council, where Washington was largely isolated, and Trump said for the first time that his administration is talking directly to Havana.",
+   "whyMatters": "Talks would be the first sign of a way back from the strike after Cuba cut diplomatic ties, while the broad criticism at the UN, including from close US allies, shows how little international support the operation has.",
+   "uncertainty": "Neither Washington nor Havana has described the terms Rubio is said to be delivering, and Rubio declined to comment. The US has not set out evidence for its claim of a threat that independent experts can test, and a US veto rules out any Council action.",
+   "watchNext": "Whether Cuba confirms any talks, when US diplomats leave Havana, Senate Democrats’ January 4 deadline for answers, and planned war powers votes after the new Congress is sworn in on January 3.",
+   "keyFacts": [
+    "Guterres said the strike violated the UN Charter’s ban on the use of force against another state",
+    "Four F-35 jets dropped 32 bombs on four warehouses in Havana’s port, according to General Dan Caine",
+    "Waltz said there were no civilian or Cuban military casualties",
+    "Britain’s envoy said the UK had seen no evidence to justify the strike",
+    "A State Department official said no departure deadline had yet been set for US diplomats"
+   ],
+   "report": [
+    {
+     "heading": "Inside the Council",
+     "paragraphs": [
+      "The meeting was called at Cuba’s request a day after the strike. Guterres, in what he described as probably his last address to the Council before his term ends on December 31, said the Charter forbids force against any state’s territory or independence and urged everyone involved to step back from further military action and use diplomatic channels.",
+      "Cuba’s ambassador, Ernesto Soberón Guzmán, called the attack illegal and unprovoked and said his country threatens no one. Russia’s Vassily Nebenzia called it unjustified, China’s Fu Cong rejected US claims that Beijing and Moscow use Cuba for intelligence work, Denmark warned of a dangerous precedent and Brazil’s envoy said Washington’s explanation sounded like fiction. Britain’s ambassador said London had seen no evidence for the action, and France said its view that the strike broke international law was unchanged. Colombia and Argentina welcomed the strikes, NPR reported."
+     ]
+    },
+    {
+     "heading": "The US case",
+     "paragraphs": [
+      "Waltz told the Council Trump had done his duty, displayed maps and photographs of what he said were Cuban drone boats, and said he would not be lectured on international law. He later told CNN the strike hit four warehouses and caused no casualties. CBS reported that General Dan Caine said four F-35s dropped 32 bombs. Waltz is due to leave the UN next month to become White House press secretary."
+     ]
+    },
+    {
+     "heading": "Talks and Congress",
+     "paragraphs": [
+      "Trump said Rubio had been sent to deliver US terms and was in touch with Cuba’s government every hour; Rubio called it an important diplomatic initiative and declined to elaborate. The New York Times, cited by CBS, reported a brief Monday phone call between Rubio and Raúl Guillermo Rodríguez Castro. The Kremlin said Vladimir Putin phoned Cuba’s president, Miguel Díaz-Canel, to express solidarity.",
+      "In Washington, Senate Democrats demanded written answers by January 4, and Senator Tim Kaine said Democrats would push war powers resolutions once the new Congress sits."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The strike on Havana",
+    "bounds": [
+     -86,
+     19.5,
+     -73,
+     27.5
+    ],
+    "countries": [
+     "192"
+    ],
+    "labels": [
+     {
+      "label": "Florida Straits",
+      "lon": -81.2,
+      "lat": 24.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Cuba with a marker at the port of Havana on the north-west coast, where US jets struck warehouses on December 28.",
+    "caption": "Cuba · approximate location of the December 28 strike"
+   },
+   "locations": [
+    {
+     "label": "Port of Havana",
+     "mapLabel": "Havana",
+     "lon": -82.35,
+     "lat": 23.13
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "KOSU (NPR)",
+     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "url": "https://www.kosu.org/news/2026-12-29/u-s-defends-cuba-strikes-during-u-n-security-council-emergency-meeting",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "Cuba live updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (live updates)"
+    },
+    {
+     "publisher": "The Nightly (AP)",
+     "title": "US Cuba strikes condemned by United Nations Security Council at emergency meeting",
+     "url": "https://thenightly.com.au/politics/world/us-cuba-strikes-condemned-by-united-nations-security-council-at-emergency-meeting--c-23351134",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Yahoo News (Fox News)",
+     "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+     "url": "https://www.yahoo.com/news/politics/articles/un-chief-condemns-us-strikes-172438263.html",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post (ISW)",
+     "title": "Russian Offensive Campaign Assessment, December 29, 2026",
+     "url": "https://www.kyivpost.com/post/94199",
+     "publishedAt": "2026-12-30",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "Washington’s pressure campaign against Cuba’s government, which escalated in December 2026 into a US strike on Havana."
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Russia and Ukraine prepare to swap 700 prisoners each as Zelensky warns of a missile barrage before the New Year truce",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-29 / 2026-12-30",
+   "body": "Both sides confirmed that 700 prisoners of war from each will be exchanged on Wednesday and Thursday under deals reached in Abu Dhabi, the last stage of a large swap brokered with US help. President Zelensky said on Tuesday that Russia had about 70 missiles ready for a major strike on Ukrainian cities within a day, before a 48-hour truce begins on Wednesday evening. Russian attacks killed at least three people in Zaporizhzhia, and Kyiv’s water company told residents to store three days of water.",
+   "whatChanged": "The prisoner exchange is now confirmed by Moscow as well as Kyiv, and Zelensky put a 24-hour window on the missile attack Ukraine has been expecting.",
+   "whyMatters": "Prisoner swaps are the only concrete result of the US-led talks so far, while a heavy strike on the eve of the truce would test whether the holiday pauses mean anything for civilians already living with long blackouts.",
+   "uncertainty": "Ukraine has not explained the intelligence behind its warning. Reports differ on the truce’s exact hours: Al Jazeera puts its start at 21:01 GMT on Wednesday, while LIGA.net gives later times. Sergei Lavrov’s comments suggest Moscow’s terms for a settlement have not moved.",
+   "watchNext": "Whether the expected strike comes before the truce, whether the exchange is completed on Thursday, and whether either side reports breaches of the truce.",
+   "keyFacts": [
+    "700 prisoners from each side are due to be exchanged on December 30 and 31",
+    "An earlier stage on December 15 and 16 returned 1,002 Ukrainians",
+    "Zelensky said Russia had about 70 missiles ready for a strike",
+    "Russia launched 299 drones over the night of December 28 and the following day, ISW counted",
+    "Kyiv residents face rolling blackouts of up to 21 hours a day"
+   ],
+   "report": [
+    {
+     "heading": "The exchange",
+     "paragraphs": [
+      "Ukraine’s chief negotiator, David Arakhamia, said on December 28 that the lists had been agreed and that 700 Ukrainians would come home for New Year. Kremlin aide Vladimir Medinsky confirmed the swap on Tuesday, citing agreements reached in Abu Dhabi. It follows the war’s largest exchange, 1,002 prisoners each way over December 15 and 16, carried out under US envoys Steve Witkoff and Jared Kushner. Arakhamia said he and presidential office head Kyrylo Budanov would join talks on further exchanges."
+     ]
+    },
+    {
+     "heading": "The warning and the attacks",
+     "paragraphs": [
+      "In his evening address Zelensky told Ukrainians to heed air-raid alerts, saying intelligence showed Russia preparing a large strike on cities. Ukraine’s air force said Russia sent 169 drones overnight and that 130 were downed or jammed; the Institute for the Study of War counted 299 drones over the night and the day, most of them jet-powered. Police said attacks in Zaporizhzhia on Tuesday killed three people and wounded eight. Kyiv’s water utility asked households to keep at least three days’ supply in case of long outages.",
+      "ISW reported no advances by either army on December 29."
+     ]
+    },
+    {
+     "heading": "Positions on peace",
+     "paragraphs": [
+      "Russia’s foreign minister, Sergei Lavrov, told Interfax that Moscow still treats its 2021 demands on NATO as the starting point for any settlement, and accused Zelensky of trying to draw new countries into the war. The New Year pause is the second of three 48-hour truces the United States brokered for the holidays, the last covering Orthodox Christmas in early January."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ukraine before the New Year truce",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv, where residents were told to store water, and Zaporizhzhia, where Russian attacks killed three people on December 29.",
+    "caption": "Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (AFP)",
+     "title": "Zelenskyy warns Russia planning significant New Year's Eve missile attack",
+     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Kyiv Post (ISW)",
+     "title": "Russian Offensive Campaign Assessment, December 29, 2026",
+     "url": "https://www.kyivpost.com/post/94199",
+     "publishedAt": "2026-12-30",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "The Kyiv Independent",
+     "title": "700 Ukrainian POWs to return home in Dec. 30 exchange, top negotiator says",
+     "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "UNITED24 Media",
+     "title": "Ukraine and Russia set next stage of massive prisoner swap for December 30 with 700 soldiers",
+     "url": "https://united24media.com/war-in-ukraine/ukraine-and-russia-set-next-stage-of-massive-prisoner-swap-for-december-30-with-700-soldiers-25632",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "LIGA.net",
+     "title": "Ukraine and Russia to exchange prisoners on December 30",
+     "url": "https://news.liga.net/en/war/news/ukraine-and-russia-to-exchange-prisoners-on-december-30",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "world",
+   "title": "Congo’s Ebola outbreak passes 14,000 confirmed cases and 7,000 deaths as attacks on clinics hamper the response",
+   "category": "Health",
+   "region": "Africa · DR Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27",
+   "body": "Congo’s health ministry said on Sunday that 14,001 cases had been confirmed since the outbreak was declared in May, with 7,066 deaths, making it the second-deadliest Ebola outbreak on record. Ituri province accounts for more than 8,800 cases and North Kivu for almost 4,400. There is no approved vaccine or specific treatment for the Bundibugyo strain. The WHO says more than 130 attacks on health facilities since May are slowing the response, and police in Beni arrested seven young people for trying to burn a clinic.",
+   "whatChanged": "Confirmed cases crossed 14,000, up from 13,946 a day earlier, and the death toll passed 7,000.",
+   "whyMatters": "Only the 2014–2016 West Africa epidemic has killed more people, and with no licensed vaccine for this strain, containment depends on health workers who are being attacked in conflict zones.",
+   "uncertainty": "Confirmed counts likely miss cases in insecure areas. Fatality rates differ sharply by province, and vaccine and treatment trials have not yet reported results.",
+   "watchNext": "Weekly WHO and health ministry updates, whether new cases slow in Ituri and North Kivu, and any results from vaccine trials.",
+   "keyFacts": [
+    "14,001 confirmed cases and 7,066 deaths since May, the health ministry said on December 27",
+    "Ituri has more than 8,800 cases with a 48 percent fatality rate",
+    "North Kivu has almost 4,400 cases with a 57 percent fatality rate",
+    "Eight of Congo’s 26 provinces are affected",
+    "More than 130 attacks on health facilities have been recorded since May"
+   ],
+   "report": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "The health ministry’s Sunday update put the outbreak at 14,001 confirmed cases and 7,066 deaths, against 13,946 cases and 7,021 deaths the day before. Eight of the country’s 26 provinces have recorded cases. Ituri remains the epicentre, with more than 8,800 cases and a fatality rate of 48 percent, while North Kivu has almost 4,400 cases and a fatality rate of 57 percent, above the national average of about half. Only the West Africa epidemic of 2014 to 2016, with more than 11,000 deaths among more than 28,000 cases, has been deadlier."
+     ]
+    },
+    {
+     "heading": "Violence against the response",
+     "paragraphs": [
+      "The WHO said last week that insecurity in Ituri and North Kivu, where armed groups are active, is holding back efforts to trace contacts and isolate patients, and it has counted more than 130 attacks on health facilities since May. Médecins Sans Frontières has described patients and staff fleeing repeated attacks. Congo’s state news agency reported on Saturday that seven young people were arrested in Beni for trying to set fire to the Sainte Joséphine Batika medical centre; a nurse told AP that people poured petrol on her before she escaped."
+     ]
+    },
+    {
+     "heading": "Tools to fight it",
+     "paragraphs": [
+      "The outbreak is caused by the Bundibugyo species of Ebola, for which no vaccine or treatment has been approved. Trials of candidate products are under way, but no results have been published, so the response still relies on isolation, contact tracing and safe burials."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Ebola in eastern Congo",
+    "bounds": [
+     12,
+     -14,
+     32,
+     6
+    ],
+    "countries": [
+     "180"
+    ],
+    "alt": "Map of the Democratic Republic of the Congo with markers at Bunia in Ituri province and Beni in North Kivu, the two worst-hit areas of the Ebola outbreak.",
+    "caption": "DR Congo · approximate locations in the two worst-affected provinces"
+   },
+   "locations": [
+    {
+     "label": "Bunia, Ituri",
+     "mapLabel": "Bunia",
+     "lon": 30.25,
+     "lat": 1.56
+    },
+    {
+     "label": "Beni, North Kivu",
+     "mapLabel": "Beni",
+     "lon": 29.47,
+     "lat": 0.49
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (AP)",
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "OPB (AP)",
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.opb.org/article/2026/12/27/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "The Bundibugyo Ebola outbreak centred on eastern DR Congo, with cases in neighbouring countries."
+  },
+  {
+   "id": "mocha-saudi-strikes",
+   "section": "world",
+   "title": "Saudi strikes on Yemen’s port city of Mocha kill dozens, according to Houthi-run authorities",
+   "category": "Conflict",
+   "region": "Middle East · Yemen",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-29",
+   "body": "Saudi air strikes on Mocha, a Red Sea port near the Bab el-Mandeb strait, killed at least 37 people and wounded 12, the Houthi-run health ministry said on Tuesday, raising an earlier toll of 15 from the Houthis’ Saba news agency. Saba said a first strike hit workers on the coast and a second hit rescuers. A Saudi-backed government official said the strikes targeted armed Houthi groups in a closed military zone. Reuters could not verify the figures.",
+   "whatChanged": "The Houthi-run toll more than doubled during Tuesday, adding to a month of escalating Saudi raids that Saba says included a strike killing 55 people in Saada.",
+   "whyMatters": "Escalating Saudi raids and Houthi missile fire at Saudi cities are deepening a war that the UN says has displaced more than 400,000 people since August, next to one of the world’s busiest shipping lanes.",
+   "uncertainty": "Casualty figures come only from Houthi-run bodies and have risen through the day; the Saudi side has not commented. Accounts differ on whether the strikes came on Monday or Tuesday, and on whether the dead were civilians or fighters.",
+   "watchNext": "Any Saudi statement, further revisions to the death toll, and whether the Houthis retaliate against Saudi territory.",
+   "keyFacts": [
+    "The Houthi-run health ministry put the toll at 37 dead and 12 wounded",
+    "Saba’s first figure was at least 15 dead, including children",
+    "A government official said Mocha has been a closed military zone for more than two months",
+    "The UNHCR says more than 400,000 people have been displaced inside Yemen since August"
+   ],
+   "report": [
+    {
+     "heading": "What each side says",
+     "paragraphs": [
+      "Saba first reported at least 15 dead, saying the attack hit workers on the Mocha coast and then struck people who came to help them. Later, health ministry spokesman Anis al-Asbahi gave a toll of 37 dead and 12 wounded and said rescuers were still searching for the missing. Reuters, which reported the claims, said it could not confirm them, and Saudi Arabia’s government media office did not respond.",
+      "An official with Yemen’s Saudi-backed government said the strikes were aimed at armed Houthi groups and that civilians had been warned to keep away from Mocha, which he said had been a closed military zone for over two months. Government forces also said they carried out 36 air strikes on Houthi positions in Taiz province on Monday."
+     ]
+    },
+    {
+     "heading": "A widening war",
+     "paragraphs": [
+      "Fighting between the Houthis and Saudi-led forces resumed in July, ending the truce brokered by the UN in 2022. Saba says Saudi strikes on a detention centre in Saada killed at least 55 people earlier this month, and the Houthis have claimed attacks on Saudi refineries and a power station in Riyadh. Officials in Taiz say Houthi sniper and artillery fire wounded at least 14 civilians there, and the UN refugee agency says more than 400,000 Yemenis have fled their homes since August."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Mocha on the Red Sea",
+    "bounds": [
+     41,
+     11.5,
+     50,
+     19
+    ],
+    "countries": [
+     "887"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 41.6,
+      "lat": 15.8,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Aden",
+      "lon": 47.5,
+      "lat": 12.2,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Yemen with a marker at Mocha on the Red Sea coast, near the Bab el-Mandeb strait, where Saudi strikes were reported.",
+    "caption": "Yemen · approximate location of the reported strikes"
+   },
+   "locations": [
+    {
+     "label": "Mocha",
+     "lon": 43.25,
+     "lat": 13.32
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Defense Post (Reuters)",
+     "title": "Houthi-run Saba says Saudi strike on Yemen's Mocha killed at least 15",
+     "url": "https://thedefensepost.com/2026/12/29/saudi-strike-yemen-mocha/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "World Today Journal",
+     "title": "Saudi strikes kill 37 at Yemen's Mocha port, government cites Houthi targets",
+     "url": "https://world-today-journal.com/saudi-strikes-kill-37-yemens-mocha-port-govt-cites/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Havana Times (Democracy Now)",
+     "title": "International news briefs for Tuesday, December 29, 2026",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (news briefs)"
+    }
+   ],
+   "threadId": "yemen-war",
+   "threadTitle": "Yemen’s war",
+   "threadSummary": "Yemen’s Houthis are fighting the Saudi-backed government and firing missiles and drones at Saudi Arabia, while Saudi-led forces strike back."
+  },
+  {
+   "id": "ivory-coast-troops-haiti",
+   "section": "world",
+   "title": "Ivory Coast begins sending 750 soldiers to Haiti, its army’s first deployment outside Africa",
+   "category": "Security",
+   "region": "Latin America · Haiti",
+   "regions": [
+    "latin-america",
+    "africa"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-24 / 2026-12-29",
+   "body": "Ivory Coast has readied 750 soldiers to join the UN-backed Gang Suppression Force in Haiti, with advance teams due to leave from Tuesday, December 29. It is the first operational deployment of the Ivorian armed forces beyond Africa. The battalion, which combines army and special forces troops, spent nine months training, including in Haitian language and culture. The force, approved by the Security Council in September 2025 with up to 5,550 personnel, replaced a smaller Kenyan-led police mission.",
+   "whatChanged": "The first Ivorian troops are leaving for Haiti, bringing a new contributor into the force.",
+   "whyMatters": "Haiti’s gangs control much of the capital, and the new force depends on countries actually sending troops; a large contingent from a new contributor is a test of whether it can reach its planned strength.",
+   "uncertainty": "Reports do not say when the full contingent will arrive or where in Haiti it will be based, and the force’s current strength is not given in these sources.",
+   "watchNext": "The arrival of the advance teams in Port-au-Prince and further deployments by other contributing countries.",
+   "keyFacts": [
+    "750 Ivorian soldiers are joining the Gang Suppression Force",
+    "Advance elements are due to leave from December 29",
+    "The Security Council created the force in September 2025 with up to 5,550 personnel",
+    "The army chief, General Lassina Doumbia, handed over the flag in Abidjan on December 24"
+   ],
+   "report": [
+    {
+     "heading": "The deployment",
+     "paragraphs": [
+      "At a ceremony at the armed forces headquarters in Abidjan’s Plateau district on Thursday, December 24, the army chief of staff, General Lassina Doumbia, handed the national flag to the contingent’s commander, Colonel Koupé Silué, and urged the troops to show determination and composure. Silué leads a mechanised infantry battalion drawn from the army and special forces, supported by other branches. The soldiers will back Haiti’s national police in restoring security and protecting civilians, Ivory Coast’s state news agency reported."
+     ]
+    },
+    {
+     "heading": "Preparation",
+     "paragraphs": [
+      "The troops completed nine months of preparation covering the mission’s mandate and legal framework, human rights, and Haitian Creole and culture. Ivorian soldiers have served on UN missions in Mali, Guinea-Bissau and the Central African Republic, but never outside the continent."
+     ]
+    },
+    {
+     "heading": "The wider force",
+     "paragraphs": [
+      "The Gang Suppression Force was set up by the Security Council in September 2025 to replace a smaller, Kenyan-led police support mission that struggled to contain gangs. Other contributors are also arriving: according to The Defense Post, Bangladesh has readied 317 soldiers and police officers and Sri Lanka has completed its contingent. The Ivorian advance teams are the first step; the rest of the 750-strong battalion is due to follow them to Haiti in stages, on a timetable the sources do not specify."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Haiti, destination of the Ivorian contingent",
+    "bounds": [
+     -75.5,
+     17.5,
+     -68,
+     20.5
+    ],
+    "countries": [
+     "332"
+    ],
+    "labels": [
+     {
+      "label": "Caribbean Sea",
+      "lon": -72.5,
+      "lat": 17.8,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Haiti on the island of Hispaniola with a marker at the capital, Port-au-Prince, where the Gang Suppression Force operates.",
+    "caption": "Haiti · approximate location of the capital"
+   },
+   "locations": [
+    {
+     "label": "Port-au-Prince",
+     "lon": -72.34,
+     "lat": 18.54
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Defense Post",
+     "title": "Ivory Coast sends 750 troops to Haiti in first deployment outside Africa",
+     "url": "https://thedefensepost.com/2026/12/27/ivory-coast-sends-750-troops-to-haiti-in-first-deployment-outside-africa/",
+     "publishedAt": "2026-12-27",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Agence Ivoirienne de Presse",
+     "title": "La Côte d'Ivoire déploie un contingent de 750 militaires pour la sécurité en Haïti",
+     "url": "https://www.aip.ci/aip-la-cote-divoire-deploie-un-contingent-de-750-militaires-pour-la-securite-en-haiti/",
+     "publishedAt": "2026-12-25",
+     "kind": "State news agency"
+    }
+   ],
+   "threadId": "haiti-gang-crisis",
+   "threadTitle": "Haiti’s gang crisis",
+   "threadSummary": "Armed gangs’ control of much of Haiti and the international efforts to restore security."
+  },
+  {
+   "id": "hormuz-indian-sailor-killed",
+   "section": "more",
+   "title": "An Indian sailor is killed in a drone strike near Hormuz as Iran claims five more tankers on fire",
+   "category": "Conflict",
+   "region": "Middle East · Strait of Hormuz",
+   "regions": [
+    "middle-east",
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-30",
+   "whatChanged": "India said a seafarer died after a drone hit his ship on Monday, and Iran’s navy and Revolutionary Guards said five more tankers caught fire on Tuesday night and Wednesday.",
+   "body": "India’s shipping minister, Sarbananda Sonowal, said a crewman on the Antigua and Barbuda-flagged MV Ocean Freedom died after Monday’s attack; reports did not say who fired the drone. The US military said it destroyed an Iranian sea drone suspected of laying mines the same day. Iran says the newly burning tankers hit mines or were smuggling oil, claims that have not been independently verified.",
+   "sources": [
+    {
+     "publisher": "The Tribune (ANI)",
+     "title": "Iran claims tankers hit mines and caught fire near Strait of Hormuz; warns shipping firms",
+     "url": "https://www.tribuneindia.com/news/centcom-operations/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "ASEAN NOW",
+     "title": "Indian seafarer killed as drone hits ship in the Strait of Hormuz",
+     "url": "https://aseannow.com/worldnews/indian-seafarer-killed-as-drone-hits-ship-in-the-strait-of-hormuz-r3247",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (aggregated)"
+    },
+    {
+     "publisher": "Archyde",
+     "title": "Iranian drone boat kills one Indian sailor in attacks on oil tankers",
+     "url": "https://www.archyde.com/iranian-drone-boat-kills-indian-sailor-attacks-tankers/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (aggregated)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "War with Iran has brought attacks on shipping and energy sites across the Gulf and sharply restricted traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "fico-putin-kremlin",
+   "section": "more",
+   "title": "Slovakia’s Robert Fico visits Putin in the Kremlin for the second time this year",
+   "category": "Diplomacy",
+   "region": "Europe · Russia and Slovakia",
+   "regions": [
+    "europe"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-28",
+   "whatChanged": "The Slovak prime minister held unannounced talks with Putin on Monday, a rare visit to Moscow by an EU leader.",
+   "body": "Fico said the EU was wrong to abandon Russian energy and rejected any new iron curtain; Putin said the visit could help restore relations with the EU and noted a sharp fall in trade. Slovak opposition leader Michal Šimečka said Fico had no mandate for the trip.",
+   "sources": [
+    {
+     "publisher": "Meduza",
+     "title": "Putin hosts Slovak Prime Minister Robert Fico at Kremlin during his second visit to Russia this year",
+     "url": "https://meduza.io/en/news/2026/12/28/putin-hosts-slovak-prime-minister-robert-fico-at-kremlin-during-his-second-visit-to-russia-this-year",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "LIGA.net",
+     "title": "Fico met with Putin in the Kremlin for the second time this year. The Slovak opposition criticized",
+     "url": "https://news.liga.net/en/politics/news/fico-met-with-putin-in-the-kremlin-for-the-second-time-this-year-the-slovak-opposition-criticized",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine continues alongside US-led talks on a settlement and growing tension along NATO’s eastern flank."
+  },
+  {
+   "id": "us-east-coast-bomb-cyclone",
+   "section": "more",
+   "title": "A rapidly strengthening nor’easter kills at least three people and cuts power to more than half a million customers",
+   "category": "Weather",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-28 / 2026-12-29",
+   "whatChanged": "The storm brought up to two feet of snow to western Virginia and West Virginia on Monday before moving out on Tuesday.",
+   "body": "A falling tree killed one person in southern New York and officials in western Virginia reported two storm deaths, CNN said. Drivers were stranded for hours on interstates near Roanoke, New Jersey declared an emergency in all 21 counties, and more than 1,000 US flights were cancelled. An atmospheric river is also bringing heavy rain to California this week.",
+   "sources": [
+    {
+     "publisher": "Local News 8 (CNN)",
+     "title": "Multiple dead as bomb cyclone nor'easter hammers East Coast",
+     "url": "https://localnews8.com/news/national-world/cnn-national/2026/12/28/bomb-cyclone-noreaster-dumps-2-feet-of-snow-knocks-out-power-for-600000-customers/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ABC7 News (ABC News)",
+     "title": "More than half a million people lose power as powerful storms slam East Coast",
+     "url": "https://abc7news.com/story/more-half-million-people-lose-power-powerful-storms-slam-east-coast/20202357/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "PBS NewsHour (AP)",
+     "title": "Powerful storms bring heavy rain, snow to the East and West coasts",
+     "url": "https://www.pbs.org/newshour/nation/powerful-storms-bring-heavy-rain-snow-to-the-east-and-west-coasts",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "us-winter-storms-2026",
+   "threadTitle": "America’s winter storms",
+   "threadSummary": "Severe winter storms hitting the United States in the 2026–27 season."
+  },
+  {
+   "id": "guterres-final-council-address",
+   "section": "more",
+   "title": "Guterres makes what he calls probably his last address to the Security Council before his term ends",
+   "category": "Diplomacy",
+   "region": "Global · United Nations",
+   "regions": [],
+   "status": "This week",
+   "eventDate": "2026-12-29",
+   "whatChanged": "Speaking at the Cuba meeting, the outgoing secretary-general signalled the end of his ten years in office on December 31.",
+   "body": "Catherine Pollard, a Guyanese diplomat, is due to serve as acting secretary-general until February 28, 2027, while member states choose a permanent successor.",
+   "sources": [
+    {
+     "publisher": "Yahoo News (Fox News)",
+     "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+     "url": "https://www.yahoo.com/news/politics/articles/un-chief-condemns-us-strikes-172438263.html",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "un-secretary-general-selection",
+   "threadTitle": "Choosing the next UN chief",
+   "threadSummary": "The race to succeed António Guterres as UN secretary-general, whose term ends on December 31, 2026."
+  },
+  {
+   "id": "google-gemini-code-theft",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Google says a hacker stole code from two of its newest Gemini models over Christmas",
+   "category": "AI security",
+   "region": "North America · United States",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-24 / 2026-12-29",
+   "body": "Google said on Tuesday that an attacker used a weakness involving an employee’s credentials to get into a cloud testing environment and took code from Gemini 4 Hydrogen and Gemini 4 Carbon. Carbon, released in late October, has advanced cybersecurity abilities and has been kept from the public for safety reasons. In a filing to US regulators, Alphabet said it found no sign of tampering with the models, insider involvement, or access to customer, user or training data. Google is working with law enforcement.",
+   "whatChanged": "It is apparently the first publicly known theft of code from a leading AI developer, and it involves a model withheld because of its hacking capabilities.",
+   "whyMatters": "Developers hold back their most capable models partly so they cannot be misused; if code linked to such a model can be taken, the security of the labs themselves becomes part of AI safety.",
+   "hook": "A serious breach, though whether the thieves got anything that runs the models, rather than surrounding code, is still unknown.",
+   "uncertainty": "Google has not said what kind of code was taken. Experts told Reuters it matters greatly whether it was serving software or model weights, which Google does not mention. The attacker is unidentified, and it is unclear whether a security incident Mistral disclosed two days earlier is connected.",
+   "watchNext": "Further detail from Google on the scope of the theft, any attribution by law enforcement, and whether other AI developers report intrusions.",
+   "keyFacts": [
+    "The code was taken on Thursday and Friday, December 24 and 25",
+    "The affected models are Gemini 4 Hydrogen and Gemini 4 Carbon",
+    "Alphabet disclosed the breach in a filing to the Securities and Exchange Commission",
+    "Alphabet shares fell nearly 2 percent during trading before recovering some losses"
+   ],
+   "report": [
+    {
+     "heading": "What Google disclosed",
+     "paragraphs": [
+      "In a blog post and a regulatory filing made under the SEC’s rules for material cybersecurity incidents, Google said the intruder exploited a vulnerability involving an employee credential to enter a cloud environment used for testing Gemini models, and took code over Thursday and Friday. The filing said there was no evidence the models had been altered, that an insider was involved, or that customer, user or training data had been reached. Google did not give further detail and did not answer Reuters’ questions. The FBI declined to comment."
+     ]
+    },
+    {
+     "heading": "Why the models matter",
+     "paragraphs": [
+      "Gemini 4 Hydrogen was released last month for advanced development work. Gemini 4 Carbon came out in late October with strong cybersecurity capabilities and has not been made generally available, on safety grounds, which is what makes a theft connected to it notable."
+     ]
+    },
+    {
+     "heading": "How worried to be",
+     "paragraphs": [
+      "Specialists quoted by Reuters split the question in two. Juan Andres Guerrero-Saade of SentinelOne said that if the stolen material is the software that serves the model, the theft is less alarming, but that model weights would be a different matter. Isaac Evans of Semgrep said this appears to be the first publicly known code theft from a leading AI company, and Matt Suiche of Tolmo predicted it would not be the last. Reuters could not establish whether Mistral’s recent incident in its testing environments is related."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-30/google-gemini-code-theft.svg",
+    "alt": "Illustration of a cloud with a key turned in an open padlock and small blocks drifting away, representing an employee credential used to break into Google’s cloud testing environment and take model code.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "The Spokesman-Review (Reuters)",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "AI is speeding up both cyberattacks and cyber defence, raising pressure on companies and governments to keep up."
+  },
+  {
+   "id": "megaspeed-singapore-charges",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Singapore charges cloud firm Megaspeed over $162 million of Nvidia-powered servers",
+   "category": "Chip controls",
+   "region": "Asia · Singapore",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28",
+   "body": "Singapore prosecutors charged Megaspeed with two offences under the city-state’s main anti-money-laundering law, alleging that in early 2024 it conspired with another company, Aperia, to transfer 576 servers, worth about $161.8 million and obtained through crime, to a firm called Superphi. The servers used Nvidia H800 chips. Megaspeed is the seventh company charged in the investigation, alongside five people. The charges do not accuse it of smuggling chips to China, and its lawyer declined to comment.",
+   "whatChanged": "Megaspeed, already on a US trade blacklist and at the centre of American scrutiny, now faces criminal charges in Singapore for the first time.",
+   "whyMatters": "Singapore is a key hub for AI hardware, and the case shows it pursuing suspected diversion of advanced chips through its own fraud and money-laundering laws rather than by enforcing US export rules.",
+   "hook": "A real enforcement step, though the charges concern laundering fraud proceeds, not proven smuggling to China.",
+   "uncertainty": "Where the servers ended up is not stated in the charges. Reports differ on the value of part of the shipment and on the day the charges were filed, and the company denies wrongdoing.",
+   "watchNext": "The next court date on February 22, any charges against individuals at Megaspeed, and US action under the new chip export law taking effect in January.",
+   "keyFacts": [
+    "Two charges cover 512 Dell and 64 Asus servers with Nvidia H800 chips",
+    "The servers were valued at about $161.8 million in total",
+    "Each offence carries a maximum fine of S$1 million or twice the criminal proceeds, whichever is higher",
+    "The case was adjourned to February 22"
+   ],
+   "report": [
+    {
+     "heading": "The charges",
+     "paragraphs": [
+      "According to charge sheets seen by Reuters, Megaspeed is accused of conspiring with Aperia International between January and May 2024 to move servers obtained through criminal conduct to Superphi: 512 Dell machines valued at $142.8 million and 64 Asus machines valued at about $19 million. Prosecutors say the company had reasonable grounds to believe the Asus servers were linked to crime. Aperia was charged earlier with making false declarations when buying the servers, and Superphi was charged in November with acquiring them illegally."
+     ]
+    },
+    {
+     "heading": "What is not alleged",
+     "paragraphs": [
+      "e27 noted that the case is about the proceeds of fraud, not export violations or smuggling. No Megaspeed officer was charged on Monday, and the company’s lawyer, Senior Counsel Sreenivasan Narayanan, said the summons arrived by email on Christmas Eve without the charges attached and asked for eight weeks, which prosecutors accepted. A former Megaspeed executive, Alice Huang, has not been charged; Singapore says it never investigated her for espionage, although US officials have accused her of links to Chinese intelligence, which Beijing denies."
+     ]
+    },
+    {
+     "heading": "The US dimension",
+     "paragraphs": [
+      "US authorities have been examining Megaspeed since 2024, and it was added to the US Entity List in November. An indictment unsealed in the United States this month accuses a businessman of financing server purchases for Megaspeed and others; Megaspeed is not a defendant and says it never authorised him to act for it."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-30/megaspeed-singapore-charges.svg",
+    "alt": "Illustration of three server racks beside a judge’s gavel, representing criminal charges over transfers of Nvidia-powered servers in Singapore.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Khaleej Times (Reuters)",
+     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "url": "https://www.khaleejtimes.com/world/asia/singapore-prosecutors-charge-megaspeed-nvidia-chips-case",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "e27",
+     "title": "Singapore charges Megaspeed, but not with smuggling chips",
+     "url": "https://e27.co/singapore-charges-megaspeed-but-not-with-smuggling-chips-20261228/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "SiliconANGLE",
+     "title": "Singapore charges Megaspeed over Nvidia server shipments",
+     "url": "https://siliconangle.com/2026/12/28/singapore-charges-megaspeed-over-nvidia-server-shipments/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-china-ai-rivalry",
+   "threadTitle": "The US–China AI rivalry",
+   "threadSummary": "Competition between the United States and China over AI chips, models and the rules that govern them."
+  },
+  {
+   "id": "china-draft-ai-law",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "China’s legislature begins reviewing the country’s first comprehensive AI law",
+   "category": "AI regulation",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28",
+   "body": "The standing committee of China’s National People’s Congress took up a draft artificial intelligence law for its first reading on Monday. According to the state news agency Xinhua, the 81-article draft in six chapters covers how AI is developed, governed and shared internationally, sets up a national coordination mechanism, calls for managing safety risks across an AI system’s life cycle, and proposes tiered, category-based oversight that can adapt as the technology changes. The full text has not been published.",
+   "whatChanged": "China moved from piecemeal rules on algorithms and generative AI to a single national law, now formally before its top legislature.",
+   "whyMatters": "As one of the two leading AI powers, China’s choice of how to regulate AI, balancing growth against safety, will shape how its companies build models and how it argues for global rules.",
+   "hook": "A significant legislative step, but only a first reading of a text the public has not yet seen.",
+   "uncertainty": "Without the published text, penalties, obligations on companies and the timeline for passage are unknown. Chinese laws usually go through several readings and can change substantially.",
+   "watchNext": "Publication of the draft for public comment, and a second reading at a later session of the standing committee.",
+   "keyFacts": [
+    "The draft has 81 articles in six chapters",
+    "It was submitted on December 28 at the 26th session of the 14th NPC Standing Committee",
+    "The session runs from Monday to Thursday",
+    "Xinhua says the law aims for people-centred development that serves the common good"
+   ],
+   "report": [
+    {
+     "heading": "What is in the draft",
+     "paragraphs": [
+      "Xinhua’s summary describes a law built around balancing development and security. It would create a national mechanism to coordinate AI policy, require prevention of safety risks throughout the life cycle of AI systems, strengthen the industrial supply chain, call for assessment of AI’s social impact, and set ethical and safety principles along with specific rules for key technologies. Oversight would be tiered and organised by category, with a regulatory system meant to adjust as the technology evolves. The draft also includes provisions on international cooperation and leaves room for use across industries."
+     ]
+    },
+    {
+     "heading": "How it fits",
+     "paragraphs": [
+      "The South China Morning Post describes it as China’s first comprehensive national AI law, replacing reliance on narrower rules. Anadolu Agency reported that the draft lays out a development strategy centred on independent innovation, industrial adoption and technological safety, alongside a flexible oversight system."
+     ]
+    },
+    {
+     "heading": "What remains unknown",
+     "paragraphs": [
+      "Accounts so far rest on Xinhua’s summary; the text itself, including any penalties or obligations on developers, has not been released, and no date for passage has been given. A first reading is the start of the process: the standing committee normally reviews major laws more than once, and drafts are usually opened for public comment between readings. The current session of the standing committee runs until Thursday, December 31."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-30/china-draft-ai-law.svg",
+    "alt": "Illustration of a closed, bound law book with a microchip on its cover and a bookmark ribbon, representing China’s draft national law on artificial intelligence.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "China Daily (Xinhua)",
+     "title": "China's top legislature mulls draft AI law",
+     "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+     "publishedAt": "2026-12-28",
+     "kind": "State media (primary account of the draft)"
+    },
+    {
+     "publisher": "South China Morning Post",
+     "title": "China's top legislature begins reviewing first comprehensive AI law",
+     "url": "https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "China unveils landmark draft law on artificial intelligence",
+     "url": "https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How AI developers and governments try to manage the risks of increasingly capable AI systems."
+  }
+ ],
+ "watch": [
+  {
+   "title": "The New Year truce in Ukraine, December 30",
+   "text": "A 48-hour US-brokered pause is due to begin on Wednesday evening, after Ukraine warned of a large Russian missile strike beforehand."
+  },
+  {
+   "title": "The prisoner exchange, December 30 and 31",
+   "text": "Russia and Ukraine are due to hand over 700 prisoners of war each across Wednesday and Thursday."
+  },
+  {
+   "title": "A new UN leadership and a new Congress, January 1 to 4",
+   "text": "Catherine Pollard takes over as acting UN secretary-general on January 1, the new US Congress is sworn in on January 3, and Senate Democrats want answers on the Cuba strike by January 4."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "The United States defended its strike on Havana at the UN as Democrats prepared war powers votes, a powerful nor’easter cut power to more than half a million customers, and Google disclosed the theft of Gemini model code.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Cuba’s case against the US strike was heard at the Security Council, and the first Ivorian troops began leaving for Haiti’s gang suppression force.",
+   "briefs": [
+    {
+     "title": "Brazil and Russia exchange prisoners",
+     "text": "Brazil’s foreign and justice ministries said on December 27 that beach-soccer player Letícia Villar, jailed in Russia for drug smuggling, had been freed and flown home with five other Brazilians. The Rio Times reported that Russia released her in exchange for Sergei Cherkasov, held in Brazil since 2022 as a suspected spy.",
+     "eventDate": "2026-12-27",
+     "sources": [
+      {
+       "publisher": "The Rio Times",
+       "title": "Latin American pulse for Monday, December 28, 2026",
+       "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-28-2026/",
+       "publishedAt": "2026-12-28",
+       "kind": "News brief"
+      }
+     ]
+    }
+   ]
+  },
+  "europe": {
+   "summary": "Russia and Ukraine prepared a 700-for-700 prisoner swap as Kyiv warned of a missile barrage before the New Year truce, and Slovakia’s Robert Fico met Putin in Moscow.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "Congo’s Ebola outbreak passed 14,000 confirmed cases and 7,000 deaths, and Ivory Coast sent its first soldiers to Haiti.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Houthi-run authorities said Saudi strikes on Mocha killed 37 people, and Iran claimed more tankers were burning around the Strait of Hormuz after an Indian sailor was killed.",
+   "briefs": [
+    {
+     "title": "A nurse is shot dead on her way to work in Gaza",
+     "text": "Anwar Abu Riala, a 43-year-old nurse, was shot dead while walking to work on December 28, at least the third medical worker killed in Gaza in a week, Democracy Now reported. A 10-year-old girl, Rawan Al-Marnakh, died of wounds from Israeli gunfire in Beit Lahia the same day.",
+     "eventDate": "2026-12-28",
+     "sources": [
+      {
+       "publisher": "Havana Times (Democracy Now)",
+       "title": "International news briefs for Tuesday, December 29, 2026",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-29-2026/",
+       "publishedAt": "2026-12-29",
+       "kind": "Reporting (news briefs)"
+      }
+     ]
+    }
+   ]
+  },
+  "asia": {
+   "summary": "Singapore charged cloud firm Megaspeed over Nvidia-powered servers, China’s legislature took up its first comprehensive AI law, and an Indian seafarer was killed near Hormuz.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "No major new developments in the region cleared our bar for this edition.",
+   "briefs": []
+  }
+ }
+}

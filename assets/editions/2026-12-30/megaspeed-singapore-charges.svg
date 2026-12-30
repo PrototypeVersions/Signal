@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="450" rx="300" ry="16" fill="#0f1e2c"/>
+  <!-- three server racks -->
+  <g stroke="#cfe3f2" stroke-width="6" fill="#13283a">
+    <rect x="160" y="140" width="120" height="300" rx="8"/>
+    <rect x="300" y="140" width="120" height="300" rx="8"/>
+    <rect x="440" y="140" width="120" height="300" rx="8"/>
+  </g>
+  <g fill="#1b3448" stroke="#5f7486" stroke-width="3">
+    <rect x="175" y="160" width="90" height="34" rx="4"/><rect x="175" y="206" width="90" height="34" rx="4"/><rect x="175" y="252" width="90" height="34" rx="4"/><rect x="175" y="298" width="90" height="34" rx="4"/><rect x="175" y="344" width="90" height="34" rx="4"/>
+    <rect x="315" y="160" width="90" height="34" rx="4"/><rect x="315" y="206" width="90" height="34" rx="4"/><rect x="315" y="252" width="90" height="34" rx="4"/><rect x="315" y="298" width="90" height="34" rx="4"/><rect x="315" y="344" width="90" height="34" rx="4"/>
+    <rect x="455" y="160" width="90" height="34" rx="4"/><rect x="455" y="206" width="90" height="34" rx="4"/><rect x="455" y="252" width="90" height="34" rx="4"/><rect x="455" y="298" width="90" height="34" rx="4"/><rect x="455" y="344" width="90" height="34" rx="4"/>
+  </g>
+  <!-- gavel -->
+  <g transform="rotate(-35 640 260)">
+    <rect x="600" y="200" width="90" height="46" rx="8" fill="#c98a5b"/>
+    <rect x="638" y="246" width="14" height="140" rx="6" fill="#c98a5b"/>
+  </g>
+  <rect x="600" y="410" width="120" height="22" rx="6" fill="#5f7486"/>
+</svg>

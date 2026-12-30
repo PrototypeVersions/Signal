@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="450" rx="260" ry="16" fill="#0f1e2c"/>
+  <!-- book pages edge -->
+  <path d="M265 105 H555 V425 H265 Z" fill="#cfe3f2" opacity="0.25"/>
+  <!-- closed law book -->
+  <rect x="250" y="90" width="300" height="340" rx="10" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+  <rect x="250" y="90" width="34" height="340" rx="8" fill="#1b3448" stroke="#cfe3f2" stroke-width="7"/>
+  <!-- chip on cover -->
+  <g stroke="#5f7486" stroke-width="7" stroke-linecap="round">
+    <path d="M370 200 V180"/><path d="M410 200 V180"/><path d="M450 200 V180"/>
+    <path d="M370 320 V340"/><path d="M410 320 V340"/><path d="M450 320 V340"/>
+    <path d="M340 230 H320"/><path d="M340 290 H320"/>
+    <path d="M480 230 H500"/><path d="M480 290 H500"/>
+  </g>
+  <rect x="340" y="200" width="140" height="120" rx="12" fill="#1b3448" stroke="#c98a5b" stroke-width="7"/>
+  <rect x="375" y="232" width="70" height="56" rx="6" fill="none" stroke="#c98a5b" stroke-width="4"/>
+  <!-- bookmark ribbon -->
+  <path d="M500 430 V470 L515 458 L530 470 V430" fill="#c98a5b"/>
+</svg>

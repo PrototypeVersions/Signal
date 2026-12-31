@@ -1,0 +1,1099 @@
+{
+ "date": "2026-12-31",
+ "number": 72,
+ "cutoff": "2026-12-31T12:15:00Z",
+ "cutoffLabel": "6:15 AM CT",
+ "opening": "A 48-hour truce took hold in Ukraine after a 700-for-700 prisoner exchange and a heavy Russian barrage. Trump’s aides weighed new strikes on Iran as Tehran claimed seven tankers hit mines, Somalia appealed against a US remittance ban, and Niger’s deadline for expelling Mahamid Arabs arrived.",
+ "leadStoryId": "ukraine-christmas-ceasefire",
+ "stories": [
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "A 48-hour New Year truce takes hold in Ukraine after a 700-for-700 prisoner exchange and a heavy Russian barrage",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-30 / 2026-12-31",
+   "body": "A US-brokered ceasefire began at 21:01 GMT on Wednesday and is due to last until the same time on Friday, with US European Command monitoring it. Hours earlier, Russia fired about 55 missiles and nearly 350 drones at energy, heating and water sites, leaving more than 420,000 households without power and briefly trapping 223 miners underground in Kryvyi Rih. Russia and Ukraine each returned 350 prisoners on Wednesday and 350 more on Thursday, and Donald Trump said after a call with Vladimir Putin that he believed Putin wanted peace.",
+   "whatChanged": "The New Year truce is now in force, the two-day exchange is complete, and Ukraine says a final swap is tentatively set for January 7.",
+   "whyMatters": "The holiday truces and the largest prisoner exchanges of the war are the most concrete results so far of US mediation, but the barrage just before the pause shows how little they have changed the fighting itself.",
+   "uncertainty": "The Kyiv Independent reports at least two people killed across Ukraine in attacks around the start of the truce, and both sides reported thousands of violations after the Christmas pause. Moscow has not confirmed the January 7 exchange, and reports give different dates for the Orthodox Christmas truce.",
+   "watchNext": "Whether the pause holds until Friday evening, the violation counts each side publishes, the proposed January 7 exchange, and a possible new round of talks in Abu Dhabi in January.",
+   "keyFacts": [
+    "The truce runs from 21:01 GMT on December 30 to 21:01 GMT on January 1",
+    "Zelensky said Russia launched about 55 missiles and nearly 350 drones overnight into December 30",
+    "More than 420,000 households lost electricity after the strikes",
+    "Each side returned 350 prisoners on December 30 and another 350 on December 31",
+    "Ukraine’s negotiator David Arakhamia says a final exchange would bring the total to 2,200 prisoners on each side"
+   ],
+   "report": [
+    {
+     "heading": "The barrage before the pause",
+     "paragraphs": [
+      "President Volodymyr Zelensky said the overnight attack into Wednesday was aimed at energy, heating and water infrastructure. The grid operator Ukrenergo imposed emergency power cuts in Kyiv and several other regions. A strike on a warehouse in Boryspil, east of the capital, killed one person, and four people were hurt in Kyiv, among them a 14-year-old girl. In Kryvyi Rih, a blackout left 223 miners stranded underground for hours before all were lifted to safety; the emergency service said 332 miners were brought up across the wider area. Zelensky said such attacks rob diplomacy of real meaning.",
+      "On the Russian side, the governor of Kursk region said Ukrainian drones struck the town of Lgov. Al Jazeera and the Kyiv Independent put the toll at 18 dead and 40 wounded; CBS, citing earlier figures, reported 10 dead."
+     ]
+    },
+    {
+     "heading": "The exchange",
+     "paragraphs": [
+      "Russia’s Defence Ministry said Wednesday’s handover of 350 prisoners each took place in Belarus, with the United States and the United Arab Emirates mediating. Zelensky said 350 more Ukrainians came home on Thursday, and Moscow confirmed the return of 350 Russians. Euronews reported that the United States describes December’s exchanges, totalling 3,404 people, as the largest of the war. Arakhamia said a final stage is tentatively planned for January 7; Moscow has not confirmed it."
+     ]
+    },
+    {
+     "heading": "The truce and the talks",
+     "paragraphs": [
+      "Ukraine’s General Staff said the pause covers all weapons across Ukrainian territory and the Black Sea, while Russia’s Defence Ministry said it would answer any violations. After the Christmas truce, Ukraine counted 7,383 Russian breaches and Russia 5,924 Ukrainian ones.",
+      "Trump and Putin spoke by phone on Wednesday in a call the Kremlin said Moscow had requested. Kremlin aide Yuri Ushakov said US envoys Steve Witkoff and Jared Kushner were working on a new round of talks in Abu Dhabi as early as January, and the Kremlin says it wants a comprehensive settlement rather than a short ceasefire. CBS notes that no breakthrough has been made on the central issues."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Before the New Year truce",
+    "bounds": [
+     22,
+     44,
+     41,
+     53
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [
+     {
+      "label": "Black Sea",
+      "lon": 31.5,
+      "lat": 44.4,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Ukraine with markers at Kyiv and Kryvyi Rih, hit in the strikes before the truce, and at Lgov in Russia’s Kursk region, where Ukrainian drones struck.",
+    "caption": "Ukraine and western Russia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Kyiv",
+     "lon": 30.52,
+     "lat": 50.45
+    },
+    {
+     "label": "Kryvyi Rih",
+     "lon": 33.39,
+     "lat": 47.91
+    },
+    {
+     "label": "Lgov, Kursk region",
+     "mapLabel": "Lgov",
+     "lon": 35.27,
+     "lat": 51.66
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera (AP, Reuters)",
+     "title": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Kyiv Independent",
+     "title": "Ukraine returns 350 POWs from Russian captivity in 2nd stage of New Year's exchange",
+     "url": "https://kyivindependent.com/ukraine-returns-350-pows-from-russian-captivity-in-2nd-stage-of-new-years-exchange/",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News (AP)",
+     "title": "Ukraine and Russia begin New Year ceasefire after prisoner swap and night of deadly airstrikes",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Euronews",
+     "title": "Russia and Ukraine exchange 700 POWs ahead of New Year truce - with more exchanges planned",
+     "url": "https://www.euronews.com/2026/12/30/russia-and-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-truce",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine, the US-led effort to end it, and the security of Ukraine’s European neighbours."
+  },
+  {
+   "id": "iran-us-strike-deliberations",
+   "section": "world",
+   "title": "Trump’s top aides weigh renewed strikes on Iran at Mar-a-Lago as Tehran claims seven more tankers hit mines",
+   "category": "Conflict",
+   "region": "Middle East · Iran and the Gulf",
+   "regions": [
+    "middle-east",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-30 / 2026-12-31",
+   "body": "Senior US national security officials met at Donald Trump’s Mar-a-Lago club on Wednesday to discuss next steps on Iran, including possible military action, Reuters reported, citing unnamed sources; one said Cuba might also be on the agenda. No decision has been announced. On Thursday, Iranian state media said seven tankers had struck naval mines in the Strait of Hormuz since late Wednesday, while the Revolutionary Guards’ navy said a sixth tanker in a day had caught fire east of the strait. Neither claim has been independently verified.",
+   "whatChanged": "Washington’s debate over resuming major combat moved into a formal meeting of senior officials, as Iran reported a new wave of tankers hitting mines.",
+   "whyMatters": "A return to large-scale US strikes would reopen a war that has been held for weeks to a naval blockade and economic pressure, with risks for shipping, energy prices and US forces across the region.",
+   "uncertainty": "Reports of the meeting rest on anonymous sources, and accounts differ on who attended and which options were discussed. US Central Command rejected an earlier Revolutionary Guards claim of mine strikes this month, and the two Iranian counts of tankers hit differ.",
+   "watchNext": "Any decision by Trump on strikes, a US military response to the mine claims, Iran’s answer to US proposals for talks, and how the Democratic-led Congress responds after January 3.",
+   "keyFacts": [
+    "The meeting took place at Mar-a-Lago on Wednesday, December 30, Reuters reported",
+    "Iranian state media said seven tankers had hit mines in the Strait of Hormuz since late December 30",
+    "The Revolutionary Guards’ navy counted six tankers hitting mines in 24 hours",
+    "Iran has rejected direct talks unless the United States lifts sanctions and ends its naval blockade",
+    "The US military said on December 28 that it destroyed an Iranian sea drone suspected of laying mines"
+   ],
+   "report": [
+    {
+     "heading": "The meeting",
+     "paragraphs": [
+      "Reuters reported that Trump’s top national security aides gathered at his Florida club on Wednesday to discuss Iran; one source called it a National Security Council meeting and another said Cuba could also come up. Fox News described it as a cabinet-level meeting. The White House did not respond to Reuters. The war began in February, and Reuters says Trump has spent recent weeks tightening economic pressure while warning he could renew military operations. Iran International, citing Axios, reported that Trump was considering a return to major combat in the coming days but had not decided.",
+      "Iran International also cited a Washington Post report that Iran has kept more than 70 percent of its prewar missiles and launchers, is rebuilding production underground and has made progress at a suspected nuclear site known as Pickaxe Mountain."
+     ]
+    },
+    {
+     "heading": "Mines in the strait",
+     "paragraphs": [
+      "The Revolutionary Guards’ navy said, in a statement carried by Tasnim, that another tanker breaching what it calls a restricted zone east of the strait caught fire after hitting a mine, the sixth in 24 hours. Iranian state media, citing the army, later put the number at seven since late Wednesday. Earlier this month Central Command rejected a similar claim and said the main shipping routes had been cleared of mines earlier in the year."
+     ]
+    },
+    {
+     "heading": "Diplomacy and Congress",
+     "paragraphs": [
+      "Iran has rejected a US proposal for direct talks and wants sanctions and the blockade lifted first; it has also said it will step up nuclear activity. Foreign Minister Abbas Araghchi condemned this week’s US strike on Cuba as illegal, and Trump has suggested Iran may have supplied the drones Washington says it targeted there. Democrats, who take control of Congress next week, have criticised US strikes carried out without their input."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "The Strait of Hormuz",
+    "bounds": [
+     50,
+     22,
+     62,
+     30
+    ],
+    "countries": [
+     "364",
+     "512",
+     "784"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 52.0,
+      "lat": 27.0,
+      "kind": "water"
+     },
+     {
+      "label": "Gulf of Oman",
+      "lon": 59.0,
+      "lat": 24.3,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Strait of Hormuz between Iran, Oman and the United Arab Emirates, with a marker at the strait where Iran says tankers hit mines.",
+    "caption": "Iran, Oman and the UAE · approximate location of reported mine strikes"
+   },
+   "locations": [
+    {
+     "label": "Strait of Hormuz",
+     "lon": 56.4,
+     "lat": 26.5
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Yahoo News (Reuters)",
+     "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-aides-meet-iran-next-221759429.html",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Yahoo News (Fox News)",
+     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-convenes-national-security-meeting-234509831.html",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Iran International",
+     "title": "Trump’s top aides meet to discuss potential military action against Iran",
+     "url": "https://www.iranintl.com/en/202612317743",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Benzinga",
+     "title": "Iran Reports 7 Oil Tankers Hit Naval Mines in Strait of Hormuz as Trump Weighs Renewed Military Strikes",
+     "url": "https://www.benzinga.com/news/politics/26/12/64523841/iran-mines-strait-hormuz-trump",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting (citing Reuters)"
+    },
+    {
+     "publisher": "Report.az (Tasnim)",
+     "title": "Iran says six tankers struck mines in Strait of Hormuz over past day",
+     "url": "https://report.az/en/region/iran-says-six-tankers-struck-mines-in-strait-of-hormuz-over-past-day",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting (citing Iranian state media)"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "War with Iran has brought attacks on shipping and energy sites across the Gulf and sharply restricted traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "somalia-remittance-ban",
+   "section": "world",
+   "title": "Somalia urges Washington to drop Trump’s planned ban on money transfers, a lifeline worth nearly a quarter of its economy",
+   "category": "Economy",
+   "region": "Africa · Somalia",
+   "regions": [
+    "africa",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-27 / 2026-12-30",
+   "body": "On Sunday, Donald Trump said he had directed his administration to ban money transfers from the United States to Somalia on national security grounds, claiming without evidence that the money ends up with criminals and militants. On Tuesday, Somalia’s foreign ministry asked Washington not to go ahead, warning of an immediate burden on vulnerable households and offering to cooperate against illicit finance. Somalis abroad sent home $3.13 billion in 2025, close to a quarter of the economy, and about 5.3 million people face crisis-level hunger.",
+   "whatChanged": "Somalia’s government formally appealed against the plan, though the White House has not yet published an order saying how a ban would work.",
+   "whyMatters": "Money from relatives abroad keeps many Somali families fed in a country already hit by hunger and aid cuts, so cutting the US channel could deepen the humanitarian crisis.",
+   "uncertainty": "No executive order had been published as of Monday evening, so it is unclear whether a ban would cover US citizens supporting relatives, what exemptions would apply, or what share of Somalia’s remittances comes from the United States.",
+   "watchNext": "Publication of any executive order and its terms, possible legal challenges, and talks between Washington and Mogadishu, which the regional bloc IGAD has urged.",
+   "keyFacts": [
+    "Trump announced the plan in a social media post on December 27",
+    "Somalia received $3.13 billion in personal remittances in 2025, up 15 percent, its central bank says",
+    "About 5.3 million Somalis are projected to face crisis-level hunger or worse in the last quarter of 2026",
+    "Somalia’s foreign ministry issued its appeal on December 30"
+   ],
+   "report": [
+    {
+     "heading": "The announcement",
+     "paragraphs": [
+      "Trump said in a social media post that he had told his administration to stop remittances to Somalia as a matter of national security, alleging that the money routinely reaches criminals and jihadists; he offered no evidence. By Monday evening the White House had not published an executive order, leaving open whether the measure would apply to US citizens supporting family or allow exemptions. About a week earlier, the administration moved to deport more than 4,000 Somali refugees, a step a federal judge has temporarily halted."
+     ]
+    },
+    {
+     "heading": "The response",
+     "paragraphs": [
+      "Somalia’s foreign ministry said on Tuesday that it respectfully urged the US administration not to proceed, warning of an immediate burden on vulnerable households and saying it was ready to work against illicit finance while keeping legitimate channels open. The East African bloc IGAD called on Monday for talks and said Somalia had made significant progress in regulating its financial sector.",
+      "Abdirisak Ali Warsame, chief executive of IBS Bank, said a ban would affect many lives, and a commissioner at Somalia’s disaster management agency warned it could worsen the humanitarian situation. A fisheries minister in South West State called the news shocking and said US aid cuts had already left gaps."
+     ]
+    },
+    {
+     "heading": "Why the money matters",
+     "paragraphs": [
+      "According to Somalia’s central bank, personal remittances from around the world reached $3.13 billion last year, nearly a quarter of gross domestic product. Food security analysts project that about 5.3 million people faced crisis-level hunger or worse in the final three months of 2026, a situation AP links partly to falling humanitarian funding."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Somalia",
+    "bounds": [
+     38,
+     -3,
+     53,
+     13
+    ],
+    "countries": [
+     "706"
+    ],
+    "labels": [
+     {
+      "label": "Indian Ocean",
+      "lon": 50.0,
+      "lat": 3.0,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Somalia on the Horn of Africa, with a marker at the capital, Mogadishu. The highlighting shows the country, not an affected area.",
+    "caption": "Somalia · country highlighted for context"
+   },
+   "locations": [
+    {
+     "label": "Mogadishu",
+     "lon": 45.34,
+     "lat": 2.04
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "ABC News (AP)",
+     "title": "Trump’s proposed remittance ban threatens lifeline for Somali families facing hunger",
+     "url": "https://abcnews.com/International/wireStory/trumps-proposed-remittance-ban-threatens-lifeline-somali-families-139228898",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Africanews (AP)",
+     "title": "Somalis fear impact of US ban on cash transfers",
+     "url": "https://www.africanews.com/2026/12/29/shocking-somalis-fear-impact-of-us-ban-on-cash-transfers/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "us-somalia-relations",
+   "threadTitle": "The United States and Somalia",
+   "threadSummary": "Washington’s measures against Somalia and Somali migrants, including a planned ban on money transfers announced in December 2026."
+  },
+  {
+   "id": "niger-mahamid-expulsions",
+   "section": "world",
+   "title": "Thousands of Mahamid Arabs flee Niger before today’s deadline to leave, and rights groups warn some may become stateless",
+   "category": "Human rights",
+   "region": "Africa · Niger",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-29 / 2026-12-31",
+   "body": "Niger’s military government has given members of the Mahamid Arab community in the south-eastern Diffa region until December 31 to leave, accusing some of supplying weapons and logistics to militants, which refugees deny. Expulsions have been under way since November. AFP reports that about 27,000 people have reached Nigeria’s Yobe state and another 10,000 Chad. Refugees describe homes destroyed, water cut off and identity papers taken, and Human Rights Watch warns that some could be left without any nationality.",
+   "whatChanged": "The deadline falls today, as Nigeria shuts its border to further arrivals and the number who have left rises into the tens of thousands.",
+   "whyMatters": "Expelling a whole community on security grounds risks creating a stateless population around Lake Chad, a region already strained by jihadist violence and hunger.",
+   "uncertainty": "Arrival figures come from Nigerian authorities and news agencies rather than a full count, and Niger has not published evidence for its allegations. It is unclear what will happen to Mahamid still in Niger after the deadline.",
+   "watchNext": "What Niger’s authorities do once the deadline passes, conditions in camps near Yusufari and Geidam in Yobe state, and any response from UN agencies.",
+   "keyFacts": [
+    "Niger set December 31, 2026 as the deadline for the Mahamid to leave",
+    "About 27,000 people have reached Yobe state in Nigeria and 10,000 Chad, AFP reports",
+    "Yobe authorities had counted 12,998 arrivals from 1,878 households by mid-December",
+    "Diffa’s governor says the measure targets individuals, not the Arab community as a whole"
+   ],
+   "report": [
+    {
+     "heading": "The expulsions",
+     "paragraphs": [
+      "Mass expulsions from the Diffa region, on Niger’s border with Nigeria and Chad, began in November, and families told AP they were ordered out with little chance to collect their belongings. Refugees say homes and businesses were destroyed, water supplies cut and schools closed; AFP reports that identity documents were confiscated and boreholes shut. AFP puts the number who have reached Yobe state at about 27,000, with 10,000 more in Chad."
+     ]
+    },
+    {
+     "heading": "The government’s case",
+     "paragraphs": [
+      "Niamey accuses members of the community of supplying arms and logistics to militant groups. In mid-December, Diffa’s governor, Mahamadou Bagadoma, cited arms trafficking, drug smuggling and links to terrorist groups, and said the decision was aimed at individuals rather than at Arabs as an ethnic group. Refugees reject the accusations."
+     ]
+    },
+    {
+     "heading": "Where people are going",
+     "paragraphs": [
+      "Most have crossed into Yobe state in north-eastern Nigeria, where camps have grown near Yusufari and Geidam. By mid-December, Yobe authorities had counted 12,998 Mahamid from 1,878 households, and Nigeria’s immigration service had profiled 3,345 of them. Nigeria’s information minister, Mohammed Idris, defended closing the border and said no one else should be admitted."
+     ]
+    },
+    {
+     "heading": "Rights concerns",
+     "paragraphs": [
+      "Human Rights Watch warned that some of those expelled could become stateless, particularly if they hold no recognised citizenship elsewhere, and raised concern about the confiscation of identity papers and the closure of essential services."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Niger’s Diffa region and its neighbours",
+    "bounds": [
+     8,
+     10.5,
+     17,
+     15.5
+    ],
+    "countries": [
+     "562",
+     "566",
+     "148"
+    ],
+    "labels": [
+     {
+      "label": "Lake Chad",
+      "lon": 14.9,
+      "lat": 12.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Niger, Nigeria and Chad with markers at Diffa in south-eastern Niger and at Geidam in Nigeria’s Yobe state, where many of those expelled have gone.",
+    "caption": "Niger, Nigeria and Chad · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Diffa",
+     "lon": 12.61,
+     "lat": 13.32
+    },
+    {
+     "label": "Geidam, Yobe state",
+     "mapLabel": "Geidam",
+     "lon": 11.93,
+     "lat": 12.89
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Africanews (AP)",
+     "title": "Expelled Arabs race from Niger as borders close, deadline looms",
+     "url": "https://www.africanews.com/2026/12/29/expelled-arabs-race-from-niger-as-borders-close-deadline-looms/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Africanews (AFP)",
+     "title": "Thousands of Arabs risk statelessness as they flee Niger ahead of deadline",
+     "url": "https://www.africanews.com/2026/12/29/thousands-of-arabs-risk-statelessness-as-they-flee-niger-ahead-of-deadline/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "Sahara Reporters",
+     "title": "Niger Republic confirms expelling Arabs over alleged terrorism, arms trafficking; nearly 13,000 arrive",
+     "url": "https://saharareporters.com/2026/12/15/niger-republic-confirms-expelling-arabs-alleged-terrorism-arms-trafficking-nearly-13000",
+     "publishedAt": "2026-12-15",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "niger-mahamid-expulsions",
+   "threadTitle": "Niger’s expulsion of the Mahamid Arabs",
+   "threadSummary": "Niger’s military government is expelling members of the Mahamid Arab community from its Diffa region, accusing some of aiding militants."
+  },
+  {
+   "id": "sudan-wfp-aid-cuts",
+   "section": "world",
+   "title": "Food aid in Sudan falls to its lowest level of the year as funding runs short and fighting spreads east",
+   "category": "Humanitarian",
+   "region": "Africa · Sudan",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-29",
+   "body": "The World Food Programme says funding shortfalls forced it to cut assistance for 900,000 people in Sudan in November, including in areas at risk of famine, giving it its lowest monthly reach of 2026 after 3.4 million people in October. Heavy fighting between the army and the Rapid Support Forces across the Kordofan states and Blue Nile, and more drone strikes, also disrupted deliveries. The UN’s aid chief, Tom Fletcher, said the response in eastern Sudan was already stretched to breaking point.",
+   "whatChanged": "WFP’s latest figures show aid reaching far fewer people just as fighting escalates in Gedaref in the east, where hundreds of thousands have sought refuge.",
+   "whyMatters": "Sudan is the world’s largest humanitarian crisis, with more than 34 million people needing help, and a shrinking food pipeline raises the risk of famine where fighting is heaviest.",
+   "uncertainty": "WFP gives separate November figures for food and cash assistance without one combined total, so the exact number reached is unclear, and no funding outlook for January was given.",
+   "watchNext": "New funding for WFP, the fighting around Gedaref and the Ethiopian border, and Security Council follow-up on Sudan’s complaint about attacks from Ethiopian soil.",
+   "keyFacts": [
+    "WFP reached 3.4 million people in Sudan in October",
+    "In November it gave food to 1.1 million people and $5.6 million in cash to 897,000 others",
+    "More than 34 million people in Sudan need life-saving assistance",
+    "Gedaref hosts more than 55,000 refugees and 150,000 displaced people"
+   ],
+   "report": [
+    {
+     "heading": "The numbers",
+     "paragraphs": [
+      "In its latest country brief, reported by UN News, WFP said cash shortfalls forced it to cut assistance for 900,000 people in November, including in places at risk of famine, making it the lowest month of the year for the agency’s reach. In October it had reached 3.4 million people. In November it provided food to 1.1 million people and $5.6 million in cash transfers to 897,000 more, gave nutrition support to 297,000 young children and pregnant or breastfeeding women across 17 states, and fed more than 232,000 schoolchildren, its highest monthly school-meals figure this year."
+     ]
+    },
+    {
+     "heading": "Why aid is falling",
+     "paragraphs": [
+      "Besides the funding gap, WFP pointed to heavy fighting between Sudan’s armed forces and the Rapid Support Forces, which intensified across the Kordofan states and Blue Nile, and to a surge in drone strikes. Food prices rose for a third month in a row, adding to pressure on families who depend on aid, and the brief’s figures for November are the latest the agency has published."
+     ]
+    },
+    {
+     "heading": "Pressure in the east",
+     "paragraphs": [
+      "Fighting is escalating in Gedaref state, which hosts more than 55,000 refugees and 150,000 internally displaced people. In a statement on Monday, UN humanitarian chief Tom Fletcher said the response in eastern Sudan was already stretched to breaking point. Sudan remains the world’s largest humanitarian crisis, with more than 34 million people in need of life-saving help."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Sudan",
+    "bounds": [
+     21,
+     8,
+     39,
+     23
+    ],
+    "countries": [
+     "729"
+    ],
+    "labels": [
+     {
+      "label": "Red Sea",
+      "lon": 38.0,
+      "lat": 20.5,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Sudan with a marker at Gedaref in the east, where fighting is escalating among large numbers of refugees and displaced people.",
+    "caption": "Sudan · approximate reporting location"
+   },
+   "locations": [
+    {
+     "label": "Gedaref",
+     "lon": 35.38,
+     "lat": 14.03
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "allAfrica (UN News)",
+     "title": "Sudan: WFP Reaches Fewer People As Funding Falls Short",
+     "url": "https://allafrica.com/stories/202612300001.html",
+     "publishedAt": "2026-12-29",
+     "kind": "Primary (UN)"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the Rapid Support Forces has created the world’s largest humanitarian crisis."
+  },
+  {
+   "id": "us-strikes-havana",
+   "section": "more",
+   "title": "Havana keeps denying any talks with Washington as Trump warns that his patience with Cuba is not unlimited",
+   "category": "Diplomacy",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-30",
+   "whatChanged": "Trump said the United States would talk to Cuba only for a short time before acting, while Cuban officials continue to deny that any negotiation is under way.",
+   "body": "At a meeting of regional allies at Mar-a-Lago on Tuesday, Secretary of State Marco Rubio said Washington did not want domination over Cuba but called a hostile state building threatening weapons intolerable, and members signed a declaration on Cuba. Cuba’s UN ambassador has denied any negotiations, while Bloomberg reported that Rubio told Raúl Castro’s grandson further strikes could follow if Havana did not cooperate. Neither side has published any terms.",
+   "sources": [
+    {
+     "publisher": "Political.org",
+     "title": "Trump Says Rubio in ‘Extremely Good Talks’ With Cuba After Havana Strike",
+     "url": "https://political.org/2026/12/30/trump-says-rubio-in-extremely-good-talks-with-cuba-after-havana-strike/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Mcgoo Magazine",
+     "title": "Marco Rubio Cuba: ‘We Don’t Want Dominion’ as Talks With Havana Continue",
+     "url": "https://www.mcgoo.com.au/marco-rubio-cuba-we-dont-want-dominion-as-talks-with-havana-continue/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (citing CBS, NPR, NYT)"
+    },
+    {
+     "publisher": "UNN (citing Bloomberg)",
+     "title": "Rubio spoke with Raul Castro's grandson after the US strike - media",
+     "url": "https://unn.ua/en/news/rubio-spoke-with-raul-castros-grandson-after-the-us-strike-media",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (secondhand)"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "Washington’s pressure campaign against Cuba’s government, which escalated in December 2026 into a US strike on Havana."
+  },
+  {
+   "id": "poland-moldova-drone-crashes",
+   "section": "more",
+   "title": "Poland says the drone that fell near Hrubieszów was unequivocally Russian, rejecting Putin’s denial",
+   "category": "Security",
+   "region": "Europe · Poland",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-29",
+   "whatChanged": "Prime Minister Donald Tusk said Polish services had confirmed the drone’s origin and that he would send the evidence to the Kremlin.",
+   "body": "Prosecutors say the drone, most likely a jet-powered Russian Geran-5, came down at Miętkie-Kolonia in eastern Poland on December 26 after crossing from Ukraine. Vladimir Putin said on Monday the claim was untrue, while accepting responsibility for a missile that strayed into Finland. Tusk showed photographs of the wreckage, said its numbering pointed to a very recent build, and accused Moscow of trying to divide NATO allies.",
+   "sources": [
+    {
+     "publisher": "Notes from Poland",
+     "title": "Downed drone “unequivocally Russian” and I’ll send evidence to Kremlin, says Polish PM after Putin denial",
+     "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "BusinessDay (Reuters)",
+     "title": "Poland’s Tusk warns Nato of Putin’s attempts to sow division",
+     "url": "https://businessday.co.za/world/europe/2026-12-29-polands-tusk-warns-nato-of-putins-attempts-to-sow-division",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine, the US-led effort to end it, and the security of Ukraine’s European neighbours."
+  },
+  {
+   "id": "us-east-coast-bomb-cyclone",
+   "section": "more",
+   "title": "The nor’easter’s death toll rises to six as California braces for flooding over the New Year",
+   "category": "Weather",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-28 / 2026-12-30",
+   "whatChanged": "At least six people have now died in the north-eastern storm, and forecasters warn of dangerous flooding across California into New Year’s Day.",
+   "body": "Four of the deaths were in Virginia, from crashes and falling trees, with one each in New York and West Virginia; a gust of 116 miles an hour was recorded on Mount Washington in New Hampshire. Forecasters said southern California could face the highest level of flood threat on Friday, with up to six more feet of snow possible in parts of the Sierra Nevada. Los Angeles cancelled its New Year’s Eve event in Grand Park.",
+   "sources": [
+    {
+     "publisher": "ABC7 New York (ABC News)",
+     "title": "6 dead, more than 570,000 without power in Northeast as California braces for flooding, heavy snow",
+     "url": "https://abc7ny.com/story/5-dead-more-570000-power-northeast-california-braces-flooding-heavy-snow/20205113/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "us-winter-storms-2026",
+   "threadTitle": "America’s winter storms",
+   "threadSummary": "A run of powerful winter storms across the United States in late December 2026."
+  },
+  {
+   "id": "buzios-boat-capsize",
+   "section": "more",
+   "title": "A Santos goalkeeper, his baby son, his mother and the family’s nanny die when a boat capsizes off Búzios in Brazil",
+   "category": "Accident",
+   "region": "Latin America · Brazil",
+   "regions": [
+    "latin-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-29 / 2026-12-30",
+   "whatChanged": "Rescuers found the body of goalkeeper Diógenes Vinicius da Silva on Wednesday morning, and the driver of the boat was arrested.",
+   "body": "The boat, one of two the family had hired, overturned on Tuesday night between João Fernandes and Ossos beaches in Armação dos Búzios, Rio de Janeiro state. Firefighters said 25 people were involved, most with minor injuries. Police arrested the driver on suspicion of failing to help the victims, and Santos said it was supporting the family.",
+   "sources": [
+    {
+     "publisher": "SBT News",
+     "title": "Goleiro do Santos e outras três pessoas morrem após naufrágio em Búzios",
+     "url": "https://sbtnews.sbt.com.br/noticia/brasil/goleiro-do-santos-desaparece-e-tres-pessoas-morrem-apos-naufragio-em-buzios",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (Portuguese)"
+    }
+   ],
+   "threadId": "buzios-boat-accident",
+   "threadTitle": "The Búzios boat accident",
+   "threadSummary": "A boat carrying a Santos footballer’s family capsized off Búzios, Brazil, on December 29, 2026."
+  },
+  {
+   "id": "nigeria-2027-budget",
+   "section": "more",
+   "title": "Nigeria’s President Tinubu presents a 69 trillion naira budget for 2027, saying debt service now takes under half of revenue",
+   "category": "Economy",
+   "region": "Africa · Nigeria",
+   "regions": [
+    "africa"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-29",
+   "whatChanged": "Bola Tinubu put his 2027 spending plan of 69.38 trillion naira to a joint session of the National Assembly on Tuesday.",
+   "body": "Tinubu said debt service would take about 47.5 percent of projected federal revenue, down from about 97 percent in 2022, and called the debt ratio moderate but demanding attention. Figures cited by Premium Times show total public debt reached 166.79 trillion naira in June 2026, about 35.5 percent of GDP, up from 87.38 trillion in June 2023. The budget comes weeks before a presidential election scheduled for January 2027.",
+   "sources": [
+    {
+     "publisher": "allAfrica (Premium Times)",
+     "title": "Nigeria: Tinubu presents N69.38 trillion 2027 budget",
+     "url": "https://allafrica.com/stories/202612300069.html",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "allAfrica",
+     "title": "Africa: All of Africa Today - December 30, 2026",
+     "url": "https://allafrica.com/stories/202612300102.html",
+     "publishedAt": "2026-12-30",
+     "kind": "Press review"
+    }
+   ],
+   "threadId": "nigeria-public-finances",
+   "threadTitle": "Nigeria’s public finances",
+   "threadSummary": "Nigeria’s budgets, debt and fiscal policy under President Bola Tinubu."
+  },
+  {
+   "id": "pakistan-record-militants-killed",
+   "section": "more",
+   "title": "Pakistan says its forces killed a record 4,813 militants in 2026",
+   "category": "Security",
+   "region": "Asia · Pakistan",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-30",
+   "whatChanged": "The information ministry’s annual assessment says the number of militants killed rose 85 percent from the previous year.",
+   "body": "The ministry says security forces carried out 77,610 operations, most of them in Balochistan, and that 1,408 people died in terrorism-related violence during the year, 534 civilians and 874 security personnel. It blamed groups it says are sponsored by India and operate from Afghanistan. The figures are the government’s own and have not been independently verified.",
+   "sources": [
+    {
+     "publisher": "Business Recorder",
+     "title": "Pakistan kills record 4,813 terrorists in 2026: ministry",
+     "url": "https://www.brecorder.com/news/40456046/pakistan-kills-record-4813-terrorists-in-2026-ministry",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (government figures)"
+    }
+   ],
+   "threadId": "pakistan-militancy",
+   "threadTitle": "Pakistan’s fight with militants",
+   "threadSummary": "Pakistan’s campaign against militant groups, including strikes across the border in Afghanistan."
+  },
+  {
+   "id": "langlands-anonymous-proof",
+   "section": "frontiers",
+   "field": "Science",
+   "title": "An anonymous, AI-assisted proof of a central piece of the Langlands program passes six of eight computer checks",
+   "category": "Mathematics",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-25 / 2026-12-30",
+   "body": "A repository posted anonymously on GitHub claims to prove the Langlands correspondence for all general linear groups over number fields, a central part of the programme linking number theory to automorphic forms, in about 18 million lines of formal Lean mathematics written with AI help. MIT mathematician Andrew Sutherland is auditing it with AI tools; by Wednesday afternoon six of eight machine checks had passed and none had rejected it. No one has confirmed who wrote it, and the checks do not show its definitions match the real conjectures.",
+   "whatChanged": "An independent audit has begun confirming that the enormous proof holds together under Lean’s rules, turning an anonymous post into a serious candidate result.",
+   "hook": "Remarkable if it holds, but a machine check of consistency is not yet proof that the right theorem was proved.",
+   "whyMatters": "If correct, it would settle a result many mathematicians thought was far in the future and show AI-assisted formal proof working at the frontier of pure mathematics.",
+   "uncertainty": "The author wrote both the proofs and the definitions they rest on, so experts still have to confirm that the formal statements mean what their names suggest. Two checker runs gave no verdict because the export was too large for that tool. Speculation about authorship, including about an Anthropic mathematician, is unconfirmed, and no AI system has been named.",
+   "watchNext": "The remaining audit checks, expert human review of the definitions, and any statement from the author or from AI developers.",
+   "keyFacts": [
+    "The proof is dated December 25, 2026, and the public repository appeared on December 29",
+    "It spans about 18 million lines in 129,496 Lean files",
+    "The challenge file states 3,858 theorems",
+    "Six of eight checks had passed as of 15:40 UTC on December 30, with none rejecting the proof"
+   ],
+   "report": [
+    {
+     "heading": "The claim",
+     "paragraphs": [
+      "The repository, signed only as anonymous, claims the Langlands correspondence for every general linear group over number fields. Reporting describes this as a large and central piece of the Langlands program, though not the whole of it. The work is written in Lean, a language in which a computer can verify each step, and contains about 18 million lines across 129,496 files; the exported proof runs to nearly 100 gigabytes. A short README accompanies it, dated to echo Robert Langlands’s own work of 1966."
+     ]
+    },
+    {
+     "heading": "The audit",
+     "paragraphs": [
+      "Andrew Sutherland of MIT is running an independent audit with the help of AI coding tools and posting results online. As of the afternoon of December 30, six of eight checks had passed, including a comparison against the challenge statements after an 18.5-hour run, and none had rejected the proof. Two runs of another checker produced no verdict because the export exceeded that tool’s size limit. Passing means each of the 3,858 stated theorems has a matching proof that relies only on Lean’s standard axioms; the audit page says this does not show the theorems mean what their names suggest."
+     ]
+    },
+    {
+     "heading": "What remains unknown",
+     "paragraphs": [
+      "Nobody has confirmed the author or the AI system involved. Some commentators have pointed to the style of the text and a comment in one file to suggest an Anthropic mathematician, Levent Alpöge, but the reporting stresses that this is speculation and no statement from him or the company has appeared. Hector Pasten of the Pontifical Catholic University of Chile told Scientific American that such a result had seemed far off and would let mathematicians reinterpret many number-theory objects. Earlier claimed AI proofs on this scale came from internal models at OpenAI or Anthropic, a reason for caution rather than a verdict."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-31/langlands-anonymous-proof.svg",
+    "alt": "A tall stack of proof pages beside a checklist of eight boxes, six of them ticked in copper and two still open, reflecting the audit’s six passed checks out of eight.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "AI Weekly",
+     "title": "MIT’s Sutherland audits anonymous Langlands proof on GitHub",
+     "url": "https://aiweekly.co/alerts/mits-sutherland-audits-anonymous-langlands-proof-on-github",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting (citing Scientific American)"
+    },
+    {
+     "publisher": "Nacionale",
+     "title": "Did AI solve the Langlands program? An anonymous proof is passing MIT's checks but isn't confirmed",
+     "url": "https://www.nacionale.com/en/articles/did-ai-solve-langlands-program-anonymous-proof-mit-checks-mathematics",
+     "publishedAt": "2026-12-30",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Startup Fortune",
+     "title": "An anonymous AI proof claims a huge piece of the Langlands program",
+     "url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ExplainX",
+     "title": "AI Langlands Proof on GitHub: Claimed vs Verified",
+     "url": "https://explainx.ai/blog/anonymous-github-ai-langlands-proof-18-million-lines-claimed-vs-verified-december-2026",
+     "publishedAt": "2026-12-30",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-and-research",
+   "threadTitle": "AI & scientific research",
+   "threadSummary": "How AI systems are being used to make, test and verify discoveries in science and mathematics."
+  },
+  {
+   "id": "claude-desktop-scanner-removed",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "Anthropic removes a hidden device-scanning test from its Claude desktop app after developers expose it",
+   "category": "AI privacy",
+   "region": "Global",
+   "regions": [],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27 / 2026-12-29",
+   "body": "Independent developers who took apart Anthropic’s Claude Desktop app found an encrypted module that collected machine identifiers, hardware details and security settings, including whether a VPN was in use or the computer was managed by an employer. Anthropic said it was a fraud-prevention test, run from December 15 to 27 on fewer than 10 percent of personal-plan accounts, to catch people creating and reselling fake accounts. It has removed the code from the app, says chats were never touched, and is deleting the data.",
+   "whatChanged": "Anthropic ended the test, stripped the module out in updates on December 28 and 29, and apologised for not disclosing it.",
+   "hook": "Small in scale, but a reminder that desktop AI apps sit close to users’ machines and need to say what they collect.",
+   "whyMatters": "AI assistants increasingly run as desktop apps with deep access to users’ computers, so undisclosed data collection, even for security, tests the trust companies ask users to place in them.",
+   "uncertainty": "Anthropic has described the data only in broad categories, has not said how accounts were chosen or whether any were restricted, and acknowledges the code could have reached data it did not collect. Related code in its mobile apps is switched off but not yet removed.",
+   "watchNext": "Mobile app updates removing the remaining code, a fuller account of what was collected and from whom, and whether data protection authorities ask questions.",
+   "keyFacts": [
+    "The test ran from December 15 to 27, 2026",
+    "It reached fewer than 10 percent of Free, Pro, Max and Ultra personal accounts; Team and Enterprise accounts were excluded",
+    "Updates on December 28 and 29 removed the module from Claude Desktop",
+    "Anthropic says the test never accessed chats or anything users typed"
+   ],
+   "report": [
+    {
+     "heading": "What developers found",
+     "paragraphs": [
+      "Around Christmas, developers who unpacked the desktop app published details of an encrypted component that stayed dormant until a key from Anthropic’s servers activated it. Once running, it gathered machine identifiers, hardware specifications and security settings, and Digital Trends reports it could check for a VPN or proxy and whether the machine was managed by an employer or school."
+     ]
+    },
+    {
+     "heading": "Anthropic’s explanation",
+     "paragraphs": [
+      "Anthropic confirmed on December 27 that the component was a fraud-prevention experiment meant to detect people who create accounts in bulk and resell them, and said it had ended. The company said the test never touched conversations or anything users typed, covered fewer than one in ten personal-plan users and excluded business accounts. It also acknowledged that the code went further than the test required and could have allowed access to data it did not actually collect."
+     ]
+    },
+    {
+     "heading": "What happens now",
+     "paragraphs": [
+      "App updates on December 28 and 29 removed the module, and Anthropic says the test is off for everyone. The company has begun deleting what was gathered, apart from data it is legally required to keep, and says users do not need to ask. An Anthropic representative, Addy Osmani, apologised on December 29, said the company should have been far more transparent and acknowledged that an apology alone would not restore trust. Related code in the iPhone and Android apps has been disabled, with removal promised in coming updates."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-31/claude-desktop-scanner-removed.svg",
+    "alt": "A laptop with a magnifying glass revealing a small chip hidden inside its screen, and a dashed arrow lifting it out, representing the hidden scanning module found and removed from a desktop app.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Crypto Briefing",
+     "title": "Anthropic pulls anti-fraud code from Claude Desktop, begins deleting collected data",
+     "url": "https://cryptobriefing.com/anthropic-removes-claude-desktop-anti-fraud-code/",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Digital Trends",
+     "title": "Anthropic pulls the plug on Claude’s system checks",
+     "url": "https://digitaltrends.com/computing/anthropic-pulls-the-plug-on-claudes-system-checks",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-user-privacy",
+   "threadTitle": "AI apps and user privacy",
+   "threadSummary": "How AI companies collect and handle data from the people who use their apps."
+  },
+  {
+   "id": "ai-ceos-house-hearing",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "The heads of five leading AI companies will testify to Congress on February 9 as Democrats take over the House",
+   "category": "AI policy",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-29",
+   "body": "The House Energy and Commerce Committee said on Tuesday that Dario Amodei of Anthropic, Sundar Pichai of Google, Mark Zuckerberg of Meta, Sam Altman of OpenAI and Elon Musk of SpaceX will appear at a hearing on February 9. Representative Frank Pallone, who is set to chair the committee when Democrats take control of Congress, said lawmakers have a responsibility to set governing rules for AI. The hearing follows AI-driven cyberattacks on government systems and calls from some executives for more oversight.",
+   "whatChanged": "Incoming Democratic committee leaders have scheduled a hearing with all five chief executives, signalling that AI rules will be an early priority of the new Congress.",
+   "hook": "A hearing is not a law, but it sets up the first big test of whether the new Congress will go beyond voluntary commitments.",
+   "whyMatters": "US oversight of frontier AI has so far rested largely on voluntary measures agreed with the White House in September; a Democratic-led Congress could push for binding rules.",
+   "uncertainty": "The committee has not published an agenda, and the White House has resisted measures that would slow AI development, citing competition with China. Any legislation would have to get through a divided government.",
+   "watchNext": "The hearing on February 9, the witnesses’ written testimony, and any AI bills introduced after the new Congress convenes on January 3.",
+   "keyFacts": [
+    "The hearing is set for February 9, 2027",
+    "Witnesses: Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman and Elon Musk",
+    "AI-fuelled cyberattacks have hit unemployment insurance systems in at least 17 states, AP reports",
+    "A September accord between the companies and President Trump centred on voluntary measures"
+   ],
+   "report": [
+    {
+     "heading": "The hearing",
+     "paragraphs": [
+      "The committee announced on Tuesday that the five chief executives would testify on February 9. Pallone, who is due to take the gavel when Democrats assume control of both chambers next week, said Congress has a responsibility to establish rules for AI and that he hoped the companies would be a productive part of that process."
+     ]
+    },
+    {
+     "heading": "The backdrop",
+     "paragraphs": [
+      "AP reports that AI-assisted cyberattacks have reached government agencies, including unemployment insurance systems in at least 17 states, and that experts worry advanced systems could eventually defeat encryption. Altman asked last week for more comprehensive federal oversight, writing that models are now smarter than people in some important ways. A November report by the evaluation group METR found Anthropic developing its systems about twice as fast as a year earlier."
+     ]
+    },
+    {
+     "heading": "The politics",
+     "paragraphs": [
+      "CBS notes that President Trump has seemed reluctant to slow AI development, arguing that the United States must beat China. In September, some AI executives called for the government to manage risks by limiting the speed of development, and the accord the companies reached with Trump that month relied mostly on voluntary steps. With Democrats running the House and Senate from January, the hearing will be an early sign of whether lawmakers try to write those commitments into law."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2026-12-31/ai-ceos-house-hearing.svg",
+    "alt": "A congressional hearing room with a curved raised dais facing a witness table with five microphones and five empty chairs, for the five chief executives due to testify.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Washington Times (AP)",
+     "title": "Top AI company leaders set to testify before Congress in February as security fears grow",
+     "url": "https://www.washingtontimes.com/news/2026/dec/29/top-ai-company-leaders-set-testify-congress-february-security-fears/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting (wire)"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "AI CEOs to testify before Congress in February",
+     "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments and companies are trying to manage the risks of the most capable AI systems."
+  },
+  {
+   "id": "congo-ebola-outbreak-still",
+   "section": "still",
+   "title": "Congo’s Ebola deaths reach 7,184 as the virus is confirmed on an island near Kisangani and a new health zone is hit",
+   "category": "Health",
+   "region": "Africa · DR Congo",
+   "regions": [
+    "africa"
+   ],
+   "status": "Still matters",
+   "eventDate": "2026-12-27 / 2026-12-30",
+   "body": "Congolese health authorities have recorded more than 14,000 confirmed cases and 7,184 deaths in the Bundibugyo Ebola outbreak across eight provinces, the UN said on Wednesday. The latest report, for December 28, added 55 cases and 43 deaths, all in Ituri and North Kivu, and a newly affected health zone, Kamango. Separately, the virus was confirmed on Kisanga Island near Kisangani, where 30 people died over the past month. Four provinces have gone 42 days without cases and can now be declared free of the disease.",
+   "whatChanged": "The death toll rose by more than 100 in the latest figures, and the virus surfaced near Kisangani, far from the eastern hotspots, even as four other provinces cleared it.",
+   "whyMatters": "The outbreak has killed more than 7,000 people since spring, and spread around a river hub such as Kisangani would make it harder to contain while violence in the east already hampers the response.",
+   "uncertainty": "Sources give different start dates and slightly different totals, confirmed counts may miss deaths in insecure areas, and it is not yet known how the virus reached Kisanga Island.",
+   "watchNext": "Further cases around Kisangani, the daily trend in Ituri and North Kivu, and formal declarations that four provinces are free of Ebola.",
+   "keyFacts": [
+    "More than 14,000 confirmed cases and 7,184 deaths across eight provinces, as of the UN’s December 30 update",
+    "The December 28 report added 55 confirmed cases and 43 deaths",
+    "Ituri alone has recorded 8,870 cases and 4,261 deaths",
+    "297 frontline health workers have been infected"
+   ],
+   "report": [
+    {
+     "heading": "The latest figures",
+     "paragraphs": [
+      "UN News reported on Wednesday that Congolese authorities have confirmed more than 14,000 cases and 7,184 deaths. The situation report for December 28 recorded 55 new cases, 18 in Ituri and 37 in North Kivu, and 43 deaths, and added Kamango in North Kivu to the list of affected health zones. The two provinces account for all new infections and 94 percent of the total; Ituri alone has 8,870 cases and 4,261 deaths. The WHO says South Kivu, Nord-Ubangi, Sud-Ubangi and Bas-Uélé have passed the 42-day mark needed to be declared free of Ebola."
+     ]
+    },
+    {
+     "heading": "A case cluster near Kisangani",
+     "paragraphs": [
+      "Africanews reported that Ebola was confirmed on Kisanga Island near Kisangani, in Tshopo province, after 30 deaths there over the past month. Samples from two people who died tested positive, and a third patient is being treated at the city’s Meteo treatment centre. The same report, citing the health ministry, put the national total a day earlier at 14,001 cases and 7,066 deaths, with death rates among confirmed cases of 48 percent in Ituri and 57 percent in North Kivu."
+     ]
+    },
+    {
+     "heading": "The response",
+     "paragraphs": [
+      "Since the outbreak began, 297 frontline health workers have been infected, according to the UN, and 22 WHO-supported rapid response teams are deployed. Six of the eight affected provinces reported no new cases in the latest daily report. WHO chief Tedros Adhanom Ghebreyesus has said that peace is needed to stop Ebola in a region where armed conflict continues."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "UN News",
+     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+     "url": "https://news.un.org/en/story/2026/12/1169090",
+     "publishedAt": "2026-12-30",
+     "kind": "Primary (UN)"
+    },
+    {
+     "publisher": "Africanews",
+     "title": "Ebola detected on DR Congo island after 30 deaths reported",
+     "url": "https://www.africanews.com/2026/12/28/ebola-detected-on-dr-congo-island-after-30-deaths-reported/",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ebola-east-africa",
+   "threadTitle": "Ebola outbreak in Africa",
+   "threadSummary": "An outbreak of Bundibugyo Ebola centred on eastern Congo, declared a global health emergency in May 2026."
+  }
+ ],
+ "watch": [
+  {
+   "title": "The New Year truce, until January 1",
+   "text": "The pause in Ukraine is due to end at 21:01 GMT on Friday, and Ukraine says a final prisoner exchange is tentatively set for January 7."
+  },
+  {
+   "title": "Trump’s decision on Iran, in the coming days",
+   "text": "Axios reported that Trump is weighing a return to major combat against Iran soon, but no decision has been announced after Wednesday’s meeting."
+  },
+  {
+   "title": "A new UN chief and a new Congress, January 1 to 3",
+   "text": "Catherine Pollard becomes acting UN secretary-general on January 1 as António Guterres’s term ends, and Democrats take control of Congress on January 3."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Trump’s national security team discussed possible new strikes on Iran at Mar-a-Lago, five AI chief executives agreed to testify to Congress in February, and the nor’easter’s death toll rose to six.",
+   "briefs": []
+  },
+  "latin-america": {
+   "summary": "Havana kept denying any talks with Washington after the US strike, and a boat accident off Búzios killed a Santos goalkeeper and three members of his household.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "A 48-hour New Year truce began in Ukraine after a large prisoner exchange and heavy Russian strikes, and Poland insisted a drone that fell on its territory was Russian.",
+   "briefs": [
+    {
+     "title": "Investigators suspect a resident caused the explosion that brought down a block of flats in Leverkusen",
+     "text": "A four-storey building in Leverkusen’s Alkenrath district collapsed after a loud bang early on Monday, December 28. By Tuesday evening at least four people had died, three had been rescued, and rescuers said four more might still be under the rubble. Police are investigating a resident on initial suspicion of causing an explosion with fatal consequences; the suspect is in an induced coma, and the state interior minister said the blast came from above.",
+     "eventDate": "2026-12-28 / 2026-12-29",
+     "sources": [
+      {
+       "publisher": "blue News (dpa)",
+       "title": "House collapse in Leverkusen: police are investigating a resident, more deaths",
+       "url": "https://www.bluewin.ch/en/news/police-are-investigating-a-46-year-old-resident-another-person-has-died-li.3733322",
+       "publishedAt": "2026-12-29",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  },
+  "africa": {
+   "summary": "Niger’s deadline for expelling Mahamid Arabs arrived, Somalia appealed against a US remittance ban, food aid in Sudan fell to its lowest level of the year, and Congo’s Ebola toll passed 7,180.",
+   "briefs": []
+  },
+  "middle-east": {
+   "summary": "Iran claimed seven more tankers hit mines in the Strait of Hormuz as Washington weighed a return to strikes on Iran.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "Pakistan reported a record number of militants killed in 2026, and fuel oil from a tanker collision reached South Korea’s Jeju island.",
+   "briefs": [
+    {
+     "title": "Fuel oil from a Christmas Day tanker collision washes up on Jeju",
+     "text": "Clumps of heavy bunker fuel began coming ashore on the eastern coast of South Korea’s Jeju island around midday on Tuesday, four days after an oil tanker and a chemical tanker collided off Jindo County. Authorities estimate about 422,000 litres spilled. The coast guard has deployed 56 vessels, 10 aircraft and six drones, and no one was hurt in the collision.",
+     "eventDate": "2026-12-25 / 2026-12-29",
+     "sources": [
+      {
+       "publisher": "Korea JoongAng Daily",
+       "title": "Oil spill reaches Jeju coast four days after ship collision off Jindo",
+       "url": "https://www.koreajoongangdaily.com/korea/oil-spill-reaches-jeju-coast-four-days-after-ship-collision-off-jindo/13045572",
+       "publishedAt": "2026-12-29",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "oceania": {
+   "summary": "Sydney marked New Year’s Eve under heavy armed police protection, just over a year after the Bondi Beach attack.",
+   "briefs": [
+    {
+     "title": "Armed police patrol Sydney’s largest New Year’s Eve fireworks after the Bondi Beach attack",
+     "text": "Hundreds of police officers carrying semiautomatic rifles patrolled Sydney for New Year’s Eve, the first since two gunmen killed 15 people at a Jewish gathering on Bondi Beach in December 2025. The officers belong to a unit formed after the attack, and police said they were there as a deterrent. A government inquiry reported this month that there were no intelligence failures before the shooting but called for changes including reform of gun licensing.",
+     "eventDate": "2026-12-31",
+     "sources": [
+      {
+       "publisher": "NY1 (AP)",
+       "title": "Heavily armed police secure Sydney’s biggest New Year’s Eve fireworks",
+       "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/31/heavily-armed-police-secure-sydneys-biggest-new-years-eve-fireworks",
+       "publishedAt": "2026-12-31",
+       "kind": "Reporting (wire)"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

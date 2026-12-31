@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="452" rx="290" ry="16" fill="#0f1e2c"/>
+  <!-- tall stack of proof pages -->
+  <g stroke="#cfe3f2" stroke-width="5" fill="#13283a">
+    <rect x="150" y="380" width="250" height="34" rx="4"/>
+    <rect x="160" y="340" width="250" height="34" rx="4"/>
+    <rect x="145" y="300" width="250" height="34" rx="4"/>
+    <rect x="158" y="260" width="250" height="34" rx="4"/>
+    <rect x="150" y="220" width="250" height="34" rx="4"/>
+    <rect x="162" y="180" width="250" height="34" rx="4"/>
+    <rect x="152" y="140" width="250" height="34" rx="4"/>
+    <rect x="158" y="100" width="250" height="34" rx="4"/>
+  </g>
+  <g stroke="#5f7486" stroke-width="4" stroke-linecap="round">
+    <path d="M175 397 H330"/><path d="M185 357 H360"/><path d="M170 317 H300"/><path d="M183 277 H370"/>
+    <path d="M175 237 H320"/><path d="M187 197 H350"/><path d="M177 157 H310"/><path d="M183 117 H365"/>
+  </g>
+  <!-- checklist of eight: six ticked, two open -->
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#cfe3f2">
+      <rect x="500" y="86" width="34" height="34" rx="6"/>
+      <rect x="500" y="132" width="34" height="34" rx="6"/>
+      <rect x="500" y="178" width="34" height="34" rx="6"/>
+      <rect x="500" y="224" width="34" height="34" rx="6"/>
+      <rect x="500" y="270" width="34" height="34" rx="6"/>
+      <rect x="500" y="316" width="34" height="34" rx="6"/>
+    </g>
+    <g stroke="#5f7486" stroke-dasharray="8 7">
+      <rect x="500" y="362" width="34" height="34" rx="6"/>
+      <rect x="500" y="408" width="34" height="34" rx="6"/>
+    </g>
+    <g stroke="#d4a07d" stroke-width="7">
+      <path d="M507 104 L515 113 L530 92"/>
+      <path d="M507 150 L515 159 L530 138"/>
+      <path d="M507 196 L515 205 L530 184"/>
+      <path d="M507 242 L515 251 L530 230"/>
+      <path d="M507 288 L515 297 L530 276"/>
+      <path d="M507 334 L515 343 L530 322"/>
+    </g>
+    <g stroke="#2b4052" stroke-width="5">
+      <path d="M556 103 H660"/><path d="M556 149 H640"/><path d="M556 195 H670"/><path d="M556 241 H630"/>
+      <path d="M556 287 H655"/><path d="M556 333 H645"/><path d="M556 379 H625"/><path d="M556 425 H660"/>
+    </g>
+  </g>
+</svg>

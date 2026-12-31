@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <ellipse cx="400" cy="440" rx="300" ry="16" fill="#0f1e2c"/>
+  <!-- laptop -->
+  <rect x="200" y="110" width="360" height="230" rx="14" fill="#13283a" stroke="#cfe3f2" stroke-width="7"/>
+  <rect x="222" y="132" width="316" height="186" rx="6" fill="#0d1b28"/>
+  <path d="M150 352 H610 L585 392 H175 Z" fill="#1b3448" stroke="#cfe3f2" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M335 368 H425" stroke="#5f7486" stroke-width="6" stroke-linecap="round"/>
+  <!-- small chip hidden inside the screen -->
+  <g stroke="#5f7486" stroke-width="5" stroke-linecap="round">
+    <rect x="352" y="196" width="56" height="56" rx="6" fill="#13283a"/>
+    <path d="M366 196 V182"/><path d="M380 196 V182"/><path d="M394 196 V182"/>
+    <path d="M366 252 V266"/><path d="M380 252 V266"/><path d="M394 252 V266"/>
+  </g>
+  <!-- magnifying glass revealing it -->
+  <circle cx="420" cy="214" r="78" fill="#d4a07d" fill-opacity=".08" stroke="#d4a07d" stroke-width="9"/>
+  <path d="M476 270 L560 354" stroke="#d4a07d" stroke-width="18" stroke-linecap="round"/>
+  <!-- removal arrow lifting the chip out -->
+  <path d="M640 230 C690 200 690 140 640 115" fill="none" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <path d="M640 115 L662 112 M640 115 L648 135" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round"/>
+</svg>

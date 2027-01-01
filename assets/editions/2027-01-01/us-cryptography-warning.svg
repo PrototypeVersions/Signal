@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <!-- old padlock with an elliptic-curve emblem, cracked -->
+  <path d="M170 220 V175 A70 70 0 0 1 310 175 V220" fill="none" stroke="#5f7486" stroke-width="14" stroke-linecap="round"/>
+  <rect x="140" y="220" width="200" height="170" rx="18" fill="#13283a" stroke="#5f7486" stroke-width="6"/>
+  <path d="M175 340 C215 340 225 260 240 260 C255 260 265 340 305 340" fill="none" stroke="#cfe3f2" stroke-width="5"/>
+  <path d="M258 222 L236 280 L262 300 L232 388" fill="none" stroke="#09131d" stroke-width="9" stroke-linejoin="round"/>
+  <!-- arrow to new lock -->
+  <path d="M380 305 H455" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M445 290 L465 305 L445 320" fill="none" stroke="#cfe3f2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- new padlock with a lattice grid -->
+  <path d="M530 220 V175 A70 70 0 0 1 670 175 V220" fill="none" stroke="#d4a07d" stroke-width="14" stroke-linecap="round"/>
+  <rect x="500" y="220" width="200" height="170" rx="18" fill="#13283a" stroke="#d4a07d" stroke-width="6"/>
+  <g fill="#d4a07d">
+    <circle cx="545" cy="260" r="6"/><circle cx="600" cy="260" r="6"/><circle cx="655" cy="260" r="6"/>
+    <circle cx="545" cy="305" r="6"/><circle cx="600" cy="305" r="6"/><circle cx="655" cy="305" r="6"/>
+    <circle cx="545" cy="350" r="6"/><circle cx="600" cy="350" r="6"/><circle cx="655" cy="350" r="6"/>
+  </g>
+  <g stroke="#d4a07d" stroke-width="2" opacity="0.6">
+    <path d="M545 260 H655 M545 305 H655 M545 350 H655 M545 260 V350 M600 260 V350 M655 260 V350"/>
+  </g>
+</svg>

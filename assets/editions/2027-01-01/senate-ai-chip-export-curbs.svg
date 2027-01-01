@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <!-- processor pins -->
+  <g stroke="#5f7486" stroke-width="8" stroke-linecap="round">
+    <path d="M250 190 H210 M250 230 H210 M250 270 H210 M250 310 H210"/>
+    <path d="M490 190 H530 M490 230 H530 M490 270 H530 M490 310 H530"/>
+    <path d="M290 150 V110 M330 150 V110 M370 150 V110 M410 150 V110 M450 150 V110"/>
+    <path d="M290 350 V390 M330 350 V390 M370 350 V390 M410 350 V390 M450 350 V390"/>
+  </g>
+  <!-- chip body -->
+  <rect x="250" y="150" width="240" height="200" rx="18" fill="#13283a" stroke="#cfe3f2" stroke-width="6"/>
+  <rect x="300" y="195" width="140" height="110" rx="8" fill="#1b3448" stroke="#5f7486" stroke-width="4"/>
+  <!-- padlock over chip -->
+  <path d="M560 250 V215 A45 45 0 0 1 650 215 V250" fill="none" stroke="#d4a07d" stroke-width="12" stroke-linecap="round"/>
+  <rect x="540" y="250" width="130" height="105" rx="14" fill="#d4a07d"/>
+  <circle cx="605" cy="295" r="12" fill="#09131d"/>
+  <rect x="599" y="300" width="12" height="28" rx="4" fill="#09131d"/>
+</svg>

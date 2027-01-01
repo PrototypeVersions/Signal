@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <!-- chatbot speech bubble with a medical cross, tipping over -->
+  <g transform="rotate(-14 330 250)">
+    <path d="M170 140 H470 A30 30 0 0 1 500 170 V320 A30 30 0 0 1 470 350 H270 L215 400 L225 350 H170 A30 30 0 0 1 140 320 V170 A30 30 0 0 1 170 140 Z" fill="#13283a" stroke="#cfe3f2" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M295 185 H345 V220 H380 V270 H345 V305 H295 V270 H260 V220 H295 Z" fill="#cfe3f2" opacity="0.85"/>
+  </g>
+  <!-- three pushback arrows pressing on the bubble -->
+  <g stroke="#d4a07d" stroke-width="12" stroke-linecap="round" fill="none" stroke-linejoin="round">
+    <path d="M720 170 H585 M610 148 L582 170 L610 192" opacity="0.45"/>
+    <path d="M720 250 H570 M597 226 L567 250 L597 274"/>
+    <path d="M720 330 H585 M610 308 L582 330 L610 352" opacity="0.45"/>
+  </g>
+</svg>

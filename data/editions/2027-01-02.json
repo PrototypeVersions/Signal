@@ -1,0 +1,1147 @@
+{
+ "date": "2027-01-02",
+ "number": 74,
+ "cutoff": "2027-01-02T12:20:00Z",
+ "cutoffLabel": "6:20 AM CT",
+ "opening": "The United States and Israel resumed strikes on Iran, aiming at its supreme leader, and Iran fired back at Israel and Gulf states. Russia restarted long-range attacks as Ukraine’s truce ended, cyberattacks shut European bank services, and Sudan’s war reached Ethiopia.",
+ "leadStoryId": "us-israel-strikes-iran",
+ "stories": [
+  {
+   "id": "us-israel-strikes-iran",
+   "section": "world",
+   "title": "The United States and Israel resume strikes on Iran, targeting its supreme leader, and Iranian state media confirm Saeed Jalili was killed",
+   "category": "Conflict",
+   "region": "Middle East · Iran",
+   "regions": [
+    "middle-east",
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2027-01-01 / 2027-01-02",
+   "body": "Hours after saying nothing was imminent, President Trump announced a joint missile, air and drone attack on Iran late on Friday. Explosions were reported in at least 11 cities, including Tehran, Mashhad, Isfahan and Qom. Israel’s military called it the largest attack on Iran in its history, aimed at the supreme leader, senior Revolutionary Guard commanders and nuclear capabilities. Iranian state television confirmed the death of the senior official Saeed Jalili. Trump put the chance that Mojtaba Khamenei was killed at about even, and Iran has not said.",
+   "whatChanged": "Washington moved from weighing renewed strikes to carrying them out, and the opening wave went after Iran’s top leadership and the Fordow nuclear site.",
+   "whyMatters": "A direct attempt on Iran’s supreme leader, together with strikes on nuclear sites, marks the widest escalation of the war since the summer truce collapsed and threatens Gulf energy supplies.",
+   "uncertainty": "The supreme leader’s fate is unknown, and no overall Iranian casualty count has been published; local figures from Iranian officials differ. Damage to Fordow has not been independently assessed, and Iran has not confirmed which other officials were killed.",
+   "watchNext": "Any word on Mojtaba Khamenei, the emergency UN Security Council meeting Iran has requested, and the new Congress that convenes on Sunday, January 3.",
+   "keyFacts": [
+    "Trump announced the joint US-Israeli attack late on Friday, January 1",
+    "Explosions were reported in at least 11 Iranian cities",
+    "US Central Command said it dropped a GBU-43 bomb on an island used by the Revolutionary Guard",
+    "Iran told the IAEA that Fordow was attacked; no rise in off-site radiation was reported",
+    "Iranian state television confirmed the death of Saeed Jalili"
+   ],
+   "report": [
+    {
+     "heading": "What happened",
+     "paragraphs": [
+      "Trump announced on Truth Social that US and Israeli forces had begun a missile, air and drone attack on Iran, only hours after telling reporters at Mar-a-Lago that nothing was imminent. The Middle East Forum, citing Axios, reports that a US official said the decision to resume fighting had been made on Thursday evening. Israel’s military called the operation the largest attack on Iran in its history and said it was aimed at the supreme leader, senior Revolutionary Guard commanders and Iran’s nuclear weapons capabilities, with launch sites and air defences in central and western Iran among the targets.",
+      "Al Jazeera’s correspondent counted blasts in 11 cities, including Karaj, Qom and Hamedan; Iran’s Red Crescent said attacks hit more than 27 provinces. Central Command said it dropped a GBU-43 bomb on an unnamed island that the Revolutionary Guard uses to threaten shipping in the Strait of Hormuz. Iran’s atomic energy agency said the Fordow enrichment site was hit, and the IAEA said no increase in off-site radiation had been reported."
+     ]
+    },
+    {
+     "heading": "The leadership strikes",
+     "paragraphs": [
+      "Axios and the New York Times, as reported by Al Jazeera, said Israel tried to kill Mojtaba Khamenei, with a bunker linked to him in Mashhad struck in the first wave. Trump told the Times there was a 50-50 or perhaps 70-30 chance that he and the Revolutionary Guard chief had been killed, and that it would be clear within a day or two. Iranian state television confirmed the death of Saeed Jalili, the supreme leader’s representative on the Supreme National Security Council; the Tasnim agency said his wife and son were also killed."
+     ]
+    },
+    {
+     "heading": "Casualties and what comes next",
+     "paragraphs": [
+      "Iranian officials gave partial local tolls, including at least 10 dead in Isfahan and 13 in Fars province, with children among the victims; there is no national figure. Trump said he was not really looking for negotiations and that the campaign was far from finished, while Israel’s prime minister, Gadi Eisenkot, said diplomacy had been exhausted and warned of challenging days ahead. Iran has requested an emergency meeting of the UN Security Council."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Cities where strikes were reported",
+    "bounds": [
+     43,
+     24,
+     64,
+     40
+    ],
+    "countries": [
+     "364"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.5,
+      "lat": 27.2,
+      "kind": "water"
+     },
+     {
+      "label": "Caspian Sea",
+      "lon": 51,
+      "lat": 38.6,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of Iran with markers at Tehran, Qom, Isfahan and Mashhad, among the cities where explosions were reported.",
+    "caption": "Iran · approximate reporting locations, not a full list of targets"
+   },
+   "locations": [
+    {
+     "label": "Tehran",
+     "lon": 51.39,
+     "lat": 35.69
+    },
+    {
+     "label": "Qom",
+     "lon": 50.88,
+     "lat": 34.64
+    },
+    {
+     "label": "Isfahan",
+     "lon": 51.67,
+     "lat": 32.65
+    },
+    {
+     "label": "Mashhad",
+     "lon": 59.6,
+     "lat": 36.3
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Israel attack Iran again: What we know so far",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "publishedAt": "2027-01-02",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Live updates: Middle East war, US drops ‘mother of all bombs’ on Iran, UAE issues missile warnings",
+     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959",
+     "publishedAt": "2027-01-02",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Middle East Forum",
+     "title": "Flash Brief: U.S. and Israeli Strikes on Iran, January 1, 2027",
+     "url": "https://www.meforum.org/mef-reports/flash-brief-u-s-and-israeli-strikes-on-iran-january-1-2027",
+     "publishedAt": "2027-01-01",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "War with Iran has brought attacks on shipping and energy sites across the Gulf and sharply restricted traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "iran-gulf-retaliation",
+   "section": "world",
+   "title": "Iran fires missiles and drones at Israel and Gulf states, drones hit the US embassy in Riyadh, and Qatar halts operations at its gas ports",
+   "category": "Conflict",
+   "region": "Middle East · Gulf",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2027-01-02",
+   "body": "Iran answered within hours with missiles and drones aimed at Israel and at states hosting US forces. Saudi Arabia said it shot down five ballistic missiles heading for al-Kharj, and drones struck the US embassy in Riyadh, starting a fire, according to officials quoted by news agencies. In Dubai, debris from an interception killed an Indian man. QatarEnergy suspended port operations at Ras Laffan and Mesaieed after a drone hit a logistics site. The Revolutionary Guard also barred tankers from Gulf oil terminals.",
+   "whatChanged": "Iran’s response reached across the Gulf at once, striking near US and energy targets and formally threatening any oil terminal that loads tankers.",
+   "whyMatters": "Attacks on Gulf states and a halt at Qatar’s gas export ports put the region’s energy supplies and the safety of millions of residents and workers directly at risk.",
+   "uncertainty": "The Revolutionary Guard’s claims of destroyed bases in Israel, Bahrain and Kuwait have not been confirmed. Injury figures in Dubai differ between authorities, and Washington has not officially described the damage at its Riyadh embassy.",
+   "watchNext": "Whether Gulf states act on their stated right to respond, how long Qatar’s ports stay closed, and how oil prices move when trading reopens on Sunday evening.",
+   "keyFacts": [
+    "Saudi Arabia said it intercepted five ballistic missiles aimed at al-Kharj",
+    "Drones hit the US embassy in Riyadh, officials told AFP and AP",
+    "Jordan’s army said it destroyed all seven ballistic missiles fired at the kingdom",
+    "The Revolutionary Guard barred tankers from Gulf and Gulf of Oman oil terminals from 13:30 GMT on January 2",
+    "Brent crude settled at $90.33 on December 31, up 7.1 percent in a day"
+   ],
+   "report": [
+    {
+     "heading": "Where the attacks landed",
+     "paragraphs": [
+      "Iran fired at Israel and at Saudi Arabia, Kuwait, Qatar, Bahrain, Jordan and the United Arab Emirates, according to Al Jazeera and Gulf News. Saudi Arabia’s defence ministry said five ballistic missiles heading for al-Kharj were shot down. CBS News, citing AFP and AP, reported that drones struck the US embassy in Riyadh several times and set part of the building on fire; casualties were unclear. Iraq’s military reported five drone attacks on the US embassy in Baghdad.",
+      "Qatar’s interior ministry said a drone hit a logistics facility, causing damage but no injuries, and QatarEnergy suspended port operations at Ras Laffan and Mesaieed. In Dubai, debris from an interception killed an Indian national; officials gave differing injury counts. In Israel, sirens sounded nationwide and the ambulance service said it had treated 40 people, most with minor injuries."
+     ]
+    },
+    {
+     "heading": "Claims and reactions",
+     "paragraphs": [
+      "The Revolutionary Guard claimed it had destroyed targets including Israel’s defence ministry and US positions in Bahrain and Kuwait; none of these claims has been independently confirmed. The Gulf Cooperation Council called the strikes a flagrant violation of sovereignty, and the UAE said it reserved the right to respond. China condemned the military operations and called for them to stop, and India and Pakistan urged restraint."
+     ]
+    },
+    {
+     "heading": "Shipping and energy",
+     "paragraphs": [
+      "Iranian state broadcasting carried a Revolutionary Guard order barring tankers from oil terminals in the Gulf and the Gulf of Oman from 13:30 GMT on Saturday, warning that any terminal that defies it will be treated as a legitimate target. Al Jazeera reports that the Strait of Hormuz remains closed. Brent crude had already jumped 7.1 percent to $90.33 on Thursday on reports of renewed strikes; futures reopen on Sunday evening. Airlines including Lufthansa, Air France and British Airways suspended flights across the region."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Iran’s retaliation across the Gulf",
+    "bounds": [
+     34,
+     20,
+     60,
+     35
+    ],
+    "countries": [
+     "682",
+     "634",
+     "784",
+     "414",
+     "400"
+    ],
+    "labels": [
+     {
+      "label": "Persian Gulf",
+      "lon": 51.8,
+      "lat": 27.4,
+      "kind": "water"
+     },
+     {
+      "label": "Red Sea",
+      "lon": 37.5,
+      "lat": 22,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of the Gulf region highlighting Saudi Arabia, Qatar, the UAE, Kuwait and Jordan, with markers at Riyadh, Dubai and Baghdad.",
+    "caption": "States reporting Iranian attacks · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Riyadh",
+     "lon": 46.68,
+     "lat": 24.71
+    },
+    {
+     "label": "Dubai",
+     "lon": 55.27,
+     "lat": 25.2
+    },
+    {
+     "label": "Baghdad",
+     "lon": 44.37,
+     "lat": 33.31
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Gulf News",
+     "title": "Live updates: Middle East war, US drops ‘mother of all bombs’ on Iran, UAE issues missile warnings",
+     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959",
+     "publishedAt": "2027-01-02",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "CBS News",
+     "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "publishedAt": "2027-01-02",
+     "kind": "Live reporting"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "US and Israel attack Iran again: What we know so far",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "iran-gulf-war",
+   "threadTitle": "The Iran war and Gulf security",
+   "threadSummary": "War with Iran has brought attacks on shipping and energy sites across the Gulf and sharply restricted traffic through the Strait of Hormuz."
+  },
+  {
+   "id": "ukraine-christmas-ceasefire",
+   "section": "world",
+   "title": "Russia resumes long-range drone and bomb attacks on Ukraine hours after the New Year truce ends",
+   "category": "Conflict",
+   "region": "Europe · Ukraine",
+   "regions": [
+    "europe"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2027-01-01 / 2027-01-02",
+   "body": "The 48-hour truce expired at 21:01 GMT on Friday, and by Saturday morning Ukraine’s air force had tracked 107 Russian drones and missiles, saying 92 were shot down or jammed. Glide bombs hit Kharkiv, Sumy, Dnipropetrovsk and Zaporizhzhia regions. In Sumy, a drone struck a nine-storey apartment block, injuring 11 people. Ukraine’s army now says Russian fire killed 16 civilians during the truce; Russia says Ukraine broke it more than 4,000 times. Both sides expect a second pause for Orthodox Christmas.",
+   "whatChanged": "The quiet over Ukrainian cities lasted only as long as the truce: long-range attacks resumed overnight, and Ukraine raised its count of civilians killed during the pause from six to 16.",
+   "whyMatters": "The rapid return of strikes shows that short holiday truces, the only concrete result so far of US-mediated talks, have not yet changed the course of the war.",
+   "uncertainty": "Violation and casualty counts come from the two sides and are not independently verified, and the figures Ukraine has given changed during the truce. Russia’s claim to have hit a ship carrying military cargo in the Black Sea has not been confirmed.",
+   "watchNext": "The Orthodox Christmas truce from the evening of January 5 to the evening of January 7, Kyiv time, and a proposed exchange of 500 prisoners each around January 7.",
+   "keyFacts": [
+    "The truce ended at 21:01 GMT on January 1",
+    "Ukraine’s air force tracked 107 drones and missiles overnight and said 92 were downed or suppressed",
+    "A drone hit an apartment block in Sumy, injuring 11; 54 people were rescued",
+    "Ukraine’s army said Russian fire killed 16 civilians and wounded 44 during the truce",
+    "Russia’s defence ministry said Ukraine violated the truce 4,007 times"
+   ],
+   "report": [
+    {
+     "heading": "After the truce",
+     "paragraphs": [
+      "Air-raid alerts sounded in Kyiv and across northern and central Ukraine within minutes of the deadline, the Independent reported. The Kyiv Post, citing Ukraine’s air force, said Russia launched 107 drones and missiles overnight, including jet-powered drones and guided missiles from bombers, and that 92 were shot down or suppressed by 8 a.m. Glide bombs fell on Dnipropetrovsk, Kharkiv, Sumy and Zaporizhzhia regions. The worst reported hit was in Sumy, where a drone partly collapsed a nine-storey block; 11 people were hurt and rescuers brought out 54, including five children. Kyiv itself was reported generally quiet."
+     ]
+    },
+    {
+     "heading": "Competing tallies",
+     "paragraphs": [
+      "Ukraine’s army said on Saturday that Russian fire killed 16 civilians and wounded 44 during the pause, well above the six deaths it had counted on Friday morning. Kyiv put Russian violations at 9,775 by Friday evening, while Russia’s defence ministry said Ukrainian forces broke the truce 4,007 times, mostly with drones. Both sides say long-range missile and bomb attacks largely stopped during the pause. Russia also said it struck a vessel carrying cargo for Ukraine’s military in the Black Sea, a claim the Independent could not verify."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "Kremlin aide Yuri Ushakov said a new round of US-brokered talks could be held as early as January, while an anonymous US official said nothing was yet confirmed. TASS says the Orthodox Christmas truce will run from 00:01 Moscow time on January 6 to 00:01 on January 8, the same window as the evening of January 5 to the evening of January 7 in Kyiv. Ukraine’s negotiator David Arakhamia expects an exchange of 500 prisoners each around January 7. AFP, using Institute for the Study of War data, found Russia gained less than 70 square kilometres in 2026, its smallest annual advance of the full-scale war."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Attacks reported after the truce",
+    "bounds": [
+     30,
+     46,
+     40,
+     52.5
+    ],
+    "countries": [
+     "804"
+    ],
+    "labels": [],
+    "alt": "Map of eastern Ukraine with markers at Sumy, Kharkiv and Zaporizhzhia, where attacks were reported after the truce ended.",
+    "caption": "Eastern Ukraine · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Sumy",
+     "lon": 34.8,
+     "lat": 50.91
+    },
+    {
+     "label": "Kharkiv",
+     "lon": 36.23,
+     "lat": 49.99
+    },
+    {
+     "label": "Zaporizhzhia",
+     "lon": 35.14,
+     "lat": 47.84
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Kyiv Post",
+     "title": "Russian Drones, Bombers Attack Ukraine as Ceasefire Ends",
+     "url": "https://www.kyivpost.com/post/94366",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TheJournal.ie (AFP)",
+     "title": "Fragile New Year truce between Ukraine and Russia comes to an end",
+     "url": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/",
+     "publishedAt": "2027-01-02",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "France 24 (AFP) via NewsBreak",
+     "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "url": "https://www.newsbreak.com/france24-345686979/5103114044956-russia-ukraine-accuse-each-other-of-violations-as-fragile-new-year-ceasefire-ends",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TASS",
+     "title": "New Year ceasefire ends",
+     "url": "https://tass.com/defense/2244141",
+     "publishedAt": "2027-01-02",
+     "kind": "State media"
+    },
+    {
+     "publisher": "The Independent via Yahoo News",
+     "title": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends",
+     "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-putin-110328588.html",
+     "publishedAt": "2027-01-02",
+     "kind": "Live reporting"
+    }
+   ],
+   "threadId": "russia-ukraine-security",
+   "threadTitle": "Russia, Ukraine & European security",
+   "threadSummary": "Russia’s full-scale war on Ukraine, the US-led effort to end it, and the security of Ukraine’s European neighbours."
+  },
+  {
+   "id": "european-bank-cyberattacks",
+   "section": "world",
+   "title": "At least 18 European banks restrict online services after a wave of cyberattacks, and Italy blames AI for a tenfold rise in incidents",
+   "category": "Cybersecurity",
+   "region": "Europe · Italy, Netherlands, Malta",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-24 / 2027-01-04",
+   "body": "Banks in six European countries have cut back online services over the past two weeks, some after breaches and others as a precaution. In Italy, CSE, which runs IT systems for more than 200 banks, took online banking offline from Thursday evening until Monday morning after an attack that began on December 24 and locked out about five million customers. Italy’s government counted 1,422 cyber incidents from October to late December, against 137 a year earlier, and attributes the surge to AI tools. France’s prime minister called the attacks unprecedented.",
+   "whatChanged": "A cluster of bank outages across Europe has become a coordinated government concern, with Italy formally linking a tenfold jump in incidents to AI-driven attacks.",
+   "whyMatters": "When banks shut online services, people cannot pay bills or receive benefits, and the episode is the clearest sign yet that AI-assisted hacking is straining financial systems.",
+   "uncertainty": "No authority has linked the incidents in different countries, and Dutch officials say it is unclear whether they are connected. The claim that AI was used rests on statements by CSE’s chief executive and Italy’s government; no specific tool has been identified.",
+   "watchNext": "Whether CSE’s banks come back online as planned at 8 a.m. on Monday, January 4, and any coordinated response from the European Central Bank.",
+   "keyFacts": [
+    "At least 18 banks in six European countries restricted online services",
+    "CSE serves more than 200 Italian banks and cut services from December 31 to January 4",
+    "About five million CSE customers were locked out, its chief executive said",
+    "Italy recorded 1,422 cyber incidents from October 1 to December 28, against 137 a year earlier",
+    "Banks reported 90 cyber incidents to the ECB in 2026, twice the previous year’s pace"
+   ],
+   "report": [
+    {
+     "heading": "Who is affected",
+     "paragraphs": [
+      "The Record counts at least 18 banks in six countries. In the Netherlands, BNG Bank, which handles allowance payments for about 95 percent of municipalities, confirmed a security incident; in Wageningen, 116 residents could not receive their weekly allowance. ASN Bank stopped opening new accounts and NIBC closed its savings platform again. Malta’s Bank of Valletta confirmed a breach affecting customer data and partially restored services after three days. Germany’s Hanseatic Bank blamed a third-party provider, France’s Qonto cut connections for about 22,000 customers after an attack on a supplier, and Belgium’s Beobank suspended instant payments.",
+      "In Italy, the banking IT consortium CSE said an attack beginning on December 24 locked about five million customers out of online banking. Its chief executive told Quotidiano Nazionale the attack came via AI from sites in Singapore and the Far East, and that no money or data was stolen. Dutch IT Channel reports CSE suspended services from 6 p.m. on December 31 until 8 a.m. on January 4 for emergency maintenance."
+     ]
+    },
+    {
+     "heading": "The official response",
+     "paragraphs": [
+      "At a meeting chaired by Alfredo Mantovano, Italy’s government reported 1,422 incidents between October 1 and December 28, more than ten times the same period a year earlier, and attributed the rise to AI, particularly agentic systems. Reuters reports France’s prime minister, Sébastien Lecornu, described the attacks as unprecedented in scope. An ECB supervisor said banks reported 90 cyber incidents to the central bank in 2026, twice the previous year’s pace.",
+      "The pressure is not only European. Reuters reports that China’s biggest banks reinstated manual checks on corporate payments after thefts, and India’s central bank asked lenders to rehearse more than two dozen attack and fraud scenarios."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Banks restricting online services",
+    "bounds": [
+     -6,
+     34,
+     20,
+     56
+    ],
+    "countries": [
+     "380",
+     "528",
+     "276",
+     "250",
+     "056"
+    ],
+    "labels": [
+     {
+      "label": "Mediterranean Sea",
+      "lon": 5,
+      "lat": 38.5,
+      "kind": "water"
+     },
+     {
+      "label": "North Sea",
+      "lon": 3,
+      "lat": 55,
+      "kind": "water"
+     }
+    ],
+    "alt": "Map of western Europe highlighting Italy, the Netherlands, Germany, France and Belgium, with markers near Bologna, The Hague, Hamburg and Valletta in Malta.",
+    "caption": "Countries with affected banks · Malta too small to shade · approximate locations"
+   },
+   "locations": [
+    {
+     "label": "Bologna (CSE)",
+     "mapLabel": "Bologna",
+     "lon": 11.34,
+     "lat": 44.49
+    },
+    {
+     "label": "The Hague (BNG Bank)",
+     "mapLabel": "The Hague",
+     "lon": 4.3,
+     "lat": 52.08
+    },
+    {
+     "label": "Hamburg (Hanseatic Bank)",
+     "mapLabel": "Hamburg",
+     "lon": 9.99,
+     "lat": 53.55
+    },
+    {
+     "label": "Valletta (Bank of Valletta)",
+     "mapLabel": "Valletta",
+     "lon": 14.51,
+     "lat": 35.9
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "The Record",
+     "title": "European banks shut online services amid AI fears",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Dawn (Reuters)",
+     "title": "Banks strengthen their defences amid wave of year-end cyber attacks",
+     "url": "https://www.dawn.com/news/2054916",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Dutch IT Channel",
+     "title": "Italiaanse banken: IT-dienstverlener CSE legt online diensten stil na cyberaanval",
+     "url": "https://www.dutchitchannel.nl/news/768639/italiaanse-banken-it-dienstverlener-cse-legt-online-diensten-stil-na-cyberaanval",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "ColoradoBiz (Reuters)",
+     "title": "Banks in Europe and Asia tighten cyber defences after attacks",
+     "url": "https://coloradobiz.com/banks-in-europe-and-asia-tighten-cyber-defences-after-attacks/",
+     "publishedAt": "2026-12-30",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-cybersecurity-acceleration",
+   "threadTitle": "AI and the cybersecurity race",
+   "threadSummary": "How advanced AI is changing both cyberattacks and cyber defence."
+  },
+  {
+   "id": "sudan-ethiopia-border",
+   "section": "world",
+   "title": "Sudan’s war spreads to the Ethiopian border as a town of 178,000 empties and Ethiopia’s leader accuses outside powers",
+   "category": "Conflict",
+   "region": "Africa · Sudan, Ethiopia",
+   "regions": [
+    "africa"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-30 / 2027-01-01",
+   "body": "Fighting around Sudan’s eastern Gedaref state has reached the Ethiopian frontier. Residents told AFP that the Ethiopian border town of Metema, officially home to 178,000 people, was deserted on Friday after a week of bombardment. Sudan says the Rapid Support Forces are attacking from Ethiopian territory, has declared Ethiopia an aggressor state and recalled its ambassador. Ethiopia denies involvement. In a five-page statement, Prime Minister Abiy Ahmed accused unnamed outside parties of exploiting Sudan’s war and said a war between the two countries would have no winner.",
+   "whatChanged": "The war has moved from accusations across the border to mass flight on the Ethiopian side, and the two governments have cut diplomatic ties to the level of open hostility.",
+   "whyMatters": "A direct clash between Sudan and Ethiopia would widen the world’s largest humanitarian crisis into a regional war in the Horn of Africa.",
+   "uncertainty": "Who is firing across the border is disputed: Ethiopia says Sudan bombed Metema, Sudan says the RSF attacks from Ethiopia, and neither account has been independently confirmed.",
+   "watchNext": "Whether the UN or the African Union acts on Sudan’s request for sanctions on Ethiopia, and where people displaced from Gedaref and Metema find aid.",
+   "keyFacts": [
+    "Metema, officially home to 178,000 people, was reported deserted on January 1",
+    "About 10,000 people fled clashes around Gallabat on December 30",
+    "The UN says more than 150,000 people fled Gedaref state in December",
+    "Sudan declared Ethiopia an aggressor state and recalled its ambassador",
+    "A drone strike on a hotel in Gedaref on December 31 killed three people, including an Al Jazeera journalist"
+   ],
+   "report": [
+    {
+     "heading": "A border town empties",
+     "paragraphs": [
+      "Residents interviewed by AFP said Metema was deserted on Friday after a week of fighting and bombardment, with many heading for Kokit, about 16 kilometres away; the fare for that short trip reportedly rose from about 100 birr to 30,000. Around 10,000 people fled clashes near Gallabat, just across the border in Sudan, on December 30. The UN says more than 150,000 people left Gedaref state in December, and satellite imagery analysed by Yale’s Humanitarian Research Lab corroborates damage and fighting in the area."
+     ]
+    },
+    {
+     "heading": "Accusations across the frontier",
+     "paragraphs": [
+      "Sudan’s army says the RSF is attacking its positions from Ethiopian soil. Khartoum has declared Ethiopia an aggressor state, recalled its ambassador and asked the UN and the African Union to impose sanctions. Ethiopia accuses Sudan of bombing Metema and denies that attacks come from its territory.",
+      "On Friday Abiy published a statement on Ethiopia’s relations with the Arab world in which he accused Sudan of letting unnamed outside parties use its civil war to settle scores with Ethiopia. He also accused Egypt of turning regional institutions against Ethiopia, after the Arab League adopted a resolution on Tuesday condemning alleged Ethiopian attacks on Sudan. Any war between the two countries, he wrote, would have no winner."
+     ]
+    },
+    {
+     "heading": "Background",
+     "paragraphs": [
+      "Gedaref holds farmland and grain reserves central to Sudan’s food supply. On Thursday, five drones struck a hotel there, killing three people including Al Jazeera’s El Tayib Hassan and injuring 18; Sudan blames the RSF."
+     ]
+    }
+   ],
+   "visual": {
+    "type": "map",
+    "title": "Sudan’s eastern front reaches Ethiopia",
+    "bounds": [
+     30,
+     9,
+     42,
+     18
+    ],
+    "countries": [
+     "729",
+     "231"
+    ],
+    "labels": [],
+    "alt": "Map of eastern Sudan and northwestern Ethiopia with markers at Gedaref in Sudan and Metema on the Ethiopian side of the border.",
+    "caption": "Sudan and Ethiopia · approximate reporting locations"
+   },
+   "locations": [
+    {
+     "label": "Gedaref",
+     "lon": 35.38,
+     "lat": 14.03
+    },
+    {
+     "label": "Metema",
+     "lon": 36.2,
+     "lat": 12.96
+    }
+   ],
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+     "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+     "publishedAt": "2027-01-01",
+     "kind": "Analysis"
+    },
+    {
+     "publisher": "Al Jazeera",
+     "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "AFREEQUE (AFP)",
+     "title": "Residents flee Ethiopian town of Metema after bombardments",
+     "url": "https://afreeque.com/en/news/residents-flee-ethiopian-town-of-metema-after-bombardments",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting (news digest)"
+    }
+   ],
+   "threadId": "sudan-war-humanitarian-crisis",
+   "threadTitle": "Sudan’s war and humanitarian crisis",
+   "threadSummary": "The war between Sudan’s army and the Rapid Support Forces has created the world’s largest humanitarian crisis."
+  },
+  {
+   "id": "gurez-avalanche",
+   "section": "more",
+   "title": "The death toll from avalanches in Kashmir’s Gurez valley rises to at least 72 across two villages",
+   "category": "Disaster",
+   "region": "Asia · India (Kashmir)",
+   "regions": [
+    "asia"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-27 / 2027-01-01",
+   "whatChanged": "Officials now count 59 dead in Gund Gul Sheikh and 13 in a second village, Abdulahan, up from about 30 confirmed deaths a day earlier.",
+   "body": "Jammu and Kashmir’s deputy chief minister, Surinder Choudhary, put the toll at 72 on Friday, according to reports compiled by AFREEQUE; about ten people were still missing. The first avalanche probably struck on December 27 and went undetected for days because of a communications blackout, a local official told Greater Kashmir. Snow and poor visibility have slowed helicopter flights and kept rescue teams from reaching the villages by road.",
+   "sources": [
+    {
+     "publisher": "AFREEQUE",
+     "title": "Two avalanches kill 72 in Indian Kashmir",
+     "url": "https://afreeque.com/en/news/two-avalanches-kill-72-in-indian-kashmir",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting (news digest)"
+    },
+    {
+     "publisher": "Greater Kashmir",
+     "title": "Gurez avalanche may have gone undetected for days amid communication blackout",
+     "url": "https://www.greaterkashmir.com/kashmir/gurez-avalanche-may-have-gone-undetected-for-days-amid-communication-blackout-12970364",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "India Blooms",
+     "title": "Gurez avalanche tragedy: Snowbound roads, blizzards hamper rescue as death toll crosses 65",
+     "url": "https://www.indiablooms.com/news/gurez-avalanche-tragedy-snowbound-roads-blizzards-hamper-rescue-as-death-toll-crosses-65/details",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "kashmir-gurez-avalanche",
+   "threadTitle": "The Gurez avalanche",
+   "threadSummary": "An avalanche buried the village of Gund Gul Sheikh in the Gurez valley of Indian-administered Kashmir in late December 2026."
+  },
+  {
+   "id": "us-strikes-havana",
+   "section": "more",
+   "title": "US intelligence chiefs tell Congress Cuba is advancing its drone programme, as Trump says all options are open",
+   "category": "Diplomacy",
+   "region": "Latin America · Cuba",
+   "regions": [
+    "latin-america",
+    "north-america"
+   ],
+   "status": "Meaningful update",
+   "eventDate": "2026-12-31 / 2027-01-01",
+   "whatChanged": "A letter from the director of national intelligence and the CIA director laid out the intelligence case behind Monday’s strike on Havana, and a senior Democrat said it did not justify the attack.",
+   "body": "The five-page letter, dated December 31, says Cuba is moving forward rapidly with unmanned systems and could threaten American people and property if its government felt endangered. Representative Jim Himes replied that drone progress does not show a threat to the United States. Trump declined to rule out ground troops, and soldiers and tanks were deployed around Havana. Cuba says the drones built at the bombed site were for defence only.",
+   "sources": [
+    {
+     "publisher": "ABC News",
+     "title": "US intelligence officials say Cuba is ‘moving forward rapidly’ with drone capabilities",
+     "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Around Prague",
+     "title": "Cuba News Today, January 1, 2027: Trump Leaves Troop Option Open, Soldiers Patrol Havana",
+     "url": "https://aroundprague.cz/en/news/world/cuba-news-today-january-1-2027-trump-leaves-troop-option-open-soldiers-patrol",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting (news digest)"
+    }
+   ],
+   "threadId": "us-cuba-relations",
+   "threadTitle": "The United States and Cuba",
+   "threadSummary": "Washington’s pressure campaign against Cuba’s government, which escalated in December 2026 into a US strike on Havana."
+  },
+  {
+   "id": "taiwan-lai-new-year",
+   "section": "more",
+   "title": "Taiwan’s President Lai calls for peace backed by stronger defences, after Xi urges Taiwanese to join reunification",
+   "category": "Politics",
+   "region": "Asia · Taiwan",
+   "regions": [
+    "asia"
+   ],
+   "status": "This week",
+   "eventDate": "2026-12-31 / 2027-01-01",
+   "whatChanged": "In their New Year messages, Xi Jinping invited people in Taiwan to join peaceful reunification, and Lai answered that Taiwan’s democracy is not a provocation.",
+   "body": "Lai said peace is what people on both sides of the Taiwan Strait want, but that Taiwan must keep strengthening its defences, its laws on national security and its economic resilience, and deepen ties with other democracies. Without naming him, he also pushed back on President Trump’s recent remarks blurring Taiwanese and Chinese manufacturing, saying the two must never be conflated.",
+   "sources": [
+    {
+     "publisher": "KSAT (Associated Press)",
+     "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification",
+     "url": "https://www.ksat.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+     "publishedAt": "2027-01-01",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TaiwanPlus",
+     "title": "Lai Gives New Year Speech - Jan. 01, 2027",
+     "url": "https://www.taiwanplus.com/news/newscasts/taiwanplus-news/270101014/lai-gives-new-year-speech-jan-01-2027",
+     "publishedAt": "2027-01-01",
+     "kind": "Broadcast"
+    }
+   ],
+   "threadId": "taiwan-china-relations",
+   "threadTitle": "Taiwan and China",
+   "threadSummary": "Beijing’s military and political pressure on Taiwan and Taipei’s response."
+  },
+  {
+   "id": "unifil-mandate-ends",
+   "section": "more",
+   "title": "The UN peacekeeping mission in Lebanon ends its mandate after nearly 49 years and begins a year-long withdrawal",
+   "category": "Security",
+   "region": "Middle East · Lebanon",
+   "regions": [
+    "middle-east"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-31",
+   "whatChanged": "UNIFIL’s mandate expired on December 31, and its roughly 7,500 troops have started a drawdown due to finish by the end of 2027.",
+   "body": "During the withdrawal, peacekeepers may still help Lebanon’s army clear mines and unexploded ordnance and support its navy. No replacement force has been agreed; the Security Council aims to decide on future support for Lebanon by March 31. Outgoing Secretary-General António Guterres said the mission had saved countless lives and called for Israeli forces to withdraw from all areas north of the Blue Line.",
+   "sources": [
+    {
+     "publisher": "Al Jazeera",
+     "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+     "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "UNIFIL concludes mandate in Lebanon, begins one-year withdrawal process",
+     "url": "https://aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "lebanon-hezbollah-standoff",
+   "threadTitle": "Lebanon’s standoff with Hezbollah",
+   "threadSummary": "Lebanon’s government is pressing to disarm Hezbollah under a US-brokered framework while Israel keeps striking the group and its supporters protest in Beirut."
+  },
+  {
+   "id": "eu-russian-lng-ban",
+   "section": "more",
+   "title": "The European Union’s ban on all imports of Russian liquefied natural gas takes effect",
+   "category": "Energy",
+   "region": "Europe",
+   "regions": [
+    "europe"
+   ],
+   "status": "Major development",
+   "eventDate": "2027-01-01",
+   "whatChanged": "From January 1, Russian LNG is barred from the EU even under long-term contracts, ending a trade that grew during 2026.",
+   "body": "Pipeline gas bought from Russia under long-term contracts is due to be banned from September 30, with a possible delay to November 1 if storage targets are at risk. Cargoes from Russia’s Yamal project arrived faster than usual before the deadline, and EU imports of Russian gas rose in 2026 as the Middle East war pushed buyers away from other suppliers. Russian cargoes are expected to be redirected to Asia, and some southeastern European countries face short-term supply strains.",
+   "sources": [
+    {
+     "publisher": "Gulf Today (WAM)",
+     "title": "EU to ban all Russian LNG imports from January 2027",
+     "url": "https://www.gulftoday.ae/business/2026/12/29/eu-to-ban-all-russian-lng-imports-from-january-2027",
+     "publishedAt": "2026-12-29",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Upstream",
+     "title": "EU braces for Russian gas ban that’s set to redraw global trade routes",
+     "url": "https://www.upstreamonline.com/energy-security/eu-braces-for-russian-gas-ban-thats-set-to-redraw-global-trade-routes/2-1-2087847",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "eu-russian-energy",
+   "threadTitle": "Europe’s break from Russian energy",
+   "threadSummary": "The European Union’s step-by-step ban on Russian gas and other energy imports."
+  },
+  {
+   "id": "china-draft-ai-law",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "China’s legislature begins reviewing its first comprehensive AI law, an 81-article draft the public has not yet seen",
+   "category": "AI regulation",
+   "region": "Asia · China",
+   "regions": [
+    "asia"
+   ],
+   "status": "Major development",
+   "eventDate": "2026-12-28 / 2026-12-31",
+   "body": "The Standing Committee of China’s National People’s Congress held a first reading this week of a draft artificial intelligence law with six chapters and 81 articles. According to the official Xinhua summary, it would create a national coordination mechanism, a safety-risk system covering the whole life of AI products, tiered rules by risk, and special requirements for what it calls key AI. The full text has not been published, no vote date has been set, and no penalty amounts have been disclosed.",
+   "whatChanged": "China has moved from piecemeal AI rules, such as those on algorithms and generative AI, to a single national AI law now before its top legislature.",
+   "hook": "An early step: the law is only at first reading and its text is still secret, but it signals how Beijing intends to govern the technology.",
+   "whyMatters": "A national AI law in China would set rules for one of the world’s two largest AI industries and for foreign companies operating there, as the United States and Europe take different approaches.",
+   "uncertainty": "Only a state-media summary is public. Key terms such as key AI are undefined, and the liability provisions and fines are unknown. Chinese laws usually need more than one reading before passage.",
+   "watchNext": "Publication of the draft text for public comment, and the timing of a second reading.",
+   "keyFacts": [
+    "The draft had its first reading on December 28, 2026",
+    "It has six chapters and 81 articles, Xinhua reports",
+    "It proposes tiered, risk-based governance and special rules for key AI",
+    "The full text had not been released as of December 29",
+    "No vote date or penalty amounts have been announced"
+   ],
+   "report": [
+    {
+     "heading": "What is in the draft",
+     "paragraphs": [
+      "The draft was submitted to the 26th session of the 14th NPC Standing Committee, which opened on Monday, December 28. State media describe a people-centred law that promotes independent innovation and international cooperation alongside safety. According to the Xinhua summary carried by China Daily and Anadolu, it would set up a national coordination mechanism for AI, a system to prevent safety risks across the full life cycle of AI systems, a tiered and categorised approach to governance, ethical principles, and special rules for key AI, with room for sector-specific regulation."
+     ]
+    },
+    {
+     "heading": "What is missing",
+     "paragraphs": [
+      "An analysis by Let’s Data Science notes that the full text has not been released and that the public summary does not define key AI or list any fines, liability caps or division of duties between developers and deployers. It reports that the Chinese-language Xinhua account mentions a liability chapter covering failures to meet safety obligations. The analysis adds that the bill has no legal effect yet and that no vote was expected during the session.",
+      "The South China Morning Post describes the measure as China’s first comprehensive AI law, building on earlier targeted rules for recommendation algorithms, deepfakes and generative AI services."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "Major Chinese laws are normally published for public comment after a first reading and revised over later sessions. The timing of the next reading has not been announced."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2027-01-02/china-draft-ai-law.svg",
+    "alt": "A judge’s gavel resting beside a processor chip, representing China’s legislature reviewing a law to govern artificial intelligence.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "South China Morning Post",
+     "title": "China’s top legislature begins reviewing first comprehensive AI law",
+     "url": "https://scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "China Daily (Xinhua)",
+     "title": "China’s top legislature mulls draft AI law",
+     "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+     "publishedAt": "2026-12-28",
+     "kind": "State media"
+    },
+    {
+     "publisher": "Anadolu Agency",
+     "title": "China unveils landmark draft law on artificial intelligence",
+     "url": "https://aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228",
+     "publishedAt": "2026-12-28",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "Let’s Data Science",
+     "title": "China’s AI law has 81 articles. The public hasn’t seen any",
+     "url": "https://letsdatascience.com/blog/chinas-ai-law-has-81-articles-public-hasnt-seen-any",
+     "publishedAt": "2026-12-29",
+     "kind": "Analysis"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments and companies are trying to manage the risks of the most capable AI systems."
+  },
+  {
+   "id": "ny-raise-act-in-effect",
+   "section": "frontiers",
+   "field": "AI",
+   "title": "New York’s AI safety law takes effect, requiring the largest developers to report serious incidents within 72 hours",
+   "category": "AI regulation",
+   "region": "North America · United States",
+   "regions": [
+    "north-america"
+   ],
+   "status": "Major development",
+   "eventDate": "2027-01-01",
+   "body": "New York’s RAISE Act applies from January 1 to developers of frontier models trained with more than ten to the power of 26 operations. Those with more than $500 million in annual revenue must publish safety frameworks, file disclosure statements and report critical safety incidents to the state within 72 hours, or within 24 hours to law enforcement if lives are at imminent risk. The attorney general can seek fines of up to $1 million for a first violation and $3 million for later ones. A new office in the Department of Financial Services oversees compliance.",
+   "whatChanged": "The incident-reporting and transparency duties that New York enacted in 2025 and amended in March are now legally binding on the biggest AI companies.",
+   "hook": "A real enforcement start, though critics doubt that self-reported incidents and published frameworks will reveal much.",
+   "whyMatters": "Together with California’s law, New York’s rules create the first binding incident-reporting regime in the United States for the most capable AI systems, despite the White House push for federal rules to override state laws.",
+   "uncertainty": "The definition of a reportable incident is narrow, and there is no private right to sue. A federal challenge to state AI laws has been reported but not confirmed in court, and two of the six largest developers had not finished registering as of late December.",
+   "watchNext": "The first enforcement actions, any federal legal challenge, and the new office’s first public report, due in early 2028.",
+   "keyFacts": [
+    "The law took effect on January 1, 2027",
+    "It covers models trained with more than ten to the power of 26 operations",
+    "Developers with over $500 million in revenue must report critical incidents within 72 hours",
+    "Fines can reach $1 million for a first violation and $3 million for later ones",
+    "Four of the six largest developers had registered, the state’s financial services superintendent said"
+   ],
+   "report": [
+    {
+     "heading": "What the law requires",
+     "paragraphs": [
+      "According to an analysis by the law firm Wiley, the final RAISE Act combines the version Governor Kathy Hochul signed in December 2025 with a chapter amendment signed in March 2026 that aligned much of it with California’s SB 53. Every frontier developer must publish a transparency report before deploying a new or substantially modified model. Large frontier developers, those with more than $500 million in annual revenue, must also publish a frontier AI framework, file a disclosure statement every two years, and send quarterly summaries of their assessments of catastrophic risk from internal use.",
+      "Critical safety incidents, defined mainly as death or injury, a catastrophic risk materialising, loss of control or deception that materially increases such risk, must be reported within 72 hours. Where there is an imminent risk of death or serious injury, developers must alert law enforcement within 24 hours."
+     ]
+    },
+    {
+     "heading": "Enforcement and reaction",
+     "paragraphs": [
+      "The attorney general can seek civil penalties of up to $1 million for a first violation and $3 million for subsequent ones; individuals cannot sue. A new office inside the Department of Financial Services, which TechCrunch names as DIGIT, has rulemaking powers and can fine developers $1,000 a day for failing to file disclosures. The registration portal opened in November, and Superintendent Jackie Bray said four of the six biggest developers had registered. Julia Stoyanovich of New York University has called the law transparency theatre to a large extent, while Fordham’s Chinmayi Sharma called it extremely exciting. Wiley notes the law sits in tension with the Trump administration’s effort to pre-empt state AI rules."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2027-01-02/ny-raise-act-in-effect.svg",
+    "alt": "A stopwatch beside a sealed envelope marked with a warning triangle, representing the 72-hour deadline for reporting serious AI safety incidents.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "Wiley",
+     "title": "New York Finalizes RAISE Act for Frontier AI Models; Law Takes Effect January 1, 2027",
+     "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+     "publishedAt": "2026-04-03",
+     "kind": "Legal analysis"
+    },
+    {
+     "publisher": "Let’s Data Science",
+     "title": "New York’s RAISE Act takes effect with 72-hour incident reporting",
+     "url": "https://letsdatascience.com/news/new-yorks-raise-act-takes-effect-with-72-hour-incident-repor-aea8ec7f",
+     "publishedAt": "2026-12-31",
+     "kind": "Reporting"
+    },
+    {
+     "publisher": "TechCrunch",
+     "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
+     "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+     "publishedAt": "2026-11-10",
+     "kind": "Reporting"
+    }
+   ],
+   "threadId": "ai-security-governance",
+   "threadTitle": "Governing advanced AI risks",
+   "threadSummary": "How governments and companies are trying to manage the risks of the most capable AI systems."
+  },
+  {
+   "id": "mit-superconductor-defects",
+   "section": "frontiers",
+   "field": "Energy",
+   "title": "MIT researchers use reinforcement learning to design defects that could let superconducting films for fusion magnets carry more current",
+   "category": "Materials for fusion",
+   "region": "Global",
+   "regions": [],
+   "status": "Research result",
+   "eventDate": "2026-12-31",
+   "body": "A team led by Mingda Li at MIT trained a reinforcement learning system to choose where to place tiny non-superconducting inclusions in a thin superconducting film, using physics simulations to score each layout. In the journal Newton, they report a fifteen-fold gain in maximum current density compared with random defect layouts, and nearly 50 percent more than a film with no defects. The work is entirely simulated; the researchers have not yet made or tested the designed materials.",
+   "whatChanged": "A peer-reviewed study shows an AI method can search defect designs for high-temperature superconductors far faster than trial and error, at least in simulation.",
+   "hook": "A promising simulation result for the tapes used in fusion magnets, not yet a demonstrated material.",
+   "whyMatters": "Fusion and other high-field magnets depend on superconducting tapes that carry as much current as possible, and better defect engineering could make those magnets smaller or stronger.",
+   "uncertainty": "The results come from a simplified two-dimensional model that leaves out many real-world factors, such as three-dimensional effects and thermal fluctuations, and no experiment has tested them. The fifteen-fold figure is measured against random layouts, not against today’s best materials.",
+   "watchNext": "Laboratory tests of the designed films and whether the method can be built into magnet-tape manufacturing.",
+   "keyFacts": [
+    "The paper appeared in the journal Newton on December 31, 2026",
+    "It reports up to a fifteen-fold increase in maximum current density over random defect layouts",
+    "The best designs beat a defect-free film by nearly 50 percent, MIT says",
+    "The work used simulations and a trained surrogate model, not physical samples",
+    "Funding came from the US Department of Energy, the National Science Foundation and the MIT Energy Initiative"
+   ],
+   "report": [
+    {
+     "heading": "What the researchers did",
+     "paragraphs": [
+      "Superconductors carry current without resistance, but in the strong magnetic fields inside fusion reactors, tiny whirlpools of current called vortices move and limit how much current the material can carry. Deliberately placed defects can pin those vortices. The MIT team, with Mouyang Cheng and Qiwei Wan as co-lead authors, used a reinforcement learning agent that proposes defect positions and densities and is rewarded by the critical current computed from time-dependent Ginzburg-Landau simulations. A second machine learning model was trained to predict the result quickly, cutting the cost of running every simulation."
+     ]
+    },
+    {
+     "heading": "The results and their limits",
+     "paragraphs": [
+      "MIT reports that the approach raised the maximum current density of the simulated films fifteen-fold compared with random defect arrangements, and beat a defect-free film by nearly 50 percent after a few hundred rounds. The earlier preprint of the work put the best designs close to 60 percent of the theoretical limit for the material.",
+      "The authors caution that the gains should be read in the context of a clean two-dimensional model that excludes many outside factors. The preprint modelled only circular inclusions of one size and did not include three-dimensional or thermal effects. No independent group has yet reproduced the findings, and no physical samples have been made."
+     ]
+    },
+    {
+     "heading": "What comes next",
+     "paragraphs": [
+      "The researchers say they want to run experiments on materials with the designed defect patterns and eventually build defects into magnet production."
+     ]
+    }
+   ],
+   "image": {
+    "asset": "assets/editions/2027-01-02/mit-superconductor-defects.svg",
+    "alt": "A flat superconducting tape dotted with a regular pattern of small pins, with a copper arrow of current flowing along it, representing designed defects that help the tape carry more current.",
+    "credit": "Editorial illustration"
+   },
+   "sources": [
+    {
+     "publisher": "MIT News",
+     "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+     "publishedAt": "2026-12-31",
+     "kind": "Institution announcement"
+    },
+    {
+     "publisher": "arXiv",
+     "title": "Reinforcement learning-guided optimization of critical current in high-temperature superconductors",
+     "url": "https://arxiv.org/html/2510.22424v1",
+     "publishedAt": "2025-10-25",
+     "kind": "Preprint"
+    }
+   ],
+   "threadId": "fusion-energy",
+   "threadTitle": "The race for fusion power",
+   "threadSummary": "Government and industry efforts to turn nuclear fusion into a commercial source of electricity."
+  }
+ ],
+ "watch": [
+  {
+   "title": "A new Congress and the UN, January 3 onward",
+   "text": "The new Congress, with Democrats controlling both chambers, convenes at noon Eastern on Sunday, January 3, as Democrats prepare war-powers legislation, and Iran has asked for an emergency UN Security Council meeting."
+  },
+  {
+   "title": "Italian bank services due back, January 4",
+   "text": "CSE plans to restore online banking for its more than 200 Italian client banks at 8 a.m. on Monday, January 4."
+  },
+  {
+   "title": "Orthodox Christmas truce, January 5 to 7",
+   "text": "A second holiday pause in Ukraine is planned from the evening of January 5 to the evening of January 7, Kyiv time, with a 500-for-500 prisoner exchange expected around January 7."
+  }
+ ],
+ "regions": {
+  "north-america": {
+   "summary": "Trump announced renewed US strikes on Iran alongside Israel, New York’s AI safety law took effect, and the new Congress convenes on Sunday with Democrats in control.",
+   "briefs": [
+    {
+     "title": "Storms drench Southern California and push the Rose Parade to Saturday",
+     "text": "Heavy rain and snow hit Southern California over the New Year, with up to ten inches of rain forecast for Los Angeles and a tornado touching down near the city on Thursday. Forecasters expected six to twelve feet of snow in the Sierra Nevada. The Rose Parade was postponed to Saturday morning, while the Rose Bowl went ahead on Friday.",
+     "eventDate": "2026-12-31 / 2027-01-02",
+     "sources": [
+      {
+       "publisher": "WHAV (Associated Press summary)",
+       "title": "Jan. 1 National & World News Summary",
+       "url": "https://whav.net/2027/01/01/jan-1-national-world-news-summary/",
+       "publishedAt": "2027-01-01",
+       "kind": "Reporting (wire summary)"
+      }
+     ]
+    }
+   ]
+  },
+  "latin-america": {
+   "summary": "US intelligence chiefs told Congress that Cuba is advancing its drone programme, while soldiers and tanks patrolled Havana after Monday’s US strike.",
+   "briefs": []
+  },
+  "europe": {
+   "summary": "Russia resumed long-range attacks on Ukraine after the New Year truce, banks across six countries restricted online services after cyberattacks, and the EU’s ban on Russian LNG took effect.",
+   "briefs": []
+  },
+  "africa": {
+   "summary": "Sudan’s war reached the Ethiopian border, emptying the town of Metema, as the government in Kinshasa raised the toll from last week’s floods and condemnation grew over killings in northern Mozambique.",
+   "briefs": [
+    {
+     "title": "The death toll from floods in Kinshasa rises to 123",
+     "text": "Congo’s government said on December 30 that 123 people had died and eight were missing after heavy rain on December 21 and 23 caused landslides, collapsing walls and overflowing rivers in the capital. The earlier official count was 115 dead. At least 5,600 households were affected, and the weather agency has warned that heavy rain could continue until February.",
+     "eventDate": "2026-12-21 / 2026-12-30",
+     "sources": [
+      {
+       "publisher": "Bénin Web TV",
+       "title": "DR Congo: Flood toll in Kinshasa rises to 123 dead, eight still missing",
+       "url": "https://beninwebtv.bj/en/dr-congo-flood-toll-in-kinshasa-rises-to-123-dead-eight-still-missing/",
+       "publishedAt": "2026-12-30",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Al Jazeera",
+       "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+       "url": "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+       "publishedAt": "2026-12-25",
+       "kind": "Reporting"
+      }
+     ]
+    },
+    {
+     "title": "UN chief condemns attacks on Christians in northern Mozambique",
+     "text": "António Guterres condemned the spread of violence by armed groups after suspected jihadists stormed a Catholic chapel in Niassa province on December 20 and abducted about 50 men; church leaders say 34 were later found dead. A separate attack on a market in Cabo Delgado on Christmas Day killed eight people. Mozambican police confirmed both attacks but have not given a death toll for the chapel attack, and a reported Islamic State claim has not been verified.",
+     "eventDate": "2026-12-20 / 2026-12-31",
+     "sources": [
+      {
+       "publisher": "EWN (AFP)",
+       "title": "International outcry mounts over deadly Mozambique attacks",
+       "url": "https://ewn.co.za/2026/12/31/international-outcry-mounts-over-deadly-mozambique-attacks",
+       "publishedAt": "2026-12-31",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Khaleej Times (Reuters)",
+       "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+       "url": "https://www.khaleejtimes.com/world/africa/34-people-killed-mozambique-church-attack",
+       "publishedAt": "2026-12-29",
+       "kind": "Reporting"
+      },
+      {
+       "publisher": "Anadolu Agency",
+       "title": "UN chief condemns escalating violence in Mozambique after deadly attacks",
+       "url": "https://aa.com.tr/en/world/un-chief-condemns-escalating-violence-in-mozambique-after-deadly-attacks/4176343",
+       "publishedAt": "2026-12-31",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  },
+  "middle-east": {
+   "summary": "The United States and Israel resumed strikes on Iran, Iran fired back at Israel and Gulf states, and UN peacekeepers began leaving Lebanon.",
+   "briefs": []
+  },
+  "asia": {
+   "summary": "The avalanche toll in Kashmir’s Gurez valley rose to at least 72, China’s legislature began reviewing a national AI law, and Taiwan’s president answered Xi Jinping’s call for reunification.",
+   "briefs": []
+  },
+  "oceania": {
+   "summary": "Sydney held its biggest New Year’s Eve fireworks under heavy armed police protection, a year after the Bondi Beach attack.",
+   "briefs": [
+    {
+     "title": "Heavily armed police guard Sydney’s largest New Year’s Eve fireworks",
+     "text": "Hundreds of police carrying semi-automatic rifles patrolled Sydney as more than nine tonnes of fireworks were set off over the harbour. The armed response command was created after the December 2025 shooting at a Jewish gathering at Bondi Beach, in which 15 people were killed. A senior police officer said the armed officers were there as a deterrent.",
+     "eventDate": "2026-12-31",
+     "sources": [
+      {
+       "publisher": "ITV News (Associated Press)",
+       "title": "Heavily armed police secure Sydney’s biggest New Year’s Eve fireworks",
+       "url": "https://www.itv.com/news/2026-12-31/heavily-armed-police-secure-sydneys-biggest-new-years-eve-fireworks",
+       "publishedAt": "2026-12-31",
+       "kind": "Reporting"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

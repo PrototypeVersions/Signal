@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#09131d"/>
+  <g stroke="#5f7486" stroke-width="8" stroke-linecap="round">
+    <path d="M150 230 H115 M150 270 H115 M150 310 H115 M150 350 H115"/>
+    <path d="M370 230 H405 M370 270 H405 M370 310 H405 M370 350 H405"/>
+    <path d="M190 190 V155 M230 190 V155 M270 190 V155 M310 190 V155 M350 190 V155"/>
+    <path d="M190 390 V425 M230 390 V425 M270 390 V425 M310 390 V425 M350 390 V425"/>
+  </g>
+  <rect x="150" y="190" width="220" height="200" rx="18" fill="#13283a" stroke="#cfe3f2" stroke-width="6"/>
+  <rect x="200" y="240" width="120" height="100" rx="8" fill="#1b3448" stroke="#5f7486" stroke-width="4"/>
+  <g transform="rotate(-30 560 250)">
+    <rect x="470" y="190" width="180" height="80" rx="16" fill="#d4a07d"/>
+    <rect x="455" y="180" width="26" height="100" rx="8" fill="#b9825e"/>
+    <rect x="639" y="180" width="26" height="100" rx="8" fill="#b9825e"/>
+    <rect x="548" y="270" width="24" height="170" rx="10" fill="#cfe3f2"/>
+  </g>
+  <rect x="470" y="400" width="200" height="26" rx="8" fill="#1b3448" stroke="#5f7486" stroke-width="4"/>
+</svg>
